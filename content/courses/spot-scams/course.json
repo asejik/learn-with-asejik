@@ -1,31 +1,36 @@
 {
   "slug": "spot-scams",
   "title": "Spot Scams Before They Spot You",
-  "summary": "Learn the tricks behind fake alerts, OTP calls and too-good offers, and what to do if you are targeted. Short and interactive.",
+  "summary": "Fake alerts, code calls, bad links, easy money and loan traps: spot them, check them and know what to do if targeted.",
   "mode": "course",
-  "estimatedMinutes": 28,
-  "approxKbSize": 36,
-  "canonicalTags": ["online safety", "fraud prevention", "digital literacy"],
+  "estimatedMinutes": 60,
+  "approxKbSize": 101,
+  "canonicalTags": [
+    "online safety",
+    "fraud prevention",
+    "digital literacy"
+  ],
   "overview": {
-    "about": "Scams reach people by phone, text, social media and in person, and they work by rushing you. This course shows the tricks scammers use, how to spot them in a few seconds, and what to do if one reaches you.",
+    "about": "Scams reach people by phone, text, social media and in person. This course shows how they work, gives you one habit for each kind, and what to do if one reaches you. Examples are Nigerian, and the habits work anywhere.",
     "youWillLearn": [
-      "The pressure tricks scammers rely on: urgency, fear, greed and false trust",
-      "How fake alerts, OTP calls and phishing links work, and how to check them",
-      "The warning signs of fake investments, loan offers and job ads",
-      "What to do straight away if you have been targeted"
+      "The feelings and steps scammers rely on, fast and slow",
+      "How to check calls, codes, links and people who may not be who they say",
+      "How to protect money when buying, selling, investing, borrowing or applying",
+      "What to do in the first hour if you have been targeted"
     ]
   },
   "finish": {
     "recap": [
-      "Scammers win by rushing you, so your best defence is to slow down and check.",
-      "Never share an OTP, PIN or password, and confirm any alert in your own bank app.",
-      "An offer that asks you to pay first, or promises easy money, is a warning sign.",
-      "If it happens, act fast: tell your bank, keep the evidence and report it."
+      "Pause when a message makes you feel something strong.",
+      "Check through a route you chose: a saved number, an official app or an address you typed.",
+      "Never share a PIN, password, OTP or verification code.",
+      "Never pay to earn, and verify before paying any fee.",
+      "If it happens, call your bank fast, keep evidence and report."
     ],
     "actionPoints": [
-      "Today, tell one family member or friend about the scam trick that surprised you most.",
-      "Agree a family code word you can use to confirm a money request.",
-      "Save your bank's customer care number in your phone, taken from your card or its official app."
+      "Turn on two-step verification and check Linked devices.",
+      "Agree a family code word to confirm money requests.",
+      "Save your bank's customer care number, taken from your card or official app."
     ],
     "nextSteps": "Come back to this course whenever a message makes you nervous. A two-minute refresher is cheaper than a mistake. Then learn to use AI tools well, which includes how to check answers that only sound sure.",
     "relatedCourse": "use-ai-well"
@@ -33,18 +38,56 @@
   "chapters": [
     {
       "id": "ch1",
-      "title": "Recognise the Tricks",
+      "title": "Spot the Trick",
       "lessons": [
-        { "slug": "01-the-scammers-playbook", "title": "The Scammer's Playbook" },
-        { "slug": "02-fake-alerts-and-otps", "title": "Fake Alerts, OTPs and Phishing" },
-        { "slug": "03-too-good-to-be-true", "title": "Investment, Loan and Job Scams" }
+        {
+          "slug": "01-the-scammers-playbook",
+          "title": "The Scammer's Playbook"
+        },
+        {
+          "slug": "02-fake-alerts-and-otps",
+          "title": "Calls, Codes and Remote Access"
+        },
+        {
+          "slug": "03-links-and-fake-pages",
+          "title": "Links and Fake Pages"
+        },
+        {
+          "slug": "04-imposters-and-takeover",
+          "title": "Imposters and Account Takeover"
+        }
       ]
     },
     {
       "id": "ch2",
+      "title": "Protect Your Money",
+      "lessons": [
+        {
+          "slug": "05-buying-selling-paying",
+          "title": "Buying, Selling and Paying"
+        },
+        {
+          "slug": "03-too-good-to-be-true",
+          "title": "Easy Money and Fake Investments"
+        },
+        {
+          "slug": "07-loans",
+          "title": "Loan Traps"
+        },
+        {
+          "slug": "08-jobs-travel-rentals",
+          "title": "Jobs, Travel and Rentals"
+        }
+      ]
+    },
+    {
+      "id": "ch3",
       "title": "Respond",
       "lessons": [
-        { "slug": "04-if-it-happens-to-you", "title": "If It Happens to You" }
+        {
+          "slug": "04-if-it-happens-to-you",
+          "title": "If It Happens to You"
+        }
       ]
     }
   ]
