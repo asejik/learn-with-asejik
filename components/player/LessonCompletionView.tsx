@@ -357,7 +357,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
                 }`}
               >
                 <span>
-                  {isSubmitting ? "Linking Progress..." : signupError ? "Try Again" : "Save My Progress"}
+                  {isSubmitting ? "Joining..." : signupError ? "Try Again" : "Join the pilot"}
                 </span>
               </button>
             </form>

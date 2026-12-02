@@ -230,7 +230,7 @@ export default function SwipeDeckWidget({
                 {lastResult.isCorrect ? "Spot on" : "Not quite"}
               </p>
             ) : (
-              <p className="text-[11px] text-slate-600 text-center font-medium mt-4">
+              <p className="hidden [@media(pointer:coarse)]:block text-[11px] text-slate-600 text-center font-medium mt-4">
                 Swipe right for True • Swipe left for False
               </p>
             )}
