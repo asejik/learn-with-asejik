@@ -91,6 +91,14 @@ export function FeedbackPanel({
           )}
         </div>
 
+        {isIncorrect && (
+          <p className="text-xs sm:text-sm font-semibold">
+            {retryLabel
+              ? "That's how you learn it. This one will come back shortly."
+              : "That's how you learn it."}
+          </p>
+        )}
+
         {/* Explanation Text */}
         {explanation && (
           <p className="text-xs sm:text-sm leading-relaxed">

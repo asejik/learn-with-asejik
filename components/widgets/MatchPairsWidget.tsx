@@ -88,7 +88,7 @@ export default function MatchPairsWidget({
           <div className="flex items-center gap-2">
             <Link2 className="w-4 h-4 text-brand-600" />
             <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-              Concept Pairing
+              Match the pairs
             </span>
           </div>
           <span
@@ -119,7 +119,7 @@ export default function MatchPairsWidget({
         {/* Left Column */}
         <div className="space-y-2">
           <span className="text-[11px] font-bold uppercase tracking-wider text-slate-600 block px-1">
-            Items:
+            1. Pick an item
           </span>
           <div className="space-y-2">
             {data.pairs.map((pair) => {
@@ -155,7 +155,7 @@ export default function MatchPairsWidget({
         {/* Right Column */}
         <div className="space-y-2">
           <span className="text-[11px] font-bold uppercase tracking-wider text-slate-600 block px-1">
-            Matches:
+            2. Pick its match
           </span>
           <div className="space-y-2">
             {shuffledRightItems.map((pair) => {
@@ -168,14 +168,14 @@ export default function MatchPairsWidget({
                   type="button"
                   disabled={isMatched || isAnswered}
                   onClick={() => handleSelectRight(pair.id)}
-                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-full border text-left text-xs sm:text-sm font-semibold transition flex items-center justify-between gap-2 active:scale-98 ${
+                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-xl border border-dashed text-left text-xs sm:text-sm font-semibold transition flex items-center justify-between gap-2 active:scale-98 ${
                     isMatched
                       ? "bg-emerald-50 text-emerald-900 border-emerald-300 opacity-90 cursor-default"
                       : isSelected
                       ? isMismatch
                         ? "bg-amber-50 text-amber-900 border-amber-500 ring-2 ring-amber-300"
                         : "bg-brand-600 text-white border-brand-600 ring-2 ring-brand-200 shadow-sm"
-                      : "bg-white text-slate-800 border-slate-200 hover:bg-slate-50 hover:border-slate-300"
+                      : "bg-slate-100 text-slate-800 border-slate-400 hover:bg-slate-50 hover:border-slate-300"
                   }`}
                 >
                   <span className="leading-snug flex-1">{pair.right}</span>
