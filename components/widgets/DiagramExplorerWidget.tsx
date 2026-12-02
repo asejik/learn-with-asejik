@@ -65,9 +65,6 @@ export default function DiagramExplorerWidget({
             {visitedNodeIds.length} of {data.nodes.length} Inspected
           </span>
         </div>
-        <p className="text-xs sm:text-sm font-semibold text-slate-700">
-          {data.instruction}
-        </p>
       </div>
 
       {/* SVG Diagram Canvas */}
@@ -82,9 +79,9 @@ export default function DiagramExplorerWidget({
 
       {/* Node Selection Tabs / Pills (Thumb Ergonomics >= 44x44px) */}
       <div className="space-y-2">
-        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
-          Tap each component to inspect:
-        </span>
+        <p className="text-xs sm:text-sm font-semibold text-slate-700">
+          {data.instruction}
+        </p>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
           {data.nodes.map((node) => {
             const isActive = activeNodeId === node.id;

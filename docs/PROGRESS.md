@@ -388,3 +388,18 @@ Matching screens in every course were headed "Status Code / Concept" and "Outcom
 Added `docs/COURSE_CHECKLIST.md`, the checklist for writing and reviewing courses, built from past mistakes and pilot feedback.
 
 Approved by the owner, not yet built: centre the fake alerts diagram and check the others; replace the lesson rating buttons with a link to the feedback form; change the API course tag "software engineering methodology" to "web development"; a few small drawn visuals with light animation; trial one short intro video. A redesign away from the AI-looking style is a separate task after the form responses are reviewed.
+
+## 2026-12-02: Pilot fixes, batch 1
+
+From 20 form responses and chat feedback:
+
+- Fake alerts diagram now hugs its two rows (the other diagrams were already centred).
+- API course tag "software engineering methodology" is now "web development".
+- Pilot signup button says "Join the pilot" (it said "Save My Progress", but signing up saves no progress).
+- The swipe hint shows only on touch screens.
+- Diagram screens have one instruction, directly above the buttons.
+
+- VERIFIED: type check, lint, build, 184 unit tests, 32 browser tests; diagram and swipe screens viewed at 375px and 1280px. The already-parked script-fetch console message appeared.
+- UNVERIFIED: CI and the live site at the time of writing; a real touch phone; the signup button on screen (text change only). Offline check not repeated.
+
+Next: batch 2 (matching exercise, moving-on message, course progress), including how to present questions as practice and not a test.

@@ -8,6 +8,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] Plain words. Any technical term is explained where it first appears.
 - [ ] No screen is long enough to feel like a wall of text. Split it in two if it is.
 - [ ] Every question has been read as a first-time learner would read it. The automated test only covers fill-in-the-blank answers.
+- [ ] Questions are practice, not a test: the lesson says so, and the number of questions suits the amount of teaching.
 - [ ] Facts are checked. No statistic without a source.
 
 ## Questions and feedback
@@ -25,6 +26,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 ## Visuals and media
 
 - [ ] Diagrams are inline SVG, with their contents centred in their box both ways and no large empty area.
+- [ ] Each interactive screen has one instruction, placed directly above the thing to tap. A picture that cannot be tapped is not described as tappable.
 - [ ] Each lesson has a visual where it helps understanding. Any animation is light and respects the phone's reduced-motion setting.
 - [ ] Video, if any, is WebM, under 60 seconds, loads only when the learner taps play, and shows its size first. The lesson makes sense without it.
 - [ ] Do not use animated WebP for video: it is heavy and has no sound.
