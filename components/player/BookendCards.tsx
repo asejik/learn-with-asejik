@@ -81,11 +81,13 @@ interface LessonIntroCardProps {
   lesson: Lesson;
   /** The first lesson also shows the course overview */
   isFirstLesson: boolean;
+  /** "Lesson 2 of 4"; null for a course with one lesson */
+  lessonCount: string | null;
   onStart: () => void;
   onOpenLessons?: () => void;
 }
 
-export function LessonIntroCard({ course, lesson, isFirstLesson, onStart, onOpenLessons }: LessonIntroCardProps) {
+export function LessonIntroCard({ course, lesson, isFirstLesson, lessonCount, onStart, onOpenLessons }: LessonIntroCardProps) {
   return (
     <Frame onOpenLessons={onOpenLessons}>
       {isFirstLesson && (
@@ -101,11 +103,18 @@ export function LessonIntroCard({ course, lesson, isFirstLesson, onStart, onOpen
             </h2>
             <Bullets items={course.overview.youWillLearn} icon={<Target className="w-4 h-4" />} />
           </div>
+          <p className="flex gap-3 rounded-2xl bg-brand-50 border border-brand-100 p-4 text-[15px] sm:text-base leading-relaxed text-slate-700">
+            <Compass className="w-4 h-4 mt-1 shrink-0 text-brand-600" aria-hidden="true" />
+            <span>
+              You learn by doing here. Read a little, then try it. A wrong answer is fine: it shows you something new,
+              and you&apos;ll get another go.
+            </span>
+          </p>
         </section>
       )}
 
       <section className="space-y-3" aria-labelledby="lesson-intro-heading">
-        <p className={EYEBROW}>{isFirstLesson ? "First lesson" : "In this lesson"}</p>
+        <p className={EYEBROW}>{lessonCount ?? (isFirstLesson ? "First lesson" : "In this lesson")}</p>
         {isFirstLesson ? (
           <h2 id="lesson-intro-heading" className="font-display text-2xl text-slate-900 leading-snug">
             {lesson.title}

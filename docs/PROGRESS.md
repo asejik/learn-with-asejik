@@ -403,3 +403,14 @@ From 20 form responses and chat feedback:
 - UNVERIFIED: CI and the live site at the time of writing; a real touch phone; the signup button on screen (text change only). Offline check not repeated.
 
 Next: batch 2 (matching exercise, moving-on message, course progress), including how to present questions as practice and not a test.
+
+## 2026-12-02: Pilot fixes, batch 2 (clarity)
+
+- The course overview card explains that learners learn by doing and a wrong answer is fine.
+- Question screens carry a "Practice" label. Wrong answers say "That's how you learn it", adding "This one will come back shortly" only when a retry is really queued.
+- Matching: titled "Match the pairs", steps numbered, the second group has a different shape, shade and dashed border.
+- Courses with several lessons show "Lesson 2 of 4" on the opening card and on every screen.
+- Checklist: new courses have no more than two question screens in a row without teaching.
+
+- VERIFIED: type check, lint, build, 184 unit tests, 32 browser tests (new assertions for the overview note, Practice label, retry line and lesson number); overview, matching and wrong-answer views at 375px or 1280px. The already-parked script-fetch console message appeared.
+- UNVERIFIED: CI and the live site at the time of writing. Offline check not repeated.

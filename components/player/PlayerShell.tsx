@@ -68,6 +68,9 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
 
   // The list of lessons, for a course with more than one lesson
   const hasSeveralLessons = courseLessons(course).length > 1;
+  const lessonCount = hasSeveralLessons
+    ? `Lesson ${courseLessons(course).findIndex((l) => l.slug === lesson.slug) + 1} of ${courseLessons(course).length}`
+    : null;
   const openLessons = hasSeveralLessons ? () => setIsLessonsOpen(true) : undefined;
   const lessonsDrawer = hasSeveralLessons ? (
     <LessonsDrawer
@@ -144,6 +147,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
           course={course}
           lesson={lesson}
           isFirstLesson={courseLessons(course)[0]?.slug === lesson.slug}
+          lessonCount={lessonCount}
           onStart={() => setIntroSeen(true)}
           onOpenLessons={openLessons}
         />
@@ -155,6 +159,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
   const screen = machine.currentScreen;
   const isLastScreen = !machine.isReviewing && machine.currentIndex === machine.totalScreens - 1;
   const isAnswered = machine.feedbackState.status !== null;
+  const isQuestion = screen.widgetType !== "reading" && screen.widgetType !== "diagramExplorer";
   // The registry pairs each type with its own data; TypeScript cannot follow that pairing through a lookup
   const Widget = WIDGETS[screen.widgetType] as ComponentType<WidgetProps<Screen["widgetData"]>>;
 
@@ -209,10 +214,20 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
         <div key={`${machine.viewIndex}-${screen.id}`} className="space-y-5">
           {/* Section Breadcrumb & Title */}
           <div className="space-y-1">
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-700">
                 {course.title}
               </span>
+              {lessonCount && (
+                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600">
+                  {lessonCount}
+                </span>
+              )}
+              {isQuestion && (
+                <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700">
+                  Practice
+                </span>
+              )}
               {machine.isRetry && (
                 <span className="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">
                   <RotateCcw className="w-2.5 h-2.5" />

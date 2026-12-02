@@ -62,6 +62,8 @@ test.describe("lesson player", () => {
     await answer(page, 2, false);
     await expect(feedback(page).getByRole("heading", { name: "Not quite right" })).toBeVisible();
     await expect(feedback(page)).not.toContainText("Correct");
+    await expect(feedback(page)).toContainText("This one will come back shortly.");
+    await expect(page.getByText("Practice", { exact: true })).toBeVisible();
   });
 
   test("a wrong answer comes back once and the lesson still finishes", async ({ page }) => {
@@ -92,6 +94,7 @@ test.describe("lesson player", () => {
     await page.goto("/courses/how-apis-work/01-what-is-an-api");
     await expect(heading(page)).toHaveText(/How APIs Work/);
     await expect(page.getByText("What you will learn")).toBeVisible();
+    await expect(page.getByText(/You learn by doing here/)).toBeVisible();
     const sideways = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
     expect(sideways).toBe(false);
     const start = page.getByRole("button", { name: "Start lesson" });
@@ -137,6 +140,7 @@ test.describe("lesson player", () => {
     );
     await page.getByRole("button", { name: "Open the list of lessons" }).click();
     const list = page.getByRole("dialog", { name: "Lessons" });
+    await expect(page.getByText("Lesson 2 of 4")).toBeVisible();
     await expect(list.getByText("You are here")).toBeVisible();
     await expect(list.getByRole("link", { name: /The Scammer's Playbook/ })).toBeVisible();
     // Lessons 3 and 4 are not reached yet: shown, but not links
