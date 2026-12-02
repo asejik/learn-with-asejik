@@ -10,8 +10,8 @@ interface PlayerNavBarProps {
   onOpenAITutor: () => void;
   /** Show the previous screen; omitted on the first screen */
   onBack?: () => void;
-  /** Opens the list of lessons; omitted when the course has only one lesson */
-  onOpenLessons?: () => void;
+  /** Opens the course overview and list of lessons */
+  onOpenLessons: () => void;
   courseSlug: string;
 }
 
@@ -75,8 +75,7 @@ export function PlayerNavBar({
           {currentIndex + 1}/{totalScreens}
         </span>
 
-        {onOpenLessons && (
-          <button
+        <button
             type="button"
             onClick={onOpenLessons}
             className="min-h-tap min-w-tap flex items-center justify-center text-slate-600 hover:text-slate-900 rounded-xl hover:bg-slate-100 transition"
@@ -84,7 +83,6 @@ export function PlayerNavBar({
           >
             <ListOrdered className="w-5 h-5" />
           </button>
-        )}
 
         {/* Dynamic Contextual AI Tutor Button */}
         <button

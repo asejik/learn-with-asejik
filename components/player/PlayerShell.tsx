@@ -66,20 +66,20 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
     machine.nextScreen();
   }
 
-  // The list of lessons, for a course with more than one lesson
+  // The list of lessons and the course overview
   const hasSeveralLessons = courseLessons(course).length > 1;
   const lessonCount = hasSeveralLessons
     ? `Lesson ${courseLessons(course).findIndex((l) => l.slug === lesson.slug) + 1} of ${courseLessons(course).length}`
     : null;
-  const openLessons = hasSeveralLessons ? () => setIsLessonsOpen(true) : undefined;
-  const lessonsDrawer = hasSeveralLessons ? (
+  const openLessons = () => setIsLessonsOpen(true);
+  const lessonsDrawer = (
     <LessonsDrawer
       isOpen={isLessonsOpen}
       onClose={() => setIsLessonsOpen(false)}
       course={course}
       currentSlug={lesson.slug}
     />
-  ) : null;
+  );
 
   // Wait for saved progress before showing a screen, so screen 1 doesn't flash
   if (machine.isRestoring) {
