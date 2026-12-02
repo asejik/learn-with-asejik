@@ -58,35 +58,86 @@
       }
     },
     {
-      "id": "screen-2-choice",
-      "title": "What Would You Do?",
-      "widgetType": "choice",
+      "id": "screen-2-call",
+      "title": "Answer the Call",
+      "widgetType": "conversation",
       "aiTutor": {
         "explain": "Ask two questions: who started this call, and what does the caller want from me? A caller who starts the conversation and wants a code is the opposite of how a real bank works. Hanging up and calling back puts you in control.",
         "watchOut": "Do not stay on the line to \"verify\" them. Scammers are skilled at sounding sure, and a long conversation gives them more chances to pressure you."
       },
       "glossary": [],
       "widgetData": {
-        "question": "Someone calls saying they are from your bank and asks you to read out the code just sent to your phone. What is the best move?",
-        "isMultiSelect": false,
-        "options": [
+        "instruction": "This is a made-up call. Tap the reply you would give.",
+        "caller": "Incoming call",
+        "turns": [
           {
-            "id": "opt-1",
-            "text": "Read out the code quickly, because they are protecting your money."
+            "id": "turn-1",
+            "line": "Good afternoon, this is your bank's security team. Someone is trying to take money from your account. Can you confirm you are the account owner?",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Yes, that's me. What should I do?",
+                "isBest": false,
+                "feedback": "You have shown you are worried and ready to follow instructions. You can still hang up."
+              },
+              {
+                "id": "b",
+                "text": "I'll hang up and call my bank myself.",
+                "isBest": true,
+                "feedback": "You end the pressure and choose who you speak to. A real bank will be there when you call."
+              },
+              {
+                "id": "c",
+                "text": "Which branch are you calling from?",
+                "isBest": false,
+                "feedback": "A caller can invent any answer, so questions do not prove who they are."
+              }
+            ]
           },
           {
-            "id": "opt-2",
-            "text": "Hang up. Then call your bank on the number on your card or in its official app."
+            "id": "turn-2",
+            "line": "There is no time! We have just sent a code to your phone. Read it to me now so we can block the thief.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "No. I'm ending this call.",
+                "isBest": true,
+                "feedback": "The code approves an action, so nobody else should hear it."
+              },
+              {
+                "id": "b",
+                "text": "Okay, here is the code.",
+                "isBest": false,
+                "feedback": "Reading out the code approves the thief's action. If you ever do this, call your bank immediately."
+              },
+              {
+                "id": "c",
+                "text": "First tell me my account balance.",
+                "isBest": false,
+                "feedback": "Even a correct detail is not proof, because details can be stolen."
+              }
+            ]
           },
           {
-            "id": "opt-3",
-            "text": "Ask them to prove who they are, then read it out if they sound sure."
+            "id": "turn-3",
+            "line": "Your phone rings again, and the number looks like your bank's. \"We got cut off. Let's finish securing your account.\"",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Continue, since the number looks right.",
+                "isBest": false,
+                "feedback": "The number shown on your screen can be faked."
+              },
+              {
+                "id": "b",
+                "text": "Hang up and call the number on my card or in my bank's app.",
+                "isBest": true,
+                "feedback": "A number you found yourself takes you to your real bank."
+              }
+            ]
           }
         ],
-        "correctOptionIds": [
-          "opt-2"
-        ],
-        "explanation": "The code approves an action, so it must never be read out. Calling back on a number you already trust lets you reach the real bank, even if the first call looked genuine.",
+        "explanation": "You do not need to prove a caller is lying. Hang up, then call back on a number you found yourself.",
         "bonusFact": "Scammers can make a call look like it comes from a trusted number, so the number on your screen proves nothing. That is why you call back yourself, on a number from your card or official app."
       }
     },

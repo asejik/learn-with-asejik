@@ -426,3 +426,7 @@ Nine-lesson outline approved; sources and unverified items are in docs/course-dr
 ## 2026-12-02: Spot Scams lesson 2 sample
 
 Draft sample and blackmail section added to docs/course-drafts/; checklist covers international wording and phone menus. No lesson files changed.
+
+## 2026-12-02: Conversation activity
+
+New `conversation` screen type (components/widgets/ConversationWidget.tsx); Spot Scams lesson 2 uses it in place of one question. No new data or dependencies.

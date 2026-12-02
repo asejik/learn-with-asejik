@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { describe, it, expect } from "vitest";
-import { CourseSchema, LessonSchema, ChoiceWidgetDataSchema } from "./schema";
+import { CourseSchema, LessonSchema, ChoiceWidgetDataSchema, ConversationWidgetDataSchema } from "./schema";
 
 // Guards the content rules so a library upgrade cannot quietly loosen them.
 
@@ -165,6 +165,20 @@ describe("strict content rules", () => {
 
   it.each(cases)("rejects %s", (_name, type, edit, message) => {
     expect(lessonIssues(type, edit)).toContain(message);
+  });
+
+  it("checks a conversation has one best reply per turn", () => {
+    const reply = (id: string, isBest: boolean) => ({ id, text: id, isBest, feedback: "Because." });
+    const data = {
+      instruction: "Reply.",
+      caller: "Call",
+      turns: ["one", "two"].map((id) => ({ id, line: id, replies: [reply("a", true), reply("b", false)] })),
+      explanation: "Hang up.",
+      bonusFact: "Call back.",
+    };
+    expect(ConversationWidgetDataSchema.safeParse(data).success).toBe(true);
+    data.turns[1].replies[0].isBest = false;
+    expect(issueMessages(ConversationWidgetDataSchema.safeParse(data)).join()).toContain("exactly one best reply");
   });
 
   it("rejects a swipe card with no bonus tip (shown with Spot on)", () => {

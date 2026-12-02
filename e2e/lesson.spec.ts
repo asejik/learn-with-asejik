@@ -276,3 +276,23 @@ test.describe("lesson player", () => {
     }
   });
 });
+
+test("a conversation gives feedback on every reply, then a result", async ({ page }) => {
+  await page.goto("/courses/spot-scams/02-fake-alerts-and-otps");
+  await page.getByRole("button", { name: "Start lesson" }).click();
+  await page.getByRole("button", { name: "Continue", exact: true }).click();
+  const panel = page.getByRole("region", { name: "Answer Feedback" });
+  const first = page.getByRole("button", { name: "Yes, that's me. What should I do?" });
+  expect((await first.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+  await first.click(); // a risky reply does not end the call
+  await expect(panel).toContainText("You can still hang up.");
+  await panel.getByRole("button", { name: "Next" }).click();
+  await page.getByRole("button", { name: "No. I'm ending this call." }).click();
+  await panel.getByRole("button", { name: "Next" }).click();
+  await page.getByRole("button", { name: /^Hang up and call the number/ }).click();
+  await panel.getByRole("button", { name: "Finish" }).click();
+  // One risky reply: the whole call is marked wrong and comes back later
+  await expect(panel).toContainText("This one will come back shortly.");
+  const sideways = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
+  expect(sideways).toBe(false);
+});
