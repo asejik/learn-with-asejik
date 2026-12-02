@@ -1,0 +1,268 @@
+{
+  "slug": "08-jobs-travel-rentals",
+  "title": "Jobs, Travel and Rentals",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Fake job offer",
+    "Visa scam",
+    "Inspection fee",
+    "Verify"
+  ],
+  "intro": "Big opportunities make people hurry. Learn to verify a job, a trip or a home before you pay any fee.",
+  "recap": [
+    "Verify through a contact you found yourself.",
+    "A job that asks you to pay before you start is a warning sign.",
+    "No agent can honestly guarantee a visa.",
+    "See a home and confirm who may let it before paying.",
+    "Do this today: write down how you would verify your next offer."
+  ],
+  "screens": [
+    {
+      "id": "l8-s1",
+      "title": "\"You Are Hired!\"",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Fake job offer",
+          "definition": "An offer of work that does not exist, used to take money or personal details."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Here is a made-up story. Femi receives: \"Congratulations, you are hired. Pay 15,000 for training and uniform today, or your place goes to someone else.\" Femi never had an interview.",
+          "A fake job offer gives you good news first, then asks for money or documents. Employers pay you, not the other way round."
+        ]
+      }
+    },
+    {
+      "id": "l8-s2",
+      "title": "How to Verify",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "Who sent it, where do they really work, and how can you reach that place yourself?",
+        "walkThrough": {
+          "title": "Checking an offer",
+          "steps": [
+            "An offer arrives with a recruiter's number.",
+            "You search for the company's official website yourself.",
+            "You contact the company through details on that site.",
+            "If they do not know the offer, you stop and report it."
+          ]
+        }
+      },
+      "glossary": [
+        {
+          "term": "Verify",
+          "definition": "Check that something is true, using a source you chose yourself."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "To verify is to check that something is true through a route you chose. Find the employer's official website yourself, call the number there and ask whether the offer exists.",
+          "Do not rely on a number, link or email address in the offer itself. Be careful with free email addresses claiming to be a large company."
+        ]
+      }
+    },
+    {
+      "id": "l8-s3",
+      "title": "The Recruiter",
+      "widgetType": "conversation",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "These messages are made up. Tap your reply.",
+        "caller": "Chat: Recruiter",
+        "turns": [
+          {
+            "id": "turn-1",
+            "line": "You have been selected for an overseas job. Send 80,000 for documentation today. Only two places left.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Send it before the places go",
+                "isBest": false,
+                "feedback": "Scarcity is used to stop you checking."
+              },
+              {
+                "id": "b",
+                "text": "Say I will confirm with the company directly",
+                "isBest": true,
+                "feedback": "You move the check to a route you control."
+              }
+            ]
+          },
+          {
+            "id": "turn-2",
+            "line": "Don't contact the company, I am their only agent. Send your passport photo and payment now.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Stop, since I am being told not to check",
+                "isBest": true,
+                "feedback": "An honest offer survives being checked."
+              },
+              {
+                "id": "b",
+                "text": "Send the passport but not the money",
+                "isBest": false,
+                "feedback": "Your documents can be misused too."
+              }
+            ]
+          }
+        ],
+        "explanation": "Anyone who blocks you from checking has given you your answer.",
+        "bonusFact": "Keep the messages and report the account on the platform."
+      }
+    },
+    {
+      "id": "l8-s4",
+      "title": "Visas and Travel",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Visa scam",
+          "definition": "A fake promise about travel documents or work abroad, made to take money or details."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A visa scam offers a guaranteed visa, a fake booking page or a job abroad that does not exist. No agent can honestly guarantee a visa: the decision belongs to the country's authorities.",
+          "Reach the embassy or its official visa partner through its own website, typed by you. Compare the fees listed there with what you are asked to pay."
+        ]
+      }
+    },
+    {
+      "id": "l8-s5",
+      "title": "Guaranteed Visa",
+      "widgetType": "choice",
+      "glossary": [],
+      "widgetData": {
+        "question": "An agent says: \"Pay today and your visa is guaranteed.\" What should you do?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "Pay, because the agent sounds experienced."
+          },
+          {
+            "id": "opt-2",
+            "text": "Check requirements and fees on the embassy's own website first."
+          },
+          {
+            "id": "opt-3",
+            "text": "Send your documents and pay later."
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "No agent controls the decision. The official source shows the real requirements and fees.",
+        "bonusFact": "Never submit false documents, even if an agent suggests it."
+      }
+    },
+    {
+      "id": "l8-s6",
+      "title": "Homes That Are Not There",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Inspection fee",
+          "definition": "Money asked for the chance to view a property."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A listing shows a lovely, cheap flat. The \"owner\" is away and asks for an inspection fee or a deposit before you can see it, because someone else is about to pay.",
+          "See the home in person with someone you trust. Ask who may let it and for proof. Do not pay for a place you cannot see. Where inspection fees are normal, agree them in person with an agent you have checked."
+        ]
+      }
+    },
+    {
+      "id": "l8-s7",
+      "title": "Genuine or Fake?",
+      "widgetType": "diagramExplorer",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap each thing to compare:",
+        "diagramSvg": "<svg viewBox='0 0 380 100' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='5' y='15' width='85' height='70' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='47' y='55' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>Contact</text><rect x='100' y='15' width='85' height='70' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='142' y='55' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>Money</text><rect x='195' y='15' width='85' height='70' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='237' y='55' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>Time</text><rect x='290' y='15' width='85' height='70' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='332' y='55' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>Checks</text></svg>",
+        "nodes": [
+          {
+            "id": "node-1",
+            "label": "Contact",
+            "title": "Who reached whom?",
+            "definition": "Genuine: you can confirm them through official details. Fake: only through their own number."
+          },
+          {
+            "id": "node-2",
+            "label": "Money",
+            "title": "When is payment asked?",
+            "definition": "Genuine: costs are clear and documented. Fake: pay now, before anything."
+          },
+          {
+            "id": "node-3",
+            "label": "Time",
+            "title": "How much pressure?",
+            "definition": "Genuine: you may check. Fake: another person is about to take your place."
+          },
+          {
+            "id": "node-4",
+            "label": "Checks",
+            "title": "May you verify?",
+            "definition": "Genuine: welcomes it. Fake: discourages it or has an excuse."
+          }
+        ],
+        "completionMessage": "One bad sign means stop and verify. Several mean walk away."
+      }
+    },
+    {
+      "id": "l8-s8",
+      "title": "Real Opportunity?",
+      "widgetType": "swipeDeck",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "An employer who asks you to pay a uniform fee before any interview is a warning sign.",
+            "isTrue": true,
+            "explanation": "Money is flowing the wrong way.",
+            "bonusFact": "Ask the company directly, using details you found."
+          },
+          {
+            "id": "c2",
+            "statement": "A very cheap flat you cannot view is worth a deposit to hold it.",
+            "isTrue": false,
+            "explanation": "You may be paying for a home that does not exist.",
+            "bonusFact": "View first, pay later."
+          },
+          {
+            "id": "c3",
+            "statement": "An agent can promise that a visa will be granted.",
+            "isTrue": false,
+            "explanation": "The authorities decide.",
+            "bonusFact": "Read the official requirements yourself."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l8-s9",
+      "title": "Before Any Fee",
+      "widgetType": "cloze",
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "Before paying any fee, {blank} the offer through a contact you found yourself.",
+        "options": [
+          "verify",
+          "accept",
+          "share",
+          "post"
+        ],
+        "correctAnswer": "verify",
+        "explanation": "Checking through your own route keeps the other person from controlling the answer.",
+        "bonusFact": "A day spent checking is cheap beside a lost payment."
+      }
+    }
+  ]
+}

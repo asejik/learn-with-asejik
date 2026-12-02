@@ -1,0 +1,251 @@
+{
+  "slug": "07-loans",
+  "title": "Loan Traps",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Advance fee",
+    "Loan app",
+    "Permission",
+    "Loan terms"
+  ],
+  "intro": "Two different traps hide behind quick loans. Learn to tell them apart and to check an app before it sees your phone.",
+  "recap": [
+    "Do not pay a fee to receive a loan from someone you have not verified.",
+    "Check the lender with the regulator before you apply.",
+    "Be wary of a loan app that wants your contacts or photos.",
+    "Read the full amount to repay and the date before accepting.",
+    "Do this today: review which apps can see your contacts and photos."
+  ],
+  "screens": [
+    {
+      "id": "l7-s1",
+      "title": "The Loan That Needs a Fee",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Advance fee",
+          "definition": "Money you are asked to pay before you receive what was promised."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Here is a made-up story. Kemi needs money quickly. A page offers 200,000 with no checks: just pay a 5,000 \"processing fee\". Then an \"insurance fee\". Then a \"release fee\". No loan ever arrives.",
+          "This is an advance fee loan scam: you pay first for money that does not exist."
+        ]
+      }
+    },
+    {
+      "id": "l7-s2",
+      "title": "The App That Takes Your Contacts",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Loan app",
+          "definition": "A phone app that offers loans."
+        },
+        {
+          "term": "Permission",
+          "definition": "Your approval for an app to use something on your phone, such as contacts or photos."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "The second trap does lend. Before it does, the loan app asks to see your contacts, photos and messages.",
+          "Then charges appear that you did not understand, the date to repay is very short, and if you are late, your contacts may receive shaming messages.",
+          "A permission is your approval for an app to reach something on your phone. You can refuse it."
+        ]
+      }
+    },
+    {
+      "id": "l7-s3",
+      "title": "Which Trap Is It?",
+      "widgetType": "choice",
+      "glossary": [],
+      "widgetData": {
+        "question": "A \"lender\" says your 300,000 loan is approved and asks for a 6,000 fee before sending it. What is this?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "A normal first step."
+          },
+          {
+            "id": "opt-2",
+            "text": "The advance fee trap."
+          },
+          {
+            "id": "opt-3",
+            "text": "A permission request."
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "Money is being asked from you before any loan exists, and more fees usually follow.",
+        "bonusFact": "Real charges should be stated clearly before you agree to anything."
+      }
+    },
+    {
+      "id": "l7-s4",
+      "title": "Inspect the Permission Requests",
+      "widgetType": "diagramExplorer",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "A loan app asks for these. Tap each:",
+        "diagramSvg": "<svg viewBox='0 0 380 100' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='5' y='15' width='85' height='70' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='47' y='55' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>Contacts</text><rect x='100' y='15' width='85' height='70' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='142' y='55' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>Photos</text><rect x='195' y='15' width='85' height='70' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='237' y='55' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>SMS</text><rect x='290' y='15' width='85' height='70' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='332' y='55' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>Location</text></svg>",
+        "nodes": [
+          {
+            "id": "node-1",
+            "label": "Contacts",
+            "title": "Why would a lender need everyone?",
+            "definition": "With your contacts, an abusive lender can message your family and colleagues."
+          },
+          {
+            "id": "node-2",
+            "label": "Photos",
+            "title": "Your private pictures",
+            "definition": "A loan does not need your gallery."
+          },
+          {
+            "id": "node-3",
+            "label": "SMS",
+            "title": "Your messages and codes",
+            "definition": "Messages can include bank alerts and one-time codes."
+          },
+          {
+            "id": "node-4",
+            "label": "Location",
+            "title": "Where you are",
+            "definition": "Ask why it is needed, and refuse if there is no good reason."
+          }
+        ],
+        "completionMessage": "If an app insists on access it does not need, do not use it."
+      }
+    },
+    {
+      "id": "l7-s5",
+      "title": "Before You Accept",
+      "widgetType": "conversation",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "This app is made up. Tap what you would do.",
+        "caller": "Loan app",
+        "turns": [
+          {
+            "id": "turn-1",
+            "line": "To continue, allow access to your contacts and photos.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Allow, I need the money today",
+                "isBest": false,
+                "feedback": "Once copied, your contacts cannot be taken back."
+              },
+              {
+                "id": "b",
+                "text": "Refuse and remove the app",
+                "isBest": true,
+                "feedback": "No loan is worth handing over everyone you know."
+              }
+            ]
+          },
+          {
+            "id": "turn-2",
+            "line": "Special offer: accept in 5 minutes. Full charges will be shown after you accept.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Do not accept without seeing the total first",
+                "isBest": true,
+                "feedback": "You should know the full cost before you agree."
+              },
+              {
+                "id": "b",
+                "text": "Accept now and read later",
+                "isBest": false,
+                "feedback": "After accepting, you may owe charges you never saw."
+              }
+            ]
+          }
+        ],
+        "explanation": "Know who is lending, what they can see and what you must repay before you accept.",
+        "bonusFact": "Removing an app may not remove data it already copied, so check before installing."
+      }
+    },
+    {
+      "id": "l7-s6",
+      "title": "Check the Lender and the Terms",
+      "widgetType": "reading",
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "In Nigeria, the Federal Competition and Consumer Protection Commission (FCCPC) regulates consumer lending apps and publishes approved lenders on its website, fccpc.gov.ng. Elsewhere, use your country's equivalent. Being listed does not make a loan cheap.",
+          "Read the loan terms: how much you receive, the total you repay, the date, and what happens if you are late. Write them down. If you cannot find them, do not accept."
+        ]
+      }
+    },
+    {
+      "id": "l7-s7",
+      "title": "If a Lender Is Harassing You",
+      "widgetType": "reading",
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Keep screenshots of messages and call records. Tell your contacts you are being targeted, so shaming messages lose their power. Do not pay unknown \"fixers\".",
+          "In Nigeria, complain to the FCCPC at complaints.fccpc.gov.ng. Its lending rules cover harassment and misuse of personal data. Elsewhere, contact the equivalent body. If you are threatened with harm, tell the police."
+        ]
+      }
+    },
+    {
+      "id": "l7-s8",
+      "title": "Safe Borrowing?",
+      "widgetType": "swipeDeck",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "A real loan always arrives after you pay a release fee.",
+            "isTrue": false,
+            "explanation": "A fee to release a loan is the advance fee pattern.",
+            "bonusFact": "Stop at the first fee."
+          },
+          {
+            "id": "c2",
+            "statement": "You can refuse an app's request to see your contacts.",
+            "isTrue": true,
+            "explanation": "Permissions are your choice.",
+            "bonusFact": "Review permissions in your phone settings."
+          },
+          {
+            "id": "c3",
+            "statement": "You should know the total to repay before accepting.",
+            "isTrue": true,
+            "explanation": "Without it you cannot judge the loan.",
+            "bonusFact": "Compare the total with what you receive."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l7-s9",
+      "title": "Check the Lender",
+      "widgetType": "cloze",
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the sentence:",
+        "template": "Before you accept, check the lender and read the full loan {blank}.",
+        "options": [
+          "terms",
+          "advert",
+          "logo",
+          "slogan"
+        ],
+        "correctAnswer": "terms",
+        "explanation": "The terms state what you receive, what you repay and when.",
+        "bonusFact": "Ask someone you trust to read them with you."
+      }
+    }
+  ]
+}
