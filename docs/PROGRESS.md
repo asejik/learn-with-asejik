@@ -434,3 +434,7 @@ New `conversation` screen type (components/widgets/ConversationWidget.tsx); Spot
 ## 2026-12-02: Spot Scams chapter 1 drafted
 
 Lessons 1 to 4 are in docs/course-drafts/spot-scams/ (lesson files plus a readable copy). Not published.
+
+## 2026-12-02: Spot Scams chapter 2 drafted
+
+Lessons 5 to 8 added to docs/course-drafts/spot-scams/. Not published.

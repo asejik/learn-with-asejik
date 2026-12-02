@@ -1,0 +1,315 @@
+{
+  "slug": "05-buying-selling-paying",
+  "title": "Buying, Selling and Paying",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Credit alert",
+    "Overpayment scam",
+    "Escrow",
+    "Card swapping",
+    "Reversal"
+  ],
+  "intro": "Whether you are selling, buying or paying at a counter, learn to confirm the money, the seller and the card yourself.",
+  "recap": [
+    "A text or screenshot is not money. Check your own account.",
+    "Refuse the rush to refund money you have not confirmed.",
+    "Paying first to a stranger carries the risk. Meet, inspect or use a protected payment.",
+    "Keep sight of your card, cover your PIN and check the card you get back.",
+    "Do this today: check that the card in your wallet carries your own name or number."
+  ],
+  "screens": [
+    {
+      "id": "l5-s1",
+      "title": "\"I Have Sent It, Check Your Phone\"",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Credit alert",
+          "definition": "A message saying money has arrived in your account. It can be faked."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Here is a made-up story. Ngozi sells a phone. The buyer shows a message on a screen, and a text lands on Ngozi's phone: money received. The buyer is in a hurry and leaves with the phone.",
+          "Later, Ngozi's account shows no money. The text was a fake credit alert: a message made to look like the bank's.",
+          "A credit alert is only a message. The money is what your own account shows."
+        ]
+      }
+    },
+    {
+      "id": "l5-s2",
+      "title": "Confirm Before You Hand Over",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "Only your own account shows whether money arrived.",
+        "walkThrough": {
+          "title": "A safe sale",
+          "steps": [
+            "The buyer says the transfer is done and shows a screenshot.",
+            "You thank them and open your own bank app.",
+            "The money is not there yet, so the goods stay with you.",
+            "You hand over only when your account shows the money."
+          ]
+        }
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Open your bank's own app, or use your bank's official way of checking the balance. Look for the money in the account, not a text or a screenshot.",
+          "If the network is slow, wait. A genuine buyer can wait for you to confirm. Do not release goods because someone is annoyed."
+        ]
+      }
+    },
+    {
+      "id": "l5-s3",
+      "title": "Be the Seller",
+      "widgetType": "conversation",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "This is a made-up sale. Tap what you would do.",
+        "caller": "Your buyer",
+        "turns": [
+          {
+            "id": "turn-1",
+            "line": "I have paid. See the screenshot. My driver is waiting, give me the item.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Hand it over, the screenshot looks real",
+                "isBest": false,
+                "feedback": "A screenshot can be edited. Only your account counts."
+              },
+              {
+                "id": "b",
+                "text": "Check my own bank app first",
+                "isBest": true,
+                "feedback": "You are looking at the one place that shows real money."
+              }
+            ]
+          },
+          {
+            "id": "turn-2",
+            "line": "Oh no, I sent too much by mistake! Please refund the extra 20,000 now.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Check my account before sending anything",
+                "isBest": true,
+                "feedback": "If nothing extra arrived, there is nothing to return."
+              },
+              {
+                "id": "b",
+                "text": "Send the refund quickly to be honest",
+                "isBest": false,
+                "feedback": "You may be sending your own money for a payment that never came."
+              }
+            ]
+          }
+        ],
+        "explanation": "Confirm in your own account before you release goods or send money back.",
+        "bonusFact": "If money you did not expect really arrives, ask your bank how to return it, instead of sending it to whoever asks."
+      }
+    },
+    {
+      "id": "l5-s4",
+      "title": "The Extra Money Trick",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Overpayment scam",
+          "definition": "A trick where someone claims to have paid too much and asks you to send money back."
+        },
+        {
+          "term": "Reversal",
+          "definition": "Money returned after a payment or transfer."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "In an overpayment scam, someone claims to have paid you too much and asks for the difference. The first payment is fake, or may be taken back later. Your refund is real.",
+          "A reversal is money going back after a transfer. A slip or screenshot saying a reversal is coming is not the money. Check your account."
+        ]
+      }
+    },
+    {
+      "id": "l5-s5",
+      "title": "The Slip at the Counter",
+      "widgetType": "choice",
+      "glossary": [],
+      "widgetData": {
+        "question": "At a shop, your card payment fails but you are debited. The attendant hands you a slip and says the reversal is done. What should you do?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "Trust the slip and leave."
+          },
+          {
+            "id": "opt-2",
+            "text": "Keep the slip, check your account, and contact your bank if the money does not return."
+          },
+          {
+            "id": "opt-3",
+            "text": "Pay again and again until it works."
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "A slip is a record, not the money. Your account and your bank can tell you what happened.",
+        "bonusFact": "Photograph the slip, because printed slips can fade."
+      }
+    },
+    {
+      "id": "l5-s6",
+      "title": "Buying From Strangers Online",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Escrow",
+          "definition": "A trusted service that holds payment until the buyer receives the goods."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A fake shop shows good photos and low prices, then takes payment and disappears. Warning signs: a price far below others, payment only by transfer to a person, pressure to pay now, and no way to see the item.",
+          "Where you can, inspect before paying, pay on delivery, or use escrow: a trusted service that holds the money until you receive the item. Only use an escrow service you chose and checked yourself.",
+          "A message asking for a small delivery or customs fee through a link may be bait for your card details. Check with the company using contacts you find yourself."
+        ]
+      }
+    },
+    {
+      "id": "l5-s7",
+      "title": "At the POS or Cash Machine",
+      "widgetType": "diagramExplorer",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap each habit:",
+        "diagramSvg": "<svg viewBox='0 0 380 100' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='5' y='15' width='85' height='70' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='47' y='55' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>Watch</text><rect x='100' y='15' width='85' height='70' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='142' y='55' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>Cover</text><rect x='195' y='15' width='85' height='70' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='237' y='55' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>Check</text><rect x='290' y='15' width='85' height='70' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='332' y='55' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>Act</text></svg>",
+        "nodes": [
+          {
+            "id": "node-1",
+            "label": "Watch",
+            "title": "Keep your card in sight",
+            "definition": "In card swapping, someone hands you back a different card that looks like yours and keeps your real one."
+          },
+          {
+            "id": "node-2",
+            "label": "Cover",
+            "title": "Cover your PIN",
+            "definition": "Shield the keypad with your hand. Never say your PIN aloud or let someone type it for you."
+          },
+          {
+            "id": "node-3",
+            "label": "Check",
+            "title": "Check the card you get back",
+            "definition": "Look at the name or last numbers before you walk away."
+          },
+          {
+            "id": "node-4",
+            "label": "Act",
+            "title": "Act fast",
+            "definition": "If the card is not yours, or yours is missing, call your bank immediately to block it."
+          }
+        ],
+        "completionMessage": "A swapped card plus a watched PIN lets someone take money."
+      }
+    },
+    {
+      "id": "l5-s8",
+      "title": "Money or Message?",
+      "widgetType": "swipeDeck",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "A screenshot of a transfer is enough proof to release goods.",
+            "isTrue": false,
+            "explanation": "Screenshots can be edited. Check your account.",
+            "bonusFact": "Say it kindly: I release once it shows in my app."
+          },
+          {
+            "id": "c2",
+            "statement": "If someone says they overpaid you, you should confirm in your account before doing anything.",
+            "isTrue": true,
+            "explanation": "The claim may be false.",
+            "bonusFact": "Your bank can advise on money sent in error."
+          },
+          {
+            "id": "c3",
+            "statement": "It is fine to let an attendant enter your PIN if the queue is long.",
+            "isTrue": false,
+            "explanation": "Your PIN is for you only.",
+            "bonusFact": "Ask for the machine to be turned to you."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l5-s9",
+      "title": "If You Have Been Tricked",
+      "widgetType": "reading",
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Call your bank immediately. Keep the messages, screenshots, account numbers and slips. Report the seller or buyer account to the platform where you met.",
+          "In Nigeria you can report to the Police cybercrime centre at nccc.npf.gov.ng. Elsewhere, use the equivalent in your country."
+        ]
+      }
+    },
+    {
+      "id": "l5-s10",
+      "title": "Match the Situation",
+      "widgetType": "matchPairs",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Match each situation to the safe move:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "A buyer shows a payment screenshot",
+            "right": "Check your own account"
+          },
+          {
+            "id": "p2",
+            "left": "A price far below every other seller",
+            "right": "Inspect before you pay"
+          },
+          {
+            "id": "p3",
+            "left": "A fee link for a parcel",
+            "right": "Contact the company yourself"
+          },
+          {
+            "id": "p4",
+            "left": "A card that is not yours",
+            "right": "Call your bank to block yours"
+          }
+        ],
+        "explanation": "Each move replaces someone else's claim with something you check yourself.",
+        "bonusFact": "A calm \"let me confirm\" costs an honest person very little."
+      }
+    },
+    {
+      "id": "l5-s11",
+      "title": "Confirm the Money",
+      "widgetType": "cloze",
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "Release goods only when your own {blank} shows the money.",
+        "options": [
+          "account",
+          "text message",
+          "buyer",
+          "screenshot"
+        ],
+        "correctAnswer": "account",
+        "explanation": "Texts and screenshots can be faked. Your account shows what you actually have.",
+        "bonusFact": "Share this rule with anyone who sells for you."
+      }
+    }
+  ]
+}
