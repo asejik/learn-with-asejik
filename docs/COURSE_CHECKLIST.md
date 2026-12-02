@@ -1,0 +1,38 @@
+# Course checklist
+
+Use this for every new course or lesson, and when editing one. Each item comes from a real mistake or from pilot feedback. Add to it when new feedback arrives.
+
+## Teaching
+
+- [ ] Every word and idea is taught on a lesson screen before a question needs it. Tutor hints and the glossary do not count, because learners may never open them.
+- [ ] Plain words. Any technical term is explained where it first appears.
+- [ ] No screen is long enough to feel like a wall of text. Split it in two if it is.
+- [ ] Every question has been read as a first-time learner would read it. The automated test only covers fill-in-the-blank answers.
+- [ ] Facts are checked. No statistic without a source.
+
+## Questions and feedback
+
+- [ ] Every answer has a clear explanation, and its bonus tip belongs to that lesson's topic.
+- [ ] Explanations do not start with "True!" or "False!" where the screen already shows the verdict.
+- [ ] No course-specific wording is written into the app's code. Headings, labels and tips either come from the lesson file or make sense for every course.
+
+## Course details
+
+- [ ] Topic tags describe this course. Read each one aloud against the title.
+- [ ] The summary is 140 characters or fewer.
+- [ ] The time estimate matches how long the course really takes.
+
+## Visuals and media
+
+- [ ] Diagrams are inline SVG, with their contents centred in their box both ways and no large empty area.
+- [ ] Each lesson has a visual where it helps understanding. Any animation is light and respects the phone's reduced-motion setting.
+- [ ] Video, if any, is WebM, under 60 seconds, loads only when the learner taps play, and shows its size first. The lesson makes sense without it.
+- [ ] Do not use animated WebP for video: it is heavy and has no sound.
+
+## Before publishing
+
+- [ ] Viewed at 375px and 1280px: no cut-off text and no sideways scrolling.
+- [ ] A lesson stays under 200 KB, not counting optional media.
+- [ ] Adding, removing or reordering screens restarts anyone part-way through that lesson. Decide this is acceptable.
+- [ ] Type check, lint, build and tests pass.
+- [ ] Do not promise learners something the app does not do. For example, a rating kept on the phone never reaches the owner.

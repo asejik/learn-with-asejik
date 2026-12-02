@@ -382,3 +382,9 @@ Matching screens in every course were headed "Status Code / Concept" and "Outcom
 
 - VERIFIED: type check, lint, build, 184 unit tests, 32 browser tests; a scam matching screen viewed at 1280px and 375px (no sideways scroll, no clipped text). The already-parked "error occurred when fetching the script" console message appeared.
 - UNVERIFIED: CI and the live site at the time of writing. Offline check not repeated (no caching or progress code changed).
+
+## 2026-12-02: Course checklist
+
+Added `docs/COURSE_CHECKLIST.md`, the checklist for writing and reviewing courses, built from past mistakes and pilot feedback.
+
+Approved by the owner, not yet built: centre the fake alerts diagram and check the others; replace the lesson rating buttons with a link to the feedback form; change the API course tag "software engineering methodology" to "web development"; a few small drawn visuals with light animation; trial one short intro video. A redesign away from the AI-looking style is a separate task after the form responses are reviewed.
