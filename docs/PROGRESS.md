@@ -430,3 +430,7 @@ Draft sample and blackmail section added to docs/course-drafts/; checklist cover
 ## 2026-12-02: Conversation activity
 
 New `conversation` screen type (components/widgets/ConversationWidget.tsx); Spot Scams lesson 2 uses it in place of one question. No new data or dependencies.
+
+## 2026-12-02: Spot Scams chapter 1 drafted
+
+Lessons 1 to 4 are in docs/course-drafts/spot-scams/ (lesson files plus a readable copy). Not published.

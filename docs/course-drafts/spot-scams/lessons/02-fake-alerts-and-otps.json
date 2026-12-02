@@ -1,0 +1,317 @@
+{
+  "slug": "02-fake-alerts-and-otps",
+  "title": "Calls, Codes and Remote Access",
+  "chapterId": "ch1",
+  "keyTerms": [
+    "PIN",
+    "OTP",
+    "SIM swap",
+    "Dial code",
+    "Screen sharing"
+  ],
+  "intro": "Some thieves ring you and ask you to open the door. Learn what they ask for, and the one move that stops them.",
+  "recap": [
+    "Your PIN, password and OTP are for you only.",
+    "Hang up, then call back on a number you found yourself.",
+    "Sudden loss of network can be a warning: act from another phone.",
+    "Never install an app or dial a code because a caller asked.",
+    "Do this today: save your bank's customer care number, taken from your card or its official app."
+  ],
+  "screens": [
+    {
+      "id": "l2-s1",
+      "title": "The Call From \"Your Bank\"",
+      "widgetType": "reading",
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Here is a made-up story. Emeka's phone rings. A calm, polite voice says: \"This is your bank's security team. Someone is trying to take money from your account. We can stop it, but we need your help right now.\"",
+          "The caller knows Emeka's name. A text arrives with a six-digit code. \"Read it to me,\" says the caller, \"so we can block the thief.\""
+        ]
+      }
+    },
+    {
+      "id": "l2-s2",
+      "title": "The Secrets That Move Your Money",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "A PIN, password or OTP proves it is you. Give it to someone and they become you.",
+        "walkThrough": {
+          "title": "How one code empties an account",
+          "steps": [
+            "The thief already has some of your details and starts a transfer.",
+            "Your bank sends an OTP to your phone to check that it is you.",
+            "The thief calls and asks you to read the code, with an urgent story.",
+            "If you hang up, the transfer cannot be approved with that code."
+          ]
+        }
+      },
+      "glossary": [
+        {
+          "term": "PIN",
+          "definition": "A short secret number used with your card or banking app."
+        },
+        {
+          "term": "OTP",
+          "definition": "One-time password: a code sent to you to approve a single action."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A PIN is the short secret number for your card or banking app. A password opens an account. An OTP, or one-time password, is a code sent to you to approve one action, such as a payment or a new sign-in.",
+          "Reading out an OTP is like signing for someone. Emeka would not be blocking a thief. Emeka would be approving the thief.",
+          "The rule: nobody who is really helping you needs your PIN, password or OTP."
+        ]
+      }
+    },
+    {
+      "id": "l2-s3",
+      "title": "Answer the Call",
+      "widgetType": "conversation",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "This is a made-up call. Tap the reply you would give.",
+        "caller": "Incoming call",
+        "turns": [
+          {
+            "id": "turn-1",
+            "line": "Good afternoon, this is your bank's security team. Someone is trying to take money from your account. Can you confirm you are the account owner?",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Yes, that's me. What should I do?",
+                "isBest": false,
+                "feedback": "You have shown you are worried and ready to follow instructions. You can still hang up."
+              },
+              {
+                "id": "b",
+                "text": "I'll hang up and call my bank myself.",
+                "isBest": true,
+                "feedback": "You end the pressure and choose who you speak to. A real bank will be there when you call."
+              },
+              {
+                "id": "c",
+                "text": "Which branch are you calling from?",
+                "isBest": false,
+                "feedback": "A caller can invent any answer, so questions do not prove who they are."
+              }
+            ]
+          },
+          {
+            "id": "turn-2",
+            "line": "There is no time! We have just sent a code to your phone. Read it to me now so we can block the thief.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "No. I'm ending this call.",
+                "isBest": true,
+                "feedback": "The code approves an action, so nobody else should hear it."
+              },
+              {
+                "id": "b",
+                "text": "Okay, here is the code.",
+                "isBest": false,
+                "feedback": "Reading out the code approves the thief's action. If you ever do this, call your bank immediately."
+              },
+              {
+                "id": "c",
+                "text": "First tell me my account balance.",
+                "isBest": false,
+                "feedback": "Even a correct detail is not proof, because details can be stolen."
+              }
+            ]
+          },
+          {
+            "id": "turn-3",
+            "line": "Your phone rings again, and the number looks like your bank's. \"We got cut off. Let's finish securing your account.\"",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Continue, since the number looks right.",
+                "isBest": false,
+                "feedback": "The number shown on your screen can be faked."
+              },
+              {
+                "id": "b",
+                "text": "Hang up and call the number on my card or in my bank's app.",
+                "isBest": true,
+                "feedback": "A number you found yourself takes you to your real bank."
+              }
+            ]
+          }
+        ],
+        "explanation": "You do not need to prove a caller is lying. Hang up, then call back on a number you found yourself.",
+        "bonusFact": "A caller who is truly from your bank will not mind you calling back."
+      }
+    },
+    {
+      "id": "l2-s4",
+      "title": "When Your Phone Line Is the Target",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "SIM swap",
+          "definition": "Moving your phone number to another SIM card. Criminals who do this receive your calls and codes."
+        },
+        {
+          "term": "Dial code",
+          "definition": "A short code you dial, starting with * and ending with #, that makes your phone or bank do something."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Your phone number receives your codes. In a SIM swap, a criminal gets your number moved to a SIM card they hold, so your calls and codes go to them.",
+          "A warning sign: your phone suddenly loses network while others on the same network still have it. Contact your network provider and your bank from another phone.",
+          "Be careful with a dial code, such as the ones that start with * and end with #. Do not dial one because a caller told you to. It can move money or change a setting on your phone."
+        ]
+      }
+    },
+    {
+      "id": "l2-s5",
+      "title": "The Silent Phone",
+      "widgetType": "choice",
+      "glossary": [],
+      "widgetData": {
+        "question": "Your phone has shown no network all afternoon. Your friend on the same network is making calls. What should you do?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "Wait until tomorrow."
+          },
+          {
+            "id": "opt-2",
+            "text": "Use another phone to contact your network and your bank."
+          },
+          {
+            "id": "opt-3",
+            "text": "Reply to a text that asks you to confirm your PIN."
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "A sudden loss of service can mean your number has been moved. Acting early gives your network and bank a chance to stop it.",
+        "bonusFact": "Keep your bank's number written somewhere other than your phone."
+      }
+    },
+    {
+      "id": "l2-s6",
+      "title": "A Stranger Inside Your Screen",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Screen sharing",
+          "definition": "Letting another person see what is on your screen."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A caller says a transfer failed and offers to fix it. They ask you to install an app.",
+          "A screen sharing or remote access app lets another person see your screen, and sometimes control your phone. These apps have honest uses, but not for a stranger who rang you. An app file sent by link or chat, often ending in .apk, also skips the checks of your app store.",
+          "Never install anything because a caller asked. If you already did: turn off your internet, remove the app, then call your bank from another phone and change your passwords."
+        ]
+      }
+    },
+    {
+      "id": "l2-s7",
+      "title": "Warning Signs on a Call",
+      "widgetType": "diagramExplorer",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap each warning sign:",
+        "diagramSvg": "<svg viewBox='0 0 380 100' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='5' y='15' width='85' height='70' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='47' y='55' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>Secrets</text><rect x='100' y='15' width='85' height='70' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='142' y='55' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>Install</text><rect x='195' y='15' width='85' height='70' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='237' y='55' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>Dial</text><rect x='290' y='15' width='85' height='70' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='332' y='55' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>Stay on</text></svg>",
+        "nodes": [
+          {
+            "id": "node-1",
+            "label": "Secrets",
+            "title": "\"Read me the code\"",
+            "definition": "A request for a PIN, password or OTP. End the call."
+          },
+          {
+            "id": "node-2",
+            "label": "Install",
+            "title": "\"Install this app\"",
+            "definition": "A request to add an app or open a file. It can give them your screen."
+          },
+          {
+            "id": "node-3",
+            "label": "Dial",
+            "title": "\"Dial this code\"",
+            "definition": "A request to dial a code you do not understand."
+          },
+          {
+            "id": "node-4",
+            "label": "Stay on",
+            "title": "\"Do not hang up\"",
+            "definition": "Being told to stay on the line, or to tell nobody. Hanging up is exactly what protects you."
+          }
+        ],
+        "completionMessage": "Any one of these is reason enough to hang up."
+      }
+    },
+    {
+      "id": "l2-s8",
+      "title": "Trust the Caller?",
+      "widgetType": "swipeDeck",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "If a caller knows your name and part of your card number, they are from your bank.",
+            "isTrue": false,
+            "explanation": "Details can be stolen or guessed.",
+            "bonusFact": "Treat a caller who knows your details as unproven, not as trusted."
+          },
+          {
+            "id": "c2",
+            "statement": "It is fine to hang up on someone who says they are from your bank.",
+            "isTrue": true,
+            "explanation": "A real bank will still be there when you call back.",
+            "bonusFact": "Hanging up is not rude when your money is at risk."
+          },
+          {
+            "id": "c3",
+            "statement": "A support caller may ask you to install a screen sharing app, and you should agree.",
+            "isTrue": false,
+            "explanation": "Do not give a caller sight of your screen.",
+            "bonusFact": "Ask for help only through a number or app you found yourself."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l2-s9",
+      "title": "If Money Has Already Moved",
+      "widgetType": "reading",
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Call your bank immediately. Ask them to block the account or card, and note the time of your call.",
+          "In Nigeria, if your bank does not resolve your complaint within two weeks, you can take it to the Central Bank of Nigeria at cpd@cbn.gov.ng, with proof that you complained to the bank first. Elsewhere, use the equivalent body in your country. Never include your PIN or passwords."
+        ]
+      }
+    },
+    {
+      "id": "l2-s10",
+      "title": "Call Back Safely",
+      "widgetType": "cloze",
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "When a caller asks for a code, hang up and call back using a number {blank}.",
+        "options": [
+          "you found yourself",
+          "the caller gave you",
+          "sent in a text",
+          "shown on your screen"
+        ],
+        "correctAnswer": "you found yourself",
+        "explanation": "Use the number on your card, in the official app or on the official website.",
+        "bonusFact": "A number you found yourself is the one thing the caller could not choose for you."
+      }
+    }
+  ]
+}
