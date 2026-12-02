@@ -2,6 +2,13 @@
 
 Use this for every new course or lesson, and when editing one. Each item comes from a real mistake or from pilot feedback. Add to it when new feedback arrives.
 
+## Before writing
+
+- [ ] Course content is drafted first (what the learner needs to know and be able to do).
+- [ ] Then the delivery is planned for this course: which screens and activities suit it. The standard format is the base, not a rigid template; adjust and be creative.
+- [ ] Every course keeps recaps.
+- [ ] The three existing courses were concept tests. They are to be expanded, using these steps.
+
 ## Teaching
 
 - [ ] Every word and idea is taught on a lesson screen before a question needs it. Tutor hints and the glossary do not count, because learners may never open them.
