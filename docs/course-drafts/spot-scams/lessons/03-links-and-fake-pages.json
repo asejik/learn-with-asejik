@@ -1,0 +1,271 @@
+{
+  "slug": "03-links-and-fake-pages",
+  "title": "Links and Fake Pages",
+  "chapterId": "ch1",
+  "keyTerms": [
+    "Phishing",
+    "Web address",
+    "Spoofing",
+    "BVN",
+    "NIN"
+  ],
+  "intro": "A fake page can look exactly like the real one. Learn to read where a link really goes before you tap or type.",
+  "recap": [
+    "Phishing is a message that leads you to give details to a fake page or person.",
+    "Read the web address. Logos and colours can be copied.",
+    "Free money, grants or data that need your details and forwarding are traps.",
+    "Reach important accounts through their own app or an address you typed.",
+    "Do this today: open your bank only from its own app or an address you typed yourself."
+  ],
+  "screens": [
+    {
+      "id": "l3-s1",
+      "title": "The Free Data Message",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Phishing",
+          "definition": "A message or page that pretends to be trusted so that you give away details or money."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Here is a made-up story. Bola's old classmate posts in a group: \"Free 20GB data for everyone! Claim before midnight.\" The page has a familiar logo. It asks for Bola's phone number and card details, then says: share with ten groups to activate.",
+          "No data arrives. Ten groups now have the same link, sent by someone they trust.",
+          "This is phishing: bait that gets you to hand your details to a fake page or person."
+        ]
+      }
+    },
+    {
+      "id": "l3-s2",
+      "title": "Read the Address, Not the Logo",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "The main name before the first single slash tells you who owns the page.",
+        "walkThrough": {
+          "title": "Reading a suspicious link",
+          "steps": [
+            "The link reads mybank.secure-update.info/verify.",
+            "Find the first single slash, then look just before it.",
+            "The owner is secure-update.info. \"mybank\" is only a label in front.",
+            "Close it, and open the bank's own app instead."
+          ]
+        }
+      },
+      "glossary": [
+        {
+          "term": "Web address",
+          "definition": "The text that shows where a page is, such as example.com. Also called a link or URL."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "The web address is the line that says where a page really is. Anyone can copy a logo and colours. They cannot use the real company's address.",
+          "Read the main name just before the first single slash. In mybank.com.claim-gift.net/login the real owner is claim-gift.net, not mybank.com.",
+          "Look out for extra words, swapped letters and unusual endings. A padlock only means the connection is private. It does not mean the page is honest."
+        ]
+      }
+    },
+    {
+      "id": "l3-s3",
+      "title": "Who Owns This Page?",
+      "widgetType": "choice",
+      "glossary": [],
+      "widgetData": {
+        "question": "A text says your parcel is held. The link is postoffice.com.pay-release.net/fee. Who owns this page?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "The post office, because its name comes first."
+          },
+          {
+            "id": "opt-2",
+            "text": "pay-release.net"
+          },
+          {
+            "id": "opt-3",
+            "text": "Nobody, because it has a padlock."
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "The main name just before the first single slash is the owner. Words in front of it can say anything.",
+        "bonusFact": "If you are unsure about a parcel, contact the delivery company using details you find yourself."
+      }
+    },
+    {
+      "id": "l3-s4",
+      "title": "Faked Senders",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Spoofing",
+          "definition": "Faking the name or number shown, so a message or call seems to come from someone else."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "The name on a message can be faked too. This is called spoofing. A text may carry your bank's name and even sit in the same thread as real messages.",
+          "So judge a message by what it asks. A request to tap, pay, sign in or reply with details deserves a check, whoever it seems to be from."
+        ]
+      }
+    },
+    {
+      "id": "l3-s5",
+      "title": "Inside a Fake Message",
+      "widgetType": "diagramExplorer",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap each part of this fake message:",
+        "diagramSvg": "<svg viewBox='0 0 380 100' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='5' y='15' width='85' height='70' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='47' y='55' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>Sender</text><rect x='100' y='15' width='85' height='70' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='142' y='55' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>Story</text><rect x='195' y='15' width='85' height='70' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='237' y='55' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>Link</text><rect x='290' y='15' width='85' height='70' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='332' y='55' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>Ask</text></svg>",
+        "nodes": [
+          {
+            "id": "node-1",
+            "label": "Sender",
+            "title": "The name looks right",
+            "definition": "The shown name may match your bank while the number behind it is an ordinary one. Names can be faked."
+          },
+          {
+            "id": "node-2",
+            "label": "Story",
+            "title": "A prize or a problem",
+            "definition": "\"Your account is limited\" or \"you have been selected\": something to make you act."
+          },
+          {
+            "id": "node-3",
+            "label": "Link",
+            "title": "The address is wrong",
+            "definition": "The main name is not the organisation's own. Extra words or swapped letters are signs."
+          },
+          {
+            "id": "node-4",
+            "label": "Ask",
+            "title": "Details or forwarding",
+            "definition": "Card numbers, PINs, sign-in details, or \"send this to ten groups\"."
+          }
+        ],
+        "completionMessage": "Check the sender, the story, the link and what you are asked to do."
+      }
+    },
+    {
+      "id": "l3-s6",
+      "title": "Details That Must Not Go on Such Pages",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "BVN",
+          "definition": "Bank Verification Number: the identity number linked to your bank accounts in Nigeria."
+        },
+        {
+          "term": "NIN",
+          "definition": "National Identification Number: Nigeria's national identity number."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "In Nigeria, your BVN (Bank Verification Number) and NIN (National Identification Number) are identity numbers. Card numbers and PINs control your money. Elsewhere, the same applies to the equivalent numbers in your country.",
+          "Do not type any of these into a page you reached from a message, a group or an advert. Real programmes do not ask you to forward a link to complete verification.",
+          "If you want to check a grant or offer, find the organisation's official website yourself and look for the announcement there."
+        ]
+      }
+    },
+    {
+      "id": "l3-s7",
+      "title": "Safe or Trap?",
+      "widgetType": "swipeDeck",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "A page with your bank's logo must belong to your bank.",
+            "isTrue": false,
+            "explanation": "Logos are easy to copy. The address shows the owner.",
+            "bonusFact": "Save your bank's real address or use its app."
+          },
+          {
+            "id": "c2",
+            "statement": "A padlock proves that a page is honest.",
+            "isTrue": false,
+            "explanation": "It only means the connection is private. Fake pages can have one too.",
+            "bonusFact": "Check the main name in the address first."
+          },
+          {
+            "id": "c3",
+            "statement": "A grant that asks you to forward a link to ten groups is a warning sign.",
+            "isTrue": true,
+            "explanation": "Forwarding spreads the trap to people who trust you.",
+            "bonusFact": "Warn the group where you received it."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l3-s7b",
+      "title": "Leave the Message, Choose Your Own Route",
+      "widgetType": "reading",
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "For anything about money or accounts, do not use the link you were sent. Open the app you already have, type the address yourself, or call a number you saved.",
+          "If you already entered card details, call your bank immediately and ask them to block the card. If you entered a password, change it from the real app or website."
+        ]
+      }
+    },
+    {
+      "id": "l3-s8",
+      "title": "Match the Sign",
+      "widgetType": "matchPairs",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Match each thing you see to what to do:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "A link in a text about your account",
+            "right": "Open the bank's own app instead"
+          },
+          {
+            "id": "p2",
+            "left": "A free data offer asking for card details",
+            "right": "Close it and enter nothing"
+          },
+          {
+            "id": "p3",
+            "left": "A group message saying forward to ten people",
+            "right": "Do not forward it"
+          },
+          {
+            "id": "p4",
+            "left": "A grant you would like to check",
+            "right": "Find the official website yourself"
+          }
+        ],
+        "explanation": "In every case you leave the message and go to a route you chose.",
+        "bonusFact": "If you already entered card details, call your bank immediately and ask them to block the card."
+      }
+    },
+    {
+      "id": "l3-s9",
+      "title": "Check Before You Tap",
+      "widgetType": "cloze",
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the sentence:",
+        "template": "To see who really owns a page, read the web {blank}, not the logo.",
+        "options": [
+          "address",
+          "colour",
+          "picture",
+          "greeting"
+        ],
+        "correctAnswer": "address",
+        "explanation": "The address shows where the page is. Pictures and colours can be copied.",
+        "bonusFact": "Reporting a phishing message to the platform helps protect the next person."
+      }
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "slug": "04-imposters-and-takeover",
+  "title": "Imposters and Account Takeover",
+  "chapterId": "ch1",
+  "keyTerms": [
+    "Imposter",
+    "Verification code",
+    "Linked devices",
+    "Two-step verification",
+    "Sextortion"
+  ],
+  "intro": "A message from someone you know may not be from them. Learn to confirm who you are talking to, and protect your accounts.",
+  "recap": [
+    "A familiar name, photo or voice is not proof. Confirm another way.",
+    "Never share a verification code, even one \"sent by mistake\".",
+    "Check Linked devices and turn on two-step verification.",
+    "If someone threatens to share private images: do not pay, keep evidence, get help. It is not your fault.",
+    "Do this today: turn on two-step verification, check Linked devices and agree a family code word."
+  ],
+  "screens": [
+    {
+      "id": "l4-s1",
+      "title": "\"It's Me, I Need Help\"",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Imposter",
+          "definition": "Someone pretending to be another person or organisation."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Here is a made-up story. Chidi gets a chat from his sister's account: \"Please send 40,000 now, I'm stuck. Don't call, my speaker is broken.\" A voice note follows, and it sounds like her.",
+          "An imposter is someone pretending to be another person. A real account can be taken over, and a voice can be copied from recordings.",
+          "So a name, a photo or a voice is no longer enough when money or secrets are asked for."
+        ]
+      }
+    },
+    {
+      "id": "l4-s2",
+      "title": "Confirm Another Way",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "Confirm through a route that existed before the message arrived.",
+        "walkThrough": {
+          "title": "Checking an urgent request",
+          "steps": [
+            "A chat from a relative asks for money now.",
+            "You do not reply with money or details yet.",
+            "You call the number you already had, or someone near them.",
+            "If you cannot reach anyone, you wait. A real emergency can be confirmed."
+          ]
+        }
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Call the person on the number you saved before this message. Ask someone who is with them. Or ask for a family code word you agreed in advance.",
+          "\"Don't call\" is a warning sign. So is a new number, a new account number to pay into, or a demand for secrecy."
+        ]
+      }
+    },
+    {
+      "id": "l4-s3",
+      "title": "A Message From \"Your Sister\"",
+      "widgetType": "conversation",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "These messages are made up. Tap what you would do.",
+        "caller": "Chat: Sis",
+        "turns": [
+          {
+            "id": "turn-1",
+            "line": "It's me. I'm stuck and need 40,000 right now. Send it to this account, it's my friend's.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Send half now and the rest later",
+                "isBest": false,
+                "feedback": "Half is still money lost if it is not her."
+              },
+              {
+                "id": "b",
+                "text": "Call her on the number I already saved",
+                "isBest": true,
+                "feedback": "A route that existed before this message can show the truth."
+              }
+            ]
+          },
+          {
+            "id": "turn-2",
+            "line": "Don't call, my speaker is broken! Listen to my voice note. Please hurry.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "The voice sounds like her, so send it",
+                "isBest": false,
+                "feedback": "Voices can be copied. \"Don't call\" is a warning sign."
+              },
+              {
+                "id": "b",
+                "text": "Ask for our family code word and call someone near her",
+                "isBest": true,
+                "feedback": "Someone who has only taken the account will not know the word."
+              }
+            ]
+          }
+        ],
+        "explanation": "Money requests from familiar accounts need a second route before you act.",
+        "bonusFact": "If the account was taken over, warn family and friends so they do not pay."
+      }
+    },
+    {
+      "id": "l4-s4",
+      "title": "Fake Customer Support",
+      "widgetType": "reading",
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "You complain on social media and tag your bank, app or airline. Within minutes a \"support\" account replies with a nearly identical name. It sends you to a chat number or a form that asks for card details or passwords.",
+          "Check the account name letter by letter, and contact support only through the official app or website. Support staff do not need your PIN, password or OTP."
+        ]
+      }
+    },
+    {
+      "id": "l4-s5",
+      "title": "How Chat Accounts Get Taken",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Verification code",
+          "definition": "A code sent to your phone to prove that a number belongs to you."
+        },
+        {
+          "term": "Linked devices",
+          "definition": "The list of other computers and phones that can use your chat account."
+        },
+        {
+          "term": "Two-step verification",
+          "definition": "An extra secret, chosen by you, asked for when your account is set up on a device."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "\"I sent you a code by mistake, please forward it.\" That six-digit verification code is often the key to your own chat account. Share it with no one: whoever has it can register your number.",
+          "A second trick: scanning a QR code a stranger sends can link their device to your account, so they read your chats.",
+          "Open your chat app's Linked devices list and remove anything you do not recognise. Turn on two-step verification, which adds your own secret to the account."
+        ]
+      }
+    },
+    {
+      "id": "l4-s6",
+      "title": "The Code \"Sent by Mistake\"",
+      "widgetType": "choice",
+      "glossary": [],
+      "widgetData": {
+        "question": "A contact writes: \"I sent a six-digit code to your number by mistake. Please send it to me.\" What do you do?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "Send it, because they are a contact."
+          },
+          {
+            "id": "opt-2",
+            "text": "Keep the code and contact them another way."
+          },
+          {
+            "id": "opt-3",
+            "text": "Reply with only the first three digits."
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "The code was sent to your number, so it belongs to you. Your contact's account may already be in someone else's hands.",
+        "bonusFact": "If your account is taken, register your number again with a new code, then check Linked devices."
+      }
+    },
+    {
+      "id": "l4-s7",
+      "title": "Threats Over Private Pictures",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Sextortion",
+          "definition": "Blackmail that threatens to share private or sexual pictures."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Sextortion is when someone threatens to share private or sexual pictures unless you pay or send more. The pictures may be real or faked. If this happens, it is not your fault.",
+          "Do not pay and do not send more. Keep the messages as evidence, block and report the account, and tell an adult or friend you trust. In Nigeria you can report to the Police cybercrime centre at nccc.npf.gov.ng, or use the equivalent in your country.",
+          "If you were under 18 in the picture, the free Take It Down service (takeitdown.ncmec.org) can help limit sharing. If you were 18 or over, see StopNCII.org."
+        ]
+      }
+    },
+    {
+      "id": "l4-s8",
+      "title": "What Protects You?",
+      "widgetType": "swipeDeck",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "If a voice note sounds like your relative, it is safe to send money.",
+            "isTrue": false,
+            "explanation": "Voices can be copied. Confirm another way.",
+            "bonusFact": "A family code word is quick and free."
+          },
+          {
+            "id": "c2",
+            "statement": "Paying someone who threatens to share pictures makes them stop.",
+            "isTrue": false,
+            "explanation": "Paying often brings more demands. Keep evidence, report and get help.",
+            "bonusFact": "You do not have to face it alone. Tell someone you trust."
+          },
+          {
+            "id": "c3",
+            "statement": "Checking Linked devices can reveal someone else using your chat account.",
+            "isTrue": true,
+            "explanation": "A device you do not recognise should be removed.",
+            "bonusFact": "Check it again after lending or repairing your phone."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l4-s9",
+      "title": "Keep Your Account Yours",
+      "widgetType": "cloze",
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "A verification code sent to your phone should be shared with {blank}.",
+        "options": [
+          "no one",
+          "contacts only",
+          "support staff",
+          "family only"
+        ],
+        "correctAnswer": "no one",
+        "explanation": "The code proves that the number is yours. Whoever has it can act as you.",
+        "bonusFact": "Two-step verification adds a second lock if a code ever slips out."
+      }
+    }
+  ]
+}
