@@ -414,3 +414,7 @@ Next: batch 2 (matching exercise, moving-on message, course progress), including
 
 - VERIFIED: type check, lint, build, 184 unit tests, 32 browser tests (new assertions for the overview note, Practice label, retry line and lesson number); overview, matching and wrong-answer views at 375px or 1280px. The already-parked script-fetch console message appeared.
 - UNVERIFIED: CI and the live site at the time of writing. Offline check not repeated.
+
+## 2026-12-02: Course overview can be reopened
+
+The Lessons list now has a "Course overview" row, so the overview is available after the lesson starts. The one-lesson tutorial now has the Lessons button too.

@@ -105,6 +105,13 @@ test.describe("lesson player", () => {
     await page.reload();
     await expect(heading(page)).toHaveText(TITLES[1]);
     await expect(page.getByRole("button", { name: "Start lesson" })).toHaveCount(0);
+    // The overview can be reopened from the list without losing the place
+    await page.getByRole("button", { name: "Open the list of lessons" }).click();
+    const list = page.getByRole("dialog", { name: "Lessons" });
+    await list.getByText("Course overview").click();
+    await expect(list.getByText("What you will learn")).toBeVisible();
+    await list.getByRole("button", { name: "Back to lesson" }).click();
+    await expect(heading(page)).toHaveText(TITLES[1]);
   });
 
   test("the lessons list opens finished lessons and keeps later ones locked", async ({ page }) => {

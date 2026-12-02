@@ -20,7 +20,7 @@ export interface RelatedCourse {
 
 const EYEBROW = "font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-700";
 
-function Frame({ children, onOpenLessons }: { children: ReactNode; onOpenLessons?: () => void }) {
+function Frame({ children, onOpenLessons }: { children: ReactNode; onOpenLessons: () => void }) {
   return (
     <div className="min-h-screen bg-slate-50 flex flex-col">
       <nav className="max-w-2xl w-full mx-auto px-4 py-2.5 flex items-center justify-between">
@@ -31,17 +31,15 @@ function Frame({ children, onOpenLessons }: { children: ReactNode; onOpenLessons
         >
           <X className="w-5 h-5" />
         </Link>
-        {onOpenLessons && (
-          <button
-            type="button"
-            onClick={onOpenLessons}
-            className="min-h-tap px-3 -mr-3 flex items-center gap-1.5 text-sm font-semibold text-slate-600 hover:text-slate-900 rounded-xl hover:bg-slate-100 transition"
-            aria-label="Open the list of lessons"
-          >
-            <ListOrdered className="w-5 h-5" aria-hidden="true" />
-            <span>Lessons</span>
-          </button>
-        )}
+        <button
+          type="button"
+          onClick={onOpenLessons}
+          className="min-h-tap px-3 -mr-3 flex items-center gap-1.5 text-sm font-semibold text-slate-600 hover:text-slate-900 rounded-xl hover:bg-slate-100 transition"
+          aria-label="Open the list of lessons"
+        >
+          <ListOrdered className="w-5 h-5" aria-hidden="true" />
+          <span>Lessons</span>
+        </button>
       </nav>
       <main className="flex-1 max-w-2xl w-full mx-auto px-4 pb-10 pt-2 space-y-6">{children}</main>
     </div>
@@ -76,6 +74,28 @@ function PrimaryButton({ onClick, children }: { onClick: () => void; children: R
   );
 }
 
+/** What the course is and how it teaches. Also shown in the Lessons list, so it can be reopened */
+export function CourseOverview({ course }: { course: Course }) {
+  return (
+    <>
+      <p className="text-[15px] sm:text-base leading-relaxed text-slate-700">{course.overview.about}</p>
+      <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5 space-y-3">
+        <h2 className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600">
+          What you will learn
+        </h2>
+        <Bullets items={course.overview.youWillLearn} icon={<Target className="w-4 h-4" />} />
+      </div>
+      <p className="flex gap-3 rounded-2xl bg-brand-50 border border-brand-100 p-4 text-[15px] sm:text-base leading-relaxed text-slate-700">
+        <Compass className="w-4 h-4 mt-1 shrink-0 text-brand-600" aria-hidden="true" />
+        <span>
+          You learn by doing here. Read a little, then try it. A wrong answer is fine: it shows you something new,
+          and you&apos;ll get another go.
+        </span>
+      </p>
+    </>
+  );
+}
+
 interface LessonIntroCardProps {
   course: Course;
   lesson: Lesson;
@@ -84,7 +104,7 @@ interface LessonIntroCardProps {
   /** "Lesson 2 of 4"; null for a course with one lesson */
   lessonCount: string | null;
   onStart: () => void;
-  onOpenLessons?: () => void;
+  onOpenLessons: () => void;
 }
 
 export function LessonIntroCard({ course, lesson, isFirstLesson, lessonCount, onStart, onOpenLessons }: LessonIntroCardProps) {
@@ -96,20 +116,7 @@ export function LessonIntroCard({ course, lesson, isFirstLesson, lessonCount, on
           <h1 id="course-overview-heading" className="font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
             {course.title}
           </h1>
-          <p className="text-[15px] sm:text-base leading-relaxed text-slate-700">{course.overview.about}</p>
-          <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5 space-y-3">
-            <h2 className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600">
-              What you will learn
-            </h2>
-            <Bullets items={course.overview.youWillLearn} icon={<Target className="w-4 h-4" />} />
-          </div>
-          <p className="flex gap-3 rounded-2xl bg-brand-50 border border-brand-100 p-4 text-[15px] sm:text-base leading-relaxed text-slate-700">
-            <Compass className="w-4 h-4 mt-1 shrink-0 text-brand-600" aria-hidden="true" />
-            <span>
-              You learn by doing here. Read a little, then try it. A wrong answer is fine: it shows you something new,
-              and you&apos;ll get another go.
-            </span>
-          </p>
+          <CourseOverview course={course} />
         </section>
       )}
 
@@ -139,7 +146,7 @@ export function LessonRecapCard({
 }: {
   lesson: Lesson;
   onContinue: () => void;
-  onOpenLessons?: () => void;
+  onOpenLessons: () => void;
 }) {
   return (
     <Frame onOpenLessons={onOpenLessons}>
@@ -176,7 +183,7 @@ interface CourseFinishCardProps {
   course: Course;
   related: RelatedCourse | null;
   onContinue: () => void;
-  onOpenLessons?: () => void;
+  onOpenLessons: () => void;
 }
 
 export function CourseFinishCard({ course, related, onContinue, onOpenLessons }: CourseFinishCardProps) {

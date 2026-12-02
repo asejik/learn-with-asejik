@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { CheckCircle2, Circle, ListOrdered, Lock, MapPin } from "lucide-react";
+import { CheckCircle2, ChevronDown, Circle, Compass, ListOrdered, Lock, MapPin } from "lucide-react";
 import type { Course } from "@/lib/schema";
 import { getCourseProgress, getAllLessonStates } from "@/lib/db";
 import {
@@ -11,6 +11,7 @@ import {
   type LessonRow,
   type PartialLesson,
 } from "@/lib/courseProgress";
+import { CourseOverview } from "./BookendCards";
 import { SlideOverDrawer } from "./SlideOverDrawer";
 
 interface LessonsDrawerProps {
@@ -88,6 +89,16 @@ export function LessonsDrawer({ isOpen, onClose, course, currentSlug }: LessonsD
         </>
       }
     >
+      <details className="group rounded-xl border border-slate-200 bg-white">
+        <summary className="flex items-center gap-3 min-h-tap px-3 py-2.5 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+          <Compass className="w-5 h-5 shrink-0 text-brand-600" aria-hidden="true" />
+          <span className="flex-1 text-sm font-semibold text-slate-900">Course overview</span>
+          <ChevronDown className="w-5 h-5 shrink-0 text-slate-600 group-open:rotate-180" aria-hidden="true" />
+        </summary>
+        <div className="space-y-4 border-t border-slate-200 p-3">
+          <CourseOverview course={course} />
+        </div>
+      </details>
       {chapters.map((chapter) => (
         <section key={chapter.chapterId} aria-label={chapter.chapterTitle} className="space-y-2">
           <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600">
