@@ -418,3 +418,7 @@ Next: batch 2 (matching exercise, moving-on message, course progress), including
 ## 2026-12-02: Course overview can be reopened
 
 The Lessons list now has a "Course overview" row, so the overview is available after the lesson starts. The one-lesson tutorial now has the Lessons button too.
+
+## 2026-12-02: Spot Scams expansion, outline and fact check
+
+Nine-lesson outline approved; sources and unverified items are in docs/course-drafts/. No lesson files changed.
