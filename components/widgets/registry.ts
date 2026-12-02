@@ -7,6 +7,7 @@ import ChoiceWidget from "./ChoiceWidget";
 import SwipeDeckWidget from "./SwipeDeckWidget";
 import DiagramExplorerWidget from "./DiagramExplorerWidget";
 import MatchPairsWidget from "./MatchPairsWidget";
+import ConversationWidget from "./ConversationWidget";
 
 type DataOf<K extends WidgetType> = Extract<Screen, { widgetType: K }>["widgetData"];
 
@@ -20,4 +21,5 @@ export const WIDGETS: { [K in WidgetType]: ComponentType<WidgetProps<DataOf<K>>>
   swipeDeck: SwipeDeckWidget,
   diagramExplorer: DiagramExplorerWidget,
   matchPairs: MatchPairsWidget,
+  conversation: ConversationWidget,
 };

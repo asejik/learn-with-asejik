@@ -16,6 +16,9 @@ function shownBy(screen: Lesson["screens"][number]): string[] {
       return [screen.widgetData.explanation, screen.widgetData.bonusFact ?? ""];
     case "swipeDeck":
       return screen.widgetData.cards.flatMap((c) => [c.explanation, c.bonusFact]);
+    case "conversation":
+      // Reply feedback depends on what was picked, so only what everyone sees counts
+      return [...screen.widgetData.turns.map((t) => t.line), screen.widgetData.explanation, screen.widgetData.bonusFact];
     case "matchPairs":
       return [screen.widgetData.explanation, screen.widgetData.bonusFact];
   }

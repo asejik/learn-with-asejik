@@ -224,6 +224,39 @@ export const MatchPairsWidgetDataSchema = z.strictObject({
   noDuplicates(d.pairs.map((p) => p.right), "right item", ctx, ["pairs"]);
 });
 
+// 7. Conversation Widget (a call or chat with chosen replies)
+export const ConversationTurnSchema = z.strictObject({
+  id: z.string().min(1),
+  line: z.string().min(1),
+  replies: z
+    .array(
+      z.strictObject({
+        id: z.string().min(1),
+        text: z.string().min(1),
+        isBest: z.boolean(),
+        feedback: AnswerExplanationSchema,
+      })
+    )
+    .min(2)
+    .max(3),
+}).superRefine((turn, ctx) => {
+  noDuplicates(turn.replies.map((r) => r.id), "reply id", ctx, ["replies"]);
+  if (turn.replies.filter((r) => r.isBest).length !== 1) {
+    ctx.addIssue({ code: "custom", path: ["replies"], message: "each turn needs exactly one best reply" });
+  }
+});
+
+export const ConversationWidgetDataSchema = z.strictObject({
+  instruction: z.string().min(1),
+  /** Who is speaking, e.g. "Incoming call" */
+  caller: z.string().min(1),
+  turns: z.array(ConversationTurnSchema).min(2),
+  explanation: AnswerExplanationSchema,
+  bonusFact: z.string().min(1),
+}).superRefine((d, ctx) =>
+  noDuplicates(d.turns.map((t) => t.id), "turn id", ctx, ["turns"])
+);
+
 // One screen shape per widget type, so widgetData must match widgetType
 function screenOf<T extends string, D extends z.ZodType>(
   widgetType: T,
@@ -246,6 +279,7 @@ export const ScreenSchema = z.discriminatedUnion("widgetType", [
   screenOf("swipeDeck", SwipeDeckWidgetDataSchema),
   screenOf("diagramExplorer", DiagramExplorerWidgetDataSchema),
   screenOf("matchPairs", MatchPairsWidgetDataSchema),
+  screenOf("conversation", ConversationWidgetDataSchema),
 ]);
 
 // Lesson Schema
@@ -339,5 +373,6 @@ export type ChoiceWidgetData = z.infer<typeof ChoiceWidgetDataSchema>;
 export type SwipeDeckWidgetData = z.infer<typeof SwipeDeckWidgetDataSchema>;
 export type DiagramExplorerWidgetData = z.infer<typeof DiagramExplorerWidgetDataSchema>;
 export type MatchPairsWidgetData = z.infer<typeof MatchPairsWidgetDataSchema>;
+export type ConversationWidgetData = z.infer<typeof ConversationWidgetDataSchema>;
 export type AITutorNotes = z.infer<typeof AITutorSchema>;
 export type GlossaryTerm = z.infer<typeof GlossaryTermSchema>;

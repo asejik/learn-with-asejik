@@ -1,0 +1,109 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { AlertTriangle, CheckCircle2, Phone } from "lucide-react";
+import type { ConversationWidgetData } from "@/lib/schema";
+import { BaseWidgetProps, CardFeedbackHandler } from "./types";
+
+/**
+ * A call or chat, one message at a time: the learner picks a reply, gets
+ * feedback, then sees the next message. A poor reply does not end it. The
+ * screen is right only if every reply was the safest one.
+ */
+export default function ConversationWidget({
+  data,
+  onSubmitAnswer,
+  onCardFeedback,
+  isAnswered,
+}: BaseWidgetProps<ConversationWidgetData> & { onCardFeedback: CardFeedbackHandler }) {
+  // Chosen reply ids, one per turn
+  const [picks, setPicks] = useState<string[]>([]);
+  const [turn, setTurn] = useState(0);
+  const latest = useRef<HTMLLIElement>(null);
+  const total = data.turns.length;
+
+  useEffect(() => {
+    if (turn > 0) latest.current?.scrollIntoView({ block: "nearest" });
+  }, [turn]);
+
+  const choose = (replyId: string) => {
+    if (picks.length > turn) return;
+    const all = [...picks, replyId];
+    const reply = data.turns[turn].replies.find((r) => r.id === replyId);
+    if (!reply) return;
+    setPicks(all);
+    const isLast = turn + 1 === total;
+
+    onCardFeedback({
+      isCorrect: reply.isBest,
+      explanation: reply.feedback,
+      continueLabel: isLast ? "Finish" : "Next",
+      onContinue: () => {
+        setTurn(turn + 1);
+        if (!isLast) return;
+        onSubmitAnswer({
+          isCorrect: data.turns.every((t, i) => t.replies.find((r) => r.id === all[i])?.isBest),
+          explanation: data.explanation,
+          bonusFact: data.bonusFact,
+        });
+      },
+    });
+  };
+
+  return (
+    <div className="space-y-5">
+      <div className="space-y-1">
+        <div className="flex items-center gap-2">
+          <Phone className="w-4 h-4 text-brand-600" aria-hidden="true" />
+          <span className="text-xs font-bold uppercase tracking-wider text-slate-600">{data.caller}</span>
+        </div>
+        <p className="text-sm font-semibold text-slate-700">{data.instruction}</p>
+      </div>
+
+      <ol className="space-y-3" aria-live="polite">
+        {data.turns.slice(0, turn + 1).map((t, i) => {
+          const picked = t.replies.find((r) => r.id === picks[i]);
+          return (
+            <li key={t.id} ref={i === turn ? latest : undefined} className="space-y-3">
+              <p className="mr-8 rounded-2xl rounded-tl-sm border border-slate-200 bg-white p-4 text-sm leading-relaxed text-slate-900">
+                <span className="sr-only">{data.caller}: </span>
+                {t.line}
+              </p>
+              {picked ? (
+                <div
+                  className={`ml-8 flex gap-2 rounded-2xl rounded-tr-sm border p-4 text-sm leading-relaxed ${
+                    picked.isBest
+                      ? "border-emerald-300 bg-emerald-50 text-emerald-900"
+                      : "border-amber-300 bg-amber-50 text-amber-900"
+                  }`}
+                >
+                  {picked.isBest ? (
+                    <CheckCircle2 className="mt-0.5 w-4 h-4 shrink-0" aria-label="Safe reply" />
+                  ) : (
+                    <AlertTriangle className="mt-0.5 w-4 h-4 shrink-0" aria-label="Risky reply" />
+                  )}
+                  <span>{picked.text}</span>
+                </div>
+              ) : (
+                !isAnswered && (
+                  <div className="space-y-2.5" role="group" aria-label="Your reply">
+                    {t.replies.map((r) => (
+                      <button
+                        key={r.id}
+                        type="button"
+                        onClick={() => choose(r.id)}
+                        className="w-full min-h-tap rounded-2xl border border-slate-300 bg-white p-4 text-left text-sm font-semibold text-slate-800 transition hover:border-brand-600 hover:bg-brand-50"
+                      >
+                        {r.text}
+                      </button>
+                    ))}
+                  </div>
+                )
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  );
+}
