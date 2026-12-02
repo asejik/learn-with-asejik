@@ -422,3 +422,7 @@ The Lessons list now has a "Course overview" row, so the overview is available a
 ## 2026-12-02: Spot Scams expansion, outline and fact check
 
 Nine-lesson outline approved; sources and unverified items are in docs/course-drafts/. No lesson files changed.
+
+## 2026-12-02: Spot Scams lesson 2 sample
+
+Draft sample and blackmail section added to docs/course-drafts/; checklist covers international wording and phone menus. No lesson files changed.

@@ -39,7 +39,7 @@ Checked 2026-12-02. Re-check contacts just before publishing.
 - OFFICIAL: linked devices on Android: More (three dots) > Linked devices > tap a device > Log out. [Help](https://faq.whatsapp.com/834124628020911)
 - OFFICIAL: to recover a taken-over account, register your number again with the six-digit code; this logs out linked devices. Changing a password does not remove the intruder. If a two-step PIN you do not know is set, wait 7 days. [Help](https://faq.whatsapp.com/1131652977717250)
 - OFFICIAL: two-step verification exists; WhatsApp is replacing the six-digit PIN with a password. [Help](https://faq.whatsapp.com/1920866721452534)
-- UNVERIFIED: iPhone menu paths, and the menu path to turn on two-step verification. **Check on a real iPhone and Android phone before writing.**
+- Owner decision (2026-12-02): menus differ by phone and model, so the course names the settings only and gives no tap-by-tap path.
 
 ## Blackmail with private images (only if the section is approved)
 

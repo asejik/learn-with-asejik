@@ -37,8 +37,9 @@ Status: outline approved by the owner (2026-12-02). Fact check: [spot-scams-fact
 ### 4. Imposters and account takeover
 - **Habit:** confirm the person another way.
 - **Teaches:** hijacked chats; cloned voices; fake customer support replies on social media; the six-digit code "sent by mistake"; QR codes that link a stranger to your account.
+- **Blackmail with private images (short, non-graphic):** do not pay or send more; keep evidence; block and report the account; tell a trusted adult or friend; it is not your fault. Under 18 when the image was taken: Take It Down. 18 or over: StopNCII. Report to the police cybercrime unit or the equivalent in your country.
 - **Main activity:** a message from "your sister": decide how to confirm it.
-- **Do today:** turn on two-step verification in your chat app, check its linked devices, and agree a family code word.
+- **Do today:** turn on two-step verification in your chat app, check Linked devices, and agree a family code word.
 
 ## Chapter 2: Protect your money
 
@@ -113,7 +114,3 @@ No statistic or "fastest-growing" claim without a source.
 3. Build the conversation activity.
 4. Write the remaining lessons, one chapter at a time.
 5. Review, test at phone width, publish.
-
-## Not covered yet
-
-Blackmail with private photos ("sextortion") is not in this outline. It matters, but needs careful, age-appropriate handling. Owner to decide.

@@ -18,6 +18,8 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] No more than two question screens in a row without some teaching (new courses).
 - [ ] Questions are practice, not a test: the lesson says so, and the number of questions suits the amount of teaching.
 - [ ] Facts are checked. No statistic without a source.
+- [ ] Written for Nigerian learners first, readable anywhere: when naming a Nigerian body, code or number, add "or the equivalent in your country".
+- [ ] Phone menus differ by model and version: name the setting (for example "Linked devices", "two-step verification"), not the taps to reach it.
 
 ## Questions and feedback
 
