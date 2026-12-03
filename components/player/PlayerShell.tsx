@@ -231,7 +231,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
               {machine.isRetry && (
                 <span className="inline-flex items-center gap-1 text-xs font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">
                   <RotateCcw className="w-2.5 h-2.5" />
-                  <span>Active Recall Retry</span>
+                  <span>Second try: you missed this earlier</span>
                 </span>
               )}
             </div>

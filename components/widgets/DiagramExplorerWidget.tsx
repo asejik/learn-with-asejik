@@ -25,6 +25,7 @@ export default function DiagramExplorerWidget({
   const activeNode =
     data.nodes.find((n) => n.id === activeNodeId) || data.nodes[0];
   const allNodesVisited = data.nodes.every((n) => visitedNodeIds.includes(n.id));
+  const remaining = data.nodes.length - visitedNodeIds.length;
 
   // Highlight the shape of the chosen step in the diagram (see .diagram-canvas in globals.css).
   const canvasRef = useRef<HTMLDivElement>(null);
@@ -158,13 +159,13 @@ export default function DiagramExplorerWidget({
               className="w-full min-h-tap px-4 py-3.5 rounded-full font-bold text-sm flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white shadow-sm transition active:scale-98 cursor-pointer"
             >
               <CheckCircle2 className="w-4 h-4" />
-              <span>Continue with Inspection Complete</span>
+              <span>Continue</span>
             </button>
           ) : (
             <div className="w-full min-h-tap p-3 rounded-full bg-slate-100 border border-slate-200 text-center flex items-center justify-center gap-2 text-sm font-semibold text-slate-700">
               <span>
-                Tap the remaining {data.nodes.length - visitedNodeIds.length}{" "}
-                step(s) above to unlock Continue.
+                Tap the {remaining === 1 ? "last step" : `other ${remaining} steps`} above to
+                unlock Continue.
               </span>
             </div>
           )}

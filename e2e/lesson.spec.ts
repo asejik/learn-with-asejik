@@ -80,7 +80,7 @@ test.describe("lesson player", () => {
     }
     // Three screens later the same question returns as a retry
     await expect(heading(page)).toHaveText(TITLES[2]);
-    await expect(page.getByText("Active Recall Retry")).toBeVisible();
+    await expect(page.getByText("Second try: you missed this earlier")).toBeVisible();
     await answer(page, 2);
     await continueFromFeedback(page);
     await expect(heading(page)).toHaveText(TITLES[6]);

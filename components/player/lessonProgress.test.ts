@@ -131,9 +131,9 @@ describe("planRetry", () => {
 
 describe("retryLabel", () => {
   it("says how far away the retry is", () => {
-    expect(retryLabel(0)).toBe("Retry next");
-    expect(retryLabel(1)).toBe("Retry after 1 screen");
-    expect(retryLabel(3)).toBe("Retry after 3 screens");
+    expect(retryLabel(0)).toBe("Comes back next");
+    expect(retryLabel(1)).toBe("Comes back after 1 screen");
+    expect(retryLabel(3)).toBe("Comes back after 3 screens");
   });
 });
 
