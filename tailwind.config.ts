@@ -44,6 +44,11 @@ const config: Config = {
           secondary: "#4a4037",
           border: "#d9cdbb",
         },
+        // Cards by job (docs/DESIGN.md, Cards by job): "read" is the faint tint for
+        // things to read or respond to; things to tap are white with a firm border.
+        surface: {
+          read: "#ece3d2",
+        },
         feedback: {
           correctBg: "#ecfdf5",
           correctBorder: "#059669",

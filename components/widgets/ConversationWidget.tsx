@@ -69,7 +69,7 @@ export default function ConversationWidget({
           const picked = t.replies.find((r) => r.id === picks[i]);
           return (
             <li key={t.id} ref={i === turn ? latest : undefined} className="space-y-3">
-              <p className="mr-8 rounded-2xl rounded-tl-sm border border-slate-200 bg-white p-4 text-sm leading-relaxed text-slate-900">
+              <p className="mr-8 rounded-2xl rounded-tl-sm bg-surface-read p-4 text-base leading-relaxed text-slate-900">
                 <span className="sr-only">{data.caller}: </span>
                 {t.line}
               </p>
@@ -90,13 +90,16 @@ export default function ConversationWidget({
                 </div>
               ) : (
                 !isAnswered && (
-                  <div className="space-y-2.5" role="group" aria-label="Your reply">
+                  <div className="space-y-2.5" role="group" aria-labelledby={`reply-${t.id}`}>
+                    <p id={`reply-${t.id}`} className="pt-1 text-xs font-bold uppercase tracking-wider text-slate-600">
+                      Choose a reply
+                    </p>
                     {t.replies.map((r) => (
                       <button
                         key={r.id}
                         type="button"
                         onClick={() => choose(r.id)}
-                        className="w-full min-h-tap rounded-2xl border border-slate-300 bg-white p-4 text-left text-sm font-semibold text-slate-800 transition hover:border-brand-600 hover:bg-brand-50"
+                        className="w-full min-h-tap rounded-2xl border border-slate-300 bg-white p-4 text-left text-sm font-semibold text-slate-800 shadow-2xs transition hover:border-brand-600 hover:bg-brand-50"
                       >
                         {r.text}
                       </button>

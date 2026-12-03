@@ -39,7 +39,7 @@ export default function ClozeWidget({
       </div>
 
       {/* Sentence Template with Interactive Blank Slot */}
-      <div className="p-4 sm:p-5 bg-white rounded-2xl border border-slate-200 text-base sm:text-lg font-medium text-slate-800 leading-relaxed shadow-2xs">
+      <div className="p-4 sm:p-5 bg-surface-read rounded-2xl text-base sm:text-lg font-medium text-slate-800 leading-relaxed">
         {data.template.split("{blank}").map((chunk, idx, arr) => (
           <React.Fragment key={idx}>
             <span>{chunk}</span>
@@ -48,7 +48,7 @@ export default function ClozeWidget({
                 className={`inline-block px-3 py-1 mx-1.5 rounded-lg font-bold border-2 transition-all ${
                   selectedWord
                     ? "border-brand-500 bg-brand-50 text-brand-900 shadow-2xs"
-                    : "border-dashed border-slate-400 bg-slate-50 text-slate-600"
+                    : "border-dashed border-slate-400 bg-white text-slate-600"
                 }`}
               >
                 {selectedWord || "_______"}
@@ -75,7 +75,7 @@ export default function ClozeWidget({
                 className={`min-h-tap p-3 rounded-xl border text-sm font-bold transition flex items-center justify-center text-center select-none active:scale-98 ${
                   isSelected
                     ? "bg-brand-600 text-white border-brand-600 shadow-sm ring-2 ring-brand-200"
-                    : "bg-white text-slate-800 border-slate-200 hover:border-slate-300 hover:bg-slate-50"
+                    : "bg-white text-slate-800 border-slate-300 shadow-2xs hover:bg-brand-50 hover:border-brand-600"
                 } ${isAnswered ? "opacity-60 cursor-not-allowed" : "cursor-pointer"}`}
               >
                 {opt}

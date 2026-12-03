@@ -78,7 +78,7 @@ export default function ChoiceWidget({
               className={`w-full min-h-tap p-4 rounded-2xl border text-left text-sm font-semibold transition flex items-center justify-between gap-3 active:scale-99 ${
                 isSelected
                   ? "bg-brand-50 border-brand-600 text-brand-950 ring-1 ring-brand-600 shadow-2xs"
-                  : "bg-white border-slate-200 text-slate-800 hover:bg-slate-50 hover:border-slate-300"
+                  : "bg-white border-slate-300 text-slate-800 shadow-2xs hover:bg-brand-50 hover:border-brand-600"
               } ${isAnswered ? "opacity-60 cursor-not-allowed" : "cursor-pointer"}`}
             >
               <span className="leading-relaxed flex-1">{opt.text}</span>
