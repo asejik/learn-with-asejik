@@ -277,6 +277,61 @@ export const SceneFrameSchema = z.strictObject({
   caption: z.string().min(1),
 });
 
+// Animation: a Lottie file (content/courses/<course>/animations/), attached by
+// the content loader. Only the fields the player relies on are checked.
+const LottieMarkerSchema = z.looseObject({ tm: z.number().min(0), cm: z.string(), dr: z.number().positive() });
+export const LottieAnimationSchema = z
+  .looseObject({
+    v: z.string().min(1),
+    fr: z.number().positive(),
+    ip: z.number().min(0),
+    op: z.number().positive(),
+    w: z.number().positive(),
+    h: z.number().positive(),
+    layers: z.array(z.looseObject({ ty: z.number() })).min(1),
+    // One marker per caption, in order: captions switch on these frames
+    markers: z.array(LottieMarkerSchema).min(1),
+  })
+  .superRefine((a, ctx) => {
+    if (a.markers[0].tm !== a.ip) {
+      ctx.addIssue({ code: "custom", message: "The first marker must start on the animation's first frame", path: ["markers"] });
+    }
+    a.markers.forEach((m, i) => {
+      if (i > 0 && m.tm <= a.markers[i - 1].tm) {
+        ctx.addIssue({ code: "custom", message: "Markers must be in time order", path: ["markers", i] });
+      }
+      if (m.tm + m.dr > a.op) {
+        ctx.addIssue({ code: "custom", message: "A marker runs past the end of the animation", path: ["markers", i] });
+      }
+    });
+  });
+
+export const AnimationWidgetDataSchema = z
+  .strictObject({
+    instruction: z.string().min(1),
+    // Shown before the player downloads: the opening picture of the animation
+    poster: LessonSvgSchema,
+    animationFile: z.string().regex(/^[a-z0-9-]+\.json$/, "Animation file must be a plain name such as card-swap.json"),
+    animation: LottieAnimationSchema,
+    captions: z.array(z.string().min(1)).min(2).max(8),
+    explanation: z.string().min(1),
+    bonusFact: z.string().optional(),
+  })
+  .superRefine((d, ctx) => {
+    if (d.animation.markers.length !== d.captions.length) {
+      ctx.addIssue({
+        code: "custom",
+        message: `The animation has ${d.animation.markers.length} markers but there are ${d.captions.length} captions`,
+        path: ["captions"],
+      });
+    }
+    const viewBox = /viewBox='([^']*)'|viewBox="([^"]*)"/.exec(d.poster);
+    const expected = `0 0 ${d.animation.w} ${d.animation.h}`;
+    if (!viewBox || (viewBox[1] ?? viewBox[2]) !== expected) {
+      ctx.addIssue({ code: "custom", message: `The poster's viewBox must be "${expected}", the animation's size`, path: ["poster"] });
+    }
+  });
+
 export const SceneWidgetDataSchema = z.strictObject({
   instruction: z.string().min(1),
   scenes: z.array(SceneFrameSchema).min(2).max(8),
@@ -311,6 +366,7 @@ export const ScreenSchema = z.discriminatedUnion("widgetType", [
   screenOf("matchPairs", MatchPairsWidgetDataSchema),
   screenOf("conversation", ConversationWidgetDataSchema),
   screenOf("scene", SceneWidgetDataSchema),
+  screenOf("animation", AnimationWidgetDataSchema),
 ]);
 
 // Lesson Schema
@@ -406,5 +462,6 @@ export type DiagramExplorerWidgetData = z.infer<typeof DiagramExplorerWidgetData
 export type MatchPairsWidgetData = z.infer<typeof MatchPairsWidgetDataSchema>;
 export type ConversationWidgetData = z.infer<typeof ConversationWidgetDataSchema>;
 export type SceneWidgetData = z.infer<typeof SceneWidgetDataSchema>;
+export type AnimationWidgetData = z.infer<typeof AnimationWidgetDataSchema>;
 export type AITutorNotes = z.infer<typeof AITutorSchema>;
 export type GlossaryTerm = z.infer<typeof GlossaryTermSchema>;

@@ -23,6 +23,8 @@ function shownBy(screen: Lesson["screens"][number]): string[] {
       return [screen.widgetData.explanation, screen.widgetData.bonusFact];
     case "scene":
       return [...screen.widgetData.scenes.map((s) => s.caption), screen.widgetData.explanation, screen.widgetData.bonusFact ?? ""];
+    case "animation":
+      return [...screen.widgetData.captions, screen.widgetData.explanation, screen.widgetData.bonusFact ?? ""];
   }
 }
 

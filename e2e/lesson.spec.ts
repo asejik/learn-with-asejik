@@ -300,7 +300,8 @@ test("a conversation gives feedback on every reply, then a result", async ({ pag
   expect(sideways).toBe(false);
 });
 
-test("a scene steps through its pictures, plays by itself, and finishes on the last picture", async ({ page }) => {
+/** Opens Spot Scams lesson 5 and goes to The Card Swap (screen 7) */
+async function openCardSwap(page: Page) {
   await page.goto("/courses/spot-scams/05-buying-selling-paying");
   await page.getByRole("button", { name: "Start lesson" }).click();
   const next = () => page.getByRole("button", { name: "Continue", exact: true }).click();
@@ -316,26 +317,82 @@ test("a scene steps through its pictures, plays by itself, and finishes on the l
   await page.getByRole("button", { name: "Check Answer" }).click();
   await continueFromFeedback(page);
   await next(); // reading
-
   await expect(heading(page)).toHaveText("The Card Swap");
-  const caption = page.locator("[aria-live=polite]", { hasText: "of 5." });
-  await expect(caption).toContainText("1 of 5.");
-  // Nothing to answer, but Continue waits until the last picture
-  await expect(page.getByRole("button", { name: "Continue", exact: true })).toHaveCount(0);
-  await expect(page.getByRole("button", { name: "Previous picture" })).toBeDisabled();
+}
 
-  await page.getByRole("button", { name: "Play" }).click();
-  await expect(caption).toContainText("2 of 5.", { timeout: 5_000 });
+const momentCaption = (page: Page) => page.locator("[aria-live=polite]", { hasText: "of 5." });
+
+test("an animation shows its opening picture, downloads the player only on tap, and finishes at the end", async ({ page }) => {
+  await openCardSwap(page);
+  const scripts: string[] = [];
+  page.on("request", (request) => {
+    if (request.resourceType() === "script") scripts.push(request.url());
+  });
+  const play = page.getByRole("button", { name: /^Play animation \(\d+ KB\)$/ });
+  await expect(play).toBeVisible();
+  await expect(momentCaption(page)).toContainText("1 of 5.");
+  // Nothing to answer, but Continue waits until the end
+  await expect(page.getByRole("button", { name: "Continue", exact: true })).toHaveCount(0);
+  await page.waitForTimeout(500);
+  expect(scripts).toHaveLength(0);
+
+  await play.click();
+  await expect(page.getByRole("button", { name: "Pause" })).toBeVisible();
+  expect(scripts.length).toBeGreaterThan(0);
+  await expect(momentCaption(page)).toContainText("2 of 5.", { timeout: 6_000 });
   await page.getByRole("button", { name: "Pause" }).click();
 
-  for (let i = 0; i < 3; i++) await page.getByRole("button", { name: "Next picture" }).click();
-  await expect(caption).toContainText("5 of 5.");
-  await expect(page.getByRole("button", { name: "Next picture" })).toBeDisabled();
+  // The arrows jump between moments
+  await page.getByRole("button", { name: "Previous moment" }).click();
+  await expect(momentCaption(page)).toContainText("1 of 5.");
+  await expect(page.getByRole("button", { name: "Previous moment" })).toBeDisabled();
+  for (let i = 0; i < 4; i++) await page.getByRole("button", { name: "Next moment" }).click();
+  await expect(momentCaption(page)).toContainText("5 of 5.");
+  await expect(page.getByRole("button", { name: "Next moment" })).toBeDisabled();
   await expect(feedback(page)).toContainText("refusing help from strangers");
   await expect(page.getByRole("button", { name: "Watch again" })).toBeVisible();
-  for (const button of await page.getByRole("button", { name: /picture|Watch again/ }).all()) {
+  for (const button of await page.getByRole("button", { name: /moment|Watch again/ }).all()) {
     const box = await button.boundingBox();
     expect(box?.height).toBeGreaterThanOrEqual(44);
     expect(box?.width).toBeGreaterThanOrEqual(44);
   }
+});
+
+test("with reduced motion, an animation steps through still moments", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await openCardSwap(page);
+  await page.getByRole("button", { name: /^Play animation/ }).click();
+  await expect(momentCaption(page)).toContainText("1 of 5.");
+  await expect(momentCaption(page)).toContainText("2 of 5.", { timeout: 5_000 });
+  await page.getByRole("button", { name: "Pause" }).click();
+  await expect(page.getByRole("button", { name: "Play", exact: true })).toBeVisible();
+});
+
+test("an animation plays offline after it has been played once", async ({ page, context }) => {
+  await openCardSwap(page);
+  await page.getByRole("button", { name: /^Play animation/ }).click();
+  await expect(page.getByRole("button", { name: "Pause" })).toBeVisible();
+  // Wait until the service worker has saved every build file this page loaded
+  await expect
+    .poll(
+      () =>
+        page.evaluate(async () => {
+          const files = performance
+            .getEntriesByType("resource")
+            .map((e) => e.name)
+            .filter((n) => n.includes("/_next/static/") && n.endsWith(".js"));
+          const saved = await Promise.all(files.map((f) => caches.match(f)));
+          return files.length > 0 && saved.every(Boolean);
+        }),
+      { timeout: 20_000 }
+    )
+    .toBe(true);
+
+  await context.setOffline(true);
+  await page.reload();
+  await expect(heading(page)).toHaveText("The Card Swap");
+  await page.getByRole("button", { name: /^Play animation/ }).click();
+  await expect(page.getByRole("button", { name: "Pause" })).toBeVisible();
+  await expect(momentCaption(page)).toContainText("2 of 5.", { timeout: 6_000 });
+  await context.setOffline(false);
 });

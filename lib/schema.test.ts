@@ -1,7 +1,8 @@
 import fs from "fs";
 import path from "path";
 import { describe, it, expect } from "vitest";
-import { CourseSchema, LessonSchema, ChoiceWidgetDataSchema, ConversationWidgetDataSchema } from "./schema";
+import { CourseSchema, LessonSchema, ChoiceWidgetDataSchema, ConversationWidgetDataSchema, AnimationWidgetDataSchema } from "./schema";
+import { getLesson } from "./content";
 
 // Guards the content rules so a library upgrade cannot quietly loosen them.
 
@@ -231,5 +232,29 @@ describe("strict content rules", () => {
     const messages = issueMessages(CourseSchema.safeParse({ ...course, chapters: [chapter, chapter] })).join(" | ");
     expect(messages).toContain("Duplicate chapter id");
     expect(messages).toContain("Duplicate lesson slug");
+  });
+});
+
+describe("animation screens", () => {
+  const screen = getLesson("spot-scams", "05-buying-selling-paying").screens.find((s) => s.widgetType === "animation");
+  if (!screen || screen.widgetType !== "animation") throw new Error("Lesson 5 has no animation screen");
+  const data = screen.widgetData;
+
+  it("accepts the real card swap animation", () => {
+    expect(AnimationWidgetDataSchema.safeParse(data).success).toBe(true);
+  });
+
+  it("rejects captions that do not match the animation's markers", () => {
+    const messages = issueMessages(AnimationWidgetDataSchema.safeParse({ ...data, captions: data.captions.slice(1) }));
+    expect(messages.join(" | ")).toContain("markers but there are 4 captions");
+  });
+
+  it("rejects a poster that is not the animation's size", () => {
+    const poster = data.poster.replace("viewBox='0 0 360 262'", "viewBox='0 0 380 262'");
+    expect(issueMessages(AnimationWidgetDataSchema.safeParse({ ...data, poster })).join(" | ")).toContain("poster's viewBox");
+  });
+
+  it("rejects an animation file name that is a path", () => {
+    expect(AnimationWidgetDataSchema.safeParse({ ...data, animationFile: "../secret.json" }).success).toBe(false);
   });
 });
