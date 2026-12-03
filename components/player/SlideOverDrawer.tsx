@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import { X } from "lucide-react";
+import { useModalFocus } from "@/lib/useModalFocus";
 
 interface SlideOverDrawerProps {
   isOpen: boolean;
@@ -29,6 +30,9 @@ export function SlideOverDrawer({
   bodyClassName,
   children,
 }: SlideOverDrawerProps) {
+  const dialogRef = useRef<HTMLDivElement>(null);
+  useModalFocus(isOpen, dialogRef);
+
   // Close on Escape key
   useEffect(() => {
     function handleKeyDown(e: KeyboardEvent) {
@@ -44,6 +48,7 @@ export function SlideOverDrawer({
 
   return (
     <div
+      ref={dialogRef}
       className="fixed inset-0 z-50 flex justify-end bg-slate-900/40 backdrop-blur-2xs animate-fadeIn"
       role="dialog"
       aria-modal="true"

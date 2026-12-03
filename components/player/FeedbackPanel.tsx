@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import { CheckCircle2, AlertTriangle, Info, ArrowRight, RotateCcw } from "lucide-react";
 import { retryLabel as describeRetry } from "./lessonProgress";
 import type { PracticeSummary } from "../widgets/types";
@@ -28,6 +29,13 @@ export function FeedbackPanel({
   continueLabel,
   summary,
 }: FeedbackPanelProps) {
+  // Move focus to Continue when feedback opens, so Enter moves on; the
+  // explanation is still read out through the live region
+  const continueRef = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (status) continueRef.current?.focus();
+  }, [status]);
+
   if (!status) return null;
 
   const isCorrect = status === "correct";
@@ -131,6 +139,7 @@ export function FeedbackPanel({
         {/* Continue Action Button */}
         <div className="pt-2">
           <button
+            ref={continueRef}
             type="button"
             onClick={onContinue}
             className={`w-full min-h-tap px-4 py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2 transition border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm ${
