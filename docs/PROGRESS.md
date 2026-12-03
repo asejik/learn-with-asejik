@@ -470,3 +470,7 @@ Reading paragraphs can now show lists ("- " lines) and **bold** labels, parsed b
 ## 2026-12-03: Cards look different by job
 
 Three surfaces (docs/DESIGN.md 5.1): a faint tint for things to read or respond to (message bubbles, cloze sentence, swipe card, diagram), white with a firm border for things to tap, and blue for explanations (diagram step panel). Conversations label their options "Choose a reply". Token `surface.read` added to tailwind.config.ts.
+
+## 2026-12-03: Scene player (pilot batch 5, part 2)
+
+Instead of a video, a new "scene" screen plays a short story in still drawings: each picture fades into the next with a caption underneath, Play moves on every 3 seconds, and arrows step through by hand. It finishes on the last picture with the blue Info panel and is not labelled "Practice". First use: "The Card Swap" in Spot Scams lesson 5 (five pictures of a card swap at a cash machine, about 22 KB of text; course size shown as 125 KB). Inline SVG only, no new package; reduced motion switches the fade off. Schema, teach-first test and an e2e test (both widths) added.

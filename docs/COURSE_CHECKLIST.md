@@ -15,7 +15,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] Plain words. Any technical term is explained where it first appears.
 - [ ] No screen is long enough to feel like a wall of text. Split it in two if it is.
 - [ ] Every question has been read as a first-time learner would read it. The automated test only covers fill-in-the-blank answers.
-- [ ] No more than two question screens in a row without some teaching (new courses).
+- [ ] No more than two question screens in a row without some teaching (new courses). Reading, diagram and scene screens count as teaching.
 - [ ] Questions are practice, not a test: the lesson says so, and the number of questions suits the amount of teaching.
 - [ ] Facts are checked. No statistic without a source.
 - [ ] Written for Nigerian learners first, readable anywhere: when naming a Nigerian body, code or number, add "or the equivalent in your country".

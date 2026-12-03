@@ -269,6 +269,24 @@ export const ConversationWidgetDataSchema = z.strictObject({
   noDuplicates(d.turns.map((t) => t.id), "turn id", ctx, ["turns"])
 );
 
+// 8. Scene Widget: a short story told in still pictures that fade from one to
+// the next, each with a caption. For a trick too quick to describe in words.
+export const SceneFrameSchema = z.strictObject({
+  id: z.string().min(1),
+  svg: LessonSvgSchema,
+  caption: z.string().min(1),
+});
+
+export const SceneWidgetDataSchema = z.strictObject({
+  instruction: z.string().min(1),
+  scenes: z.array(SceneFrameSchema).min(2).max(8),
+  /** Shown in the blue Info panel once the learner reaches the last scene */
+  explanation: z.string().min(1),
+  bonusFact: z.string().optional(),
+}).superRefine((d, ctx) =>
+  noDuplicates(d.scenes.map((s) => s.id), "scene id", ctx, ["scenes"])
+);
+
 // One screen shape per widget type, so widgetData must match widgetType
 function screenOf<T extends string, D extends z.ZodType>(
   widgetType: T,
@@ -292,6 +310,7 @@ export const ScreenSchema = z.discriminatedUnion("widgetType", [
   screenOf("diagramExplorer", DiagramExplorerWidgetDataSchema),
   screenOf("matchPairs", MatchPairsWidgetDataSchema),
   screenOf("conversation", ConversationWidgetDataSchema),
+  screenOf("scene", SceneWidgetDataSchema),
 ]);
 
 // Lesson Schema
@@ -386,5 +405,6 @@ export type SwipeDeckWidgetData = z.infer<typeof SwipeDeckWidgetDataSchema>;
 export type DiagramExplorerWidgetData = z.infer<typeof DiagramExplorerWidgetDataSchema>;
 export type MatchPairsWidgetData = z.infer<typeof MatchPairsWidgetDataSchema>;
 export type ConversationWidgetData = z.infer<typeof ConversationWidgetDataSchema>;
+export type SceneWidgetData = z.infer<typeof SceneWidgetDataSchema>;
 export type AITutorNotes = z.infer<typeof AITutorSchema>;
 export type GlossaryTerm = z.infer<typeof GlossaryTermSchema>;

@@ -299,3 +299,43 @@ test("a conversation gives feedback on every reply, then a result", async ({ pag
   const sideways = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
   expect(sideways).toBe(false);
 });
+
+test("a scene steps through its pictures, plays by itself, and finishes on the last picture", async ({ page }) => {
+  await page.goto("/courses/spot-scams/05-buying-selling-paying");
+  await page.getByRole("button", { name: "Start lesson" }).click();
+  const next = () => page.getByRole("button", { name: "Continue", exact: true }).click();
+  await next(); // two reading screens
+  await next();
+  await page.getByRole("button", { name: "Check my own bank app first" }).click();
+  await feedback(page).getByRole("button", { name: "Next" }).click();
+  await page.getByRole("button", { name: "Check my account before sending anything" }).click();
+  await feedback(page).getByRole("button", { name: "Finish" }).click();
+  await continueFromFeedback(page);
+  await next(); // reading
+  await page.getByRole("button", { name: /^Keep the slip/ }).click();
+  await page.getByRole("button", { name: "Check Answer" }).click();
+  await continueFromFeedback(page);
+  await next(); // reading
+
+  await expect(heading(page)).toHaveText("The Card Swap");
+  const caption = page.locator("[aria-live=polite]", { hasText: "of 5." });
+  await expect(caption).toContainText("1 of 5.");
+  // Nothing to answer, but Continue waits until the last picture
+  await expect(page.getByRole("button", { name: "Continue", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Previous picture" })).toBeDisabled();
+
+  await page.getByRole("button", { name: "Play" }).click();
+  await expect(caption).toContainText("2 of 5.", { timeout: 5_000 });
+  await page.getByRole("button", { name: "Pause" }).click();
+
+  for (let i = 0; i < 3; i++) await page.getByRole("button", { name: "Next picture" }).click();
+  await expect(caption).toContainText("5 of 5.");
+  await expect(page.getByRole("button", { name: "Next picture" })).toBeDisabled();
+  await expect(feedback(page)).toContainText("refusing help from strangers");
+  await expect(page.getByRole("button", { name: "Watch again" })).toBeVisible();
+  for (const button of await page.getByRole("button", { name: /picture|Watch again/ }).all()) {
+    const box = await button.boundingBox();
+    expect(box?.height).toBeGreaterThanOrEqual(44);
+    expect(box?.width).toBeGreaterThanOrEqual(44);
+  }
+});
