@@ -9,6 +9,7 @@ import DiagramExplorerWidget from "./DiagramExplorerWidget";
 import MatchPairsWidget from "./MatchPairsWidget";
 import ConversationWidget from "./ConversationWidget";
 import SceneWidget from "./SceneWidget";
+import AnimationWidget from "./AnimationWidget";
 
 type DataOf<K extends WidgetType> = Extract<Screen, { widgetType: K }>["widgetData"];
 
@@ -24,4 +25,5 @@ export const WIDGETS: { [K in WidgetType]: ComponentType<WidgetProps<DataOf<K>>>
   matchPairs: MatchPairsWidget,
   conversation: ConversationWidget,
   scene: SceneWidget,
+  animation: AnimationWidget,
 };

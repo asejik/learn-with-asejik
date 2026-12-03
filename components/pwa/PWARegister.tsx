@@ -3,6 +3,7 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import { WifiOff, Wifi } from "lucide-react";
+import { saveThisPageForOffline } from "./saveForOffline";
 
 // Online status read straight from the browser, so it is right on first render
 function subscribeToNetwork(onChange: () => void) {
@@ -27,19 +28,8 @@ export function PWARegister() {
   // navigation never makes a page request, so the worker cannot see it
   // otherwise. Build files loaded before the worker took control are sent too.
   useEffect(() => {
-    if (!("serviceWorker" in navigator)) return;
     let cancelled = false;
-    navigator.serviceWorker.ready
-      .then((registration) => {
-        const worker = navigator.serviceWorker.controller ?? registration.active;
-        if (cancelled || !worker) return;
-        const buildFilePrefix = `${window.location.origin}/_next/static/`;
-        const assets = performance
-          .getEntriesByType("resource")
-          .map((entry) => entry.name)
-          .filter((name) => name.startsWith(buildFilePrefix));
-        worker.postMessage({ type: "SAVE_PAGE", page: pathname, assets });
-      })
+    saveThisPageForOffline(pathname, () => cancelled)
       .catch((err) => {
         console.warn("[PWA] Could not save this page for offline use:", err);
       });
@@ -90,9 +80,9 @@ export function PWARegister() {
 
   return (
     <>
-      {/* Offline subtle banner */}
+      {/* Offline subtle banner: information only, so taps pass through to what is underneath */}
       {isOffline && (
-        <div className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-slate-900/90 text-white text-sm font-semibold shadow-lg backdrop-blur-xs border border-slate-700 animate-fadeIn">
+        <div className="pointer-events-none fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-slate-900/90 text-white text-sm font-semibold shadow-lg backdrop-blur-xs border border-slate-700 animate-fadeIn">
           <WifiOff className="w-3.5 h-3.5 text-amber-400 shrink-0" />
           <span>Offline Mode &bull; Progress saved locally</span>
         </div>
@@ -100,7 +90,7 @@ export function PWARegister() {
 
       {/* Reconnected indicator */}
       {showReconnected && (
-        <div className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-emerald-900/90 text-white text-sm font-semibold shadow-lg backdrop-blur-xs border border-emerald-700 animate-fadeIn">
+        <div className="pointer-events-none fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-emerald-900/90 text-white text-sm font-semibold shadow-lg backdrop-blur-xs border border-emerald-700 animate-fadeIn">
           <Wifi className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
           <span>Back Online</span>
         </div>

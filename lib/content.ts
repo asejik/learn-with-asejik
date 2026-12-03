@@ -50,7 +50,7 @@ function checkCourseFiles(folder: string, course: Course) {
         problems.push(`lesson "${entry.slug}" is listed in course.json but has no file`);
         continue;
       }
-      const lesson = LessonSchema.safeParse(JSON.parse(fs.readFileSync(file, "utf-8")));
+      const lesson = LessonSchema.safeParse(readLessonFile(folder, entry.slug));
       if (!lesson.success) continue; // getLesson reports the details
       if (lesson.data.slug !== entry.slug) {
         problems.push(`lesson file "${entry.slug}.json" has slug "${lesson.data.slug}"`);
@@ -98,6 +98,27 @@ export function getAllCourses(): Course[] {
 }
 
 /**
+ * Reads a lesson file and attaches each animation screen's Lottie file
+ * (content/courses/<course>/animations/<animationFile>) as `animation`, so the
+ * schema validates both and the lesson carries the animation for offline use.
+ */
+function readLessonFile(courseSlug: string, lessonSlug: string): unknown {
+  const lessonFilePath = path.join(COURSES_DIRECTORY, courseSlug, "lessons", `${lessonSlug}.json`);
+  const json = JSON.parse(fs.readFileSync(lessonFilePath, "utf-8"));
+  for (const screen of Array.isArray(json?.screens) ? json.screens : []) {
+    const name = screen?.widgetType === "animation" ? screen.widgetData?.animationFile : undefined;
+    // Plain names only (the schema says the same), so a path cannot leave the folder
+    if (typeof name !== "string" || !/^[a-z0-9-]+\.json$/.test(name)) continue;
+    const file = path.join(COURSES_DIRECTORY, courseSlug, "animations", name);
+    if (!fs.existsSync(file)) {
+      throw new Error(`Animation file not found at: ${file} (lesson ${courseSlug}/${lessonSlug}, screen ${screen.id})`);
+    }
+    screen.widgetData.animation = JSON.parse(fs.readFileSync(file, "utf-8"));
+  }
+  return json;
+}
+
+/**
  * Reads and validates a lesson JSON file for a given course and lesson slug.
  */
 export function getLesson(courseSlug: string, lessonSlug: string): Lesson {
@@ -114,10 +135,7 @@ export function getLesson(courseSlug: string, lessonSlug: string): Lesson {
     );
   }
 
-  const fileContents = fs.readFileSync(lessonFilePath, "utf-8");
-  const parsedJson = JSON.parse(fileContents);
-
-  const result = LessonSchema.safeParse(parsedJson);
+  const result = LessonSchema.safeParse(readLessonFile(courseSlug, lessonSlug));
   if (!result.success) {
     const errorDetails = result.error.issues
       .map((err) => `  - [${err.path.join(".")}] ${err.message}`)
