@@ -36,8 +36,8 @@
       "glossary": [],
       "widgetData": {
         "paragraphs": [
-          "First, stop: pay nothing more and stop replying. Second, call your bank immediately and ask them to block the card or account. Use the number on your card or in the official app.",
-          "Third, keep the proof. Fourth, secure your accounts. Then report. If you shared a code or password, the bank and account steps come first."
+          "In the first hour, do these in order:\n- **Stop:** pay nothing more and stop replying.\n- **Call your bank:** ask them to block the card or account. Use the number on your card or in the official app.\n- **Keep the proof:** save the messages, numbers and receipts.\n- **Secure your accounts:** change passwords and remove devices you do not know.",
+          "Then report. If you shared a code or password, call the bank and secure your accounts before anything else."
         ]
       }
     },
@@ -149,8 +149,7 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "Change the passwords and PINs that may be known, starting with your email and banking. Check Linked devices in your chat app and remove any you do not recognise. Turn on two-step verification.",
-          "Sign out other sessions where an app allows it. Remove any app a caller asked you to install. Warn your contacts if your account was used to message them."
+          "Close every way in:\n- Change the passwords and PINs that may be known, starting with your email and banking.\n- Check Linked devices in your chat app and remove any you do not recognise.\n- Turn on two-step verification.\n- Sign out other sessions where an app allows it.\n- Remove any app a caller asked you to install.\n- Warn your contacts if your account was used to message them."
         ]
       }
     },

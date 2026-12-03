@@ -51,7 +51,7 @@
       "widgetData": {
         "paragraphs": [
           "The second trap does lend. Before it does, the loan app asks to see your contacts, photos and messages.",
-          "Then charges appear that you did not understand, the date to repay is very short, and if you are late, your contacts may receive shaming messages.",
+          "Then the problems start:\n- Charges appear that you did not understand.\n- The date to repay is very short.\n- If you are late, your contacts may receive shaming messages.",
           "A permission is your approval for an app to reach something on your phone. You can refuse it."
         ]
       }
@@ -180,7 +180,7 @@
       "widgetData": {
         "paragraphs": [
           "In Nigeria, the Federal Competition and Consumer Protection Commission (FCCPC) regulates consumer lending apps and publishes approved lenders on its website, fccpc.gov.ng. Elsewhere, use your country's equivalent. Being listed does not make a loan cheap.",
-          "Read the loan terms: how much you receive, the total you repay, the date, and what happens if you are late. Write them down. If you cannot find them, do not accept."
+          "Read the loan terms and write them down:\n- How much you receive.\n- The total you repay.\n- The date to repay.\n- What happens if you are late.\nIf you cannot find these terms, do not accept the loan."
         ]
       }
     },

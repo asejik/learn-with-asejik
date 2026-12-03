@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { findLabelOverflows } from "./svgLabelFit";
+import { formattingProblems } from "./inlineFormat";
 
 // URL-safe name used in addresses and file names
 export const SlugSchema = z
@@ -76,7 +77,12 @@ export const LessonSvgSchema = z
 
 // 1. Reading Widget
 export const ReadingWidgetDataSchema = z.strictObject({
-  paragraphs: z.array(z.string().min(1)),
+  // Paragraphs may use "- " list lines and **bold** (lib/inlineFormat.ts), nothing else
+  paragraphs: z.array(
+    z.string().min(1).superRefine((p, ctx) => {
+      for (const problem of formattingProblems(p)) ctx.addIssue({ code: "custom", message: `Formatting: ${problem}` });
+    })
+  ),
   svgIllustration: LessonSvgSchema.optional(),
   audioClip: z
     .object({

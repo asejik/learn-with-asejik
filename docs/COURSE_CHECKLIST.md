@@ -25,6 +25,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 
 - [ ] Every answer has a clear explanation, and its bonus tip belongs to that lesson's topic.
 - [ ] Feedback is written in full sentences that make sense on their own. No shorthand such as "You can still stop": say what can be stopped and how. Name the thing instead of writing "it" or "this" when the reader could be unsure.
+- [ ] When a reading paragraph lists three or more things (steps, signs, options), put each on its own line starting with "- ". Give labelled items a bold label: `- **Contact:** a call, text or friend request.` Only reading paragraphs support this; other fields stay plain text.
 - [ ] Explanations do not start with "True!" or "False!" where the screen already shows the verdict.
 - [ ] No course-specific wording is written into the app's code. Headings, labels and tips either come from the lesson file or make sense for every course.
 

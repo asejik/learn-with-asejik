@@ -15,6 +15,8 @@ describe("text size minimums", () => {
       const src = fs.readFileSync(file, "utf-8");
       expect(src, file).not.toMatch(/text-\[(\d|1[01])(\.\d+)?px\]/);
       expect(src, file).not.toMatch(/text-xs sm:text-sm/);
+      // Lesson text is 16px on phones (docs/DESIGN.md, Body Standard)
+      expect(src, file).not.toMatch(/text-sm sm:text-base/);
     }
   });
 

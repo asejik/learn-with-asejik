@@ -53,7 +53,7 @@ export default function ChoiceWidget({
       <div className="space-y-1">
         <div className="flex items-start gap-2">
           <HelpCircle className="w-4 h-4 text-brand-600 mt-0.5 shrink-0" />
-          <h2 className="text-sm sm:text-base font-bold text-slate-900 leading-snug">
+          <h2 className="text-base sm:text-lg font-bold text-slate-900 leading-snug">
             {data.question}
           </h2>
         </div>

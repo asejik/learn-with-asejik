@@ -462,3 +462,7 @@ Tapping a diagram step now highlights its shape and fades the others (all 12 int
 ## 2026-12-03: Small wording fixes
 
 Retry badge "Retry after 3 screens" is now "Comes back after 3 screens"; the returning question is labelled "Second try: you missed this earlier" instead of "Active Recall Retry". The tutor drawer says "Hints written for this screen" instead of "Contextual hints • Zero API latency". Diagram screens say "Tap the other 2 steps above" or "Tap the last step above" instead of "step(s)", and the button reads "Continue". The home page's "6 to 8 minutes" is kept: current estimates average 6.5 to 8 minutes a lesson.
+
+## 2026-12-03: Lists and bold in reading screens
+
+Reading paragraphs can now show lists ("- " lines) and **bold** labels, parsed by lib/inlineFormat.ts (no HTML, no new package). The schema rejects unclosed ** and backticks, and a test keeps ** and backticks out of every other field. 13 screens across the courses now show their lists one item per line, such as the four scam steps and the first-hour steps. Lesson text (reading, questions, cloze sentences, card statements) is now 16px on phones instead of 14px.

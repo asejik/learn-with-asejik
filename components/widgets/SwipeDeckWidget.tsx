@@ -209,7 +209,7 @@ export default function SwipeDeckWidget({
                   Statement
                 </span>
               </div>
-              <p className="text-sm sm:text-base font-bold text-slate-900 leading-snug">
+              <p className="text-base sm:text-lg font-bold text-slate-900 leading-snug">
                 &ldquo;{currentCard.statement}&rdquo;
               </p>
             </div>

@@ -58,7 +58,7 @@
           "That makes it very good at drafting, explaining, summarising and brainstorming. It also means it does not \"know\" things the way a person does, and it does not check facts as it writes.",
           "Many chatbots learned from older information, so they can miss recent news or prices unless the tool says it can search. A chatbot also does not know you or your situation unless you tell it.",
           "So it can sound completely sure while being wrong, even inventing names, numbers or sources. People call this a hallucination. The skill in this course is to use the tool for what it does well, and to check the rest.",
-          "How much you check depends on what a mistake would cost. Shop name ideas need only a light check, because your taste decides. A simple explanation needs a medium check against a trusted source. A date, number or quote needs a strong check. For health, law or money, also ask a qualified person."
+          "How much you check depends on what a mistake would cost:\n- **Light check:** shop name ideas, because your own taste decides.\n- **Medium check:** a simple explanation, compared with a trusted source.\n- **Strong check:** a date, a number or a quote.\nFor health, law or money, also ask a qualified person."
         ]
       }
     },

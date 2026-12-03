@@ -6,6 +6,7 @@ import { BaseWidgetProps } from "./types";
 import { z } from "zod";
 import { ReadingWidgetDataSchema } from "@/lib/schema";
 import { splitByGlossary } from "@/lib/glossaryMatch";
+import { parseParagraph, Span } from "@/lib/inlineFormat";
 
 type ReadingData = z.infer<typeof ReadingWidgetDataSchema>;
 
@@ -23,6 +24,33 @@ export default function ReadingWidget({
     setIsPlayingAudio((prev) => !prev);
   };
 
+  const terms = glossary.map((g) => g.term);
+  const renderSpans = (spans: Span[]) =>
+    spans.map((span, spanIdx) => {
+      const parts = splitByGlossary(span.text, terms).map((part, partIdx) =>
+        part.term && onOpenGlossary ? (
+          <button
+            key={partIdx}
+            type="button"
+            onClick={() => onOpenGlossary(part.term as string)}
+            className="relative after:absolute after:-inset-x-3 after:-inset-y-3 border-b-2 border-dotted border-slate-400 font-semibold text-brand-700 hover:text-brand-900 hover:border-brand-600 transition focus:outline-none focus:ring-1 focus:ring-brand-500 rounded-xs"
+            title={`Define: ${part.term}`}
+          >
+            {part.text}
+          </button>
+        ) : (
+          <React.Fragment key={partIdx}>{part.text}</React.Fragment>
+        )
+      );
+      return span.bold ? (
+        <strong key={spanIdx} className="font-semibold text-slate-900">
+          {parts}
+        </strong>
+      ) : (
+        <React.Fragment key={spanIdx}>{parts}</React.Fragment>
+      );
+    });
+
   return (
     <div className="space-y-6">
       {/* Optional Inline SVG Illustration */}
@@ -35,30 +63,23 @@ export default function ReadingWidget({
         />
       )}
 
-      {/* Prose Paragraphs with Inline Dotted Glossary Terms */}
-      <div className="space-y-4">
-        {data.paragraphs.map((p, idx) => (
-          <p
-            key={idx}
-            className="text-sm sm:text-base text-slate-700 leading-relaxed font-normal"
-          >
-            {splitByGlossary(p, glossary.map((g) => g.term)).map((part, partIdx) =>
-              part.term && onOpenGlossary ? (
-                <button
-                  key={partIdx}
-                  type="button"
-                  onClick={() => onOpenGlossary(part.term as string)}
-                  className="relative after:absolute after:-inset-x-3 after:-inset-y-3 border-b-2 border-dotted border-slate-400 font-semibold text-brand-700 hover:text-brand-900 hover:border-brand-600 transition focus:outline-none focus:ring-1 focus:ring-brand-500 rounded-xs"
-                  title={`Define: ${part.term}`}
-                >
-                  {part.text}
-                </button>
-              ) : (
-                <React.Fragment key={partIdx}>{part.text}</React.Fragment>
-              )
-            )}
-          </p>
-        ))}
+      {/* Prose paragraphs: lists, bold and dotted glossary terms (lib/inlineFormat.ts) */}
+      <div className="space-y-4 text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
+        {data.paragraphs.map((p, idx) =>
+          parseParagraph(p).map((block, blockIdx) =>
+            block.kind === "list" ? (
+              <ul key={`${idx}-${blockIdx}`} className="list-disc pl-5 space-y-2 marker:text-brand-600">
+                {block.items.map((item, itemIdx) => (
+                  <li key={itemIdx} className="pl-1">
+                    {renderSpans(item)}
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p key={`${idx}-${blockIdx}`}>{renderSpans(block.spans)}</p>
+            )
+          )
+        )}
       </div>
 
       {/* Click-to-Play Optional Audio (Never autoplayed or preloaded) */}
