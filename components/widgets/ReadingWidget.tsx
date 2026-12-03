@@ -64,7 +64,7 @@ export default function ReadingWidget({
       {/* Click-to-Play Optional Audio (Never autoplayed or preloaded) */}
       {data.audioClip && (
         <div className="p-3 bg-slate-100 rounded-xl border border-slate-200 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2 text-xs font-semibold text-slate-700 min-w-0">
+          <div className="flex items-center gap-2 text-sm font-semibold text-slate-700 min-w-0">
             {isPlayingAudio ? (
               <Volume2 className="w-4 h-4 text-brand-600 shrink-0 animate-pulse" />
             ) : (
@@ -74,7 +74,7 @@ export default function ReadingWidget({
               {data.audioClip.label || "Audio Explanation (Opus)"}
             </span>
             {data.audioClip.durationSeconds && (
-              <span className="text-[10px] text-slate-500 font-normal shrink-0">
+              <span className="text-xs text-slate-500 font-normal shrink-0">
                 ({data.audioClip.durationSeconds}s)
               </span>
             )}
@@ -82,7 +82,7 @@ export default function ReadingWidget({
           <button
             type="button"
             onClick={toggleAudio}
-            className="min-h-tap px-4 py-2 rounded-lg bg-white border border-slate-300 text-xs font-bold text-slate-800 hover:bg-slate-50 active:scale-98 transition shrink-0"
+            className="min-h-tap px-4 py-2 rounded-lg bg-white border border-slate-300 text-sm font-bold text-slate-800 hover:bg-slate-50 active:scale-98 transition shrink-0"
           >
             {isPlayingAudio ? "Pause" : "Play (48 KB)"}
           </button>

@@ -88,7 +88,7 @@ export function FeedbackPanel({
 
           {/* Retry Badge */}
           {retryLabel && (
-            <span className="inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-200 text-amber-900">
+            <span className="inline-flex items-center gap-1 text-xs font-bold px-2 py-0.5 rounded-full bg-amber-200 text-amber-900">
               <RotateCcw className="w-3 h-3" />
               <span>{retryLabel}</span>
             </span>
@@ -96,7 +96,7 @@ export function FeedbackPanel({
         </div>
 
         {isIncorrect && (
-          <p className="text-xs sm:text-sm font-semibold">
+          <p className="text-sm font-semibold">
             {summary
               ? retryLabel
                 ? "You have finished this practice. It will come back shortly, so you can try the ones you missed again."
@@ -109,7 +109,7 @@ export function FeedbackPanel({
 
         {/* Explanation Text */}
         {explanation && (
-          <p className="text-xs sm:text-sm leading-relaxed">
+          <p className="text-sm leading-relaxed">
             {explanation}
           </p>
         )}
@@ -117,7 +117,7 @@ export function FeedbackPanel({
         {/* Bonus Fact Callout */}
         {bonusFact && (
           <div
-            className={`p-2.5 rounded-xl border text-xs leading-normal ${
+            className={`p-2.5 rounded-xl border text-sm leading-normal ${
               isCorrect
                 ? "bg-emerald-100/70 border-emerald-200 text-emerald-900"
                 : "bg-white border-slate-200 text-slate-700"
@@ -133,7 +133,7 @@ export function FeedbackPanel({
           <button
             type="button"
             onClick={onContinue}
-            className={`w-full min-h-tap px-4 py-3 rounded-full font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition shadow-sm ${
+            className={`w-full min-h-tap px-4 py-3 rounded-full font-bold text-sm flex items-center justify-center gap-2 transition shadow-sm ${
               isCorrect
                 ? "bg-emerald-700 hover:bg-emerald-800 text-white"
                 : isIncorrect

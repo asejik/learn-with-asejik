@@ -151,7 +151,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
           <h1 className="font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
             {lesson.title}
           </h1>
-          <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+          <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
             Excellent job! You successfully reinforced all concepts and active recall checkpoints without burning unnecessary mobile data.
           </p>
         </div>
@@ -159,7 +159,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
         {/* Key Concepts Mastered */}
         {lesson.keyTerms.length > 0 && (
           <div className="p-4 bg-white rounded-2xl border border-slate-200 text-left space-y-2.5 shadow-2xs">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-slate-600">
+            <span className="text-xs font-bold uppercase tracking-wider text-slate-600">
               Key Concepts Mastered
             </span>
             <div className="flex flex-wrap gap-1.5">
@@ -177,14 +177,14 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
 
         {/* Content Feedback Rating */}
         <div className="p-4 bg-white rounded-2xl border border-slate-200 text-center space-y-3 shadow-2xs">
-          <span className="text-xs font-bold text-slate-700 block">
+          <span className="text-sm font-bold text-slate-700 block">
             How was this interactive lesson?
           </span>
           <div className="flex items-center justify-center gap-3">
             <button
               type="button"
               onClick={() => handleRating("thumbs-up")}
-              className={`min-h-tap px-4 py-2 rounded-xl border text-xs font-bold transition flex items-center gap-2 active:scale-98 ${
+              className={`min-h-tap px-4 py-2 rounded-xl border text-sm font-bold transition flex items-center gap-2 active:scale-98 ${
                 rating === "thumbs-up"
                   ? "bg-emerald-50 border-emerald-400 text-emerald-800 shadow-2xs"
                   : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
@@ -196,7 +196,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
             <button
               type="button"
               onClick={() => handleRating("thumbs-down")}
-              className={`min-h-tap px-4 py-2 rounded-xl border text-xs font-bold transition flex items-center gap-2 active:scale-98 ${
+              className={`min-h-tap px-4 py-2 rounded-xl border text-sm font-bold transition flex items-center gap-2 active:scale-98 ${
                 rating === "thumbs-down"
                   ? "bg-amber-50 border-amber-400 text-amber-800 shadow-2xs"
                   : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
@@ -207,7 +207,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
             </button>
           </div>
           {ratingSaved && (
-            <p className="text-[11px] text-emerald-700 font-semibold animate-fadeIn">
+            <p className="text-xs text-emerald-700 font-semibold animate-fadeIn">
               Thank you! Your rating is saved on this phone.
             </p>
           )}
@@ -225,10 +225,10 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
             <h2 className="font-display text-xl sm:text-2xl text-slate-900">
               Join the pilot
             </h2>
-            <p className="text-xs text-slate-600 leading-relaxed">
+            <p className="text-sm text-slate-600 leading-relaxed">
               Join the pilot so Asejik can email you about new lessons and ask for your feedback.
             </p>
-            <p id="pilot-age-notice" className="text-xs font-semibold text-slate-700">
+            <p id="pilot-age-notice" className="text-sm font-semibold text-slate-700">
               Pilot signup is for learners aged 18 and over.
             </p>
           </div>
@@ -236,9 +236,9 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
           {signupSuccess ? (
             <div className="p-3.5 bg-emerald-50 rounded-2xl border border-emerald-200 flex items-start gap-2.5">
               <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
-              <div className="space-y-0.5 text-xs text-emerald-900">
+              <div className="space-y-0.5 text-sm text-emerald-900">
                 <p className="font-bold">You have joined the pilot.</p>
-                <p className="text-[11px] text-emerald-800">
+                <p className="text-xs text-emerald-800">
                   Asejik will email you about new lessons. To leave, email {siteConfig.contactEmail}.
                 </p>
               </div>
@@ -248,7 +248,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
               {signupError && (
                 <div
                   role="alert"
-                  className="p-2.5 bg-amber-50 border border-amber-300 rounded-xl text-xs font-semibold text-amber-900 flex items-start gap-2"
+                  className="p-2.5 bg-amber-50 border border-amber-300 rounded-xl text-sm font-semibold text-amber-900 flex items-start gap-2"
                 >
                   <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
                   <span>{signupError}</span>
@@ -259,7 +259,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
               <div className="space-y-1">
                 <label
                   htmlFor="pilot-full-name"
-                  className="text-[11px] font-bold uppercase tracking-wider text-slate-600"
+                  className="text-xs font-bold uppercase tracking-wider text-slate-600"
                 >
                   Full Name
                 </label>
@@ -272,7 +272,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder="e.g. Jane Doe"
-                    className="w-full min-h-tap pl-10 pr-3 rounded-xl border border-slate-300 text-xs sm:text-sm font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white"
+                    className="w-full min-h-tap pl-10 pr-3 rounded-xl border border-slate-300 text-sm font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white"
                   />
                 </div>
               </div>
@@ -281,7 +281,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
               <div className="space-y-1">
                 <label
                   htmlFor="pilot-email"
-                  className="text-[11px] font-bold uppercase tracking-wider text-slate-600"
+                  className="text-xs font-bold uppercase tracking-wider text-slate-600"
                 >
                   Email Address
                 </label>
@@ -294,7 +294,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@example.com"
-                    className="w-full min-h-tap pl-10 pr-3 rounded-xl border border-slate-300 text-xs sm:text-sm font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white"
+                    className="w-full min-h-tap pl-10 pr-3 rounded-xl border border-slate-300 text-sm font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white"
                   />
                 </div>
               </div>
@@ -312,7 +312,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
                 />
                 <label
                   htmlFor="pilot-age-confirm"
-                  className="flex-1 min-h-tap flex items-center text-xs font-semibold text-slate-700 cursor-pointer select-none"
+                  className="flex-1 min-h-tap flex items-center text-sm font-semibold text-slate-700 cursor-pointer select-none"
                 >
                   I am 18 or older.
                 </label>
@@ -330,7 +330,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
                 />
                 <label
                   htmlFor="pilot-ndpa-consent"
-                  className="flex-1 min-h-tap py-1 text-[11px] text-slate-600 leading-snug cursor-pointer select-none"
+                  className="flex-1 min-h-tap py-1 text-xs text-slate-600 leading-snug cursor-pointer select-none"
                 >
                   I agree that Asejik may store my name and email to email me about new lessons and ask for my feedback. Your name and email are stored with Google, which may be outside Nigeria. You can withdraw any time by emailing {siteConfig.contactEmail}.
                 </label>
@@ -341,7 +341,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
               <button
                 type="button"
                 onClick={() => setIsPrivacyOpen(true)}
-                className="min-h-tap px-1 text-[11px] font-semibold text-brand-700 underline hover:text-brand-900"
+                className="min-h-tap px-1 text-xs font-semibold text-brand-700 underline hover:text-brand-900"
               >
                 Read the privacy notice
               </button>
@@ -350,7 +350,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
               <button
                 type="submit"
                 disabled={!consented || !ageConfirmed || !fullName.trim() || !email.trim() || isSubmitting}
-                className={`w-full min-h-tap px-4 py-3 rounded-full font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 active:scale-98 ${
+                className={`w-full min-h-tap px-4 py-3 rounded-full font-bold text-sm transition flex items-center justify-center gap-2 active:scale-98 ${
                   consented && ageConfirmed && fullName.trim() && email.trim() && !isSubmitting
                     ? "bg-brand-600 hover:bg-brand-700 text-white shadow-sm cursor-pointer"
                     : "bg-slate-200 text-slate-400 cursor-not-allowed"
@@ -369,7 +369,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
           {nextLesson && (
             <Link
               href={`/courses/${course.slug}/${nextLesson.slug}`}
-              className="w-full min-h-tap px-6 py-3.5 rounded-full bg-brand-600 hover:bg-brand-700 active:scale-98 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-sm"
+              className="w-full min-h-tap px-6 py-3.5 rounded-full bg-brand-600 hover:bg-brand-700 active:scale-98 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm"
             >
               <span>Next lesson: {nextLesson.title}</span>
               <ArrowRight className="w-4 h-4" />
@@ -377,7 +377,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
           )}
           <Link
             href="/"
-            className="w-full min-h-tap px-6 py-3.5 rounded-full bg-slate-900 hover:bg-slate-800 active:scale-98 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-sm"
+            className="w-full min-h-tap px-6 py-3.5 rounded-full bg-slate-900 hover:bg-slate-800 active:scale-98 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm"
           >
             <span>Return to Course Catalog</span>
             <ArrowRight className="w-4 h-4" />

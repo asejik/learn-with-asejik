@@ -58,7 +58,7 @@ export default function ChoiceWidget({
           </h2>
         </div>
         {data.isMultiSelect && (
-          <p className="text-xs text-brand-700 font-semibold pl-6">
+          <p className="text-sm text-brand-700 font-semibold pl-6">
             Select all options that apply:
           </p>
         )}
@@ -75,7 +75,7 @@ export default function ChoiceWidget({
               type="button"
               disabled={isAnswered}
               onClick={() => handleToggle(opt.id)}
-              className={`w-full min-h-tap p-4 rounded-2xl border text-left text-xs sm:text-sm font-semibold transition flex items-center justify-between gap-3 active:scale-99 ${
+              className={`w-full min-h-tap p-4 rounded-2xl border text-left text-sm font-semibold transition flex items-center justify-between gap-3 active:scale-99 ${
                 isSelected
                   ? "bg-brand-50 border-brand-600 text-brand-950 ring-1 ring-brand-600 shadow-2xs"
                   : "bg-white border-slate-200 text-slate-800 hover:bg-slate-50 hover:border-slate-300"
@@ -114,7 +114,7 @@ export default function ChoiceWidget({
             type="button"
             disabled={selectedIds.length === 0}
             onClick={handleSubmit}
-            className={`w-full min-h-tap px-4 py-3.5 rounded-full font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition active:scale-98 ${
+            className={`w-full min-h-tap px-4 py-3.5 rounded-full font-bold text-sm flex items-center justify-center gap-2 transition active:scale-98 ${
               selectedIds.length > 0
                 ? "bg-brand-600 hover:bg-brand-700 text-white shadow-sm cursor-pointer"
                 : "bg-slate-200 text-slate-400 cursor-not-allowed"

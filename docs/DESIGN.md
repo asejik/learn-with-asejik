@@ -78,7 +78,9 @@ Weight budget: **one downloaded family**. Headlines use Fraunces (serif), Bold 7
 | `H3 (Card/Title)` | `22px` | `26px` | display | `leading-snug` |
 | `Body Standard` | `16px` | `18px` | sans | `leading-relaxed` |
 | `Body Compact` | `14px` | `15px` | sans | |
-| `Label / Meta` | `11px` | `12px` | mono | `uppercase tracking-[0.12em]` |
+| `Label / Meta` | `12px` | `12px` | mono | `uppercase tracking-[0.12em]` |
+
+Minimums: no text below 12px (`text-xs`), and only labels, badges, chips and counters use 12px. Sentences, buttons and answer options are at least 14px (`text-sm`) on phones too: never make the phone size smaller than the desktop size.
 
 ---
 

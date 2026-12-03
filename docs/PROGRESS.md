@@ -450,3 +450,7 @@ Multi-step practice (calls, card decks) ends with a score such as "You got 2 of 
 ## 2026-12-03: Clearer feedback in the other two courses
 
 58 feedback texts in Use AI Tools Well and How APIs Work rewritten in full sentences: explanations, bonus tips, card feedback and diagram messages. Vague "it" and "this" replaced with what they refer to. Reading screens not changed.
+
+## 2026-12-03: Larger small text (pilot batch 3)
+
+No text is below 12px now, and only labels, badges and counters use 12px. Sentences, buttons and answer options are at least 14px on phones (many were 12px on phones and 14px on desktop). Diagram text is at least 12px on a 375px phone; the APIs illustration was 8.6px. Minimums recorded in docs/DESIGN.md and the course checklist, and guarded by lib/textSize.test.ts.

@@ -48,7 +48,7 @@ export function GlossaryDrawer({
         <h3 className="text-xs font-bold text-sky-900 uppercase tracking-wide">
           Definition
         </h3>
-        <p className="text-xs sm:text-sm text-sky-950 leading-relaxed">
+        <p className="text-sm text-sky-950 leading-relaxed">
           {definition}
         </p>
       </div>
@@ -56,11 +56,11 @@ export function GlossaryDrawer({
       {example && (
         <div className="p-4 bg-white rounded-2xl border border-slate-200 space-y-2">
           <h3 className="text-xs font-bold text-slate-700 uppercase tracking-wide">Example</h3>
-          <p className="text-xs sm:text-sm text-slate-800 leading-relaxed">{example}</p>
+          <p className="text-sm text-slate-800 leading-relaxed">{example}</p>
         </div>
       )}
 
-      <p className="text-xs text-slate-500 leading-normal">
+      <p className="text-sm text-slate-500 leading-normal">
         Terms are defined inline to ensure you never have to leave the lesson or open distracting external tabs.
       </p>
     </SlideOverDrawer>

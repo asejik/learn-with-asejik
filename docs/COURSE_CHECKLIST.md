@@ -37,6 +37,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 ## Visuals and media
 
 - [ ] Diagrams are inline SVG, with their contents centred in their box both ways and no large empty area.
+- [ ] Diagram text shows at 12px or more on a 375px phone: font-size × 343 ÷ viewBox width ≥ 12 (for a 380-wide viewBox, use font-size 14 or more).
 - [ ] Each interactive screen has one instruction, placed directly above the thing to tap. A picture that cannot be tapped is not described as tappable.
 - [ ] Each lesson has a visual where it helps understanding. Any animation is light and respects the phone's reduced-motion setting.
 - [ ] Video, if any, is WebM, under 60 seconds, loads only when the learner taps play, and shows its size first. The lesson makes sense without it.

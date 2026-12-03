@@ -84,7 +84,7 @@ export function LessonsDrawer({ isOpen, onClose, course, currentSlug }: LessonsD
             <h2 id="lessons-title" className="text-sm font-bold text-slate-900">
               Lessons
             </h2>
-            <span className="text-[10px] text-slate-500 font-medium">{course.title}</span>
+            <span className="text-xs text-slate-500 font-medium">{course.title}</span>
           </div>
         </>
       }
@@ -101,7 +101,7 @@ export function LessonsDrawer({ isOpen, onClose, course, currentSlug }: LessonsD
       </details>
       {chapters.map((chapter) => (
         <section key={chapter.chapterId} aria-label={chapter.chapterTitle} className="space-y-2">
-          <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600">
+          <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-slate-600">
             {chapter.chapterTitle}
           </h3>
           <ol className="space-y-2">
@@ -111,7 +111,7 @@ export function LessonsDrawer({ isOpen, onClose, course, currentSlug }: LessonsD
                   <RowIcon row={row} />
                   <span className="flex-1 min-w-0">
                     <span className="block text-sm font-semibold text-slate-900">{row.title}</span>
-                    <span className="block text-xs text-slate-600">
+                    <span className="block text-sm text-slate-600">
                       {row.isCurrent ? "You are here" : STATUS_TEXT[row.status]}
                     </span>
                   </span>

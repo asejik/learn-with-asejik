@@ -33,7 +33,7 @@ export default function ClozeWidget({
       {/* Prompt Instruction */}
       <div className="flex items-start gap-2">
         <HelpCircle className="w-4 h-4 text-brand-600 mt-0.5 shrink-0" />
-        <p className="text-xs sm:text-sm font-semibold text-slate-700">
+        <p className="text-sm font-semibold text-slate-700">
           {data.prompt}
         </p>
       </div>
@@ -60,7 +60,7 @@ export default function ClozeWidget({
 
       {/* Tapable Word Option Bank (min-h-tap >= 44px) */}
       <div className="space-y-2 pt-1">
-        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+        <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
           Select the missing term:
         </span>
         <div className="grid grid-cols-2 gap-2.5">
@@ -72,7 +72,7 @@ export default function ClozeWidget({
                 type="button"
                 disabled={isAnswered}
                 onClick={() => setSelectedWord(opt)}
-                className={`min-h-tap p-3 rounded-xl border text-xs sm:text-sm font-bold transition flex items-center justify-center text-center select-none active:scale-98 ${
+                className={`min-h-tap p-3 rounded-xl border text-sm font-bold transition flex items-center justify-center text-center select-none active:scale-98 ${
                   isSelected
                     ? "bg-brand-600 text-white border-brand-600 shadow-sm ring-2 ring-brand-200"
                     : "bg-white text-slate-800 border-slate-200 hover:border-slate-300 hover:bg-slate-50"
@@ -92,7 +92,7 @@ export default function ClozeWidget({
             type="button"
             disabled={!selectedWord}
             onClick={handleSubmit}
-            className={`w-full min-h-tap px-4 py-3.5 rounded-full font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition active:scale-98 ${
+            className={`w-full min-h-tap px-4 py-3.5 rounded-full font-bold text-sm flex items-center justify-center gap-2 transition active:scale-98 ${
               selectedWord
                 ? "bg-brand-600 hover:bg-brand-700 text-white shadow-sm cursor-pointer"
                 : "bg-slate-200 text-slate-400 cursor-not-allowed"

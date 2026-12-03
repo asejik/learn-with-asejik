@@ -89,7 +89,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
           Restoring your place…
         </p>
         {/* Only appears if this screen is still up after 8 seconds (see globals.css) */}
-        <div className="reveal-late text-xs text-slate-600">
+        <div className="reveal-late text-sm text-slate-600">
           <p>Taking longer than usual. Check your connection, then reload.</p>
           <a
             href=""
@@ -215,21 +215,21 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
           {/* Section Breadcrumb & Title */}
           <div className="space-y-1">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-700">
+              <span className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-brand-700">
                 {course.title}
               </span>
               {lessonCount && (
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600">
+                <span className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-slate-600">
                   {lessonCount}
                 </span>
               )}
               {isQuestion && (
-                <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700">
+                <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700">
                   Practice
                 </span>
               )}
               {machine.isRetry && (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">
+                <span className="inline-flex items-center gap-1 text-xs font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">
                   <RotateCcw className="w-2.5 h-2.5" />
                   <span>Active Recall Retry</span>
                 </span>

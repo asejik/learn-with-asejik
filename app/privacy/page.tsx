@@ -15,7 +15,7 @@ export default function PrivacyPage() {
       <div className="mb-6">
         <Link
           href="/"
-          className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-600 hover:text-brand-600 transition min-h-tap"
+          className="inline-flex items-center gap-1.5 text-sm font-bold text-slate-600 hover:text-brand-600 transition min-h-tap"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>Back to Catalog</span>
@@ -31,7 +31,7 @@ export default function PrivacyPage() {
         <h1 className="font-display text-4xl text-slate-900 tracking-tight sm:text-5xl">
           Privacy Notice & Learner Rights
         </h1>
-        <p className="text-xs text-slate-500">
+        <p className="text-sm text-slate-500">
           Last updated: November 2026 &bull; Data Controller: {siteConfig.brandName} ({siteConfig.contactEmail})
         </p>
       </header>

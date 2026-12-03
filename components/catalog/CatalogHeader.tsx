@@ -3,7 +3,7 @@ interface CatalogHeaderProps {
   lessonCount: number;
 }
 
-const LABEL = "font-mono text-[11px] sm:text-xs uppercase tracking-[0.12em]";
+const LABEL = "font-mono text-xs uppercase tracking-[0.12em]";
 
 /** The home page hero: what the site is, and two real numbers computed from the content. */
 export function CatalogHeader({ courseCount, lessonCount }: CatalogHeaderProps) {
