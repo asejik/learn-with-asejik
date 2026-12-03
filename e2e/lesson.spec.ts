@@ -44,6 +44,12 @@ test.describe("lesson player", () => {
     }
     await passClosingCards(page);
     await expect(page.getByRole("heading", { name: /Join the pilot/ })).toBeVisible();
+    // Feedback goes to the pilot form, in this tab (no rating buttons, no new tab)
+    const form = page.getByRole("link", { name: "Give feedback (Google form)" });
+    await expect(form).toHaveAttribute("href", "https://forms.gle/LDiWLmzEBmnkKSSS9");
+    await expect(form).not.toHaveAttribute("target", /.+/);
+    expect((await form.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+    await expect(page.getByRole("button", { name: /Great lesson|Needs work/ })).toHaveCount(0);
     // One-lesson tutorial: nothing follows, and the catalog shows it complete
     await expect(page.getByText(/Tutorial Completed/)).toBeVisible();
     await expect(page.getByRole("link", { name: /Next lesson/ })).toHaveCount(0);
