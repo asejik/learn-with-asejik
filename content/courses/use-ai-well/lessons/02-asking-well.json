@@ -86,7 +86,7 @@
             "label": "Context",
             "title": "Context: who and why",
             "definition": "Say who you are, who the answer is for, and what the situation is. Example: \"I run a small tailoring shop and want to reply to a customer whose order is late.\"",
-            "bonusFact": "Never put private details in context that you would not want stored. The safety lesson later in this course explains why."
+            "bonusFact": "Never put private details in your context that you would not want stored. Lesson 4 of this course explains why."
           },
           {
             "id": "node-goal",
@@ -100,10 +100,10 @@
             "label": "Format",
             "title": "Format: how it should look",
             "definition": "Say the length, tone and shape you want. For example: \"Under 80 words, friendly, in plain English, as a text message.\"",
-            "bonusFact": "If the first answer is not right, say what to change. Follow-up messages are normal."
+            "bonusFact": "If the first answer is not right, send a follow-up message that says what to change. Follow-up messages are a normal part of using a chatbot."
           }
         ],
-        "completionMessage": "You now have the three parts: context, goal and format.",
+        "completionMessage": "You have now seen the three parts of a good prompt: context, goal and format.",
         "completionBonusFact": "Treat the first reply as a draft and improve it with follow-up messages. Asking again is not a failure; it is how the tool is meant to be used."
       }
     },
@@ -136,7 +136,7 @@
         "correctOptionIds": [
           "opt-2"
         ],
-        "explanation": "It tells the tool who you are, what you want and what shape the answer should take. The others leave too much to guesswork, so the reply is more likely to miss.",
+        "explanation": "The prompt about the market stall tells the chatbot who you are, what you want and what shape the answer should take. The other two prompts leave too much to guesswork, so their replies are more likely to miss what you need.",
         "bonusFact": "Longer is not always better. The best prompt is the one that says what matters and nothing extra."
       }
     },
@@ -156,28 +156,28 @@
             "id": "c1",
             "statement": "If the first answer is not right, you can reply and ask it to change something.",
             "isTrue": true,
-            "explanation": "Conversation is how you steer the result. Say what to shorten, change or explain.",
-            "bonusFact": "A short follow-up such as \"make it shorter\" or \"give an example\" often beats starting over."
+            "explanation": "Replying to the chatbot is how you steer the result. Tell it what to shorten, change or explain.",
+            "bonusFact": "A short follow-up such as \"make it shorter\" or \"give an example\" often works better than starting a new chat."
           },
           {
             "id": "c2",
             "statement": "You must use special secret words for the chatbot to work well.",
             "isTrue": false,
-            "explanation": "Plain, clear language works best. There are no magic words.",
+            "explanation": "Plain, clear language works best with a chatbot. There are no special words that you need to know.",
             "bonusFact": "Try asking the way you would ask a helpful colleague: clear, polite and specific."
           },
           {
             "id": "c3",
             "statement": "Telling the chatbot who the answer is for helps it pick the right tone and level.",
             "isTrue": true,
-            "explanation": "An answer for a child, a customer or an expert should sound different. Saying who it is for helps.",
+            "explanation": "An answer for a child, a customer or an expert should sound different, so saying who the answer is for helps the chatbot choose the right tone and level.",
             "bonusFact": "Add a line such as \"explain this to a 12-year-old\" or \"write for a customer\" to set the level."
           },
           {
             "id": "c4",
             "statement": "You should share your passwords and ID numbers so it can personalise the answer.",
             "isTrue": false,
-            "explanation": "Personalising never needs secrets. Keep private codes and ID numbers out of every prompt.",
+            "explanation": "A chatbot can personalise an answer without knowing your secrets. Keep passwords, private codes and ID numbers out of every prompt.",
             "bonusFact": "Use placeholders like [Name], then fill in the real details yourself afterwards."
           }
         ]
@@ -217,8 +217,8 @@
             "right": "Context: the job and your skills"
           }
         ],
-        "explanation": "Most weak prompts lack context, a goal or a format. Adding the missing part makes the reply far more useful.",
-        "bonusFact": "Keep a prompt that worked well. Next time, change only the details."
+        "explanation": "Most weak prompts are missing the context, the goal or the format. Adding the missing part makes the reply far more useful.",
+        "bonusFact": "Save a prompt that worked well. Next time, you can reuse it and change only the details."
       }
     },
     {
@@ -240,8 +240,8 @@
           "guess"
         ],
         "correctAnswer": "change",
-        "explanation": "Specific feedback such as \"shorter\" or \"simpler words\" gives it something to work with, and each reply gets closer to what you need.",
-        "bonusFact": "Asking for two or three options at once is a good way to compare approaches. You can then say which one to develop."
+        "explanation": "Specific feedback such as \"make it shorter\" or \"use simpler words\" tells the chatbot exactly what to change, so each reply gets closer to what you need.",
+        "bonusFact": "Asking for two or three versions at once is a good way to compare approaches. You can then tell the chatbot which version to develop."
       }
     }
   ]

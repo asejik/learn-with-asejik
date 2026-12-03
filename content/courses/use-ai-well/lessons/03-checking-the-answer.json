@@ -75,31 +75,31 @@
             "label": "1. Spot",
             "title": "Spot the risky parts",
             "definition": "Mark the exact facts: names, numbers, dates, quotes, links and any advice with real consequences. These are the parts to check.",
-            "bonusFact": "General explanations are usually safer than precise facts."
+            "bonusFact": "General explanations are usually more reliable than precise facts such as names, numbers and dates."
           },
           {
             "id": "node-ask",
             "label": "2. Ask",
             "title": "Ask it to show its basis",
             "definition": "Ask \"How sure are you?\" or \"What source is this from?\". The answer is a clue, not proof, because it can invent sources too.",
-            "bonusFact": "A source you cannot find yourself is a warning sign."
+            "bonusFact": "If you cannot find a source yourself, treat that as a warning sign that the chatbot may have invented it."
           },
           {
             "id": "node-cross",
             "label": "3. Cross-check",
             "title": "Cross-check elsewhere",
             "definition": "Look the fact up in a separate, reliable place: an official website, a trusted news outlet, a textbook, or an expert. Two independent sources that agree are better than one.",
-            "bonusFact": "Do not use the same chatbot to confirm its own answer."
+            "bonusFact": "Do not ask the same chatbot to confirm its own answer, because it may simply repeat its mistake."
           },
           {
             "id": "node-decide",
             "label": "4. Decide",
             "title": "Decide what to use",
             "definition": "Keep what you confirmed, fix what is wrong, and leave out anything you could not check. For health, law or money, also ask a qualified person.",
-            "bonusFact": "Leaving out an unchecked fact is better than sharing a wrong one."
+            "bonusFact": "Leaving out a fact you could not check is better than sharing a fact that turns out to be wrong."
           }
         ],
-        "completionMessage": "You have the four steps: spot, ask, cross-check, decide.",
+        "completionMessage": "You have now seen the four steps for checking an answer: spot, ask, cross-check and decide.",
         "completionBonusFact": "The more a mistake would cost, the more steps you should take. A casual fact needs a glance; a medicine dose needs a pharmacist."
       }
     },
@@ -132,7 +132,7 @@
         "correctOptionIds": [
           "opt-2"
         ],
-        "explanation": "Exact facts are where a polished-looking answer is most often wrong, and where a mistake does the most damage when you pass it on.",
+        "explanation": "Dates, names and numbers are where a polished-looking answer is most often wrong, and a mistake in them does the most damage when you pass it on.",
         "bonusFact": "A quick search for one key name or number often reveals whether the whole answer is solid. If the main fact fails, treat the rest with care."
       }
     },
@@ -152,28 +152,28 @@
             "id": "c1",
             "statement": "A source or web link given by a chatbot is real because it looks proper.",
             "isTrue": false,
-            "explanation": "Chatbots can invent sources and links. Open the link, or search for the source yourself.",
-            "bonusFact": "Search for the source's name yourself. If you cannot find it, do not use it."
+            "explanation": "Chatbots can invent sources and web links that look proper. Open the link, or search for the source yourself, before you trust it.",
+            "bonusFact": "If you cannot find the source by searching for its name yourself, do not use it."
           },
           {
             "id": "c2",
             "statement": "Asking the same chatbot \"Are you sure?\" is a full check.",
             "isTrue": false,
-            "explanation": "It may repeat or change its answer without checking anything. Use a separate source.",
+            "explanation": "When you ask \"Are you sure?\", the chatbot may repeat or change its answer without checking anything. A real check uses a separate source.",
             "bonusFact": "Use a different, reliable place for the check, not the chatbot that wrote the answer."
           },
           {
             "id": "c3",
             "statement": "For health, law or money decisions, a chatbot answer should be checked with a qualified person.",
             "isTrue": true,
-            "explanation": "A wrong answer here can cost you a lot, so it is worth a second, expert opinion.",
+            "explanation": "A wrong answer about health, law or money can cost you a lot, so a second opinion from a qualified person is worth getting.",
             "bonusFact": "A pharmacist, doctor, lawyer or adviser can confirm what a chatbot may only have guessed."
           },
           {
             "id": "c4",
             "statement": "If two independent trusted sources agree with the answer, you can feel more confident.",
             "isTrue": true,
-            "explanation": "Independent agreement is the best everyday check you have.",
+            "explanation": "When two independent, trusted sources agree, you have the best everyday check available.",
             "bonusFact": "Two sources that found their facts separately and agree are much stronger than one."
           }
         ]
@@ -213,7 +213,7 @@
             "right": "Ask a pharmacist or a doctor"
           }
         ],
-        "explanation": "Each check uses a separate, reliable source rather than the chatbot itself.",
+        "explanation": "Each check in this exercise uses a separate, reliable source rather than the chatbot itself.",
         "bonusFact": "Check a claim at its original source where you can, not on a page that only repeats it."
       }
     },
