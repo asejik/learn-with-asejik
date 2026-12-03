@@ -77,13 +77,13 @@
                 "id": "a",
                 "text": "Send half now and the rest later",
                 "isBest": false,
-                "feedback": "Half is still money lost if it is not her."
+                "feedback": "If the message is not really from your sister, half of the money is still lost. Confirm first, then decide."
               },
               {
                 "id": "b",
                 "text": "Call her on the number I already saved",
                 "isBest": true,
-                "feedback": "A route that existed before this message can show the truth."
+                "feedback": "Calling the number you saved before this message arrived reaches your real sister, so you can find out whether she sent it."
               }
             ]
           },
@@ -95,19 +95,19 @@
                 "id": "a",
                 "text": "The voice sounds like her, so send it",
                 "isBest": false,
-                "feedback": "Voices can be copied. \"Don't call\" is a warning sign."
+                "feedback": "Scammers can copy a voice from recordings. Being told not to call is itself a warning sign, because calling is how you would find out the truth."
               },
               {
                 "id": "b",
                 "text": "Ask for our family code word and call someone near her",
                 "isBest": true,
-                "feedback": "Someone who has only taken the account will not know the word."
+                "feedback": "A scammer who has only taken over your sister's account will not know your family code word, and someone near her can confirm whether she needs help."
               }
             ]
           }
         ],
-        "explanation": "Money requests from familiar accounts need a second route before you act.",
-        "bonusFact": "If the account was taken over, warn family and friends so they do not pay."
+        "explanation": "When a familiar account asks for money, confirm the request through a second way, such as a phone call to a number you already had, before you send anything.",
+        "bonusFact": "If your sister's account was taken over, warn your family and friends so that they do not send money either."
       }
     },
     {
@@ -207,22 +207,22 @@
             "id": "c1",
             "statement": "If a voice note sounds like your relative, it is safe to send money.",
             "isTrue": false,
-            "explanation": "Voices can be copied. Confirm another way.",
-            "bonusFact": "A family code word is quick and free."
+            "explanation": "Scammers can copy a voice from recordings, so confirm the request another way, such as calling the number you already had.",
+            "bonusFact": "Agreeing a family code word takes a minute and costs nothing."
           },
           {
             "id": "c2",
             "statement": "Paying someone who threatens to share pictures makes them stop.",
             "isTrue": false,
-            "explanation": "Paying often brings more demands. Keep evidence, report and get help.",
-            "bonusFact": "You do not have to face it alone. Tell someone you trust."
+            "explanation": "Paying usually leads to more demands, not fewer. Keep the messages as evidence, report the account and get help.",
+            "bonusFact": "You do not have to face this alone. Tell an adult or friend you trust."
           },
           {
             "id": "c3",
             "statement": "Checking Linked devices can reveal someone else using your chat account.",
             "isTrue": true,
-            "explanation": "A device you do not recognise should be removed.",
-            "bonusFact": "Check it again after lending or repairing your phone."
+            "explanation": "Any device in the Linked devices list that you do not recognise may be someone reading your chats, so remove it.",
+            "bonusFact": "Check Linked devices again after you lend your phone to someone or have it repaired."
           }
         ]
       }
@@ -242,8 +242,8 @@
           "family only"
         ],
         "correctAnswer": "no one",
-        "explanation": "The code proves that the number is yours. Whoever has it can act as you.",
-        "bonusFact": "Two-step verification adds a second lock if a code ever slips out."
+        "explanation": "A verification code proves that the phone number is yours. Whoever has the code can set up your account on their own phone and act as you.",
+        "bonusFact": "Two-step verification adds a second secret, so your account stays protected even if a code is shared by mistake."
       }
     }
   ]

@@ -62,7 +62,7 @@ test.describe("lesson player", () => {
     await answer(page, 2, false);
     await expect(feedback(page).getByRole("heading", { name: "Not quite right" })).toBeVisible();
     await expect(feedback(page)).not.toContainText("Correct");
-    await expect(feedback(page)).toContainText("This one will come back shortly.");
+    await expect(feedback(page)).toContainText("This question will come back shortly");
     await expect(page.getByText("Practice", { exact: true })).toBeVisible();
   });
 
@@ -286,14 +286,16 @@ test("a conversation gives feedback on every reply, then a result", async ({ pag
   const first = page.getByRole("button", { name: "Yes, that's me. What should I do?" });
   expect((await first.boundingBox())?.height).toBeGreaterThanOrEqual(44);
   await first.click(); // a risky reply does not end the call
-  await expect(panel).toContainText("You can still hang up.");
+  await expect(panel).toContainText("You can still hang up now");
   await panel.getByRole("button", { name: "Next" }).click();
   await page.getByRole("button", { name: "No. I'm ending this call." }).click();
   await panel.getByRole("button", { name: "Next" }).click();
   await page.getByRole("button", { name: /^Hang up and call the number/ }).click();
   await panel.getByRole("button", { name: "Finish" }).click();
   // One risky reply: the whole call is marked wrong and comes back later
-  await expect(panel).toContainText("This one will come back shortly.");
+  await expect(panel).toContainText("You got 2 of 3 right");
+  await expect(panel).toContainText("It will come back shortly");
+  await expect(panel).not.toContainText("Not quite right");
   const sideways = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
   expect(sideways).toBe(false);
 });

@@ -52,13 +52,13 @@
                 "id": "a",
                 "text": "Deposit, since they already paid me once",
                 "isBest": false,
-                "feedback": "The first payment was there to win this deposit."
+                "feedback": "The first small payment was there to make you trust the offer, so that you would send this larger deposit."
               },
               {
                 "id": "b",
                 "text": "Refuse and stop. Real work does not ask me to pay",
                 "isBest": true,
-                "feedback": "Paying to earn is the sign to leave."
+                "feedback": "A real job pays you. When a job asks you to pay before you can earn, that is the sign to leave."
               }
             ]
           },
@@ -70,13 +70,13 @@
                 "id": "a",
                 "text": "Block them and keep the messages",
                 "isBest": true,
-                "feedback": "More payments only add to the loss. Keep evidence and report."
+                "feedback": "Every extra payment only adds to what you lose. Keep the messages as evidence and report the account."
               },
               {
                 "id": "b",
                 "text": "Pay one last time to get it all back",
                 "isBest": false,
-                "feedback": "There is usually another fee after this one."
+                "feedback": "Scammers usually ask for another fee after this one, so the money is very unlikely to come back."
               }
             ]
           }
@@ -152,7 +152,7 @@
             "definition": "New money slows, withdrawals fail and the organiser is gone."
           }
         ],
-        "completionMessage": "A friend who was paid is not proof. The friend may simply have joined early."
+        "completionMessage": "A friend who was paid is not proof that a scheme is real. Your friend may simply have joined early, when there was still new money coming in."
       }
     },
     {
@@ -181,7 +181,7 @@
           "opt-3"
         ],
         "explanation": "No honest investment can promise a very high return with certainty.",
-        "bonusFact": "If you must hurry to join, treat that as one more warning."
+        "bonusFact": "If you are pushed to join quickly, treat that pressure as one more warning sign."
       }
     },
     {
@@ -225,22 +225,22 @@
             "id": "c1",
             "statement": "Receiving one small payment proves a task job is genuine.",
             "isTrue": false,
-            "explanation": "It can be bait for a bigger deposit.",
-            "bonusFact": "Judge by what they ask next."
+            "explanation": "The small payment may be bait to win your trust before you are asked for a much bigger deposit.",
+            "bonusFact": "Judge a task offer by what it asks you to do next, especially if it asks for money."
           },
           {
             "id": "c2",
             "statement": "A friend being paid proves an investment is safe.",
             "isTrue": false,
-            "explanation": "Early members of a Ponzi scheme are often paid.",
-            "bonusFact": "Ask where the profit comes from."
+            "explanation": "Early members of a Ponzi scheme are often paid with newer members' money, so a friend's payout does not prove the scheme is safe.",
+            "bonusFact": "Ask where the profit actually comes from. If nobody can explain it, be careful."
           },
           {
             "id": "c3",
             "statement": "Being asked for a fee before you can withdraw is a warning sign.",
             "isTrue": true,
-            "explanation": "It is a common way to take more money.",
-            "bonusFact": "Stop paying and keep the evidence."
+            "explanation": "Asking for a fee before you can withdraw is a common way to take even more of your money.",
+            "bonusFact": "Stop paying and keep all the messages and receipts as evidence."
           }
         ]
       }

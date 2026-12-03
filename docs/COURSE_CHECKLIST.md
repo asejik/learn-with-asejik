@@ -24,6 +24,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 ## Questions and feedback
 
 - [ ] Every answer has a clear explanation, and its bonus tip belongs to that lesson's topic.
+- [ ] Feedback is written in full sentences that make sense on their own. No shorthand such as "You can still stop": say what can be stopped and how. Name the thing instead of writing "it" or "this" when the reader could be unsure.
 - [ ] Explanations do not start with "True!" or "False!" where the screen already shows the verdict.
 - [ ] No course-specific wording is written into the app's code. Headings, labels and tips either come from the lesson file or make sense for every course.
 

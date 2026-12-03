@@ -2,6 +2,7 @@
 
 import { CheckCircle2, AlertTriangle, Info, ArrowRight, RotateCcw } from "lucide-react";
 import { retryLabel as describeRetry } from "./lessonProgress";
+import type { PracticeSummary } from "../widgets/types";
 
 interface FeedbackPanelProps {
   status: "correct" | "incorrect" | "info" | null;
@@ -13,6 +14,8 @@ interface FeedbackPanelProps {
   isLastScreen: boolean;
   /** Button text for a step inside a screen, e.g. "Next card" */
   continueLabel?: string;
+  /** End of a screen with several steps: shown as a score, not a verdict */
+  summary?: PracticeSummary;
 }
 
 export function FeedbackPanel({
@@ -23,6 +26,7 @@ export function FeedbackPanel({
   onContinue,
   isLastScreen,
   continueLabel,
+  summary,
 }: FeedbackPanelProps) {
   if (!status) return null;
 
@@ -54,7 +58,7 @@ export function FeedbackPanel({
                   <CheckCircle2 className="w-4 h-4" />
                 </div>
                 <h3 className="text-sm font-extrabold text-emerald-900">
-                  Spot on! Correct answer.
+                  {summary ? `You got all ${summary.total} right` : "Spot on! Correct answer."}
                 </h3>
               </>
             )}
@@ -65,7 +69,7 @@ export function FeedbackPanel({
                   <AlertTriangle className="w-4 h-4" />
                 </div>
                 <h3 className="text-sm font-extrabold text-amber-900">
-                  Not quite right
+                  {summary ? `You got ${summary.right} of ${summary.total} right` : "Not quite right"}
                 </h3>
               </>
             )}
@@ -93,9 +97,13 @@ export function FeedbackPanel({
 
         {isIncorrect && (
           <p className="text-xs sm:text-sm font-semibold">
-            {retryLabel
-              ? "That's how you learn it. This one will come back shortly."
-              : "That's how you learn it."}
+            {summary
+              ? retryLabel
+                ? "You have finished this practice. It will come back shortly, so you can try the ones you missed again."
+                : "You have finished this practice. The results for each step are on the screen."
+              : retryLabel
+                ? "A wrong answer is part of learning. This question will come back shortly, so you can try it again."
+                : "A wrong answer is part of learning. The explanation below shows why."}
           </p>
         )}
 

@@ -77,13 +77,13 @@
                 "id": "a",
                 "text": "Hand it over, the screenshot looks real",
                 "isBest": false,
-                "feedback": "A screenshot can be edited. Only your account counts."
+                "feedback": "A screenshot can be edited to show a payment that never happened. Only your own bank account shows whether the money arrived."
               },
               {
                 "id": "b",
                 "text": "Check my own bank app first",
                 "isBest": true,
-                "feedback": "You are looking at the one place that shows real money."
+                "feedback": "Your own bank app is the one place that shows whether real money has arrived in your account."
               }
             ]
           },
@@ -95,18 +95,18 @@
                 "id": "a",
                 "text": "Check my account before sending anything",
                 "isBest": true,
-                "feedback": "If nothing extra arrived, there is nothing to return."
+                "feedback": "If no extra money has arrived in your account, there is nothing to send back."
               },
               {
                 "id": "b",
                 "text": "Send the refund quickly to be honest",
                 "isBest": false,
-                "feedback": "You may be sending your own money for a payment that never came."
+                "feedback": "If the extra payment never arrived, you would be sending your own money to the buyer."
               }
             ]
           }
         ],
-        "explanation": "Confirm in your own account before you release goods or send money back.",
+        "explanation": "Before you release goods or send any money back, confirm in your own bank account that the payment really arrived.",
         "bonusFact": "If money you did not expect really arrives, ask your bank how to return it, instead of sending it to whoever asks."
       }
     },
@@ -212,7 +212,7 @@
             "definition": "If the card is not yours, or yours is missing, call your bank immediately to block it."
           }
         ],
-        "completionMessage": "A swapped card plus a watched PIN lets someone take money."
+        "completionMessage": "If someone swaps your card and has also watched you type your PIN, they can take money from your account, so protect both."
       }
     },
     {
@@ -227,22 +227,22 @@
             "id": "c1",
             "statement": "A screenshot of a transfer is enough proof to release goods.",
             "isTrue": false,
-            "explanation": "Screenshots can be edited. Check your account.",
-            "bonusFact": "Say it kindly: I release once it shows in my app."
+            "explanation": "A screenshot can be edited to show a payment that never happened, so check your own account before you hand over goods.",
+            "bonusFact": "You can say kindly: \"I will release the item once the money shows in my bank app.\""
           },
           {
             "id": "c2",
             "statement": "If someone says they overpaid you, you should confirm in your account before doing anything.",
             "isTrue": true,
-            "explanation": "The claim may be false.",
-            "bonusFact": "Your bank can advise on money sent in error."
+            "explanation": "The buyer's claim that they overpaid may be false, so check your own account before you do anything.",
+            "bonusFact": "If extra money really did arrive, your bank can tell you how to return it safely."
           },
           {
             "id": "c3",
             "statement": "It is fine to let an attendant enter your PIN if the queue is long.",
             "isTrue": false,
-            "explanation": "Your PIN is for you only.",
-            "bonusFact": "Ask for the machine to be turned to you."
+            "explanation": "Your PIN is for you only. Anyone who knows it, including an attendant, can use your card.",
+            "bonusFact": "If the queue is long, ask for the card machine to be turned towards you so you can type the PIN yourself."
           }
         ]
       }
@@ -288,8 +288,8 @@
             "right": "Call your bank to block yours"
           }
         ],
-        "explanation": "Each move replaces someone else's claim with something you check yourself.",
-        "bonusFact": "A calm \"let me confirm\" costs an honest person very little."
+        "explanation": "Each safe move replaces something another person tells you with something you check for yourself.",
+        "bonusFact": "Saying calmly \"let me confirm first\" costs an honest buyer or seller very little time."
       }
     },
     {
@@ -307,8 +307,8 @@
           "screenshot"
         ],
         "correctAnswer": "account",
-        "explanation": "Texts and screenshots can be faked. Your account shows what you actually have.",
-        "bonusFact": "Share this rule with anyone who sells for you."
+        "explanation": "Text messages and screenshots can be faked. Only your own bank account shows the money you actually have.",
+        "bonusFact": "Share this rule with anyone who sells goods on your behalf."
       }
     }
   ]

@@ -75,7 +75,7 @@
             "definition": "Change passwords and PINs, and remove devices you do not know."
           }
         ],
-        "completionMessage": "Stop, bank, proof, secure. Then report."
+        "completionMessage": "In order: stop paying and replying, call your bank, keep the evidence, and secure your accounts. Then report what happened."
       }
     },
     {
@@ -103,7 +103,7 @@
         "correctOptionIds": [
           "opt-2"
         ],
-        "explanation": "Time matters. The bank may have more options the sooner it knows.",
+        "explanation": "Time matters. The sooner your bank knows, the more it may be able to do, such as blocking the card or the account.",
         "bonusFact": "Write down the time you called and who you spoke to."
       }
     },
@@ -188,13 +188,13 @@
                 "id": "a",
                 "text": "Do not pay, and report the message",
                 "isBest": true,
-                "feedback": "A fee to recover money is a warning sign."
+                "feedback": "Asking for a fee to recover lost money is a common sign of a second scam."
               },
               {
                 "id": "b",
                 "text": "Pay, since it is less than I lost",
                 "isBest": false,
-                "feedback": "That adds a second loss to the first."
+                "feedback": "Paying the fee would add a second loss to the first one, and the money would very likely not come back."
               }
             ]
           },
@@ -206,19 +206,19 @@
                 "id": "a",
                 "text": "Send them, it is the police",
                 "isBest": false,
-                "feedback": "You have no proof of that, and card details can take more money."
+                "feedback": "You have no proof that this person is from the police, and your card details could be used to take more money."
               },
               {
                 "id": "b",
                 "text": "Contact the police myself through their official site",
                 "isBest": true,
-                "feedback": "You choose the route, so nobody can pretend to be them."
+                "feedback": "When you contact the police through their official website yourself, nobody can pretend to be them."
               }
             ]
           }
         ],
-        "explanation": "Help that reaches you first and asks for money or details is not help you can trust.",
-        "bonusFact": "Scammers read public posts about losses, so keep account details out of them."
+        "explanation": "If someone contacts you first offering help, and then asks for money or details, it is not help you can trust.",
+        "bonusFact": "Scammers read public posts about losses, so do not include account details in them."
       }
     },
     {
@@ -233,22 +233,22 @@
             "id": "c1",
             "statement": "Telling your bank quickly gives it the best chance to help.",
             "isTrue": true,
-            "explanation": "Early action leaves more options.",
-            "bonusFact": "Keep the reference number they give you."
+            "explanation": "The sooner your bank knows, the more it may be able to do to help.",
+            "bonusFact": "Write down the reference number the bank gives you."
           },
           {
             "id": "c2",
             "statement": "Deleting the chat is a good idea once you have reported it.",
             "isTrue": false,
-            "explanation": "You may be asked for it again.",
-            "bonusFact": "Back up screenshots somewhere safe."
+            "explanation": "Keep the chat even after reporting, because your bank or the police may ask to see it again.",
+            "bonusFact": "Back up your screenshots somewhere safe, such as an email to yourself."
           },
           {
             "id": "c3",
             "statement": "If a friend was scammed, blaming them helps them learn.",
             "isTrue": false,
-            "explanation": "Blame makes people hide it. Help them call the bank.",
-            "bonusFact": "Offer to sit with them while they report."
+            "explanation": "Blaming someone makes people hide what happened. Help them stop, call their bank and keep the evidence.",
+            "bonusFact": "Offer to sit with them while they report it."
           }
         ]
       }
@@ -294,8 +294,8 @@
             "right": "You remove a hidden reader"
           }
         ],
-        "explanation": "Each action limits the loss, gets real help or protects the next person.",
-        "bonusFact": "Keep these steps somewhere you can reach without your phone."
+        "explanation": "Each of these actions either limits your loss, gets you real help or protects the next person.",
+        "bonusFact": "Keep these steps written somewhere you can reach without your phone."
       }
     },
     {
@@ -313,8 +313,8 @@
           "group"
         ],
         "correctAnswer": "bank",
-        "explanation": "The bank is the one that may be able to block a card or account.",
-        "bonusFact": "You finished the course. Teaching one person is a good way to remember it."
+        "explanation": "Your bank is the one that may be able to block your card or account before more money leaves.",
+        "bonusFact": "You have finished the course. Teaching one person what you learned is a good way to remember it."
       }
     }
   ]

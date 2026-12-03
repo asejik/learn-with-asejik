@@ -1,3 +1,8 @@
+export interface PracticeSummary {
+  right: number;
+  total: number;
+}
+
 export interface BaseWidgetProps<T> {
   screenId: string;
   data: T;
@@ -7,6 +12,8 @@ export interface BaseWidgetProps<T> {
     isCorrect: boolean;
     explanation: string;
     bonusFact?: string;
+    /** For a screen with several steps: how many were right, shown as a summary */
+    summary?: PracticeSummary;
   }) => void;
   isAnswered: boolean;
   onContinue?: () => void;

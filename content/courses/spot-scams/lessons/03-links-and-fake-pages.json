@@ -91,7 +91,7 @@
         "correctOptionIds": [
           "opt-2"
         ],
-        "explanation": "The main name just before the first single slash is the owner. Words in front of it can say anything.",
+        "explanation": "The real owner of a page is the main name just before the first single slash, here pay-release.net. Words placed in front of that name, such as postoffice.com, can say anything.",
         "bonusFact": "If you are unsure about a parcel, contact the delivery company using details you find yourself."
       }
     },
@@ -146,7 +146,7 @@
             "definition": "Card numbers, PINs, sign-in details, or \"send this to ten groups\"."
           }
         ],
-        "completionMessage": "Check the sender, the story, the link and what you are asked to do."
+        "completionMessage": "Before you act on any message, check four things: who sent it, the story it tells, where its link really goes, and what it asks you to do."
       }
     },
     {
@@ -183,22 +183,22 @@
             "id": "c1",
             "statement": "A page with your bank's logo must belong to your bank.",
             "isTrue": false,
-            "explanation": "Logos are easy to copy. The address shows the owner.",
-            "bonusFact": "Save your bank's real address or use its app."
+            "explanation": "Anyone can copy a bank's logo and colours. Only the web address shows who really owns the page.",
+            "bonusFact": "Save your bank's real web address, or open its official app, so you never need a link from a message."
           },
           {
             "id": "c2",
             "statement": "A padlock proves that a page is honest.",
             "isTrue": false,
-            "explanation": "It only means the connection is private. Fake pages can have one too.",
-            "bonusFact": "Check the main name in the address first."
+            "explanation": "A padlock only means that the connection between your phone and the page is private. Fake pages can have a padlock too.",
+            "bonusFact": "Check the main name in the web address before you look at the padlock."
           },
           {
             "id": "c3",
             "statement": "A grant that asks you to forward a link to ten groups is a warning sign.",
             "isTrue": true,
-            "explanation": "Forwarding spreads the trap to people who trust you.",
-            "bonusFact": "Warn the group where you received it."
+            "explanation": "Asking you to forward a link spreads the trap to your friends, who trust messages that come from you.",
+            "bonusFact": "Warn the group where you received the link, so others do not enter their details."
           }
         ]
       }
@@ -244,7 +244,7 @@
             "right": "Find the official website yourself"
           }
         ],
-        "explanation": "In every case you leave the message and go to a route you chose.",
+        "explanation": "In every case, the safe move is to leave the message and reach the organisation in a way you chose yourself, such as its own app or a website address you typed.",
         "bonusFact": "If you already entered card details, call your bank immediately and ask them to block the card."
       }
     },
@@ -263,8 +263,8 @@
           "greeting"
         ],
         "correctAnswer": "address",
-        "explanation": "The address shows where the page is. Pictures and colours can be copied.",
-        "bonusFact": "Reporting a phishing message to the platform helps protect the next person."
+        "explanation": "The web address shows where a page really is. Pictures, logos and colours can be copied by anyone.",
+        "bonusFact": "Reporting a phishing message to the app or platform where you received it helps protect the next person."
       }
     }
   ]
