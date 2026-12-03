@@ -446,3 +446,7 @@ Three chapters, nine lessons. Learners part-way through changed lessons restart 
 ## 2026-12-03: Practice summary and clearer feedback
 
 Multi-step practice (calls, card decks) ends with a score such as "You got 2 of 3 right" instead of "Not quite right". The wrong-answer line now explains itself. Spot Scams feedback rewritten in full sentences; checklist rule added.
+
+## 2026-12-03: Clearer feedback in the other two courses
+
+58 feedback texts in Use AI Tools Well and How APIs Work rewritten in full sentences: explanations, bonus tips, card feedback and diagram messages. Vague "it" and "this" replaced with what they refer to. Reading screens not changed.

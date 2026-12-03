@@ -89,8 +89,8 @@
           "firewall"
         ],
         "correctAnswer": "contract",
-        "explanation": "An API is an agreed contract: what you can ask for, what you must send, and what the reply looks like. Each side only has to follow the contract, so neither needs to see how the other works inside.",
-        "bonusFact": "Because the contract stays the same while the inside changes, a company can rebuild its systems without breaking the apps that depend on it."
+        "explanation": "An API is an agreed contract: it sets out what you can ask for, what you must send and what the reply will look like. Each side only has to follow the contract, so neither side needs to know how the other works inside.",
+        "bonusFact": "Because the contract stays the same even when the inside changes, a company can rebuild its own systems without breaking the apps that use its API."
       }
     },
     {
@@ -143,20 +143,20 @@
             "statement": "An API allows you to access external data without having direct access to the remote database.",
             "isTrue": true,
             "explanation": "The API acts as a guard. It checks your permission before any request reaches the database, so you only see what you are allowed to see.",
-            "bonusFact": "This is why an app can show your balance without ever having a copy of the bank's database."
+            "bonusFact": "Because the API checks every request, a banking app can show your balance without ever having its own copy of the bank's database."
           },
           {
             "id": "c2",
             "statement": "You must write computer code to get any use out of an API.",
             "isTrue": false,
             "explanation": "No-code automation tools such as Zapier, Make and Airtable connect services through their APIs using visual steps, so many useful connections need no programming.",
-            "bonusFact": "If you can describe a connection as \"when this happens, do that\", a no-code tool can probably build it."
+            "bonusFact": "If you can describe a connection in the form \"when this happens, do that\", a no-code tool can probably build it for you."
           },
           {
             "id": "c3",
             "statement": "An API often sends back small, plain text (JSON), not a full web page.",
             "isTrue": true,
-            "explanation": "JSON is compact, readable text that carries just the data, not a full web page with pictures and layout. That keeps responses small and quick on a phone.",
+            "explanation": "JSON is compact, readable text that carries only the data, not a full web page with pictures and layout. Small JSON replies load quickly on a phone.",
             "bonusFact": "Smaller responses use less mobile data, which matters when data is expensive."
           }
         ]
@@ -192,24 +192,24 @@
             "label": "1. Request",
             "title": "HTTP Request",
             "definition": "Your app (the client) sends a message saying what it wants. It includes the service's web address, the kind of action (GET to fetch something, POST to send something new), and often a key (a secret code that identifies the app) or your login.",
-            "bonusFact": "HTTP is the set of rules the web uses to send these messages."
+            "bonusFact": "HTTP is the set of rules that the web uses to send requests and responses between apps and servers."
           },
           {
             "id": "node-server",
             "label": "2. Server Processing",
             "title": "Server Logic & Auth",
             "definition": "The server checks who is asking, limits how many requests can come in a short time, looks up the data and prepares the answer.",
-            "bonusFact": "Limiting requests protects a server from being overwhelmed when thousands arrive at once."
+            "bonusFact": "Limiting how many requests can arrive in a short time protects a server from being overwhelmed when thousands of requests come at once."
           },
           {
             "id": "node-response",
             "label": "3. Response",
             "title": "HTTP Response",
             "definition": "The server sends back a status code, a short number that says what happened, usually with the data. 200 OK: it worked. 401 Unauthorized: the key or login is missing. 404 Not Found: what you asked for does not exist. 500 Server Error: the server itself failed.",
-            "bonusFact": "If something went wrong, the response provides an error message explaining why."
+            "bonusFact": "When a request fails, the response usually includes an error message that explains what went wrong."
           }
         ],
-        "completionMessage": "You've explored every step of the request-response lifecycle.",
+        "completionMessage": "You have explored all three steps: the app sends a request, the server checks it and prepares the answer, and the server sends back a response.",
         "completionBonusFact": "Understanding this three-part cycle makes sense of errors like 404 and 500 much faster. The code tells you which side to look at first."
       }
     },
@@ -247,8 +247,8 @@
             "right": "The remote server crashed or failed internally"
           }
         ],
-        "explanation": "Standardized status codes let developers immediately recognize whether a request succeeded (200), was blocked (401), missed (404), or broke the server (500).",
-        "bonusFact": "Status codes are an agreed web standard, so apps built by different teams read a 404 the same way."
+        "explanation": "Standard status codes let developers see at once whether a request worked (200), was refused because the key or login was missing (401), asked for something that does not exist (404), or made the server fail (500).",
+        "bonusFact": "Status codes are an agreed web standard, so apps built by different teams all understand a 404 in the same way."
       }
     }
   ]

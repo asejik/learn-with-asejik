@@ -76,28 +76,28 @@
             "id": "c1",
             "statement": "It is fine to paste your banking password so the chatbot can help you log in.",
             "isTrue": false,
-            "explanation": "Passwords, PINs and OTPs are for you alone. No chatbot needs them to help, and sharing one is a risk.",
-            "bonusFact": "If you ever typed a password or code by mistake, change it straight away."
+            "explanation": "Passwords, PINs and OTPs are for you alone. No chatbot needs them to help you, and sharing one puts your accounts at risk.",
+            "bonusFact": "If you ever type a password or code into a chatbot by mistake, change that password or code straight away."
           },
           {
             "id": "c2",
             "statement": "You can ask for help writing a CV without including your ID number, home address or bank details.",
             "isTrue": true,
-            "explanation": "Useful help rarely needs private identifiers. You can add them later in your own document.",
+            "explanation": "Useful help with a CV rarely needs private details such as ID numbers. You can add your details later in your own copy of the document.",
             "bonusFact": "Write the CV with placeholders, then add your own details in your own copy."
           },
           {
             "id": "c3",
             "statement": "A friend's private message is safe to paste in, because it is only a chat.",
             "isTrue": false,
-            "explanation": "Other people's private details are not yours to share. Remove names and personal details first.",
-            "bonusFact": "Remove names and personal details before you paste, or describe the situation in your own words."
+            "explanation": "Other people's private messages and details are not yours to share. Remove names and personal details before you paste anything.",
+            "bonusFact": "Instead of pasting a friend's message, you can describe the situation in your own words."
           },
           {
             "id": "c4",
             "statement": "Your employer's confidential files are fine to paste in if the chatbot is free.",
             "isTrue": false,
-            "explanation": "Being free does not make it private. Check your workplace rules before putting work documents into any tool.",
+            "explanation": "A free chatbot is not necessarily private. Check your workplace rules before you put work documents into any AI tool.",
             "bonusFact": "Read your workplace's rules, or ask your manager, before you paste work files into any AI tool."
           }
         ]
@@ -132,7 +132,7 @@
         "correctOptionIds": [
           "opt-2"
         ],
-        "explanation": "It gives the tool everything it needs and leaves the names and details out. You can fill them in afterwards on your own copy, where nobody else sees them.",
+        "explanation": "The prompt that leaves the names blank gives the chatbot everything it needs without your private details. You can fill in the names afterwards on your own copy, where nobody else sees them.",
         "bonusFact": "Using placeholders such as [Name] is an easy habit that keeps private details out of the chat. Replace them yourself when you copy the result."
       }
     },
@@ -155,14 +155,14 @@
             "label": "Protect",
             "title": "Protect private data",
             "definition": "Never type passwords, OTPs, PINs, card or ID numbers. Leave out other people's private details. Use placeholders for names.",
-            "bonusFact": "If you ever typed a secret by mistake, change it straight away."
+            "bonusFact": "If you ever type a password or code into a chatbot by mistake, change that password or code straight away."
           },
           {
             "id": "node-check",
             "label": "Check",
             "title": "Check before you act",
             "definition": "Verify important facts, and do not let a chatbot make decisions about health, law or money alone. Look at the tool's privacy settings and choose the most private option available.",
-            "bonusFact": "Settings differ between tools, so look at yours rather than assuming."
+            "bonusFact": "Privacy settings differ between tools, so look at the settings in the tool you use rather than assuming."
           },
           {
             "id": "node-honest",
@@ -172,7 +172,7 @@
             "bonusFact": "Your own thinking is the part of the work that cannot be copied, so keep doing it."
           }
         ],
-        "completionMessage": "You have the three safety habits: protect, check and be honest.",
+        "completionMessage": "You have now seen the three safety habits: protect private details, check important answers and be honest about using AI.",
         "completionBonusFact": "These same habits protect you whichever AI tool you use, today or in the future. Tools change; the habits do not."
       }
     },
@@ -209,7 +209,7 @@
             "right": "Follow the rules and say so"
           }
         ],
-        "explanation": "Each habit closes one of the main ways AI use can hurt you or other people.",
+        "explanation": "Each habit closes one of the main ways that using AI can hurt you or other people.",
         "bonusFact": "Before you press send, reread your message and remove anything that identifies a real person."
       }
     },
