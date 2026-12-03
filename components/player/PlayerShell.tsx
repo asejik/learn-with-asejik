@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type ComponentType, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ComponentType, type ReactNode } from "react";
 import { Course, Lesson, Screen } from "@/lib/schema";
 import { PlayerNavBar } from "./PlayerNavBar";
 import { FeedbackPanel } from "./FeedbackPanel";
@@ -81,8 +81,34 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
     />
   );
 
+  // Which view is showing; each one has a single h1
+  const isLastLesson = nextLesson(course, lesson.slug) === null;
+  const view = machine.isRestoring
+    ? "restoring"
+    : machine.isLessonComplete
+      ? !recapSeen
+        ? "recap"
+        : isLastLesson && !finishSeen
+          ? "finish"
+          : "done"
+      : !introSeen && machine.currentIndex === 0 && !machine.isReviewing
+        ? "intro"
+        : "screen";
+  const viewKey = view === "screen" ? `screen-${machine.viewIndex}-${machine.currentScreen.id}` : view;
+
+  // On each view change, move focus to the new heading so keyboard and
+  // screen-reader learners start at the top of it. Not on the first view of
+  // the page load, where the browser already starts at the top.
+  const shownKey = useRef<string | null>(null);
+  useEffect(() => {
+    const previous = shownKey.current;
+    shownKey.current = viewKey;
+    if (previous === null || previous === "restoring" || previous === viewKey) return;
+    document.querySelector<HTMLElement>('h1[tabindex="-1"]')?.focus();
+  }, [viewKey]);
+
   // Wait for saved progress before showing a screen, so screen 1 doesn't flash
-  if (machine.isRestoring) {
+  if (view === "restoring") {
     return (
       <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center gap-2 px-4 text-center">
         <p role="status" className="text-sm font-semibold text-slate-500">
@@ -102,7 +128,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
     );
   }
 
-  if (machine.isLessonComplete && !recapSeen) {
+  if (view === "recap") {
     return (
       <>
         <LessonRecapCard lesson={lesson} onContinue={() => setRecapSeen(true)} onOpenLessons={openLessons} />
@@ -111,8 +137,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
     );
   }
 
-  const isLastLesson = nextLesson(course, lesson.slug) === null;
-  if (machine.isLessonComplete && isLastLesson && !finishSeen) {
+  if (view === "finish") {
     return (
       <>
         <CourseFinishCard
@@ -127,7 +152,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
   }
 
   // If lesson is complete, render celebration completion view with value-first onboarding
-  if (machine.isLessonComplete) {
+  if (view === "done") {
     return (
       <LessonCompletionView
         course={course}
@@ -140,7 +165,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
   }
 
   // The first lesson of a course also opens with the course overview
-  if (!introSeen && machine.currentIndex === 0 && !machine.isReviewing) {
+  if (view === "intro") {
     return (
       <>
         <LessonIntroCard
@@ -236,7 +261,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
                 </span>
               )}
             </div>
-            <h1 className="font-display text-2xl sm:text-3xl text-slate-900 tracking-tight leading-tight">
+            <h1 tabIndex={-1} className="outline-none font-display text-2xl sm:text-3xl text-slate-900 tracking-tight leading-tight">
               {screen.title}
             </h1>
           </div>

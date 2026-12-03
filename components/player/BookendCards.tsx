@@ -113,7 +113,7 @@ export function LessonIntroCard({ course, lesson, isFirstLesson, lessonCount, on
       {isFirstLesson && (
         <section className="space-y-4" aria-labelledby="course-overview-heading">
           <p className={EYEBROW}>About this {course.mode}</p>
-          <h1 id="course-overview-heading" className="font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
+          <h1 tabIndex={-1} id="course-overview-heading" className="outline-none font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
             {course.title}
           </h1>
           <CourseOverview course={course} />
@@ -127,7 +127,7 @@ export function LessonIntroCard({ course, lesson, isFirstLesson, lessonCount, on
             {lesson.title}
           </h2>
         ) : (
-          <h1 id="lesson-intro-heading" className="font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
+          <h1 tabIndex={-1} id="lesson-intro-heading" className="outline-none font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
             {lesson.title}
           </h1>
         )}
@@ -152,7 +152,7 @@ export function LessonRecapCard({
     <Frame onOpenLessons={onOpenLessons}>
       <section className="space-y-4" aria-labelledby="lesson-recap-heading">
         <p className={EYEBROW}>Lesson recap</p>
-        <h1 id="lesson-recap-heading" className="font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
+        <h1 tabIndex={-1} id="lesson-recap-heading" className="outline-none font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
           What you learned
         </h1>
         <p className="text-sm text-slate-600">{lesson.title}</p>
@@ -192,7 +192,7 @@ export function CourseFinishCard({ course, related, onContinue, onOpenLessons }:
     <Frame onOpenLessons={onOpenLessons}>
       <section className="space-y-5" aria-labelledby="course-finish-heading">
         <p className={EYEBROW}>You finished the {noun}</p>
-        <h1 id="course-finish-heading" className="font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
+        <h1 tabIndex={-1} id="course-finish-heading" className="outline-none font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
           {course.title}
         </h1>
 

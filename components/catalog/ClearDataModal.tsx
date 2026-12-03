@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { AlertTriangle, Trash2 } from "lucide-react";
+import { useModalFocus } from "@/lib/useModalFocus";
 
 interface ClearDataModalProps {
   isOpen: boolean;
@@ -11,6 +12,7 @@ interface ClearDataModalProps {
 
 export function ClearDataModal({ isOpen, onClose, onConfirm }: ClearDataModalProps) {
   const modalRef = useRef<HTMLDivElement>(null);
+  useModalFocus(isOpen, modalRef);
 
   // Close on Escape key
   useEffect(() => {

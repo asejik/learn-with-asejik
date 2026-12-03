@@ -129,7 +129,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
           <span className="text-xs font-bold uppercase tracking-wider text-emerald-700">
             {nextLesson ? "Lesson Completed" : <>Tutorial Completed &bull; 100% Progress</>}
           </span>
-          <h1 className="font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
+          <h1 tabIndex={-1} className="outline-none font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
             {lesson.title}
           </h1>
           <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
