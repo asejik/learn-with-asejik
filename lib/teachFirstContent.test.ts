@@ -21,6 +21,8 @@ function shownBy(screen: Lesson["screens"][number]): string[] {
       return [...screen.widgetData.turns.map((t) => t.line), screen.widgetData.explanation, screen.widgetData.bonusFact];
     case "matchPairs":
       return [screen.widgetData.explanation, screen.widgetData.bonusFact];
+    case "scene":
+      return [...screen.widgetData.scenes.map((s) => s.caption), screen.widgetData.explanation, screen.widgetData.bonusFact ?? ""];
   }
 }
 

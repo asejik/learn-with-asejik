@@ -159,7 +159,8 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
   const screen = machine.currentScreen;
   const isLastScreen = !machine.isReviewing && machine.currentIndex === machine.totalScreens - 1;
   const isAnswered = machine.feedbackState.status !== null;
-  const isQuestion = screen.widgetType !== "reading" && screen.widgetType !== "diagramExplorer";
+  // Screens with nothing to get wrong are not labelled "Practice"
+  const isQuestion = !["reading", "diagramExplorer", "scene"].includes(screen.widgetType);
   // The registry pairs each type with its own data; TypeScript cannot follow that pairing through a lookup
   const Widget = WIDGETS[screen.widgetType] as ComponentType<WidgetProps<Screen["widgetData"]>>;
 

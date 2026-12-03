@@ -142,6 +142,7 @@ A short uppercase label names a group of tap cards when it follows something to 
 - **Constraint**: Zero ambient or looping animations. One exception: a dashed diagram arrow marked `class='flow'` moves slowly to show which way data travels; use it only where direction is what the diagram teaches. Scrolling must maintain 60fps on low-end Mali/Adreno GPUs.
 - **Defined motions** (`tailwind.config.ts`): `animate-fadeIn` (200ms), `animate-slideUp` (feedback panel, 220ms), `animate-slideInRight` (drawers, 220ms), `animate-shake` (wrong match, 240ms). Do not use class names that are not defined there.
 - **Diagrams**: each step's shape is wrapped in `<g data-node='node-id'>`. Tapping the step highlights that shape and fades the others (`.diagram-canvas` in `app/globals.css`). The schema rejects a diagram step without a shape.
+- **Scenes** (`widgetType: "scene"`): 2 to 8 still SVG pictures, each with a caption, that cross-fade (500ms) like a short silent film. Play moves on every 3 seconds; arrows step by hand. The screen finishes (blue Info panel) on the last picture. Use for a scam or process that unfolds over time, instead of video. Scene SVGs follow the diagram rules and the label check; draw no `transform`.
 - **Transitions**: Pure CSS hardware-accelerated transforms (`transform: translateY(...)`, `opacity`).
 - **Scale**:
   - `duration-150` (`150ms`, `ease-out`): Button taps, radio option selection, checkbox ticks.
