@@ -124,6 +124,19 @@ Every interactive touch target (buttons, choice options, tag pills, drawer toggl
 
 ---
 
+### 5.1 Cards by job
+Cards that do different jobs never look the same. Three surfaces, used the same way in every widget:
+
+| Job | Look | Examples |
+| :--- | :--- | :--- |
+| Read or respond to | `bg-surface-read` (faint tint), no border | an incoming message bubble, the sentence to complete, the card to judge, the diagram |
+| Tap | `bg-white`, `border-slate-300`, `shadow-2xs`; hover `bg-brand-50` with `border-brand-600` | answer options, replies, word choices, diagram step buttons |
+| Explain | blue `bg-sky-50 border-sky-200` with an `Info` icon; green or amber for feedback | diagram step explanations, the feedback panel |
+
+A short uppercase label names a group of tap cards when it follows something to read ("Choose a reply", "Select the missing term").
+
+---
+
 ## 6. Motion Philosophy & Durations
 
 - **Constraint**: Zero ambient or looping animations. One exception: a dashed diagram arrow marked `class='flow'` moves slowly to show which way data travels; use it only where direction is what the diagram teaches. Scrolling must maintain 60fps on low-end Mali/Adreno GPUs.

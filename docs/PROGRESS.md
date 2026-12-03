@@ -466,3 +466,7 @@ Retry badge "Retry after 3 screens" is now "Comes back after 3 screens"; the ret
 ## 2026-12-03: Lists and bold in reading screens
 
 Reading paragraphs can now show lists ("- " lines) and **bold** labels, parsed by lib/inlineFormat.ts (no HTML, no new package). The schema rejects unclosed ** and backticks, and a test keeps ** and backticks out of every other field. 13 screens across the courses now show their lists one item per line, such as the four scam steps and the first-hour steps. Lesson text (reading, questions, cloze sentences, card statements) is now 16px on phones instead of 14px.
+
+## 2026-12-03: Cards look different by job
+
+Three surfaces (docs/DESIGN.md 5.1): a faint tint for things to read or respond to (message bubbles, cloze sentence, swipe card, diagram), white with a firm border for things to tap, and blue for explanations (diagram step panel). Conversations label their options "Choose a reply". Token `surface.read` added to tailwind.config.ts.

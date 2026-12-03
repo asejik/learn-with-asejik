@@ -177,7 +177,7 @@ export default function SwipeDeckWidget({
               transition: isDragging ? "none" : "transform 0.25s ease-out",
               zIndex: 20,
             }}
-            className={`relative p-6 sm:p-8 bg-white rounded-2xl border-2 transition-shadow shadow-md flex flex-col justify-between min-h-[190px] sm:min-h-[210px] ${
+            className={`relative p-6 sm:p-8 bg-surface-read rounded-2xl border-2 transition-shadow shadow-md flex flex-col justify-between min-h-[190px] sm:min-h-[210px] ${
               lastResult
                 ? lastResult.isCorrect
                   ? "border-emerald-500 ring-2 ring-emerald-200"
@@ -186,7 +186,7 @@ export default function SwipeDeckWidget({
                 ? "border-emerald-500 ring-2 ring-emerald-200"
                 : dragOffset < -30
                 ? "border-amber-500 ring-2 ring-amber-200"
-                : "border-slate-200"
+                : "border-slate-300"
             }`}
           >
             {/* Swipe Direction Hint Badges */}

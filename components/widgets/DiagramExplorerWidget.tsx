@@ -82,7 +82,7 @@ export default function DiagramExplorerWidget({
       {data.diagramSvg && (
         <div
           ref={canvasRef}
-          className="diagram-canvas p-3 bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-2xs"
+          className="diagram-canvas p-3 bg-surface-read rounded-2xl overflow-hidden"
           dangerouslySetInnerHTML={{
             __html: data.diagramSvg,
           }}
@@ -109,7 +109,7 @@ export default function DiagramExplorerWidget({
                     ? "bg-brand-600 text-white border-brand-600 shadow-sm ring-2 ring-brand-200"
                     : isVisited
                     ? "bg-brand-50 text-brand-900 border-brand-200 hover:bg-brand-100"
-                    : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
+                    : "bg-white text-slate-700 border-slate-300 shadow-2xs hover:bg-brand-50 hover:border-brand-600"
                 }`}
               >
                 <span className="truncate">{node.label}</span>
@@ -130,9 +130,9 @@ export default function DiagramExplorerWidget({
 
       {/* Node Inspector Detail Card */}
       {activeNode && (
-        <div className="p-4 sm:p-5 bg-white rounded-2xl border border-slate-200 shadow-2xs space-y-2.5 animate-fadeIn">
+        <div className="p-4 sm:p-5 bg-sky-50 rounded-2xl border border-sky-200 space-y-2.5 animate-fadeIn">
           <div className="flex items-center gap-2">
-            <Info className="w-4 h-4 text-brand-600" />
+            <Info className="w-4 h-4 text-sky-700" aria-hidden="true" />
             <h3 className="text-sm font-bold text-slate-900">
               {activeNode.title}
             </h3>
@@ -141,7 +141,7 @@ export default function DiagramExplorerWidget({
             {activeNode.definition}
           </p>
           {activeNode.bonusFact && (
-            <div className="p-2.5 bg-slate-50 rounded-xl border border-slate-100 text-sm text-slate-600 font-medium">
+            <div className="p-2.5 bg-white/70 rounded-xl border border-sky-100 text-sm text-slate-700 font-medium">
               <span className="font-bold text-slate-800">Key Insight: </span>
               {activeNode.bonusFact}
             </div>

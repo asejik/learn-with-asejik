@@ -139,7 +139,7 @@ export default function MatchPairsWidget({
                       ? isMismatch
                         ? "bg-amber-50 text-amber-900 border-amber-500 ring-2 ring-amber-300"
                         : "bg-brand-600 text-white border-brand-600 ring-2 ring-brand-200 shadow-sm"
-                      : "bg-white text-slate-800 border-slate-200 hover:bg-slate-50 hover:border-slate-300"
+                      : "bg-white text-slate-800 border-slate-300 shadow-2xs hover:bg-brand-50 hover:border-brand-600"
                   }`}
                 >
                   <span className="leading-snug flex-1">{pair.left}</span>
