@@ -1,145 +1,230 @@
 {
   "slug": "04-if-it-happens-to-you",
   "title": "If It Happens to You",
-  "chapterId": "ch2",
+  "chapterId": "ch3",
   "keyTerms": [
     "Evidence",
-    "Recovery scam",
-    "Report"
+    "Report",
+    "Linked devices",
+    "Recovery scam"
   ],
-  "intro": "Learn what to do in the first hour after a scam, why speaking up early matters, and how to spot the second scam that promises to get your money back.",
+  "intro": "What to do in the first hour, how to keep evidence and report, and how to avoid being caught a second time.",
   "recap": [
-    "Stop all contact and payments straight away.",
-    "Call your bank on the number from your card or its official app, never one from a message.",
-    "Keep the evidence: screenshots, numbers, times and amounts. Do not delete the messages.",
-    "Be careful of anyone who offers to recover your money for a fee. That is a second scam.",
-    "Being scammed does not mean you were foolish. Report it and warn others."
+    "Stop paying and replying.",
+    "Call your bank immediately, on a number you found yourself.",
+    "Keep evidence, secure your accounts and report.",
+    "Anyone asking a fee to recover your money is likely a second scammer.",
+    "Do this today: write your bank's number and these steps somewhere you can find without your phone."
   ],
   "screens": [
     {
-      "id": "screen-1-reading",
+      "id": "l9-s1",
       "title": "It Can Happen to Anyone",
       "widgetType": "reading",
-      "aiTutor": {
-        "recap": "Smart, careful people get scammed. What matters next is acting quickly and calmly, and not being tricked a second time. The first hours are the most useful ones.",
-        "example": "Ngozi sends 50,000 naira to a fake seller and feels sick. She tells her bank within the hour and saves the chat. Because she acts quickly, the bank has more it can try, and the evidence helps them follow the payment.",
-        "watchOut": "Embarrassment makes people wait, hoping they were wrong. Waiting only helps the scammer. A quick call that turns out to be unnecessary costs you nothing.",
-        "tryThis": "Decide now who you would tell first if this happened to you, so you do not have to think when you are upset."
-      },
-      "glossary": [
-        {
-          "term": "Shame",
-          "definition": "The feeling of embarrassment or foolishness after something goes wrong. Scammers rely on it, because it keeps victims quiet and slow.",
-          "example": "\"I am too embarrassed to tell my bank\" is the thought a scammer hopes you have."
-        }
-      ],
+      "glossary": [],
       "widgetData": {
         "paragraphs": [
-          "Scammers are professionals. They do this every day, and they know exactly which feelings to press. Being caught out says nothing bad about your intelligence.",
-          "Shame is the scammer's friend. People who stay quiet lose more time, and others get caught by the same trick. Speaking up early is the best thing you can do for yourself and for others.",
-          "Next, you will learn what to do in the first hour, and the second scam to watch out for: the one that promises to get your money back. When anyone asks for money or secrets, slow down and think before you act."
+          "Scammers practise every day and know which feelings to press. Being caught says nothing bad about your intelligence.",
+          "Shame helps the scammer, because people who stay quiet lose time. Speak up early: it protects you and others."
         ]
       }
     },
     {
-      "id": "screen-2-diagram",
+      "id": "l9-s2",
       "title": "The First Hour",
-      "widgetType": "diagramExplorer",
-      "aiTutor": {
-        "explain": "Tap each step. The order matters, because money is easier to stop the sooner you act. Stop, call, save, report: each step protects the next one.",
-        "example": "You paid a fake seller and they now ask for a small extra fee. You stop replying, call your bank from the number on your card, screenshot the chat and the transfer, then report the seller's profile to the platform.",
-        "watchOut": "Do not delete the chat or block the number before saving copies. Your bank and the authorities may need that evidence.",
-        "tryThis": "Write the four words on a note in your phone: stop, call, save, report.",
-        "walkThrough": {
-          "title": "Your first hour, after paying a fake seller 50,000 naira",
-          "steps": [
-            "Minute 1: the seller asks for \"one more small payment\" to release the goods. You stop. You do not reply and you do not pay.",
-            "Minute 5: you call your bank on the number printed on your card, tell them what happened and ask them to protect your account.",
-            "Minute 15: you take screenshots of the chat, the seller's profile and your transfer receipt. You write down the times and amounts.",
-            "Minute 30: you report the seller to the platform and to the police or the proper authority in your area.",
-            "Minute 45: you tell family and friends, so the same trick does not catch them."
-          ]
-        }
-      },
+      "widgetType": "reading",
       "glossary": [],
       "widgetData": {
-        "instruction": "Tap every step to see what to do and why:",
-        "diagramSvg": "<svg viewBox='0 0 380 120' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='5' y='30' width='85' height='60' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='47' y='65' font-size='13' text-anchor='middle' fill='#991b1b' font-weight='bold'>1. Stop</text><rect x='100' y='30' width='85' height='60' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='142' y='65' font-size='13' text-anchor='middle' fill='#92400e' font-weight='bold'>2. Call</text><rect x='195' y='30' width='85' height='60' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='237' y='65' font-size='13' text-anchor='middle' fill='#0369a1' font-weight='bold'>3. Save</text><rect x='290' y='30' width='85' height='60' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='332' y='65' font-size='13' text-anchor='middle' fill='#15803d' font-weight='bold'>4. Report</text></svg>",
-        "nodes": [
-          {
-            "id": "node-stop",
-            "label": "1. Stop",
-            "title": "Stop all contact and payments",
-            "definition": "Do not reply, do not pay anything more, and do not click further links. Every extra payment is lost money.",
-            "bonusFact": "Scammers often ask for \"one more small payment\" to release the first one. Every extra payment makes the loss bigger, so the safest answer is no."
-          },
-          {
-            "id": "node-call",
-            "label": "2. Call",
-            "title": "Call your bank or provider",
-            "definition": "Use the number on your card or in its official app, never one from the message. Tell them what happened, and ask them to protect your account and change your PIN or password.",
-            "bonusFact": "The sooner a bank hears about it, the more it can try to do."
-          },
-          {
-            "id": "node-save",
-            "label": "3. Save",
-            "title": "Save the evidence",
-            "definition": "Take screenshots of the messages, the sender's number or profile, and any account details. Write down the times and amounts. Do not delete anything.",
-            "bonusFact": "Good evidence helps your bank and the authorities follow what happened."
-          },
-          {
-            "id": "node-report",
-            "label": "4. Report",
-            "title": "Report it and warn others",
-            "definition": "Report to the police or the proper authority in your area, and to the platform where it happened. Tell family and friends so the same trick does not catch them.",
-            "bonusFact": "Reports help others get protected, even when your own money cannot be returned."
-          }
-        ],
-        "completionMessage": "You now know the four steps for the first hour: stop, call, save, report.",
-        "completionBonusFact": "Save these four words on your phone so you do not have to think when you are upset. Acting in order, even imperfectly, is far better than waiting."
+        "paragraphs": [
+          "First, stop: pay nothing more and stop replying. Second, call your bank immediately and ask them to block the card or account. Use the number on your card or in the official app.",
+          "Third, keep the proof. Fourth, secure your accounts. Then report. If you shared a code or password, the bank and account steps come first."
+        ]
       }
     },
     {
-      "id": "screen-3-choice",
-      "title": "The Second Scam",
-      "widgetType": "choice",
-      "aiTutor": {
-        "explain": "Someone who knows you were scammed and offers a quick fix is a warning sign, not a rescuer. Ask how they could know, and why they want money before they have done anything.",
-        "watchOut": "Recovery scammers can look professional, with websites and fake case numbers. They always ask for money or details before they help."
-      },
+      "id": "l9-s3",
+      "title": "Four Steps in Order",
+      "widgetType": "diagramExplorer",
       "glossary": [],
       "widgetData": {
-        "question": "Days after you lose money, a stranger messages: \"I can get your money back. Pay a 10,000 naira fee first.\" What should you do?",
+        "instruction": "Tap the steps from left to right:",
+        "diagramSvg": "<svg viewBox='0 0 380 100' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='5' y='15' width='85' height='70' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='47' y='55' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>1. Stop</text><rect x='100' y='15' width='85' height='70' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='142' y='55' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>2. Bank</text><rect x='195' y='15' width='85' height='70' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='237' y='55' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>3. Proof</text><rect x='290' y='15' width='85' height='70' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='332' y='55' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>4. Secure</text></svg>",
+        "nodes": [
+          {
+            "id": "node-1",
+            "label": "1. Stop",
+            "title": "Stop paying and replying",
+            "definition": "Every extra payment adds to the loss."
+          },
+          {
+            "id": "node-2",
+            "label": "2. Bank",
+            "title": "Call your bank now",
+            "definition": "Ask them to block the card or account, and note the time."
+          },
+          {
+            "id": "node-3",
+            "label": "3. Proof",
+            "title": "Keep the evidence",
+            "definition": "Screenshots, numbers, account details, amounts and times."
+          },
+          {
+            "id": "node-4",
+            "label": "4. Secure",
+            "title": "Lock your accounts",
+            "definition": "Change passwords and PINs, and remove devices you do not know."
+          }
+        ],
+        "completionMessage": "Stop, bank, proof, secure. Then report."
+      }
+    },
+    {
+      "id": "l9-s4",
+      "title": "What Comes First?",
+      "widgetType": "choice",
+      "glossary": [],
+      "widgetData": {
+        "question": "You just sent money to a scammer. What should you do first?",
         "isMultiSelect": false,
         "options": [
           {
             "id": "opt-1",
-            "text": "Pay the fee, because it is small compared with what you lost."
+            "text": "Delete the messages so you can forget."
           },
           {
             "id": "opt-2",
-            "text": "Do not pay. It is probably a recovery scam, so report the message."
+            "text": "Stop, and call your bank immediately."
           },
           {
             "id": "opt-3",
-            "text": "Send them your bank details so they can start."
+            "text": "Post about it, then call tomorrow."
           }
         ],
         "correctOptionIds": [
           "opt-2"
         ],
-        "explanation": "Scammers look for people who were already scammed, because they are worried and hopeful. An unknown person who asks for a fee to recover your money is running another advance fee trick.",
-        "bonusFact": "Genuine help comes from your bank and the authorities, and you contact them, not the other way round. If anyone contacts you first, treat it as a risk."
+        "explanation": "Time matters. The bank may have more options the sooner it knows.",
+        "bonusFact": "Write down the time you called and who you spoke to."
       }
     },
     {
-      "id": "screen-4-swipe",
+      "id": "l9-s5",
+      "title": "Keep the Evidence and Report",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Evidence",
+          "definition": "Anything that shows what happened, such as messages, receipts and screenshots."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Evidence is anything that shows what happened: messages, numbers, account details, links, receipts and screenshots. Do not delete the chat.",
+          "In Nigeria, report to your bank first. If it does not resolve your complaint within two weeks, escalate to the Central Bank of Nigeria at cpd@cbn.gov.ng with proof of your first complaint. Report cybercrime to the Police centre at nccc.npf.gov.ng. Never include PINs or passwords.",
+          "Outside Nigeria, use the equivalent bank regulator and police unit in your country. Also report the account on the app or platform where it happened."
+        ]
+      }
+    },
+    {
+      "id": "l9-s6",
+      "title": "Secure Your Accounts",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "Close every door the scammer may have opened.",
+        "walkThrough": {
+          "title": "After a shared code",
+          "steps": [
+            "Your chat account was taken after you shared a code.",
+            "You register your number again with a new code.",
+            "You check Linked devices and turn on two-step verification.",
+            "You tell your contacts to ignore money requests sent in your name."
+          ]
+        }
+      },
+      "glossary": [
+        {
+          "term": "Linked devices",
+          "definition": "The list of other computers and phones that can use your chat account."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Change the passwords and PINs that may be known, starting with your email and banking. Check Linked devices in your chat app and remove any you do not recognise. Turn on two-step verification.",
+          "Sign out other sessions where an app allows it. Remove any app a caller asked you to install. Warn your contacts if your account was used to message them."
+        ]
+      }
+    },
+    {
+      "id": "l9-s7",
+      "title": "The Second Scam",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Recovery scam",
+          "definition": "A second scam that promises to return lost money for a fee or your details."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Days later someone may promise to get your money back for a fee. This is a recovery scam. They may pretend to be police, a lawyer, a bank or a hacker.",
+          "Do not pay and do not share details. Deal only with your bank and official bodies that you contact yourself."
+        ]
+      }
+    },
+    {
+      "id": "l9-s8",
+      "title": "The Helpful Stranger",
+      "widgetType": "conversation",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "These messages are made up. Tap your reply.",
+        "caller": "Chat: Unknown",
+        "turns": [
+          {
+            "id": "turn-1",
+            "line": "I saw your post. I can recover your money. Just pay a 10,000 fee.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Do not pay, and report the message",
+                "isBest": true,
+                "feedback": "A fee to recover money is a warning sign."
+              },
+              {
+                "id": "b",
+                "text": "Pay, since it is less than I lost",
+                "isBest": false,
+                "feedback": "That adds a second loss to the first."
+              }
+            ]
+          },
+          {
+            "id": "turn-2",
+            "line": "I work with the police. Send your card details so I can return the funds.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Send them, it is the police",
+                "isBest": false,
+                "feedback": "You have no proof of that, and card details can take more money."
+              },
+              {
+                "id": "b",
+                "text": "Contact the police myself through their official site",
+                "isBest": true,
+                "feedback": "You choose the route, so nobody can pretend to be them."
+              }
+            ]
+          }
+        ],
+        "explanation": "Help that reaches you first and asks for money or details is not help you can trust.",
+        "bonusFact": "Scammers read public posts about losses, so keep account details out of them."
+      }
+    },
+    {
+      "id": "l9-s9",
       "title": "Good Move or Bad Move?",
       "widgetType": "swipeDeck",
-      "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Think about what helps you and others, and what only helps the scammer.",
-        "tryThis": "For each card, ask: does this make it easier or harder for the scammer to get away with it?"
-      },
       "glossary": [],
       "widgetData": {
         "instruction": "Is each statement true or false?",
@@ -148,41 +233,42 @@
             "id": "c1",
             "statement": "Telling your bank quickly gives it the best chance to help.",
             "isTrue": true,
-            "explanation": "Time matters. The earlier a bank knows, the more options it may have.",
-            "bonusFact": "Call the number on the back of your card or on the bank's official site, not one from a message."
+            "explanation": "Early action leaves more options.",
+            "bonusFact": "Keep the reference number they give you."
           },
           {
             "id": "c2",
-            "statement": "You should delete the scam messages so you can forget about it.",
+            "statement": "Deleting the chat is a good idea once you have reported it.",
             "isTrue": false,
-            "explanation": "Those messages are evidence. Keep them, and save copies before blocking the sender.",
-            "bonusFact": "Take screenshots of the messages, numbers and payment details, and keep them somewhere safe."
+            "explanation": "You may be asked for it again.",
+            "bonusFact": "Back up screenshots somewhere safe."
           },
           {
             "id": "c3",
-            "statement": "Being scammed means you were careless or foolish.",
+            "statement": "If a friend was scammed, blaming them helps them learn.",
             "isTrue": false,
-            "explanation": "Scams are built by professionals to work on careful people too. Shame only makes it harder to act quickly.",
-            "bonusFact": "Telling someone you trust early is a strong first step, not a sign of weakness."
-          },
-          {
-            "id": "c4",
-            "statement": "Warning your friends and family about the trick can protect them.",
-            "isTrue": true,
-            "explanation": "Scammers reuse the same story. One warning can stop the next person.",
-            "bonusFact": "Even a short message about what happened makes the same trick harder to reuse."
+            "explanation": "Blame makes people hide it. Help them call the bank.",
+            "bonusFact": "Offer to sit with them while they report."
           }
         ]
       }
     },
     {
-      "id": "screen-5-match",
+      "id": "l9-s10",
+      "title": "Be the Person Who Helps",
+      "widgetType": "reading",
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "If someone you know is caught, stay calm. Help them stop, call the bank and keep the proof. Do not mock them.",
+          "Then share what you learned, kindly. One warning in a family group can stop the next loss."
+        ]
+      }
+    },
+    {
+      "id": "l9-s11",
       "title": "Match the Action to Its Reason",
       "widgetType": "matchPairs",
-      "aiTutor": {
-        "review": "Match each action to the reason behind it. Each action either stops further loss, gets real help, or protects other people, and knowing the reason makes the steps easy to remember.",
-        "watchOut": "Do not skip steps because the amount was small. The same trick may be used on you again, or on someone you know."
-      },
       "glossary": [],
       "widgetData": {
         "instruction": "Match each action to why you do it:",
@@ -199,40 +285,36 @@
           },
           {
             "id": "p3",
-            "left": "Screenshot the messages",
-            "right": "It is evidence for others to use"
+            "left": "Keep screenshots",
+            "right": "You can show what happened"
           },
           {
             "id": "p4",
-            "left": "Tell friends and family",
-            "right": "It stops the same trick again"
+            "left": "Check linked devices",
+            "right": "You remove a hidden reader"
           }
         ],
-        "explanation": "Each action either stops further loss, gets real help, or protects other people.",
-        "bonusFact": "Agree with your family now that anyone caught by a scam can speak up without being blamed."
+        "explanation": "Each action limits the loss, gets real help or protects the next person.",
+        "bonusFact": "Keep these steps somewhere you can reach without your phone."
       }
     },
     {
-      "id": "screen-6-cloze",
-      "title": "Course Wrap-Up",
+      "id": "l9-s12",
+      "title": "The First Move",
       "widgetType": "cloze",
-      "aiTutor": {
-        "review": "One last check. This sentence sums up the whole course: whatever the trick, the defence is to slow down and check another way.",
-        "tryThis": "Pick one lesson from this course and teach it to a friend or relative this week."
-      },
       "glossary": [],
       "widgetData": {
-        "prompt": "Complete the final rule:",
-        "template": "When money or secrets are asked for, slow down, check another way, and {blank} before you act.",
+        "prompt": "Complete the rule:",
+        "template": "If money has moved, stop and call your {blank} immediately.",
         "options": [
-          "think",
-          "hurry",
-          "forward it",
-          "pay"
+          "bank",
+          "recruiter",
+          "caller",
+          "group"
         ],
-        "correctAnswer": "think",
-        "explanation": "Urgency, fear, greed and trust all work best when you do not stop to think. Checking another way gives you the time, and the time takes the scammer's power away.",
-        "bonusFact": "Sharing what you learned here with one person is the best way to make it stick, and it may protect someone you care about."
+        "correctAnswer": "bank",
+        "explanation": "The bank is the one that may be able to block a card or account.",
+        "bonusFact": "You finished the course. Teaching one person is a good way to remember it."
       }
     }
   ]

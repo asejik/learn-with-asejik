@@ -115,7 +115,7 @@ test.describe("lesson player", () => {
   });
 
   test("the lessons list opens finished lessons and keeps later ones locked", async ({ page }) => {
-    // Lesson 1 finished, so lessons 1 and 2 can be opened and 3 and 4 stay locked
+    // Lesson 1 finished, so lessons 1 and 2 can be opened and the other seven stay locked
     await page.goto("/courses/spot-scams/02-fake-alerts-and-otps");
     await expect(page.getByRole("button", { name: "Start lesson" })).toBeVisible(); // the app has opened its storage
     await page.evaluate(
@@ -147,12 +147,12 @@ test.describe("lesson player", () => {
     );
     await page.getByRole("button", { name: "Open the list of lessons" }).click();
     const list = page.getByRole("dialog", { name: "Lessons" });
-    await expect(page.getByText("Lesson 2 of 4")).toBeVisible();
+    await expect(page.getByText("Lesson 2 of 9")).toBeVisible();
     await expect(list.getByText("You are here")).toBeVisible();
     await expect(list.getByRole("link", { name: /The Scammer's Playbook/ })).toBeVisible();
-    // Lessons 3 and 4 are not reached yet: shown, but not links
-    await expect(list.getByRole("link", { name: /Investment, Loan and Job Scams/ })).toHaveCount(0);
-    await expect(list.getByText(/Locked until you finish/)).toHaveCount(2);
+    // Later lessons are not reached yet: shown, but not links
+    await expect(list.getByRole("link", { name: /Easy Money and Fake Investments/ })).toHaveCount(0);
+    await expect(list.getByText(/Locked until you finish/)).toHaveCount(7);
     // Going back to lesson 1 opens it from its first card
     await list.getByRole("link", { name: /The Scammer's Playbook/ }).click();
     await expect(page).toHaveURL(/01-the-scammers-playbook/);
@@ -280,6 +280,7 @@ test.describe("lesson player", () => {
 test("a conversation gives feedback on every reply, then a result", async ({ page }) => {
   await page.goto("/courses/spot-scams/02-fake-alerts-and-otps");
   await page.getByRole("button", { name: "Start lesson" }).click();
+  await page.getByRole("button", { name: "Continue", exact: true }).click(); // two reading screens
   await page.getByRole("button", { name: "Continue", exact: true }).click();
   const panel = page.getByRole("region", { name: "Answer Feedback" });
   const first = page.getByRole("button", { name: "Yes, that's me. What should I do?" });

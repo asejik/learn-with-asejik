@@ -9,6 +9,7 @@ import {
   resumeLesson,
 } from "./courseProgress";
 import type { Course } from "./schema";
+import { getCourseBySlug } from "./content";
 
 const lesson = (slug: string) => ({ slug, title: `Lesson ${slug}` });
 const course = {
@@ -110,5 +111,17 @@ describe("courseProgress", () => {
       expect(rows[0].lessons[1].status).toBe("in-progress");
       expect(rows[0].lessons[0].isCurrent).toBe(true);
     });
+  });
+});
+
+describe("a learner who finished the old four-lesson Spot Scams", () => {
+  const spotScams = getCourseBySlug("spot-scams");
+  const old = ["01-the-scammers-playbook", "02-fake-alerts-and-otps", "03-too-good-to-be-true", "04-if-it-happens-to-you"];
+
+  it("keeps the kept lessons, lands on the first new one, and is not 100%", () => {
+    expect(coursePercent(spotScams, old)).toBe(44);
+    expect(resumeLesson(spotScams, old)?.slug).toBe("03-links-and-fake-pages");
+    const rows = lessonRows(spotScams, old, {}, "01-the-scammers-playbook").flatMap((c) => c.lessons);
+    expect(rows.filter((r) => r.canOpen).map((r) => r.slug)).toEqual([...old.slice(0, 2), "03-links-and-fake-pages", ...old.slice(2)]);
   });
 });

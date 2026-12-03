@@ -438,3 +438,7 @@ Lessons 1 to 4 are in docs/course-drafts/spot-scams/ (lesson files plus a readab
 ## 2026-12-02: Spot Scams chapter 2 drafted
 
 Lessons 5 to 8 added to docs/course-drafts/spot-scams/. Not published.
+
+## 2026-12-02: Spot Scams expanded to nine lessons (preview, not merged)
+
+Three chapters, nine lessons. Learners part-way through changed lessons restart them; finished-lesson records for kept addresses remain.

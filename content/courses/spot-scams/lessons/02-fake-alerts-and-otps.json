@@ -1,70 +1,73 @@
 {
   "slug": "02-fake-alerts-and-otps",
-  "title": "Fake Alerts, OTPs and Phishing",
+  "title": "Calls, Codes and Remote Access",
   "chapterId": "ch1",
   "keyTerms": [
+    "PIN",
     "OTP",
-    "Phishing",
-    "Fake alert",
-    "Spoofing"
+    "SIM swap",
+    "Dial code",
+    "Screen sharing"
   ],
-  "intro": "Learn how fake alerts, OTP calls and phishing links trick people, and the quick checks that stop them before any money moves.",
+  "intro": "Some thieves ring you and ask you to open the door. Learn what they ask for, and the one move that stops them.",
   "recap": [
-    "An OTP, PIN or password is for your eyes only. Nobody who is really helping you needs it.",
-    "A text saying money has arrived is not proof. Check your balance in your own bank app.",
-    "Check the sender, the link and what they ask for, not the logo or how polished it looks.",
-    "If someone you know sends an odd money request, call them on their usual number."
+    "Your PIN, password and OTP are for you only.",
+    "Hang up, then call back on a number you found yourself.",
+    "Sudden loss of network can be a warning: act from another phone.",
+    "Never install an app or dial a code because a caller asked.",
+    "Do this today: save your bank's customer care number, taken from your card or its official app."
   ],
   "screens": [
     {
-      "id": "screen-1-reading",
+      "id": "l2-s1",
       "title": "The Call From \"Your Bank\"",
       "widgetType": "reading",
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Here is a made-up story. Emeka's phone rings. A calm, polite voice says: \"This is your bank's security team. Someone is trying to take money from your account. We can stop it, but we need your help right now.\"",
+          "The caller knows Emeka's name. A text arrives with a six-digit code. \"Read it to me,\" says the caller, \"so we can block the thief.\""
+        ]
+      }
+    },
+    {
+      "id": "l2-s2",
+      "title": "The Secrets That Move Your Money",
+      "widgetType": "reading",
       "aiTutor": {
-        "recap": "This lesson covers the scams that reach you by call, text or chat, and the one code you must never share. The thief cannot approve a transfer without your OTP, so the whole trick is to get you to give it away.",
-        "example": "Emeka's real bank sends an OTP only when he starts a payment himself. The call came first, and the code arrived while the caller was talking. That order is the clue: a code you did not ask for means someone else is trying to act as you.",
-        "watchOut": "The caller sounds calm and knows your name, and may even know the last digits of your account. None of that proves they work for your bank, because such details can be bought or stolen.",
-        "tryThis": "Look at your bank's official app or card. Find the customer care number printed there and save it in your phone under a name you will recognise.",
+        "recap": "A PIN, password or OTP proves it is you. Give it to someone and they become you.",
         "walkThrough": {
-          "title": "The call from \"your bank\", step by step",
+          "title": "How one code empties an account",
           "steps": [
-            "The call comes first. Emeka's phone rings and a calm voice says it is his bank's security team.",
-            "A code arrives while they talk. He did not ask for it. That is the clue: a code you did not request means someone else is trying to act as you.",
-            "The caller asks him to read the code out. This is the whole trick, because the code approves the thief's transfer.",
-            "What he should do: hang up, then call the number on his card.",
-            "What he gets: the real bank confirms there is no problem, and his money stays where it is."
+            "The thief already has some of your details and starts a transfer.",
+            "Your bank sends an OTP to your phone to check that it is you.",
+            "The thief calls and asks you to read the code, with an urgent story.",
+            "If you hang up, the transfer cannot be approved with that code."
           ]
         }
       },
       "glossary": [
         {
-          "term": "OTP",
-          "definition": "One-Time Password: a short code sent to your phone to confirm it is really you. Anyone who has it can act as you, so it is never shared.",
-          "example": "You send money in your bank app and get an OTP by text. You type it in yourself. If a caller asks you to read it out, they are trying to approve their own payment."
+          "term": "PIN",
+          "definition": "A short secret number used with your card or banking app."
         },
         {
-          "term": "PIN",
-          "definition": "Personal Identification Number: the secret number that lets you use your card or account. Only you should ever know it.",
-          "example": "A real bank never calls to ask for your PIN. If you hear \"please confirm your PIN\", it is a scam."
+          "term": "OTP",
+          "definition": "One-time password: a code sent to you to approve a single action."
         }
       ],
       "widgetData": {
         "paragraphs": [
-          "Made-up story: Emeka's phone rings. \"This is your bank's security team. Someone is trying to take money from your account. We will stop it, but we just sent you a code. Read it to me now.\"",
-          "The code is an OTP, a one-time password. Its only job is to prove that you are approving something. When Emeka reads it out, he is approving the thief's transfer himself.",
-          "Remember this rule: an OTP, a PIN or a password is for your eyes only. Nobody who is really helping you needs it, not a bank, not a company, not the police.",
-          "Scammers also send fake alerts: texts that look like your bank saying money has arrived, when nothing has. Sellers are a common target. Only the balance in your own bank app shows what really arrived."
+          "A PIN is the short secret number for your card or banking app. A password opens an account. An OTP, or one-time password, is a code sent to you to approve one action, such as a payment or a new sign-in.",
+          "Reading out an OTP is like signing for someone. Emeka would not be blocking a thief. Emeka would be approving the thief.",
+          "The rule: nobody who is really helping you needs your PIN, password or OTP."
         ]
       }
     },
     {
-      "id": "screen-2-call",
+      "id": "l2-s3",
       "title": "Answer the Call",
       "widgetType": "conversation",
-      "aiTutor": {
-        "explain": "Ask two questions: who started this call, and what does the caller want from me? A caller who starts the conversation and wants a code is the opposite of how a real bank works. Hanging up and calling back puts you in control.",
-        "watchOut": "Do not stay on the line to \"verify\" them. Scammers are skilled at sounding sure, and a long conversation gives them more chances to pressure you."
-      },
       "glossary": [],
       "widgetData": {
         "instruction": "This is a made-up call. Tap the reply you would give.",
@@ -138,158 +141,176 @@
           }
         ],
         "explanation": "You do not need to prove a caller is lying. Hang up, then call back on a number you found yourself.",
-        "bonusFact": "Scammers can make a call look like it comes from a trusted number, so the number on your screen proves nothing. That is why you call back yourself, on a number from your card or official app."
+        "bonusFact": "A caller who is truly from your bank will not mind you calling back."
       }
     },
     {
-      "id": "screen-3-diagram",
-      "title": "Anatomy of a Phishing Message",
-      "widgetType": "diagramExplorer",
-      "aiTutor": {
-        "explain": "Tap each part of the message. A scam message usually has all four, and finding any two is enough reason to stop and check another way.",
-        "example": "\"FIRST-BANK: Your account will be blocked in 1 hour. Confirm your PIN at bit.ly/xyz.\" It has a look-alike sender, a deadline, a link and a request for a secret.",
-        "watchOut": "Short links hide where they lead. A link that looks harmless can still open a copy of your bank's login page.",
-        "tryThis": "Open a recent bank text you trust. Notice how it names a specific transaction and asks you to do nothing urgent."
-      },
+      "id": "l2-s4",
+      "title": "When Your Phone Line Is the Target",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "SIM swap",
+          "definition": "Moving your phone number to another SIM card. Criminals who do this receive your calls and codes."
+        },
+        {
+          "term": "Dial code",
+          "definition": "A short code you dial, starting with * and ending with #, that makes your phone or bank do something."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Your phone number receives your codes. In a SIM swap, a criminal gets your number moved to a SIM card they hold, so your calls and codes go to them.",
+          "A warning sign: your phone suddenly loses network while others on the same network still have it. Contact your network provider and your bank from another phone.",
+          "Be careful with a dial code, such as the ones that start with * and end with #. Do not dial one because a caller told you to. It can move money or change a setting on your phone."
+        ]
+      }
+    },
+    {
+      "id": "l2-s5",
+      "title": "The Silent Phone",
+      "widgetType": "choice",
       "glossary": [],
       "widgetData": {
-        "instruction": "Tap every part of this fake message to see the warning sign:",
-        "diagramSvg": "<svg viewBox='0 0 380 106' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='8' width='360' height='90' rx='12' fill='#f1f5f9' stroke='#64748b' stroke-width='2'/><rect x='24' y='20' width='160' height='28' rx='6' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='104' y='39' font-size='12' text-anchor='middle' fill='#0369a1' font-weight='bold'>1. Sender</text><rect x='196' y='20' width='160' height='28' rx='6' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='276' y='39' font-size='12' text-anchor='middle' fill='#92400e' font-weight='bold'>2. Deadline</text><rect x='24' y='58' width='160' height='28' rx='6' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='104' y='77' font-size='12' text-anchor='middle' fill='#991b1b' font-weight='bold'>3. Link</text><rect x='196' y='58' width='160' height='28' rx='6' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='276' y='77' font-size='12' text-anchor='middle' fill='#15803d' font-weight='bold'>4. The ask</text></svg>",
-        "nodes": [
+        "question": "Your phone has shown no network all afternoon. Your friend on the same network is making calls. What should you do?",
+        "isMultiSelect": false,
+        "options": [
           {
-            "id": "node-sender",
-            "label": "1. Sender",
-            "title": "The sender looks right but is not",
-            "definition": "The name may match your bank, but the number or address behind it is different, or is a plain personal number or a free email address. Display names are easy to fake.",
-            "bonusFact": "Faking how a sender looks is called spoofing. It is cheap and common, so judge the message by what it asks, not by who it claims to be."
+            "id": "opt-1",
+            "text": "Wait until tomorrow."
           },
           {
-            "id": "node-deadline",
-            "label": "2. Deadline",
-            "title": "A deadline to rush you",
-            "definition": "\"Your account will be blocked in one hour\". The deadline is the urgency lever from lesson 1.",
-            "bonusFact": "Real banks do not freeze your account over a text that expires in minutes. A genuine problem gives you time to check properly."
+            "id": "opt-2",
+            "text": "Use another phone to contact your network and your bank."
           },
           {
-            "id": "node-link",
-            "label": "3. Link",
-            "title": "A link to a fake page",
-            "definition": "The link leads to a copy of a real login page. Whatever you type goes straight to the scammer. A short or odd-looking address is a red flag.",
-            "bonusFact": "Open your bank's own app or type its address yourself, instead of tapping a link in a message."
-          },
-          {
-            "id": "node-ask",
-            "label": "4. The ask",
-            "title": "A request for secrets",
-            "definition": "Your PIN, OTP, password, card number or ID numbers such as your BVN. A real organisation can see what it needs without asking you to type or read out your secrets.",
-            "bonusFact": "If a message asks for a secret, treat it as a scam until you have checked another way."
+            "id": "opt-3",
+            "text": "Reply to a text that asks you to confirm your PIN."
           }
         ],
-        "completionMessage": "You have inspected all four parts of a phishing message.",
-        "completionBonusFact": "Check the sender, the deadline, the link and the ask. Two or more warning signs is enough to stop, and one is worth a second look."
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "A sudden loss of service can mean your number has been moved. Acting early gives your network and bank a chance to stop it.",
+        "bonusFact": "Keep your bank's number written somewhere other than your phone."
       }
     },
     {
-      "id": "screen-4-swipe",
-      "title": "Alert or Trap?",
+      "id": "l2-s6",
+      "title": "A Stranger Inside Your Screen",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Screen sharing",
+          "definition": "Letting another person see what is on your screen."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A caller says a transfer failed and offers to fix it. They ask you to install an app.",
+          "A screen sharing or remote access app lets another person see your screen, and sometimes control your phone. These apps have honest uses, but not for a stranger who rang you. An app file sent by link or chat, often ending in .apk, also skips the checks of your app store.",
+          "Never install anything because a caller asked. If you already did: turn off your internet, remove the app, then call your bank from another phone and change your passwords."
+        ]
+      }
+    },
+    {
+      "id": "l2-s7",
+      "title": "Warning Signs on a Call",
+      "widgetType": "diagramExplorer",
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap each warning sign:",
+        "diagramSvg": "<svg viewBox='0 0 380 100' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='5' y='15' width='85' height='70' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='47' y='55' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>Secrets</text><rect x='100' y='15' width='85' height='70' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='142' y='55' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>Install</text><rect x='195' y='15' width='85' height='70' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='237' y='55' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>Dial</text><rect x='290' y='15' width='85' height='70' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='332' y='55' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>Stay on</text></svg>",
+        "nodes": [
+          {
+            "id": "node-1",
+            "label": "Secrets",
+            "title": "\"Read me the code\"",
+            "definition": "A request for a PIN, password or OTP. End the call."
+          },
+          {
+            "id": "node-2",
+            "label": "Install",
+            "title": "\"Install this app\"",
+            "definition": "A request to add an app or open a file. It can give them your screen."
+          },
+          {
+            "id": "node-3",
+            "label": "Dial",
+            "title": "\"Dial this code\"",
+            "definition": "A request to dial a code you do not understand."
+          },
+          {
+            "id": "node-4",
+            "label": "Stay on",
+            "title": "\"Do not hang up\"",
+            "definition": "Being told to stay on the line, or to tell nobody. Hanging up is exactly what protects you."
+          }
+        ],
+        "completionMessage": "Any one of these is reason enough to hang up."
+      }
+    },
+    {
+      "id": "l2-s8",
+      "title": "Trust the Caller?",
       "widgetType": "swipeDeck",
-      "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Think about what proves that money has really arrived, and who you can trust to confirm it.",
-        "tryThis": "For each statement, ask: what could go wrong if I believed this without checking another way?"
-      },
       "glossary": [],
       "widgetData": {
         "instruction": "Is each statement true or false?",
         "cards": [
           {
             "id": "c1",
-            "statement": "A text that says money has arrived is proof that it arrived.",
+            "statement": "If a caller knows your name and part of your card number, they are from your bank.",
             "isTrue": false,
-            "explanation": "Fake credit alerts are used against sellers. Check your balance in your own bank app before you hand over goods.",
-            "bonusFact": "Wait for the balance in your own bank app, not the text, before you release goods."
+            "explanation": "Details can be stolen or guessed.",
+            "bonusFact": "Treat a caller who knows your details as unproven, not as trusted."
           },
           {
             "id": "c2",
-            "statement": "You should never share your OTP, PIN or password with anyone who contacts you.",
+            "statement": "It is fine to hang up on someone who says they are from your bank.",
             "isTrue": true,
-            "explanation": "These secrets exist so that only you can approve things. Sharing them hands your account to someone else.",
-            "bonusFact": "Your bank does not need your OTP from you. If someone asks for it, it is not your bank."
+            "explanation": "A real bank will still be there when you call back.",
+            "bonusFact": "Hanging up is not rude when your money is at risk."
           },
           {
             "id": "c3",
-            "statement": "A link is safe if the message looks professional and has a logo.",
+            "statement": "A support caller may ask you to install a screen sharing app, and you should agree.",
             "isTrue": false,
-            "explanation": "Logos and polished wording are easy to copy. Judge the sender, the link and the ask instead.",
-            "bonusFact": "Open the official app, or type the website address yourself, instead of tapping the link."
-          },
-          {
-            "id": "c4",
-            "statement": "If someone you know sends an odd message asking for money, call them on their usual number to check.",
-            "isTrue": true,
-            "explanation": "Accounts can be taken over, and numbers can be copied. A call to the real person settles it.",
-            "bonusFact": "Agree a family code word for money requests, so you can quickly tell the real person."
+            "explanation": "Do not give a caller sight of your screen.",
+            "bonusFact": "Ask for help only through a number or app you found yourself."
           }
         ]
       }
     },
     {
-      "id": "screen-5-match",
-      "title": "Match the Warning Sign",
-      "widgetType": "matchPairs",
-      "aiTutor": {
-        "review": "Match each situation to the safer response. Notice the pattern: in every case you stop using the channel the scammer gave you, and check through one you chose yourself.",
-        "watchOut": "Do not reply to the message to ask if it is real. A scammer will simply say yes."
-      },
+      "id": "l2-s9",
+      "title": "If Money Has Already Moved",
+      "widgetType": "reading",
       "glossary": [],
       "widgetData": {
-        "instruction": "Match each situation to the safest response:",
-        "pairs": [
-          {
-            "id": "p1",
-            "left": "A text with a link says your account is blocked",
-            "right": "Open your bank's own app instead"
-          },
-          {
-            "id": "p2",
-            "left": "A caller asks you to read out a code",
-            "right": "Hang up and call the bank yourself"
-          },
-          {
-            "id": "p3",
-            "left": "A buyer shows you a credit alert text",
-            "right": "Check your balance in your app"
-          },
-          {
-            "id": "p4",
-            "left": "A friend's chat asks you urgently for money",
-            "right": "Phone your friend on their usual number"
-          }
-        ],
-        "explanation": "In each case you stop using the channel the scammer gave you, and check through one you chose yourself.",
-        "bonusFact": "Save your bank's official number in your phone now, so you do not have to search for it in a hurry."
+        "paragraphs": [
+          "Call your bank immediately. Ask them to block the account or card, and note the time of your call.",
+          "In Nigeria, if your bank does not resolve your complaint within two weeks, you can take it to the Central Bank of Nigeria at cpd@cbn.gov.ng, with proof that you complained to the bank first. Elsewhere, use the equivalent body in your country. Never include your PIN or passwords."
+        ]
       }
     },
     {
-      "id": "screen-6-cloze",
-      "title": "The Golden Rule",
+      "id": "l2-s10",
+      "title": "Call Back Safely",
       "widgetType": "cloze",
-      "aiTutor": {
-        "review": "One rule covers the whole lesson. It has no exceptions, which makes it easy to remember and easy to teach to someone else.",
-        "tryThis": "Tell one person who is not online much that a bank will never ask for their OTP or PIN."
-      },
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the rule:",
-        "template": "Your OTP, PIN and password are for your eyes only, so {blank} should ever be told them.",
+        "template": "When a caller asks for a code, hang up and call back using a number {blank}.",
         "options": [
-          "nobody",
-          "only the bank",
-          "only family",
-          "only support staff"
+          "you found yourself",
+          "the caller gave you",
+          "sent in a text",
+          "shown on your screen"
         ],
-        "correctAnswer": "nobody",
-        "explanation": "Anyone who really helps you can do it without your secrets. Anyone who asks for them, however politely, is a risk.",
-        "bonusFact": "Changing your PIN or password right away limits the damage if you ever shared one by mistake. Then tell your bank what happened."
+        "correctAnswer": "you found yourself",
+        "explanation": "Use the number on your card, in the official app or on the official website.",
+        "bonusFact": "A number you found yourself is the one thing the caller could not choose for you."
       }
     }
   ]

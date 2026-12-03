@@ -1,237 +1,267 @@
 {
   "slug": "03-too-good-to-be-true",
-  "title": "Investment, Loan and Job Scams",
-  "chapterId": "ch1",
+  "title": "Easy Money and Fake Investments",
+  "chapterId": "ch2",
   "keyTerms": [
+    "Task scam",
+    "Ponzi scheme",
     "Guaranteed returns",
-    "Advance fee",
-    "Pyramid scheme",
-    "Loan app"
+    "Trading dashboard"
   ],
-  "intro": "See how investment schemes, loan offers and job ads use the same pay-first trap, and learn the warning signs that give them away.",
+  "intro": "Paid tasks, doubled money and trading profits on a screen: learn the pattern behind them and the habit that protects you.",
   "recap": [
-    "Promises of fast, guaranteed returns are a warning sign. Early payouts come from later joiners' money.",
-    "A real employer pays you. A fee for training or a uniform before you start is a scam pattern.",
-    "A fee before a loan arrives is the trap. A real lender states every charge before you agree.",
-    "Screenshots of other people's payouts prove nothing about the next person."
+    "Never pay to earn.",
+    "A small first payout can be bait.",
+    "Guaranteed high returns are a warning sign, and numbers on a screen are not money.",
+    "Check that an investment company is registered, using the regulator's own website.",
+    "Do this today: tell one person how paid-task scams work."
   ],
   "screens": [
     {
-      "id": "screen-1-reading",
-      "title": "The Offer That Feels Perfect",
+      "id": "l6-s1",
+      "title": "Paid to Like Videos",
       "widgetType": "reading",
-      "aiTutor": {
-        "recap": "These scams use greed and hope. They offer money, a loan or a job, and ask for something first. The early payouts are real so that you will believe the rest.",
-        "example": "Bisi sees friends posting that they were paid. She puts in 20,000 naira, and the first payout arrives. She then adds 100,000 naira from her savings. The second payout never comes, and the organiser's phone is off.",
-        "watchOut": "Seeing people you know get paid feels like proof. It is not, because early payouts are the show that brings in later money.",
-        "tryThis": "Next time you see an offer, ask: who pays whom, and when? If you pay first and the promise comes later, stop."
-      },
       "glossary": [
         {
-          "term": "Bait",
-          "definition": "Something attractive used to draw you in. In these scams, the early payouts and the promised returns are the bait.",
-          "example": "Being paid 40,000 naira once is the bait. The hook is the much larger amount you are then asked to put in."
-        },
-        {
-          "term": "Scheme",
-          "definition": "A planned way of making money. A pyramid scheme pays earlier members with the money of newer members, so it lasts only while new people keep joining.",
-          "example": "A scheme that cannot explain where its profit comes from, only that \"people are joining\", is a warning sign."
+          "term": "Task scam",
+          "definition": "A fake job that pays a little for easy tasks, then asks you to deposit money to continue or withdraw."
         }
       ],
       "widgetData": {
         "paragraphs": [
-          "Made-up story: Bisi is told, \"Put in 20,000 naira and in two weeks you get 40,000. Many people already did it. Here are their screenshots.\" The first few people really are paid. That is the bait. Real investments can lose money, so a promise of guaranteed returns with no risk is a warning sign.",
-          "Those early payments come from the money of the people who joined next. When not enough new people join, the scheme stops paying and the organiser disappears.",
-          "Loans and jobs have their own version. \"You are approved for a loan, pay a processing fee first.\" \"You are hired, pay for your uniform and training.\" The pattern is the same: pay first, receive nothing.",
-          "Be careful with loan apps too. Some ask to see your contacts and photos, then use them to shame or pressure borrowers. Before you install one, check what it asks permission to use, what its reviews say, and who runs it."
+          "Here is a made-up story. A stranger offers Tunde money for liking videos. Tunde likes five and receives 1,000 naira. It is real money, so the offer feels real.",
+          "Next comes a \"VIP task\": deposit 10,000 and get 15,000 back. Then a bigger one. When Tunde asks to withdraw, there is always one more deposit first.",
+          "This is a task scam. The small payment was bait."
         ]
       }
     },
     {
-      "id": "screen-2-diagram",
-      "title": "How a \"Double Your Money\" Scheme Works",
-      "widgetType": "diagramExplorer",
-      "aiTutor": {
-        "explain": "Tap each step to see where the money really comes from. Follow one naira from the new member's pocket to the early member's payout. No profit is made along the way.",
-        "example": "Ten people each pay 20,000 naira, so 200,000 naira goes in. If the organiser promises to double it, 400,000 naira is owed. The money is never there, so the last people lose everything.",
-        "watchOut": "A scheme can look healthy for months. The collapse comes when new members stop joining, and nobody can say when that will be.",
-        "walkThrough": {
-          "title": "Following 100,000 naira through a \"double your money\" scheme",
-          "steps": [
-            "Ten friends each pay in 10,000 naira. The organiser now holds 100,000 naira and promises to double it.",
-            "The first two friends are paid 20,000 naira each. That money comes from the other eight friends' payments, not from any profit.",
-            "The two paid friends tell everyone, and more people join. The scheme now looks real.",
-            "Newcomers slow down. There is not enough money to pay everyone what was promised.",
-            "The organiser's phone goes silent. The last people in lose what they paid.",
-            "What to do instead: before paying, ask where the profit really comes from. If the only answer is \"more people joining\", walk away."
-          ]
-        }
-      },
+      "id": "l6-s2",
+      "title": "The Task Chat",
+      "widgetType": "conversation",
       "glossary": [],
       "widgetData": {
-        "instruction": "Tap each step to see how the scheme runs:",
-        "diagramSvg": "<svg viewBox='0 0 380 120' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='30' width='100' height='60' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='60' y='65' font-size='13' text-anchor='middle' fill='#15803d' font-weight='bold'>1. Joiners</text><line x1='112' y1='60' x2='134' y2='60' stroke='#64748b' stroke-width='2'/><polygon points='134,55 142,60 134,65' fill='#64748b'/><rect x='140' y='30' width='100' height='60' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='65' font-size='13' text-anchor='middle' fill='#92400e' font-weight='bold'>2. Payouts</text><line x1='242' y1='60' x2='264' y2='60' stroke='#64748b' stroke-width='2'/><polygon points='264,55 272,60 264,65' fill='#64748b'/><rect x='270' y='30' width='100' height='60' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='320' y='65' font-size='13' text-anchor='middle' fill='#991b1b' font-weight='bold'>3. Collapse</text></svg>",
-        "nodes": [
+        "instruction": "These messages are made up. Tap your reply.",
+        "caller": "Chat: Recruiter",
+        "turns": [
           {
-            "id": "node-joiners",
-            "label": "1. Joiners",
-            "title": "People pay in",
-            "definition": "Each new person pays money to join, hoping to double it. The organiser keeps all of it in one place.",
-            "bonusFact": "The scheme needs a steady stream of new people to survive."
+            "id": "turn-1",
+            "line": "Congratulations! You earned 1,000. Ready for the VIP task? Deposit 10,000 and receive 15,000 today.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Deposit, since they already paid me once",
+                "isBest": false,
+                "feedback": "The first payment was there to win this deposit."
+              },
+              {
+                "id": "b",
+                "text": "Refuse and stop. Real work does not ask me to pay",
+                "isBest": true,
+                "feedback": "Paying to earn is the sign to leave."
+              }
+            ]
           },
           {
-            "id": "node-payouts",
-            "label": "2. Payouts",
-            "title": "Early members are paid",
-            "definition": "A few early members get paid, and they tell everyone. Their payment is made from the money of later joiners, not from any real profit.",
-            "bonusFact": "Early payouts are a show. They make the scheme look real and bring in more people."
-          },
-          {
-            "id": "node-collapse",
-            "label": "3. Collapse",
-            "title": "The money runs out",
-            "definition": "New joiners slow down and there is not enough to pay everyone. The scheme stops, and the latest members lose what they paid.",
-            "bonusFact": "The later you join, the more likely you are to lose, and the people you brought in lose too."
+            "id": "turn-2",
+            "line": "Your money is locked! Deposit 25,000 more to unlock your 40,000.",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Block them and keep the messages",
+                "isBest": true,
+                "feedback": "More payments only add to the loss. Keep evidence and report."
+              },
+              {
+                "id": "b",
+                "text": "Pay one last time to get it all back",
+                "isBest": false,
+                "feedback": "There is usually another fee after this one."
+              }
+            ]
           }
         ],
-        "completionMessage": "You have followed the scheme from first payment to collapse.",
-        "completionBonusFact": "Real investments can lose money and never promise to double it quickly. A promise of no risk is a warning on its own, and so is pressure to bring in friends."
+        "explanation": "Never pay to earn, and never pay to unlock your own money.",
+        "bonusFact": "If you already paid, tell your bank quickly, with the account numbers you sent money to."
       }
     },
     {
-      "id": "screen-3-choice",
-      "title": "Spot the Red Flag",
-      "widgetType": "choice",
+      "id": "l6-s3",
+      "title": "Double Your Money",
+      "widgetType": "reading",
       "aiTutor": {
-        "explain": "Look for the part of the offer that cannot be true in real life. Platforms and minimum amounts vary, but nobody can guarantee a high return with no risk.",
-        "watchOut": "A professional look, a registered-sounding name and a long list of testimonials are all easy to fake. They are not the red flag, and they are not proof either."
+        "recap": "Early payouts do not prove a scheme is real. They are how it grows.",
+        "walkThrough": {
+          "title": "Why screenshots mislead",
+          "steps": [
+            "Ten people join and their money is collected.",
+            "The first two are paid from the other eight's money.",
+            "Those two post screenshots, and many more join.",
+            "Joining slows, payments stop, and most people lose."
+          ]
+        }
       },
+      "glossary": [
+        {
+          "term": "Ponzi scheme",
+          "definition": "A scheme that pays earlier members with money from newer members, until it collapses."
+        },
+        {
+          "term": "Guaranteed returns",
+          "definition": "A promise that you will certainly earn a stated profit."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "\"Put in 20,000 and get 40,000 in two weeks.\" The first people really are paid, and they show screenshots.",
+          "In a Ponzi scheme, early payments come from the money of people who joined later. When new joiners run out, payments stop and the organiser disappears. Promises of guaranteed returns, high and with no risk, are a warning sign. Real investments can lose money."
+        ]
+      }
+    },
+    {
+      "id": "l6-s4",
+      "title": "How the Money Moves",
+      "widgetType": "diagramExplorer",
       "glossary": [],
       "widgetData": {
-        "question": "An advert says: \"Invest 50,000 naira and earn 30% every week, guaranteed, with zero risk.\" What is the biggest red flag?",
+        "instruction": "Tap each step:",
+        "diagramSvg": "<svg viewBox='0 0 380 100' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='5' y='15' width='85' height='70' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='47' y='55' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>Join</text><rect x='100' y='15' width='85' height='70' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='142' y='55' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>Pay</text><rect x='195' y='15' width='85' height='70' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='237' y='55' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>Share</text><rect x='290' y='15' width='85' height='70' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='332' y='55' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>Stop</text></svg>",
+        "nodes": [
+          {
+            "id": "node-1",
+            "label": "Join",
+            "title": "People pay in",
+            "definition": "Each new member sends money, hoping for more back."
+          },
+          {
+            "id": "node-2",
+            "label": "Pay",
+            "title": "Early members are paid",
+            "definition": "Their payment comes from newer members, not from any business."
+          },
+          {
+            "id": "node-3",
+            "label": "Share",
+            "title": "The proof spreads",
+            "definition": "Screenshots and friends' stories bring more people."
+          },
+          {
+            "id": "node-4",
+            "label": "Stop",
+            "title": "It collapses",
+            "definition": "New money slows, withdrawals fail and the organiser is gone."
+          }
+        ],
+        "completionMessage": "A friend who was paid is not proof. The friend may simply have joined early."
+      }
+    },
+    {
+      "id": "l6-s5",
+      "title": "Spot the Red Flag",
+      "widgetType": "choice",
+      "glossary": [],
+      "widgetData": {
+        "question": "An advert says: \"Invest 50,000 and earn 30% every week, guaranteed, zero risk.\" What is the biggest warning sign?",
         "isMultiSelect": false,
         "options": [
           {
             "id": "opt-1",
-            "text": "A guaranteed, very high, weekly return with zero risk."
-          },
-          {
-            "id": "opt-2",
             "text": "It is advertised on social media."
           },
           {
+            "id": "opt-2",
+            "text": "The minimum is 50,000."
+          },
+          {
             "id": "opt-3",
-            "text": "The minimum amount is 50,000 naira."
+            "text": "A very high weekly return that is guaranteed."
           }
         ],
         "correctOptionIds": [
-          "opt-1"
+          "opt-3"
         ],
-        "explanation": "Real investments carry risk, and nobody can guarantee high weekly returns. The promise is the trap, not the platform or the amount. If the offer sounds too good to need any risk, assume the risk is yours.",
-        "bonusFact": "The higher the promised return, the higher the chance that the promise is false. A fair rule: if you cannot explain how they make the money, do not give them yours."
+        "explanation": "No honest investment can promise a very high return with certainty.",
+        "bonusFact": "If you must hurry to join, treat that as one more warning."
       }
     },
     {
-      "id": "screen-4-swipe",
-      "title": "Loan or Job: Real or Scam?",
+      "id": "l6-s6",
+      "title": "Profit on a Screen",
+      "widgetType": "reading",
+      "glossary": [
+        {
+          "term": "Trading dashboard",
+          "definition": "A page that shows your investment and profit. A fake one can show any figure."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A \"mentor\" or an online partner shows you a trading dashboard: a page where your money seems to grow daily. Whoever built the page can type any number on it.",
+          "The trap shows when you try to withdraw: a tax, a fee or a minimum deposit appears first. Be extra careful when the person who introduced it is someone you have only met online."
+        ]
+      }
+    },
+    {
+      "id": "l6-s7",
+      "title": "Check Before You Invest",
+      "widgetType": "reading",
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "In Nigeria, only companies registered with the Securities and Exchange Commission (SEC) may collect money for investment. Check on the SEC's own website, sec.gov.ng, which you type yourself. Elsewhere, use your country's equivalent regulator.",
+          "A certificate picture sent to you proves nothing. Registration also does not guarantee profit."
+        ]
+      }
+    },
+    {
+      "id": "l6-s8",
+      "title": "True or False?",
       "widgetType": "swipeDeck",
-      "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Ask yourself who is paying whom, and when. The pattern in every scam here is that you pay first.",
-        "tryThis": "For each card, say out loud what the scammer gets and what you get. If you get a promise and they get money, stop."
-      },
       "glossary": [],
       "widgetData": {
         "instruction": "Is each statement true or false?",
         "cards": [
           {
             "id": "c1",
-            "statement": "A real employer asks you to pay a \"training\" or \"uniform\" fee before you start work.",
+            "statement": "Receiving one small payment proves a task job is genuine.",
             "isTrue": false,
-            "explanation": "Employers pay you. Being asked to pay first is the advance fee pattern.",
-            "bonusFact": "Search the company's name with the word \"scam\", and ask someone you trust before you pay anything."
+            "explanation": "It can be bait for a bigger deposit.",
+            "bonusFact": "Judge by what they ask next."
           },
           {
             "id": "c2",
-            "statement": "A loan app that wants access to your contacts and photos is worth checking carefully before you install it.",
-            "isTrue": true,
-            "explanation": "Some loan apps misuse contacts to shame or pressure borrowers. Read what permissions it asks for and why, and look at its reviews and who runs it.",
-            "bonusFact": "Before you install an app, check who made it and what it asks permission to use."
+            "statement": "A friend being paid proves an investment is safe.",
+            "isTrue": false,
+            "explanation": "Early members of a Ponzi scheme are often paid.",
+            "bonusFact": "Ask where the profit comes from."
           },
           {
             "id": "c3",
-            "statement": "A \"loan approved\" message that asks for a fee before sending the money is a good sign.",
-            "isTrue": false,
-            "explanation": "A fee before the money is the trap. A real lender states every charge clearly before you agree, and does not ask you to send money first.",
-            "bonusFact": "Ask for the full cost of the loan in writing before you agree to anything."
-          },
-          {
-            "id": "c4",
-            "statement": "Screenshots of other people's payouts prove an investment is real.",
-            "isTrue": false,
-            "explanation": "Screenshots are easy to fake or to take from a few early members. They prove nothing about the next person.",
-            "bonusFact": "Check the company with the official regulator yourself, not through a link the promoter sent."
+            "statement": "Being asked for a fee before you can withdraw is a warning sign.",
+            "isTrue": true,
+            "explanation": "It is a common way to take more money.",
+            "bonusFact": "Stop paying and keep the evidence."
           }
         ]
       }
     },
     {
-      "id": "screen-5-match",
-      "title": "Match the Scam to Its Red Flag",
-      "widgetType": "matchPairs",
-      "aiTutor": {
-        "review": "Match each scam type to the red flag that gives it away. All four have the same skeleton: a good-sounding promise, then a request for money or details before anything arrives.",
-        "watchOut": "A prize draw you never entered is a different trick from an investment, but both ask you to pay before you receive."
-      },
-      "glossary": [],
-      "widgetData": {
-        "instruction": "Match each scam type to its red flag:",
-        "pairs": [
-          {
-            "id": "p1",
-            "left": "Fake investment",
-            "right": "Guaranteed high returns, no risk"
-          },
-          {
-            "id": "p2",
-            "left": "Fake loan offer",
-            "right": "A fee to pay before you get the money"
-          },
-          {
-            "id": "p3",
-            "left": "Fake job offer",
-            "right": "You are hired but must pay first"
-          },
-          {
-            "id": "p4",
-            "left": "Fake prize draw",
-            "right": "You won a draw you never entered"
-          }
-        ],
-        "explanation": "Each one gives you something good in words and asks for money or details before you receive anything.",
-        "bonusFact": "One question covers all of these: am I being asked to pay before I receive anything? If so, stop and check."
-      }
-    },
-    {
-      "id": "screen-6-cloze",
-      "title": "A Simple Test",
+      "id": "l6-s9",
+      "title": "The One Habit",
       "widgetType": "cloze",
-      "aiTutor": {
-        "review": "Finish the sentence with the word that every investment promise leans on, and notice why that word should make you cautious rather than excited.",
-        "tryThis": "Write down one offer you have heard about. Next to it, write who guarantees the return and what happens if they do not pay."
-      },
       "glossary": [],
       "widgetData": {
-        "prompt": "Complete the statement:",
-        "template": "Be careful when anyone promises {blank} returns with no risk.",
+        "prompt": "Complete the habit:",
+        "template": "Never {blank} to earn.",
         "options": [
-          "guaranteed",
-          "slow",
-          "small",
-          "honest"
+          "pay",
+          "work",
+          "ask",
+          "read"
         ],
-        "correctAnswer": "guaranteed",
-        "explanation": "Every real investment can lose money. A guarantee of high returns is a promise nobody can keep, so the promise itself is the warning.",
-        "bonusFact": "Before you pay anyone, ask a trusted person who has no stake in the deal what they think. A calm second opinion is often enough to break the spell."
+        "correctAnswer": "pay",
+        "explanation": "A job or task that needs your deposit first is taking money from you, not giving it.",
+        "bonusFact": "Warn friends who are posting about a quick-money group, kindly and in private."
       }
     }
   ]
