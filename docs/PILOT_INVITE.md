@@ -14,7 +14,7 @@ Before you send: the courses are live at https://learn.asejik.com. Check the lin
 >
 > Try one course here: https://learn.asejik.com
 >
-> When you are done, please give me 3 minutes of feedback here: [FEEDBACK FORM LINK]
+> When you are done, please give me 3 minutes of feedback here: https://forms.gle/LDiWLmzEBmnkKSSS9
 >
 > It is still a pilot, so tell me anything that is confusing, wrong or slow. Thank you!
 
@@ -34,7 +34,7 @@ Before you send: the courses are live at https://learn.asejik.com. Check the lin
 >
 > Please try one of them, any lesson you like: https://learn.asejik.com
 >
-> Then give me about 3 minutes of honest feedback here: [FEEDBACK FORM LINK]
+> Then give me about 3 minutes of honest feedback here: https://forms.gle/LDiWLmzEBmnkKSSS9
 >
 > Do not worry about being polite. If something is confusing, wrong or slow, that is exactly what I need to know.
 >
@@ -43,7 +43,7 @@ Before you send: the courses are live at https://learn.asejik.com. Check the lin
 
 ## 3. A short reminder (send once, after 3 or 4 days, only to people who have not replied)
 
-> Hi [Name], a gentle reminder about the learning site I sent. Even one lesson and 3 minutes of feedback helps me a lot: https://learn.asejik.com  Feedback: [FEEDBACK FORM LINK]. Thank you!
+> Hi [Name], a gentle reminder about the learning site I sent. Even one lesson and 3 minutes of feedback helps me a lot: https://learn.asejik.com  Feedback: https://forms.gle/LDiWLmzEBmnkKSSS9. Thank you!
 
 ---
 
@@ -74,7 +74,7 @@ Aim for 3 minutes. Anonymous by default. Mark questions 1, 3 and 7 as required.
 3. For each row above, click **Add question** (the plus icon on the right), type the question, pick the type from the drop-down, and add the options. Switch **Required** on only where marked.
 4. Click the **Settings** tab at the top. Under **Responses**, keep **Collect email addresses** set to **Do not collect**, and turn **Limit to 1 response** off (it would force a Google sign-in).
 5. Click the **Responses** tab, then the green sheet icon (**Link to Sheets**), then **Create a new spreadsheet**. Keep that sheet private.
-6. Click **Send**, then the link icon, tick **Shorten URL**, and click **Copy**. That is the [FEEDBACK FORM LINK] for the messages above.
+6. Click **Send**, then the link icon, tick **Shorten URL**, and click **Copy**. That is the feedback form link for the messages above (the live form is https://forms.gle/LDiWLmzEBmnkKSSS9).
 7. Open the link in a private window on your phone and send yourself a test answer. Delete the test row in the sheet afterwards.
 
 ## 5. What to look for when answers come in

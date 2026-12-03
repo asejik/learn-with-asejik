@@ -7,8 +7,7 @@ import {
   AlertTriangle,
   CheckCircle2,
   ArrowRight,
-  ThumbsUp,
-  ThumbsDown,
+  MessageSquareText,
   Mail,
   User,
   ShieldCheck,
@@ -16,7 +15,7 @@ import {
 } from "lucide-react";
 import { StorageWarning } from "./StorageWarning";
 import { siteConfig } from "@/lib/config";
-import { saveLessonState, getLessonState, saveUserProfile, getUserProfile } from "@/lib/db";
+import { saveUserProfile, getUserProfile } from "@/lib/db";
 import { PrivacyDrawer } from "./PrivacyDrawer";
 import type { LessonRef } from "@/lib/courseProgress";
 
@@ -35,10 +34,6 @@ interface LessonCompletionViewProps {
 }
 
 export function LessonCompletionView({ course, lesson, nextLesson, storageFailed, privacyNotice }: LessonCompletionViewProps) {
-  // Content Rating State
-  const [rating, setRating] = useState<"thumbs-up" | "thumbs-down" | null>(null);
-  const [ratingSaved, setRatingSaved] = useState(false);
-
   // Delayed Signup Form State
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
@@ -49,15 +44,9 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
   const [signupError, setSignupError] = useState<string | null>(null);
   const [isPrivacyOpen, setIsPrivacyOpen] = useState(false);
 
-  // Load existing rating and profile from IndexedDB on mount
+  // Load the saved pilot profile from IndexedDB on mount
   useEffect(() => {
     async function loadStoredState() {
-      const state = await getLessonState(course.slug, lesson.slug);
-      if (state?.rating) {
-        setRating(state.rating);
-        setRatingSaved(true);
-      }
-
       const profile = await getUserProfile();
       if (profile?.email) {
         setFullName(profile.fullName);
@@ -71,14 +60,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
       }
     }
     loadStoredState();
-  }, [course.slug, lesson.slug]);
-
-  // Handle rating click
-  const handleRating = async (chosen: "thumbs-up" | "thumbs-down") => {
-    setRating(chosen);
-    setRatingSaved(true);
-    await saveLessonState(course.slug, lesson.slug, { rating: chosen });
-  };
+  }, []);
 
   // Handle Value-First Signup Submit
   const handleSignupSubmit = async (e: React.FormEvent) => {
@@ -175,42 +157,21 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
           </div>
         )}
 
-        {/* Content Feedback Rating */}
+        {/* Feedback form (owner's Google form). Opens in this tab, never a new one;
+            the lesson is finished and saved, and Back returns here. */}
         <div className="p-4 bg-white rounded-2xl border border-slate-200 text-center space-y-3 shadow-2xs">
-          <span className="text-sm font-bold text-slate-700 block">
-            How was this interactive lesson?
-          </span>
-          <div className="flex items-center justify-center gap-3">
-            <button
-              type="button"
-              onClick={() => handleRating("thumbs-up")}
-              className={`min-h-tap px-4 py-2 rounded-xl border text-sm font-bold transition flex items-center gap-2 active:scale-98 ${
-                rating === "thumbs-up"
-                  ? "bg-emerald-50 border-emerald-400 text-emerald-800 shadow-2xs"
-                  : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
-              }`}
-            >
-              <ThumbsUp className="w-4 h-4" />
-              <span>Great lesson</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => handleRating("thumbs-down")}
-              className={`min-h-tap px-4 py-2 rounded-xl border text-sm font-bold transition flex items-center gap-2 active:scale-98 ${
-                rating === "thumbs-down"
-                  ? "bg-amber-50 border-amber-400 text-amber-800 shadow-2xs"
-                  : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
-              }`}
-            >
-              <ThumbsDown className="w-4 h-4" />
-              <span>Needs work</span>
-            </button>
-          </div>
-          {ratingSaved && (
-            <p className="text-xs text-emerald-700 font-semibold animate-fadeIn">
-              Thank you! Your rating is saved on this phone.
-            </p>
-          )}
+          <h2 className="text-base font-bold text-slate-900">How was this lesson?</h2>
+          <p className="text-sm text-slate-600 leading-relaxed max-w-md mx-auto">
+            Tell Asejik what worked and what did not, in about 3 minutes. The form is anonymous and is for learners aged
+            18 and over. It opens a Google form; use your browser&apos;s Back button to come back here.
+          </p>
+          <a
+            href={siteConfig.feedbackFormUrl}
+            className="min-h-tap px-5 rounded-full border border-slate-300 bg-white text-sm font-bold text-slate-800 shadow-2xs transition hover:border-brand-600 hover:bg-brand-50 inline-flex items-center justify-center gap-2"
+          >
+            <MessageSquareText className="w-4 h-4 text-brand-600" aria-hidden="true" />
+            <span>Give feedback (Google form)</span>
+          </a>
         </div>
 
         {/* Value-First Delayed Signup Form */}
