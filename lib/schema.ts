@@ -200,9 +200,15 @@ export const DiagramExplorerWidgetDataSchema = z.strictObject({
   /** Shown in the blue Info panel once every step has been explored */
   completionMessage: z.string().min(1),
   completionBonusFact: z.string().optional(),
-}).superRefine((d, ctx) =>
-  noDuplicates(d.nodes.map((n) => n.id), "node id", ctx, ["nodes"])
-);
+}).superRefine((d, ctx) => {
+  noDuplicates(d.nodes.map((n) => n.id), "node id", ctx, ["nodes"]);
+  // Tapping a step highlights its shape, so every step needs one: <g data-node='node-id'>
+  for (const n of d.nodes) {
+    if (![`data-node='${n.id}'`, `data-node="${n.id}"`].some((attr) => d.diagramSvg.includes(attr))) {
+      ctx.addIssue({ code: "custom", path: ["diagramSvg"], message: `No shape with data-node='${n.id}' in the diagram` });
+    }
+  }
+});
 
 // 6. Match Pairs Widget
 export const MatchPairSchema = z.strictObject({

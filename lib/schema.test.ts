@@ -112,6 +112,19 @@ describe("content schema", () => {
     expect(issueMessages(result).join(" ")).toContain("Diagram label check");
   });
 
+  it("rejects a diagram step that has no shape to highlight", () => {
+    const diagramIndex = lesson.screens.findIndex(
+      (s: { widgetType: string }) => s.widgetType === "diagramExplorer"
+    );
+    const screens = structuredClone(lesson.screens);
+    const data = screens[diagramIndex].widgetData;
+    const id = data.nodes[0].id;
+    data.diagramSvg = data.diagramSvg.replace(`data-node='${id}'`, "");
+    const result = LessonSchema.safeParse({ ...lesson, screens });
+    expect(result.success).toBe(false);
+    expect(issueMessages(result).join(" ")).toContain(`data-node='${id}'`);
+  });
+
   it("still applies defaults", () => {
     const choice = lesson.screens.find((s: { widgetType: string }) => s.widgetType === "choice");
     const choiceData = without(choice.widgetData, "isMultiSelect");

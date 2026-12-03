@@ -454,3 +454,7 @@ Multi-step practice (calls, card decks) ends with a score such as "You got 2 of 
 ## 2026-12-03: Larger small text (pilot batch 3)
 
 No text is below 12px now, and only labels, badges and counters use 12px. Sentences, buttons and answer options are at least 14px on phones (many were 12px on phones and 14px on desktop). Diagram text is at least 12px on a 375px phone; the APIs illustration was 8.6px. Minimums recorded in docs/DESIGN.md and the course checklist, and guarded by lib/textSize.test.ts.
+
+## 2026-12-03: Light animations (pilot batch 5, part 1)
+
+Tapping a diagram step now highlights its shape and fades the others (all 12 interactive diagrams; the schema requires a shape for every step). Dashed arrows in the APIs lesson move in the direction data travels. The feedback panel, drawers, wrong-match shake and fades now animate: their class names were used before but never defined, so they did nothing. Every animation switches off when the device asks for reduced motion. CSS only, no new packages. Trial video not done (needs a real clip).

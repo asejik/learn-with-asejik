@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Check, Info, Compass, CheckCircle2 } from "lucide-react";
 import { BaseWidgetProps, ExploredHandler } from "./types";
 import { z } from "zod";
@@ -25,6 +25,16 @@ export default function DiagramExplorerWidget({
   const activeNode =
     data.nodes.find((n) => n.id === activeNodeId) || data.nodes[0];
   const allNodesVisited = data.nodes.every((n) => visitedNodeIds.includes(n.id));
+
+  // Highlight the shape of the chosen step in the diagram (see .diagram-canvas in globals.css).
+  const canvasRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const shapes = canvas.querySelectorAll<SVGElement>("[data-node]");
+    shapes.forEach((el) => el.classList.toggle("is-active", el.dataset.node === activeNode?.id));
+    canvas.classList.toggle("has-active", shapes.length > 0);
+  }, [activeNode?.id]);
 
   const handleSelectNode = (nodeId: string) => {
     setActiveNodeId(nodeId);
@@ -70,7 +80,8 @@ export default function DiagramExplorerWidget({
       {/* SVG Diagram Canvas */}
       {data.diagramSvg && (
         <div
-          className="p-3 bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-2xs"
+          ref={canvasRef}
+          className="diagram-canvas p-3 bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-2xs"
           dangerouslySetInnerHTML={{
             __html: data.diagramSvg,
           }}

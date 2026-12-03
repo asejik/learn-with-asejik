@@ -124,13 +124,15 @@ Every interactive touch target (buttons, choice options, tag pills, drawer toggl
 
 ## 6. Motion Philosophy & Durations
 
-- **Constraint**: Zero ambient or looping animations. Scrolling must maintain 60fps on low-end Mali/Adreno GPUs.
+- **Constraint**: Zero ambient or looping animations. One exception: a dashed diagram arrow marked `class='flow'` moves slowly to show which way data travels; use it only where direction is what the diagram teaches. Scrolling must maintain 60fps on low-end Mali/Adreno GPUs.
+- **Defined motions** (`tailwind.config.ts`): `animate-fadeIn` (200ms), `animate-slideUp` (feedback panel, 220ms), `animate-slideInRight` (drawers, 220ms), `animate-shake` (wrong match, 240ms). Do not use class names that are not defined there.
+- **Diagrams**: each step's shape is wrapped in `<g data-node='node-id'>`. Tapping the step highlights that shape and fades the others (`.diagram-canvas` in `app/globals.css`). The schema rejects a diagram step without a shape.
 - **Transitions**: Pure CSS hardware-accelerated transforms (`transform: translateY(...)`, `opacity`).
 - **Scale**:
   - `duration-150` (`150ms`, `ease-out`): Button taps, radio option selection, checkbox ticks.
   - `duration-250` (`250ms`, `ease-out`): Bottom-sheet slide-up, glossary drawer expansion.
   - `duration-300` (`300ms`, `ease-in-out`): Horizontal progress bar width fill.
-- **Accessibility**: All animations automatically collapse when `prefers-reduced-motion: reduce` is detected.
+- **Accessibility**: All animations and transitions switch off when `prefers-reduced-motion: reduce` is detected (rule at the end of `app/globals.css`). Nothing may depend on an animation finishing.
 
 ---
 
