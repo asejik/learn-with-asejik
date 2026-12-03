@@ -116,7 +116,7 @@ export default function ReadingWidget({
           <button
             type="button"
             onClick={onContinue}
-            className="w-full min-h-tap px-4 py-3.5 rounded-full bg-brand-600 hover:bg-brand-700 active:scale-98 text-white font-bold text-sm flex items-center justify-center gap-2 transition shadow-sm"
+            className="w-full min-h-tap px-4 py-3.5 rounded-xl bg-brand-400 hover:bg-brand-300 text-slate-900 font-bold text-sm flex items-center justify-center gap-2 transition border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
           >
             <span>Continue</span>
             <ArrowRight className="w-4 h-4" />

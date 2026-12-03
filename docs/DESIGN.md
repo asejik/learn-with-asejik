@@ -1,57 +1,60 @@
-# DESIGN SYSTEM: Warm Editorial Studio (Direction B, adopted 2026-11-25)
+# DESIGN SYSTEM: Warm and Bold, light mode of asejik.com (adopted 2026-12-03)
 
 > **Project**: Learn with Asejik  
 > **Standard**: P05 UI Design Direction  
-> **Core Archetype**: Warm editorial publication (cream paper, ink text, one terracotta accent, serif headlines, small monospace labels). Reference sites: The Neuron Academy and System Design Tutorial.  
+> **Core Archetype**: The parent site asejik.com turned to light mode: paper and ivory backgrounds, near-black ink, one gold accent, Fraunces headlines, DM Sans text. Things to tap have thick ink outlines and a solid offset shadow, like stickers.  
 > **Primary Viewport Target**: 375px Android mobile on metered data  
 > **Interactive Payload Ceiling**: < 200 KB per lesson (optional tap-to-load runtimes, e.g. a code runner, are extra and cached after first use)  
-> **Replaces**: Direction A (cold slate and cobalt). The mock the owner approved is the private Design artifact "Learn with Asejik: Design Mock".
+> **Replaces**: Warm Editorial Studio (terracotta, adopted 2026-11-25). The three directions the owner chose from are in `docs/design/directions.html` (Direction A chosen).
 
 ---
 
 ## 1. Brand Personality & Philosophy
 
-- **Personality**: Warm, clear, confident, practical. A good magazine, not a dashboard.
+- **Personality**: Warm, youthful, confident, practical. Bold like a poster, never like a template.
 - **Tone**: Plain words, short sentences. No marketing filler, no invented numbers, no testimonials or logos we do not have.
-- **Never**: purple or pink neon gradients, glassmorphism, stock photos, emoji as decoration, centred hero cards with vague copy.
-- **Core Mantra**: *Restraint beats effects.* Type, spacing and one accent colour carry the design.
+- **Never**: purple or pink neon gradients, any decorative gradient, glassmorphism, sparkle icons, stock photos, emoji as decoration, centred hero cards with vague or boastful copy ("Excellent job! You successfully..."). These read as AI-made.
+- **Core Mantra**: *Bold, not busy.* Ink outlines, one gold accent and strong type carry the design; no other effects.
 
 ---
 
 ## 2. Color System & Accessibility (WCAG 2.2 AA)
 
-Colours live in `tailwind.config.ts`; that file is the source of truth. The existing class names stay (`slate-*`, `brand-*`, `white`), and the config maps them to the warm palette, so components do not change when the palette does:
+Colours live in `tailwind.config.ts`; that file is the source of truth. The existing class names stay (`slate-*`, `brand-*`, `white`), and the config maps them to the palette:
 
-- `white` = warm card paper `#FBF7EF` (not pure white).
-- `slate-*` = the warm neutral scale below.
-- `brand-*` = terracotta.
+- `white` = card white `#FFFFFF`.
+- `slate-*` = the warm neutral scale below (asejik.com's ink and ivory).
+- `brand-*` = gold.
 
-### 2.1 Surfaces & Ink (measured contrast against page paper `#F6EFE3`)
+### 2.1 Surfaces & Ink (measured contrast against page paper `#FBF8F2`)
 | Token | Hex | Use | Contrast on paper |
 | :--- | :--- | :--- | :--- |
-| `slate-50` | `#F6EFE3` | Page paper | Base |
-| `white` | `#FBF7EF` | Cards, drawers, sheets | Lighter than paper |
-| `slate-100` | `#EFE6D6` | Muted fills, inactive chips | Subtle |
-| `slate-200` | `#D9CDBB` | Hairline borders and dividers | Structural |
-| `slate-300` | `#C4B6A1` | Disabled borders | Structural |
-| `slate-400` | `#8F8070` | Icons only, never text | 3.35:1 |
-| `slate-500` | `#6B5E52` | Muted text, metadata | 5.49:1 |
-| `slate-700` | `#4A4037` | Body text | 8.84:1 |
-| `slate-900` | `#1B1612` | Headings, ink, dark bands | 15.7:1 |
+| `slate-50` | `#FBF8F2` | Page paper | Base |
+| `white` | `#FFFFFF` | Cards, drawers, sheets | Lighter than paper |
+| `slate-100` | `#F4EFE6` | Ivory: muted fills, inactive chips | Subtle |
+| `surface-read` | `#F2EBDD` | Things to read (see 5.1) | Subtle |
+| `slate-200` | `#E2D8C6` | Hairline borders and dividers | Structural |
+| `slate-300` | `#C9BDA8` | Disabled borders | Structural |
+| `slate-400` | `#8A8172` | Icons only, never text | 3.63:1 |
+| `slate-500` | `#5E574B` | Muted text, metadata | 6.74:1 |
+| `slate-700` | `#3D372E` | Body text | 11.1:1 |
+| `slate-900` | `#16140F` | Ink: headings, outlines, offset shadows, dark bands | 17.4:1 |
 
-### 2.2 Accent: Terracotta
+### 2.2 Accent: Gold (asejik.com's gold)
 | Token | Hex | Use | Contrast |
 | :--- | :--- | :--- | :--- |
-| `brand-50` | `#FBEBDD` | Selected option fill, tag fill | with `brand-800` text 8.4:1 |
-| `brand-100` | `#F6D5BD` | Soft highlights | |
-| `brand-500` | `#C65F2B` | Large display accents and illustration only | not for small text |
-| `brand-600` | `#A94A1C` | Primary buttons, links, active states | 4.99:1 on paper; cream text on it 5.34:1 |
-| `brand-700` | `#8F3C14` | Link hover, eyebrow labels | 6.51:1 on paper |
+| `brand-50` | `#FDF3E1` | Hover fill on things to tap | ink on it 16+:1 |
+| `brand-100` | `#FBE3B8` | Selected answer fill | ink on it 14.7:1 |
+| `brand-300` | `#F0B75A` | Gold button hover | |
+| `brand-400` | `#E8A33D` | Gold fills: primary buttons, selected chips, progress | ink text on it 8.5:1; 2.0:1 on paper, so always with a 2px ink border |
+| `brand-500` | `#9A5F12` | Large display words (the italic headline word) | 4.9:1 on paper |
+| `brand-600` | `#7A4A0C` | Gold-brown: links, icons, eyebrow labels, any small "gold" text | 7.0:1 on paper |
+| `brand-700` | `#643C09` | Link hover | |
 
-Rule: terracotta is the only accent. Small text uses `brand-600` or darker. `brand-500` is for big headline words and shapes.
+Rule: gold is the only accent. Gold itself is a fill, never text: text on gold is ink (`slate-900`), and text that should look gold is `brand-600` or darker.
 
 ### 2.3 Semantic Feedback & Status (Always Paired with Icons)
-Unchanged and kept apart from the accent so correct, wrong and info never look like branding. Color is never the only signal.
+Unchanged and kept apart from the accent so correct, wrong and info never look like branding. Color is never the only signal. Amber (wrong) sits near gold, so the amber panel always carries its `AlertTriangle` badge and its own orange-brown button; checked at 375px and 1280px on 2026-12-03.
 
 | State | Background | Border / Accent | Icon | Text |
 | :--- | :--- | :--- | :--- | :--- |
@@ -64,10 +67,10 @@ Unchanged and kept apart from the accent so correct, wrong and info never look l
 
 ## 3. Typography Hierarchy & Weight Budget
 
-Weight budget: **one downloaded family**. Headlines use Fraunces (serif), Bold 700, upright and italic (two latin files, about 41 KB, cached after the first visit). Body, controls and everything else use the system UI font (no download). Labels use the system monospace. This is smaller than the old Inter file (48 KB), so fonts cost less than before.
+Weight budget: **two downloaded families, the parent site's**. Headlines use Fraunces Bold 700, upright and italic (two latin files, 41 KB). Body and controls use DM Sans (one variable latin file, 36 KB, covers every weight). Both are preloaded and cached after the first visit, so later pages and lessons download no fonts (measured from the build on 2026-12-03: 78 KB in all). Labels use the system monospace; JetBrains Mono is not worth a download for 12px labels.
 
-- **Display & Headings**: `font-display` (Fraunces 700). One word of a headline may be italic and terracotta (`brand-500` at display sizes only).
-- **Body & Controls**: `font-sans` (system UI). Regular 400, Medium 500, Semibold 600.
+- **Display & Headings**: `font-display` (Fraunces 700). One word of a headline may be italic and gold-brown (`brand-500` at display sizes only).
+- **Body & Controls**: `font-sans` (DM Sans, `--font-sans`, falls back to system UI). Regular 400, Medium 500, Semibold 600, Bold 700.
 - **Labels & Metadata**: `font-mono` (system mono), small, uppercase, wide tracking. Used for eyebrows, lesson counts and times.
 
 ### Type Scale
@@ -80,7 +83,7 @@ Weight budget: **one downloaded family**. Headlines use Fraunces (serif), Bold 7
 | `Body Compact` | `14px` | `15px` | sans | |
 | `Label / Meta` | `12px` | `12px` | mono | `uppercase tracking-[0.12em]` |
 
-Lesson text (reading paragraphs, questions, sentences to complete, statements to judge) is Body Standard: 16px on phones. Reading paragraphs can hold lists ("- " lines, terracotta bullets) and **bold** labels in ink; see `lib/inlineFormat.ts`.
+Lesson text (reading paragraphs, questions, sentences to complete, statements to judge) is Body Standard: 16px on phones. Reading paragraphs can hold lists ("- " lines, gold-brown bullets) and **bold** labels in ink; see `lib/inlineFormat.ts`.
 
 Minimums: no text below 12px (`text-xs`), and only labels, badges, chips and counters use 12px. Sentences, buttons and answer options are at least 14px (`text-sm`) on phones too: never make the phone size smaller than the desktop size.
 
@@ -111,15 +114,18 @@ Every interactive touch target (buttons, choice options, tag pills, drawer toggl
 
 ## 5. Shape, Depth & Elevation
 
-- **Borders**: Sharp, crisp 1px borders (`border border-slate-200`) define surfaces rather than diffuse colorful shadows.
+- **Borders**: things to tap have a 2px ink border (`border-2 border-slate-900`). Surfaces to read or look at (stat boxes, info cards, the pilot form card) keep a 1px hairline (`border border-slate-200`) or a 2px ink border with no shadow.
+- **Offset shadows** (`tailwind.config.ts`, `boxShadow`): `shadow-pop` (4px solid ink) on primary buttons and the selected answer, `shadow-pop-sm` (2px) on other things to tap. Pressing a button moves it into its shadow: `active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm`. A shadow means "tap me"; never put one on something that is not tappable.
+- **Buttons**: primary = `bg-brand-400 text-slate-900 border-2 border-slate-900 shadow-pop`, hover `bg-brand-300`. Secondary = white with the same border and `shadow-pop-sm`. Dark = `bg-slate-900 text-white` (leave the lesson, close a drawer). Disabled = `bg-slate-200 text-slate-500 border-2 border-slate-300`, no shadow.
 - **Radii**:
   - `rounded-lg` (`8px`): Small badges, code chips, tag buttons.
-  - `rounded-full`: Primary and secondary action buttons (pills), nav call-to-action.
+  - `rounded-xl` (`12px`): All action buttons, primary, secondary and dark.
+  - `rounded-full`: Tag filter pills, small round step arrows.
   - `rounded-xl` (`12px`): Interactive choice tiles and text inputs.
   - `rounded-2xl` (`16px`): Catalog cards, lesson content containers, bottom sheets.
   - `rounded-full`: Stepper indicator dots, avatar badges.
 - **Shadows**:
-  - Subtle crisp elevation: `shadow-sm` (`0 1px 2px 0 rgb(0 0 0 / 0.05)`).
+  - Things to tap: `shadow-pop` and `shadow-pop-sm` (above).
   - Floating sheets/drawers: `shadow-xl` (`0 20px 25px -5px rgb(0 0 0 / 0.1)`).
 
 ---
@@ -130,7 +136,7 @@ Cards that do different jobs never look the same. Three surfaces, used the same 
 | Job | Look | Examples |
 | :--- | :--- | :--- |
 | Read or respond to | `bg-surface-read` (faint tint), no border | an incoming message bubble, the sentence to complete, the card to judge, the diagram |
-| Tap | `bg-white`, `border-slate-300`, `shadow-2xs`; hover `bg-brand-50` with `border-brand-600` | answer options, replies, word choices, diagram step buttons |
+| Tap | `bg-white`, `border-2 border-slate-900`, `shadow-pop-sm`; hover `bg-brand-50`; selected `bg-brand-100` (options) or `bg-brand-400` (chips) | answer options, replies, word choices, diagram step buttons |
 | Explain | blue `bg-sky-50 border-sky-200` with an `Info` icon; green or amber for feedback | diagram step explanations, the feedback panel |
 
 A short uppercase label names a group of tap cards when it follows something to read ("Choose a reply", "Select the missing term").
@@ -156,11 +162,11 @@ A short uppercase label names a group of tap cards when it follows something to 
 ## 7. Signature Moments (The 3 Defining Details)
 
 1. **Segmented Progress Rail**:  
-   At the top of the lesson player, a segmented rail of pill dashes represents each screen in the lesson. As the learner advances, the active pill fills with terracotta (`brand-600`) in a crisp 250ms transition.
+   At the top of the lesson player, a segmented rail of pill dashes represents each screen in the lesson. Done and current dashes fill with gold (`brand-400`) outlined in ink (1px done, 2px current) in a crisp 250ms transition.
 2. **Immediate Slide-Up Feedback Bottom Sheet**:  
    Upon submitting an active recall check, an immediate bottom sheet emerges from the bottom on mobile (or right-hand panel on desktop). It pairs a prominent colored icon badge (`CheckCircle2` or `AlertTriangle`) with a crisp verdict and an indented, high-retention "Bonus Fact" or corrective explanation.
 3. **Inline Dotted Glossary Drawer**:  
-   Technical terms within lesson prose have a subtle dotted underline (`border-b border-dotted border-slate-400`). Tapping the term turns it terracotta and slides open a compact definition drawer without ever opening a new browser tab.
+   Technical terms within lesson prose have a subtle dotted underline (`border-b border-dotted border-slate-400`). Tapping the term turns it gold-brown and slides open a compact definition drawer without ever opening a new browser tab.
 
 ---
 
@@ -181,15 +187,15 @@ A short uppercase label names a group of tap cards when it follows something to 
 
 ## 9. Tailwind CSS Configuration
 
-The palette, font family and tap-size tokens are defined in `tailwind.config.ts`, which is the source of truth (a copy here would drift). The headline font is loaded in `app/layout.tsx` with `next/font` and exposed as the `--font-display` variable.
+The palette, font family and tap-size tokens are defined in `tailwind.config.ts`, which is the source of truth (a copy here would drift). The fonts are loaded in `app/layout.tsx` with `next/font` and exposed as the `--font-display` (Fraunces) and `--font-sans` (DM Sans) variables.
 
 ---
 
-## 10. Logo (adopted 2026-11-26)
+## 10. Logo (adopted 2026-11-26, gold since 2026-12-03)
 
-**The mark**: a ladder-shaped A on a charcoal rounded tile. It is a nod to the truss-shaped A of asejik.com (the parent brand) and means learning one step at a time. Ivory legs and upper rung, with the lower rung and the peak dot in terracotta.
+**The mark**: a ladder-shaped A on a charcoal rounded tile. It is a nod to the truss-shaped A of asejik.com (the parent brand) and means learning one step at a time. Ivory legs and upper rung, with the lower rung and the peak dot in gold.
 
-**The wordmark**: "Learn with Asejik" on one line, Fraunces Bold (the headline font). The dots of the j and i in "Asejik" are terracotta. Never let it wrap.
+**The wordmark**: "Learn with Asejik" on one line, Fraunces Bold (the headline font). The dots of the j and i in "Asejik" are gold-brown on light and gold on dark. Never let it wrap.
 
 **Code**: `components/brand/Logo.tsx` (`Logo`, `LogoMark`, `Wordmark`). The coloured dots are drawn over the letters' own dots, sized in em from Fraunces Bold, so they follow the font size. If the headline font ever changes, re-measure them (`.logo-dot::after` in `app/globals.css`).
 
@@ -197,8 +203,8 @@ The palette, font family and tap-size tokens are defined in `tailwind.config.ts`
 | :--- | :--- | :--- |
 | `--logo-charcoal` | `#16140F` | Tile (the parent brand's charcoal) |
 | `--logo-ivory` | `#F4EFE6` | Ladder, and wordmark on dark |
-| `--logo-accent` | `#C65F2B` | Lower rung and peak dot (brand-500) |
-| `--logo-dot` | `#A94A1C` on light, `#E3A074` on dark | Dots of the j and i |
+| `--logo-accent` | `#E8A33D` | Lower rung and peak dot (brand-400) |
+| `--logo-dot` | `#7A4A0C` on light, `#F0B75A` on dark | Dots of the j and i |
 
 **Files** (`public/`): `icon.svg` (tab icon), `favicon.ico`, `icon-192.png` and `icon-512.png` (rounded tile), `icon-maskable-512.png` and `apple-touch-icon.png` (full square, mark kept inside the safe zone so phone masks do not cut it).
 

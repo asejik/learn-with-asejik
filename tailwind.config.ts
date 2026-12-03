@@ -9,45 +9,47 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Warm editorial palette (docs/DESIGN.md section 2). `white` is warm
-        // card paper and `slate` is the warm ink-to-paper neutral scale, so
-        // every existing class picks up the new look from here.
-        white: "#fbf7ef",
+        // Light version of asejik.com's palette (docs/DESIGN.md section 2).
+        // `slate` is the warm ink-to-paper neutral scale and `brand` is gold,
+        // so every existing class picks up the look from here.
+        white: "#ffffff",
         slate: {
-          50: "#f6efe3", // page paper
-          100: "#efe6d6",
-          200: "#d9cdbb", // hairlines
-          300: "#c4b6a1",
-          400: "#8f8070", // icons only
-          500: "#6b5e52", // muted text
-          600: "#5a4e43",
-          700: "#4a4037", // body text
-          800: "#2e2721",
-          900: "#1b1612", // ink
+          50: "#fbf8f2", // page paper
+          100: "#f4efe6", // ivory
+          200: "#e2d8c6", // hairlines
+          300: "#c9bda8",
+          400: "#8a8172", // icons only
+          500: "#5e574b", // muted text
+          600: "#4d473d",
+          700: "#3d372e", // body text
+          800: "#29251e",
+          900: "#16140f", // ink
         },
         brand: {
-          50: "#fbebdd",
-          100: "#f6d5bd",
-          200: "#efbf9c",
-          300: "#e3a074",
-          500: "#c65f2b",
-          600: "#a94a1c", // Terracotta: primary actions
-          700: "#8f3c14",
-          800: "#732f0f",
-          900: "#5a250c",
+          50: "#fdf3e1", // selected and hover fills
+          100: "#fbe3b8",
+          200: "#f5c97e",
+          300: "#f0b75a", // button hover
+          400: "#e8a33d", // Gold: button and bar fills, always with ink text and an ink border
+          500: "#9a5f12", // large display words
+          600: "#7a4a0c", // Gold-brown: links and small gold text
+          700: "#643c09",
+          800: "#4e2f07",
+          900: "#3a2305",
+          950: "#2a1904",
         },
         editorial: {
-          canvas: "#f6efe3",
-          surface: "#fbf7ef",
-          muted: "#efe6d6",
-          ink: "#1b1612",
-          secondary: "#4a4037",
-          border: "#d9cdbb",
+          canvas: "#fbf8f2",
+          surface: "#ffffff",
+          muted: "#f4efe6",
+          ink: "#16140f",
+          secondary: "#3d372e",
+          border: "#e2d8c6",
         },
         // Cards by job (docs/DESIGN.md, Cards by job): "read" is the faint tint for
         // things to read or respond to; things to tap are white with a firm border.
         surface: {
-          read: "#ece3d2",
+          read: "#f2ebdd",
         },
         feedback: {
           correctBg: "#ecfdf5",
@@ -63,6 +65,12 @@ const config: Config = {
       },
       fontFamily: {
         display: ["var(--font-display)", "Georgia", "serif"],
+        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+      },
+      // Direction A (docs/DESIGN.md section 5): things to tap sit on a solid ink shadow.
+      boxShadow: {
+        pop: "4px 4px 0 0 #16140f",
+        "pop-sm": "2px 2px 0 0 #16140f",
       },
       minHeight: {
         tap: "44px",

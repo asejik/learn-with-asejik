@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learn with Asejik: three light-mode directions (draft)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{--paper:#fbf8f2;--ivory:#f4efe6;--sand:#e9dfcc;--line:#d8d0c1;--ink:#16140f;--muted:#4a443a;--gold:#e8a33d;--gold-ink:#7a4a0c}
+*{box-sizing:border-box}body{margin:0;background:#efe9de;color:var(--ink);font-family:"DM Sans",system-ui,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:24px 16px 48px}
+h1{font-family:Fraunces,Georgia,serif;font-size:30px;margin:0 0 6px}.note{max-width:760px;line-height:1.55;color:var(--muted);margin:0 0 8px}
+.pal{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 24px}.sw{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:13px}.sw i{width:22px;height:22px;border-radius:6px;border:1px solid #0002;display:block}
+.grid{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(360px,1fr))}
+.dir h2{font-family:Fraunces,Georgia,serif;font-size:22px;margin:0}.dir p.why{font-size:14px;line-height:1.5;color:var(--muted);margin:6px 0 12px;min-height:84px}
+.phone{width:360px;max-width:100%;margin:0 auto;border-radius:28px;padding:14px;background:var(--paper);border:1px solid var(--line)}
+.kick{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.q{font-size:17px;font-weight:700;line-height:1.35;margin:8px 0 12px}
+.opt{display:block;width:100%;text-align:left;font:inherit;font-size:15px;padding:13px 14px;margin:0 0 10px;min-height:44px;cursor:pointer}
+.cta{display:block;width:100%;font:inherit;font-weight:700;font-size:15px;min-height:48px;cursor:pointer;margin-top:6px}
+.course{margin-top:14px;padding:14px}.course h3{font-family:Fraunces,Georgia,serif;font-size:20px;margin:6px 0 4px}.course .s{font-size:14px;color:var(--muted);line-height:1.45;margin:0 0 10px}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:4px 9px;margin-right:6px}
+.bar{height:8px;border-radius:99px;background:var(--sand);overflow:hidden;margin:6px 0 12px}.bar b{display:block;height:100%;width:45%}
+/* A: warm brutal */
+.A .card{background:#fff;border:2px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink)}
+.A .opt{background:#fff;border:2px solid var(--ink);border-radius:12px}.A .opt.sel{background:#fbe3b8;box-shadow:3px 3px 0 var(--ink)}
+.A .cta{background:var(--gold);color:var(--ink);border:2px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink)}
+.A .chip{border:2px solid var(--ink);border-radius:99px;background:var(--sand)}.A .bar{border:2px solid var(--ink);background:#fff}.A .bar b{background:var(--gold)}
+.A .read{background:var(--ivory);border:2px solid var(--ink);border-radius:12px;padding:12px;font-size:15px;line-height:1.5}
+/* B: editorial calm */
+.B .phone{background:#fffdf9}.B .card{background:#fff;border:1px solid var(--line);border-radius:14px}
+.B .q{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:21px}
+.B .opt{background:#fff;border:1px solid var(--line);border-radius:10px}.B .opt.sel{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.B .cta{background:var(--ink);color:var(--ivory);border:0;border-radius:99px}
+.B .chip{border:1px solid var(--line);border-radius:6px;background:var(--ivory);font-weight:500}.B .bar{height:3px;background:var(--line)}.B .bar b{background:var(--gold)}
+.B .read{border-left:3px solid var(--gold);padding:2px 0 2px 12px;font-size:16px;line-height:1.6;font-family:Fraunces,Georgia,serif}
+.B .kick{color:var(--gold-ink)}
+/* C: chunky playful */
+.C .phone{background:#fff}.C .card{background:#fff;border:2px solid var(--sand);border-radius:22px}
+.C .opt{background:#fff;border:2px solid var(--sand);border-bottom-width:5px;border-radius:16px;font-weight:700}.C .opt.sel{border-color:#0f766e;background:#e6f4f1;color:#0b4f49}
+.C .cta{background:var(--gold);color:var(--ink);border:0;border-bottom:5px solid #b9771c;border-radius:16px;text-transform:uppercase;letter-spacing:.04em}
+.C .chip{border-radius:10px;background:#e6f4f1;color:#0b4f49}.C .chip.c2{background:#fdeadf;color:#8a3412}.C .bar{height:14px;background:var(--sand)}.C .bar b{background:#0f766e;border-radius:99px}
+.C .read{background:var(--ivory);border-radius:16px;padding:12px;font-size:15px;line-height:1.5}
+.C .kick{color:#0f766e}
+</style></head><body><main>
+<h1>Three light-mode directions for Learn with Asejik</h1>
+<p class="note">Draft for choosing a direction. All three use asejik.com's own colours turned to light mode: its ivory and sand become the backgrounds, its near-black becomes the text, and its gold stays the accent. Gold is too light for text on a light page, so text that needs gold uses a darker gold-brown. Fonts are the parent site's: DM Sans for reading, Fraunces for headings, JetBrains Mono for small labels. Each phone shows a question screen and a course card.</p>
+<div class="pal">
+ <span class="sw"><i style="background:#fbf8f2"></i>Paper #fbf8f2</span><span class="sw"><i style="background:#f4efe6"></i>Ivory #f4efe6</span><span class="sw"><i style="background:#e9dfcc"></i>Sand #e9dfcc</span><span class="sw"><i style="background:#16140f"></i>Ink #16140f</span><span class="sw"><i style="background:#e8a33d"></i>Gold #e8a33d (fills)</span><span class="sw"><i style="background:#7a4a0c"></i>Gold-brown #7a4a0c (text)</span>
+</div>
+<div class="grid">
+<section class="dir A"><h2>A. Warm and bold (recommended)</h2>
+<p class="why">Thick ink outlines, solid offset shadows and gold buttons. Youthful and confident, like a sticker or a poster, and clearly not a stock template. Every tappable thing looks tappable. All CSS, no extra download.</p>
+<div class="phone"><div class="kick" style="color:var(--gold-ink)">Spot scams · Lesson 2</div><div class="bar"><b></b></div>
+<div class="card" style="padding:14px"><div class="read">A caller says he is from your bank and asks for the code just sent to your phone.</div>
+<p class="q">What should you do?</p><button class="opt">Read him the code so he can help</button><button class="opt sel">Hang up and call the number on your card</button>
+<button class="cta">Check answer</button></div>
+<div class="card course"><span class="chip">Safety</span><span class="chip">9 lessons</span><h3>Spot scams before they spot you</h3><p class="s">Learn the tricks scammers use on calls, chats and at the counter.</p><button class="cta">Start course</button></div></div></section>
+
+<section class="dir B"><h2>B. Calm and editorial</h2>
+<p class="why">Closest to asejik.com: big serif headings, thin lines, an ink button and gold as a quiet underline. Elegant and trustworthy, but more grown-up than youthful.</p>
+<div class="phone"><div class="kick">Spot scams · Lesson 2</div><div class="bar"><b></b></div>
+<div class="card" style="padding:16px"><div class="read">A caller says he is from your bank and asks for the code just sent to your phone.</div>
+<p class="q">What should you do?</p><button class="opt">Read him the code so he can help</button><button class="opt sel">Hang up and call the number on your card</button>
+<button class="cta">Check answer</button></div>
+<div class="card course"><span class="chip">Safety</span><span class="chip">9 lessons</span><h3>Spot scams before they spot you</h3><p class="s">Learn the tricks scammers use on calls, chats and at the counter.</p><button class="cta">Start course</button></div></div></section>
+
+<section class="dir C"><h2>C. Chunky and playful</h2>
+<p class="why">Game-like: fat rounded buttons that look pressable, a thick progress bar and two extra colours (teal and coral) beside the gold. The most playful, but the furthest from the parent brand, and closest to well-known language apps.</p>
+<div class="phone"><div class="kick">Spot scams · Lesson 2</div><div class="bar"><b></b></div>
+<div class="card" style="padding:14px"><div class="read">A caller says he is from your bank and asks for the code just sent to your phone.</div>
+<p class="q">What should you do?</p><button class="opt">Read him the code so he can help</button><button class="opt sel">Hang up and call the number on your card</button>
+<button class="cta">Check answer</button></div>
+<div class="card course"><span class="chip">Safety</span><span class="chip c2">9 lessons</span><h3>Spot scams before they spot you</h3><p class="s">Learn the tricks scammers use on calls, chats and at the counter.</p><button class="cta">Start course</button></div></div></section>
+</div></main></body></html>

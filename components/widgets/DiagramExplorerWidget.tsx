@@ -104,12 +104,12 @@ export default function DiagramExplorerWidget({
                 key={node.id}
                 type="button"
                 onClick={() => handleSelectNode(node.id)}
-                className={`min-h-tap p-3 rounded-xl border text-sm font-bold transition flex items-center justify-between gap-2 active:scale-98 text-left ${
+                className={`min-h-tap p-3 rounded-xl border-2 text-sm font-bold transition flex items-center justify-between gap-2 active:scale-98 text-left ${
                   isActive
-                    ? "bg-brand-600 text-white border-brand-600 shadow-sm ring-2 ring-brand-200"
+                    ? "bg-brand-400 text-slate-900 border-slate-900 shadow-pop-sm"
                     : isVisited
-                    ? "bg-brand-50 text-brand-900 border-brand-200 hover:bg-brand-100"
-                    : "bg-white text-slate-700 border-slate-300 shadow-2xs hover:bg-brand-50 hover:border-brand-600"
+                    ? "bg-brand-50 text-brand-900 border-slate-400 hover:bg-brand-100"
+                    : "bg-white text-slate-700 border-slate-900 shadow-pop-sm hover:bg-brand-50"
                 }`}
               >
                 <span className="truncate">{node.label}</span>
@@ -156,7 +156,7 @@ export default function DiagramExplorerWidget({
             <button
               type="button"
               onClick={handleCompleteManual}
-              className="w-full min-h-tap px-4 py-3.5 rounded-full font-bold text-sm flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white shadow-sm transition active:scale-98 cursor-pointer"
+              className="w-full min-h-tap px-4 py-3.5 rounded-xl font-bold text-sm flex items-center justify-center gap-2 bg-brand-400 hover:bg-brand-300 text-slate-900 transition cursor-pointer border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
             >
               <CheckCircle2 className="w-4 h-4" />
               <span>Continue</span>

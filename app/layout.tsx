@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces } from "next/font/google";
+import { DM_Sans, Fraunces } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/lib/config";
 import { PWARegister } from "@/components/pwa/PWARegister";
@@ -12,8 +12,14 @@ const fraunces = Fraunces({
   variable: "--font-display",
 });
 
+// Reading font, as on asejik.com: one variable file (about 36 KB) covers every weight
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  variable: "--font-sans",
+});
+
 export const viewport: Viewport = {
-  themeColor: "#f6efe3",
+  themeColor: "#fbf8f2",
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
@@ -59,7 +65,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${fraunces.variable} min-h-screen antialiased flex flex-col`}>
+      <body className={`${fraunces.variable} ${dmSans.variable} font-sans min-h-screen antialiased flex flex-col`}>
         {children}
         <PWARegister />
       </body>

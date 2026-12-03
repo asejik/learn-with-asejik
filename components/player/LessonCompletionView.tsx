@@ -11,7 +11,6 @@ import {
   Mail,
   User,
   ShieldCheck,
-  Sparkles,
 } from "lucide-react";
 import { StorageWarning } from "./StorageWarning";
 import { siteConfig } from "@/lib/config";
@@ -134,15 +133,15 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
             {lesson.title}
           </h1>
           <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
-            Excellent job! You successfully reinforced all concepts and active recall checkpoints without burning unnecessary mobile data.
+            {storageFailed ? "Lesson done." : "Lesson done. Your progress is saved on this phone."}
           </p>
         </div>
 
-        {/* Key Concepts Mastered */}
+        {/* Key terms from this lesson */}
         {lesson.keyTerms.length > 0 && (
           <div className="p-4 bg-white rounded-2xl border border-slate-200 text-left space-y-2.5 shadow-2xs">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-600">
-              Key Concepts Mastered
+              Key terms
             </span>
             <div className="flex flex-wrap gap-1.5">
               {lesson.keyTerms.map((t) => (
@@ -167,7 +166,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
           </p>
           <a
             href={siteConfig.feedbackFormUrl}
-            className="min-h-tap px-5 rounded-full border border-slate-300 bg-white text-sm font-bold text-slate-800 shadow-2xs transition hover:border-brand-600 hover:bg-brand-50 inline-flex items-center justify-center gap-2"
+            className="min-h-tap px-5 rounded-full border-2 border-slate-900 bg-white text-sm font-bold text-slate-800 shadow-pop-sm transition hover:bg-brand-50 inline-flex items-center justify-center gap-2"
           >
             <MessageSquareText className="w-4 h-4 text-brand-600" aria-hidden="true" />
             <span>Give feedback (Google form)</span>
@@ -175,10 +174,10 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
         </div>
 
         {/* Value-First Delayed Signup Form */}
-        <div className="p-5 sm:p-6 bg-gradient-to-b from-brand-50/60 to-white rounded-3xl border border-brand-100 text-left space-y-4 shadow-sm">
+        <div className="p-5 sm:p-6 bg-white rounded-2xl border-2 border-slate-900 text-left space-y-4">
           <div className="space-y-1">
             <div className="flex items-center gap-2 text-brand-700">
-              <Sparkles className="w-4 h-4" />
+              <Mail className="w-4 h-4" />
               <span className="text-xs font-extrabold uppercase tracking-wider">
                 Pilot signup
               </span>
@@ -311,10 +310,10 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
               <button
                 type="submit"
                 disabled={!consented || !ageConfirmed || !fullName.trim() || !email.trim() || isSubmitting}
-                className={`w-full min-h-tap px-4 py-3 rounded-full font-bold text-sm transition flex items-center justify-center gap-2 active:scale-98 ${
+                className={`w-full min-h-tap px-4 py-3 rounded-xl font-bold text-sm transition flex items-center justify-center gap-2 ${
                   consented && ageConfirmed && fullName.trim() && email.trim() && !isSubmitting
-                    ? "bg-brand-600 hover:bg-brand-700 text-white shadow-sm cursor-pointer"
-                    : "bg-slate-200 text-slate-400 cursor-not-allowed"
+                    ? "bg-brand-400 hover:bg-brand-300 text-slate-900 cursor-pointer border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
+                    : "bg-slate-200 text-slate-500 border-2 border-slate-300 cursor-not-allowed"
                 }`}
               >
                 <span>
@@ -330,7 +329,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
           {nextLesson && (
             <Link
               href={`/courses/${course.slug}/${nextLesson.slug}`}
-              className="w-full min-h-tap px-6 py-3.5 rounded-full bg-brand-600 hover:bg-brand-700 active:scale-98 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm"
+              className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-brand-400 hover:bg-brand-300 text-slate-900 font-bold text-sm transition flex items-center justify-center gap-2 border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
             >
               <span>Next lesson: {nextLesson.title}</span>
               <ArrowRight className="w-4 h-4" />
@@ -338,7 +337,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
           )}
           <Link
             href="/"
-            className="w-full min-h-tap px-6 py-3.5 rounded-full bg-slate-900 hover:bg-slate-800 active:scale-98 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm"
+            className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 active:scale-98 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm"
           >
             <span>Return to Course Catalog</span>
             <ArrowRight className="w-4 h-4" />

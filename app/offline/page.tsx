@@ -20,7 +20,7 @@ export default function OfflinePage() {
       </p>
       <Link
         href="/"
-        className="inline-flex items-center justify-center gap-1.5 px-5 min-h-tap rounded-xl bg-brand-600 text-white text-sm font-bold hover:bg-brand-700 transition"
+        className="inline-flex items-center justify-center gap-1.5 px-5 min-h-tap rounded-xl bg-brand-400 text-slate-900 text-sm font-bold hover:bg-brand-300 transition border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
       >
         <ArrowLeft className="w-4 h-4" aria-hidden="true" />
         <span>Back to Catalog</span>

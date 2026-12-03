@@ -100,7 +100,7 @@ export function TagFilterBar({
               onClick={() => onToggleTag(tag)}
               className={`min-h-tap px-3.5 py-2 rounded-full text-sm font-semibold transition flex items-center gap-1.5 border capitalize ${
                 isSelected
-                  ? "bg-brand-600 text-white border-brand-600 shadow-sm"
+                  ? "bg-brand-400 text-slate-900 border-slate-900 shadow-pop-sm"
                   : "bg-white text-slate-700 border-slate-200 hover:border-slate-300 hover:bg-slate-50"
               }`}
               aria-pressed={isSelected}
