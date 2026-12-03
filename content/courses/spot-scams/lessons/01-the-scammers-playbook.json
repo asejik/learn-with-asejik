@@ -111,7 +111,7 @@
       "glossary": [],
       "widgetData": {
         "paragraphs": [
-          "Most scams run in four steps. Contact: a call, text or friend request. Story: a problem or an opportunity. Feeling: urgency, fear, greed or trust. Request: money, a code, a password or an app to install.",
+          "Most scams run in four steps:\n- **Contact:** a call, text or friend request.\n- **Story:** a problem or an opportunity.\n- **Feeling:** urgency, fear, greed or trust.\n- **Request:** money, a code, a password or an app to install.",
           "You can stop at any step. Replying once does not mean you must continue. You do not owe a stranger politeness, an explanation or a second reply."
         ]
       }
@@ -192,7 +192,7 @@
       "widgetData": {
         "paragraphs": [
           "When a message makes you feel something strong, pause. Ten quiet minutes costs you nothing if the message is real.",
-          "Then check another way: your bank's own app, a number you already saved, or the person face to face."
+          "Then check another way:\n- Your bank's own app.\n- A number you already saved.\n- The person, face to face."
         ]
       }
     },

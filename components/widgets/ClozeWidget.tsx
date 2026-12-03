@@ -39,7 +39,7 @@ export default function ClozeWidget({
       </div>
 
       {/* Sentence Template with Interactive Blank Slot */}
-      <div className="p-4 sm:p-5 bg-white rounded-2xl border border-slate-200 text-sm sm:text-base font-medium text-slate-800 leading-relaxed shadow-2xs">
+      <div className="p-4 sm:p-5 bg-white rounded-2xl border border-slate-200 text-base sm:text-lg font-medium text-slate-800 leading-relaxed shadow-2xs">
         {data.template.split("{blank}").map((chunk, idx, arr) => (
           <React.Fragment key={idx}>
             <span>{chunk}</span>

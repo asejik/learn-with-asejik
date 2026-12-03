@@ -80,6 +80,8 @@ Weight budget: **one downloaded family**. Headlines use Fraunces (serif), Bold 7
 | `Body Compact` | `14px` | `15px` | sans | |
 | `Label / Meta` | `12px` | `12px` | mono | `uppercase tracking-[0.12em]` |
 
+Lesson text (reading paragraphs, questions, sentences to complete, statements to judge) is Body Standard: 16px on phones. Reading paragraphs can hold lists ("- " lines, terracotta bullets) and **bold** labels in ink; see `lib/inlineFormat.ts`.
+
 Minimums: no text below 12px (`text-xs`), and only labels, badges, chips and counters use 12px. Sentences, buttons and answer options are at least 14px (`text-sm`) on phones too: never make the phone size smaller than the desktop size.
 
 ---

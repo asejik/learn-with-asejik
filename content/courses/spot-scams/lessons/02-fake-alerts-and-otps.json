@@ -58,7 +58,7 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "A PIN is the short secret number for your card or banking app. A password opens an account. An OTP, or one-time password, is a code sent to you to approve one action, such as a payment or a new sign-in.",
+          "Three secrets protect your money:\n- **PIN:** the short secret number for your card or banking app.\n- **Password:** the secret that opens an account.\n- **OTP (one-time password):** a code sent to you to approve one action, such as a payment or a new sign-in.",
           "Reading out an OTP is like signing for someone. Emeka would not be blocking a thief. Emeka would be approving the thief.",
           "The rule: nobody who is really helping you needs your PIN, password or OTP."
         ]
@@ -209,7 +209,7 @@
         "paragraphs": [
           "A caller says a transfer failed and offers to fix it. They ask you to install an app.",
           "A screen sharing or remote access app lets another person see your screen, and sometimes control your phone. These apps have honest uses, but not for a stranger who rang you. An app file sent by link or chat, often ending in .apk, also skips the checks of your app store.",
-          "Never install anything because a caller asked. If you already did: turn off your internet, remove the app, then call your bank from another phone and change your passwords."
+          "Never install anything because a caller asked. If you already did, do these in order:\n- Turn off your internet.\n- Remove the app.\n- Call your bank from another phone.\n- Change your passwords."
         ]
       }
     },

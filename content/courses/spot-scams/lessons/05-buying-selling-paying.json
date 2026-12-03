@@ -172,8 +172,8 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "A fake shop shows good photos and low prices, then takes payment and disappears. Warning signs: a price far below others, payment only by transfer to a person, pressure to pay now, and no way to see the item.",
-          "Where you can, inspect before paying, pay on delivery, or use escrow: a trusted service that holds the money until you receive the item. Only use an escrow service you chose and checked yourself.",
+          "A fake shop shows good photos and low prices, then takes payment and disappears. Warning signs:\n- A price far below others.\n- Payment only by transfer to a person.\n- Pressure to pay now.\n- No way to see the item.",
+          "Safer ways to buy:\n- Inspect the item before paying.\n- Pay on delivery.\n- Use escrow: a trusted service that holds the money until you receive the item. Only use an escrow service you chose and checked yourself.",
           "A message asking for a small delivery or customs fee through a link may be bait for your card details. Check with the company using contacts you find yourself."
         ]
       }
@@ -254,7 +254,7 @@
       "glossary": [],
       "widgetData": {
         "paragraphs": [
-          "Call your bank immediately. Keep the messages, screenshots, account numbers and slips. Report the seller or buyer account to the platform where you met.",
+          "Do these straight away:\n- Call your bank immediately.\n- Keep the messages, screenshots, account numbers and slips.\n- Report the seller or buyer account to the platform where you met.",
           "In Nigeria you can report to the Police cybercrime centre at nccc.npf.gov.ng. Elsewhere, use the equivalent in your country."
         ]
       }
