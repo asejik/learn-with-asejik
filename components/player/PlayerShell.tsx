@@ -264,6 +264,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
         onContinue={handleContinue}
         isLastScreen={isLastScreen}
         continueLabel={machine.feedbackState.continueLabel}
+        summary={machine.feedbackState.summary}
       />
 
       {/* 4. AI Tutor Slide-Over Drawer */}

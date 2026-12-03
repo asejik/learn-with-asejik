@@ -2,6 +2,7 @@
 
 import { useState, useMemo, useCallback, useEffect, useRef } from "react";
 import { Lesson, Screen } from "@/lib/schema";
+import type { PracticeSummary } from "../widgets/types";
 import { saveCourseProgress, saveLessonState, getLessonState } from "@/lib/db";
 import {
   RESTORE_TIMEOUT_MS,
@@ -22,6 +23,8 @@ export interface FeedbackState {
   /** Set for one step inside a screen: the panel button runs this, not the next screen */
   onContinue?: () => void;
   continueLabel?: string;
+  /** Set when a screen with several steps finishes: how many were right */
+  summary?: PracticeSummary;
 }
 
 export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLessons: number) {
@@ -144,10 +147,12 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
       isCorrect,
       explanation,
       bonusFact,
+      summary,
     }: {
       isCorrect: boolean;
       explanation?: string;
       bonusFact?: string;
+      summary?: PracticeSummary;
     }) => {
       // Ungate continue button upon answer submission
       setIsGated(false);
@@ -160,6 +165,7 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
             explanation || (isCorrect ? undefined : "Take a moment to review this concept, then continue."),
           bonusFact,
           retryAfterScreens: null,
+          summary,
         });
         return;
       }
@@ -170,6 +176,7 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
           explanation,
           bonusFact,
           retryAfterScreens: null,
+          summary,
         });
       } else {
         // Active recall: the question comes back once (see planRetry)
@@ -189,6 +196,7 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
               : "Take a moment to review this concept, then continue."),
           bonusFact,
           retryAfterScreens: retry ? retry.screensBefore : null,
+          summary,
         });
       }
     },

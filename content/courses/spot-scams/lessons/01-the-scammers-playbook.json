@@ -83,7 +83,7 @@
             "definition": "A message that seems to come from your bank, your boss, your relative or your friend."
           }
         ],
-        "completionMessage": "One scam often presses two or three of these at once."
+        "completionMessage": "A single scam message often uses two or three of these feelings at the same time, for example a deadline together with a threat."
       }
     },
     {
@@ -133,13 +133,13 @@
                 "id": "a",
                 "text": "Reply: \"What payment? I'm worried.\"",
                 "isBest": false,
-                "feedback": "Showing worry tells the sender the story is working. You can still stop."
+                "feedback": "Replying that you are worried tells the scammer that the story is working, so they will push harder. Even after replying, Ada can still stop the conversation and check with her bank directly."
               },
               {
                 "id": "b",
                 "text": "Ignore it and open the bank app herself",
                 "isBest": true,
-                "feedback": "Her own app shows the truth, and the sender learns nothing."
+                "feedback": "Ada's own banking app shows whether there really is a strange payment. Because she does not reply, the scammer learns nothing about her."
               }
             ]
           },
@@ -151,13 +151,13 @@
                 "id": "a",
                 "text": "Call the number printed on her bank card",
                 "isBest": true,
-                "feedback": "A number she already has reaches the real bank, whatever the message says."
+                "feedback": "The number printed on Ada's card always reaches her real bank, so she can find out the truth whatever the message claims."
               },
               {
                 "id": "b",
                 "text": "Tap the link quickly before time runs out",
                 "isBest": false,
-                "feedback": "The deadline is there to stop her checking. The link can lead to a copy of a bank page."
+                "feedback": "The 30-minute deadline is there to stop Ada from checking. The link may open a fake copy of her bank's page that collects her details."
               }
             ]
           },
@@ -169,19 +169,19 @@
                 "id": "a",
                 "text": "Send the code to be safe",
                 "isBest": false,
-                "feedback": "The code approves an action. Sending it can hand over the account."
+                "feedback": "The six-digit code approves an action on Ada's account, such as a payment. Sending it to the scammer lets them approve that action as if they were Ada."
               },
               {
                 "id": "b",
                 "text": "Send nothing, block the sender and tell her bank",
                 "isBest": true,
-                "feedback": "It is not too late to stop, even after reading and replying to earlier messages."
+                "feedback": "Even after reading and replying to earlier messages, Ada can still refuse to send anything, block the sender and tell her bank. It is never too late to stop."
               }
             ]
           }
         ],
-        "explanation": "The safest move was available at every message: stop, and check using something you already trust.",
-        "bonusFact": "Telling a friend about a strange message before acting is a quick way to see it clearly."
+        "explanation": "At every message in this conversation, Ada could have stopped replying and checked the story with her bank, using the app or phone number she already had.",
+        "bonusFact": "Showing a strange message to a friend before you act is a quick way to see it more clearly, because the friend is not under the same pressure."
       }
     },
     {
@@ -208,21 +208,21 @@
             "id": "c1",
             "statement": "A genuine account problem can almost always wait ten minutes while you check it.",
             "isTrue": true,
-            "explanation": "Real organisations give you ways to confirm. Checking first costs you nothing.",
-            "bonusFact": "You can say: \"I will call you back on the number on my card.\""
+            "explanation": "Real banks and companies give you time and several ways to confirm a problem, so checking first costs you nothing.",
+            "bonusFact": "You can say: \"I will call you back on the number on my card.\" A genuine caller will accept that."
           },
           {
             "id": "c2",
             "statement": "If a message uses your correct name, it must be genuine.",
             "isTrue": false,
-            "explanation": "Names and numbers can be bought, guessed or found online.",
-            "bonusFact": "Judge a message by what it asks you to do."
+            "explanation": "Scammers can buy, guess or find your name and number online, so a message that knows your name is not proof that it is genuine.",
+            "bonusFact": "Judge a message by what it asks you to do, not by how much it seems to know about you."
           },
           {
             "id": "c3",
             "statement": "A scam can take weeks before anyone asks for money.",
             "isTrue": true,
-            "explanation": "Slow-burn scams build trust first.",
+            "explanation": "In a slow-burn scam, the scammer spends weeks building trust before asking for any money.",
             "bonusFact": "Be careful when an online friend you have never met starts talking about money."
           }
         ]
@@ -244,7 +244,7 @@
         ],
         "correctAnswer": "pause",
         "explanation": "Pausing gives you time to check with something you already trust. A scammer's plan depends on you having no time.",
-        "bonusFact": "Replying to a scammer, even to argue, tells them your number is active."
+        "bonusFact": "Replying to a scammer, even to argue with them, tells them that your number is active, so you may receive more scam messages."
       }
     }
   ]

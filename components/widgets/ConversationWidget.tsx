@@ -45,6 +45,10 @@ export default function ConversationWidget({
           isCorrect: data.turns.every((t, i) => t.replies.find((r) => r.id === all[i])?.isBest),
           explanation: data.explanation,
           bonusFact: data.bonusFact,
+          summary: {
+            right: data.turns.filter((t, i) => t.replies.find((r) => r.id === all[i])?.isBest).length,
+            total,
+          },
         });
       },
     });

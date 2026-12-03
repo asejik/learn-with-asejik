@@ -119,7 +119,7 @@
             "definition": "Ask why it is needed, and refuse if there is no good reason."
           }
         ],
-        "completionMessage": "If an app insists on access it does not need, do not use it."
+        "completionMessage": "If a loan app insists on reaching things on your phone that a loan does not need, do not use that app."
       }
     },
     {
@@ -139,13 +139,13 @@
                 "id": "a",
                 "text": "Allow, I need the money today",
                 "isBest": false,
-                "feedback": "Once copied, your contacts cannot be taken back."
+                "feedback": "Once an app has copied your contacts, you cannot take that list back, and an abusive lender could message everyone on it."
               },
               {
                 "id": "b",
                 "text": "Refuse and remove the app",
                 "isBest": true,
-                "feedback": "No loan is worth handing over everyone you know."
+                "feedback": "Refusing keeps your contacts private. No loan is worth handing over the phone numbers of everyone you know."
               }
             ]
           },
@@ -157,19 +157,19 @@
                 "id": "a",
                 "text": "Do not accept without seeing the total first",
                 "isBest": true,
-                "feedback": "You should know the full cost before you agree."
+                "feedback": "You should know the full amount you must repay before you agree to borrow."
               },
               {
                 "id": "b",
                 "text": "Accept now and read later",
                 "isBest": false,
-                "feedback": "After accepting, you may owe charges you never saw."
+                "feedback": "If you accept before reading the terms, you may find you owe charges that you never saw."
               }
             ]
           }
         ],
         "explanation": "Know who is lending, what they can see and what you must repay before you accept.",
-        "bonusFact": "Removing an app may not remove data it already copied, so check before installing."
+        "bonusFact": "Removing an app may not remove the data it has already copied, so check an app before you install it."
       }
     },
     {
@@ -208,22 +208,22 @@
             "id": "c1",
             "statement": "A real loan always arrives after you pay a release fee.",
             "isTrue": false,
-            "explanation": "A fee to release a loan is the advance fee pattern.",
-            "bonusFact": "Stop at the first fee."
+            "explanation": "Being asked for a fee before a loan is paid out is the advance fee trap. A real loan does not need a release fee.",
+            "bonusFact": "Stop at the first fee that comes before the money."
           },
           {
             "id": "c2",
             "statement": "You can refuse an app's request to see your contacts.",
             "isTrue": true,
-            "explanation": "Permissions are your choice.",
-            "bonusFact": "Review permissions in your phone settings."
+            "explanation": "Permissions are your choice. You can refuse an app's request to see your contacts.",
+            "bonusFact": "You can review which apps can see your contacts and photos in your phone's settings."
           },
           {
             "id": "c3",
             "statement": "You should know the total to repay before accepting.",
             "isTrue": true,
-            "explanation": "Without it you cannot judge the loan.",
-            "bonusFact": "Compare the total with what you receive."
+            "explanation": "Without knowing the total you must repay, you cannot judge whether a loan is fair.",
+            "bonusFact": "Compare the total you must repay with the amount you will actually receive."
           }
         ]
       }
@@ -243,8 +243,8 @@
           "slogan"
         ],
         "correctAnswer": "terms",
-        "explanation": "The terms state what you receive, what you repay and when.",
-        "bonusFact": "Ask someone you trust to read them with you."
+        "explanation": "The loan terms tell you how much you will receive, how much you must repay, and by which date.",
+        "bonusFact": "Ask someone you trust to read the loan terms with you before you accept."
       }
     }
   ]

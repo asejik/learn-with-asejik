@@ -49,10 +49,8 @@ export default function SwipeDeckWidget({
     const right = all.filter((a) => a.isCorrect).length;
     onSubmitAnswer({
       isCorrect: right === totalCards,
-      explanation:
-        right === totalCards
-          ? `Excellent! You got all ${totalCards} cards right.`
-          : `You got ${right} of ${totalCards} cards right. Each card's result is shown above.`,
+      explanation: "Each card and its explanation is listed on this screen, so you can read them again.",
+      summary: { right, total: totalCards },
     });
   };
 

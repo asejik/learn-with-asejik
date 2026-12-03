@@ -81,19 +81,19 @@
                 "id": "a",
                 "text": "Yes, that's me. What should I do?",
                 "isBest": false,
-                "feedback": "You have shown you are worried and ready to follow instructions. You can still hang up."
+                "feedback": "By answering this way, you have shown the caller that you are worried and ready to follow their instructions. You can still hang up now and call your bank yourself."
               },
               {
                 "id": "b",
                 "text": "I'll hang up and call my bank myself.",
                 "isBest": true,
-                "feedback": "You end the pressure and choose who you speak to. A real bank will be there when you call."
+                "feedback": "Hanging up ends the pressure, and calling your bank yourself means you choose who you speak to. If there really is a problem, your real bank will still be there when you call."
               },
               {
                 "id": "c",
                 "text": "Which branch are you calling from?",
                 "isBest": false,
-                "feedback": "A caller can invent any answer, so questions do not prove who they are."
+                "feedback": "A scammer can invent any branch name, so asking questions does not prove who the caller is."
               }
             ]
           },
@@ -105,19 +105,19 @@
                 "id": "a",
                 "text": "No. I'm ending this call.",
                 "isBest": true,
-                "feedback": "The code approves an action, so nobody else should hear it."
+                "feedback": "The code approves an action on your account, such as a payment, so nobody else should ever hear it."
               },
               {
                 "id": "b",
                 "text": "Okay, here is the code.",
                 "isBest": false,
-                "feedback": "Reading out the code approves the thief's action. If you ever do this, call your bank immediately."
+                "feedback": "Reading out the code lets the caller approve their own payment from your account. If you ever do this, call your bank immediately."
               },
               {
                 "id": "c",
                 "text": "First tell me my account balance.",
                 "isBest": false,
-                "feedback": "Even a correct detail is not proof, because details can be stolen."
+                "feedback": "Even if the caller tells you your correct balance, that is not proof, because account details can be stolen."
               }
             ]
           },
@@ -129,19 +129,19 @@
                 "id": "a",
                 "text": "Continue, since the number looks right.",
                 "isBest": false,
-                "feedback": "The number shown on your screen can be faked."
+                "feedback": "Scammers can make any number appear on your screen, so a familiar-looking number does not prove that the call is from your bank."
               },
               {
                 "id": "b",
                 "text": "Hang up and call the number on my card or in my bank's app.",
                 "isBest": true,
-                "feedback": "A number you found yourself takes you to your real bank."
+                "feedback": "A number you found yourself, on your card or in your bank's app, always takes you to your real bank."
               }
             ]
           }
         ],
         "explanation": "You do not need to prove a caller is lying. Hang up, then call back on a number you found yourself.",
-        "bonusFact": "A caller who is truly from your bank will not mind you calling back."
+        "bonusFact": "A caller who is genuinely from your bank will not mind you hanging up and calling back."
       }
     },
     {
@@ -192,7 +192,7 @@
           "opt-2"
         ],
         "explanation": "A sudden loss of service can mean your number has been moved. Acting early gives your network and bank a chance to stop it.",
-        "bonusFact": "Keep your bank's number written somewhere other than your phone."
+        "bonusFact": "Keep your bank's phone number written somewhere other than your phone, so you can still call the bank if your phone line stops working."
       }
     },
     {
@@ -247,7 +247,7 @@
             "definition": "Being told to stay on the line, or to tell nobody. Hanging up is exactly what protects you."
           }
         ],
-        "completionMessage": "Any one of these is reason enough to hang up."
+        "completionMessage": "If a caller does any one of these things, that alone is reason enough to hang up and call your bank yourself."
       }
     },
     {
@@ -262,22 +262,22 @@
             "id": "c1",
             "statement": "If a caller knows your name and part of your card number, they are from your bank.",
             "isTrue": false,
-            "explanation": "Details can be stolen or guessed.",
-            "bonusFact": "Treat a caller who knows your details as unproven, not as trusted."
+            "explanation": "Scammers can steal or guess details such as your name and part of your card number, so knowing them does not prove that a caller is from your bank.",
+            "bonusFact": "Treat a caller who knows your details as unproven until you have called your bank back yourself."
           },
           {
             "id": "c2",
             "statement": "It is fine to hang up on someone who says they are from your bank.",
             "isTrue": true,
-            "explanation": "A real bank will still be there when you call back.",
+            "explanation": "If there is a real problem, your bank will still be there when you call it back on a number you trust.",
             "bonusFact": "Hanging up is not rude when your money is at risk."
           },
           {
             "id": "c3",
             "statement": "A support caller may ask you to install a screen sharing app, and you should agree.",
             "isTrue": false,
-            "explanation": "Do not give a caller sight of your screen.",
-            "bonusFact": "Ask for help only through a number or app you found yourself."
+            "explanation": "A screen sharing app lets the caller see your screen, including your banking app and codes, so never install one because a caller asked.",
+            "bonusFact": "If you need technical help, ask for it only through a phone number or app that you found yourself."
           }
         ]
       }
@@ -309,8 +309,8 @@
           "shown on your screen"
         ],
         "correctAnswer": "you found yourself",
-        "explanation": "Use the number on your card, in the official app or on the official website.",
-        "bonusFact": "A number you found yourself is the one thing the caller could not choose for you."
+        "explanation": "Call back using the number on your card, in your bank's official app or on its official website, because the caller could not have chosen any of those numbers.",
+        "bonusFact": "A number you found yourself is the one thing a scammer cannot choose for you."
       }
     }
   ]

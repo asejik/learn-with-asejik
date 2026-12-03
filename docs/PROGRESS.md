@@ -442,3 +442,7 @@ Lessons 5 to 8 added to docs/course-drafts/spot-scams/. Not published.
 ## 2026-12-02: Spot Scams expanded to nine lessons (preview, not merged)
 
 Three chapters, nine lessons. Learners part-way through changed lessons restart them; finished-lesson records for kept addresses remain.
+
+## 2026-12-03: Practice summary and clearer feedback
+
+Multi-step practice (calls, card decks) ends with a score such as "You got 2 of 3 right" instead of "Not quite right". The wrong-answer line now explains itself. Spot Scams feedback rewritten in full sentences; checklist rule added.

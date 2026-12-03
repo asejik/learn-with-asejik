@@ -80,13 +80,13 @@
                 "id": "a",
                 "text": "Send it before the places go",
                 "isBest": false,
-                "feedback": "Scarcity is used to stop you checking."
+                "feedback": "Saying that only a few places are left is a way to rush you, so that you pay before you check."
               },
               {
                 "id": "b",
                 "text": "Say I will confirm with the company directly",
                 "isBest": true,
-                "feedback": "You move the check to a route you control."
+                "feedback": "Contacting the company through details you found yourself lets you check whether the job really exists."
               }
             ]
           },
@@ -98,19 +98,19 @@
                 "id": "a",
                 "text": "Stop, since I am being told not to check",
                 "isBest": true,
-                "feedback": "An honest offer survives being checked."
+                "feedback": "An honest offer is still there after you check it. Being told not to contact the company is a reason to stop."
               },
               {
                 "id": "b",
                 "text": "Send the passport but not the money",
                 "isBest": false,
-                "feedback": "Your documents can be misused too."
+                "feedback": "Your passport details can be misused for fraud too, so do not send them to someone you have not verified."
               }
             ]
           }
         ],
-        "explanation": "Anyone who blocks you from checking has given you your answer.",
-        "bonusFact": "Keep the messages and report the account on the platform."
+        "explanation": "If someone tries to stop you from checking an offer with the company, that tells you the offer is not genuine.",
+        "bonusFact": "Keep the messages, and report the recruiter's account on the platform where they contacted you."
       }
     },
     {
@@ -155,8 +155,8 @@
         "correctOptionIds": [
           "opt-2"
         ],
-        "explanation": "No agent controls the decision. The official source shows the real requirements and fees.",
-        "bonusFact": "Never submit false documents, even if an agent suggests it."
+        "explanation": "No agent decides who gets a visa: the country's authorities do. The embassy's own website shows the real requirements and fees.",
+        "bonusFact": "Never submit false documents, even if an agent suggests it, because it can get you refused or banned."
       }
     },
     {
@@ -210,7 +210,7 @@
             "definition": "Genuine: welcomes it. Fake: discourages it or has an excuse."
           }
         ],
-        "completionMessage": "One bad sign means stop and verify. Several mean walk away."
+        "completionMessage": "If you see one of these warning signs, stop and verify the offer. If you see several, walk away."
       }
     },
     {
@@ -225,22 +225,22 @@
             "id": "c1",
             "statement": "An employer who asks you to pay a uniform fee before any interview is a warning sign.",
             "isTrue": true,
-            "explanation": "Money is flowing the wrong way.",
-            "bonusFact": "Ask the company directly, using details you found."
+            "explanation": "An employer should pay you. When you are asked to pay before you have even been interviewed, the money is flowing the wrong way.",
+            "bonusFact": "Contact the company directly, using details you found yourself, and ask whether the job exists."
           },
           {
             "id": "c2",
             "statement": "A very cheap flat you cannot view is worth a deposit to hold it.",
             "isTrue": false,
-            "explanation": "You may be paying for a home that does not exist.",
-            "bonusFact": "View first, pay later."
+            "explanation": "If you cannot view the flat, you may be paying a deposit for a home that does not exist.",
+            "bonusFact": "View the home in person first, and pay only after that."
           },
           {
             "id": "c3",
             "statement": "An agent can promise that a visa will be granted.",
             "isTrue": false,
-            "explanation": "The authorities decide.",
-            "bonusFact": "Read the official requirements yourself."
+            "explanation": "Only the country's authorities decide whether to grant a visa, so no agent can honestly promise one.",
+            "bonusFact": "Read the official visa requirements yourself, on the embassy's own website."
           }
         ]
       }
@@ -260,8 +260,8 @@
           "post"
         ],
         "correctAnswer": "verify",
-        "explanation": "Checking through your own route keeps the other person from controlling the answer.",
-        "bonusFact": "A day spent checking is cheap beside a lost payment."
+        "explanation": "When you check through contacts you found yourself, the person making the offer cannot control the answer you get.",
+        "bonusFact": "Spending a day checking an offer costs far less than losing a payment."
       }
     }
   ]
