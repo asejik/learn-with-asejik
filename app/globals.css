@@ -57,3 +57,46 @@ button, a, input, select {
   visibility: hidden;
   animation: reveal-late 0.3s ease-out 8s forwards;
 }
+
+/* Diagrams: tapping a step highlights its shape (data-node in the lesson SVG)
+   and fades the others, so the learner sees which part the text is about. */
+.diagram-canvas [data-node] {
+  transition: opacity 200ms ease-out;
+}
+.diagram-canvas.has-active [data-node]:not(.is-active) {
+  opacity: 0.55;
+}
+.diagram-canvas [data-node].is-active {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: node-pop 300ms ease-out;
+}
+@keyframes node-pop {
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* A dashed arrow marked class='flow' moves slowly in the direction it is drawn,
+   to show which way data travels. */
+.flow {
+  stroke-dasharray: 4 4;
+  animation: flow 1s linear infinite;
+}
+@keyframes flow {
+  to {
+    stroke-dashoffset: -8;
+  }
+}
+
+/* Devices set to reduce motion get no animation at all; nothing depends on one. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

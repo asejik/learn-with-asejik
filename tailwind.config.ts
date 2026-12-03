@@ -65,6 +65,27 @@ const config: Config = {
       minWidth: {
         tap: "44px",
       },
+      // Short, one-off motions (docs/DESIGN.md, Motion). globals.css switches
+      // every animation off when the device asks for reduced motion.
+      keyframes: {
+        fadeIn: { from: { opacity: "0" }, to: { opacity: "1" } },
+        slideUp: {
+          from: { opacity: "0", transform: "translateY(16px)" },
+          to: { opacity: "1", transform: "translateY(0)" },
+        },
+        slideInRight: { from: { transform: "translateX(100%)" }, to: { transform: "translateX(0)" } },
+        shake: {
+          "0%, 100%": { transform: "translateX(0)" },
+          "25%": { transform: "translateX(-4px)" },
+          "75%": { transform: "translateX(4px)" },
+        },
+      },
+      animation: {
+        fadeIn: "fadeIn 200ms ease-out",
+        slideUp: "slideUp 220ms ease-out",
+        slideInRight: "slideInRight 220ms ease-out",
+        shake: "shake 240ms ease-in-out",
+      },
     },
   },
   plugins: [],

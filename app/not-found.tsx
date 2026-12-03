@@ -22,7 +22,7 @@ export default function NotFound() {
       {/* Main 404 Content */}
       <main className="max-w-md w-full mx-auto my-auto text-center space-y-6 py-12">
         <div className="w-16 h-16 rounded-full bg-brand-50 border border-brand-100 text-brand-600 flex items-center justify-center mx-auto shadow-2xs">
-          <Compass className="w-8 h-8 text-brand-600 animate-spin-slow" />
+          <Compass className="w-8 h-8 text-brand-600" />
         </div>
 
         <div className="space-y-2">
