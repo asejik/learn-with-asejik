@@ -104,7 +104,9 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
     const previous = shownKey.current;
     shownKey.current = viewKey;
     if (previous === null || previous === "restoring" || previous === viewKey) return;
-    document.querySelector<HTMLElement>('h1[tabindex="-1"]')?.focus();
+    // Without preventScroll the heading scrolls to the very top, under the sticky bar
+    document.querySelector<HTMLElement>('h1[tabindex="-1"]')?.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
   }, [viewKey]);
 
   // Wait for saved progress before showing a screen, so screen 1 doesn't flash

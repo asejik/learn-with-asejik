@@ -17,6 +17,8 @@ test("each new screen moves focus to its heading", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 1, name: TITLES[0] })).toBeFocused();
   await page.getByRole("button", { name: "Continue", exact: true }).press("Enter");
   await expect(page.getByRole("heading", { level: 1, name: TITLES[1] })).toBeFocused();
+  // The new screen starts at the top, so the heading is not hidden under the sticky bar
+  expect(await page.evaluate(() => window.scrollY)).toBe(0);
 });
 
 test("feedback moves focus to its Continue button", async ({ page }) => {
