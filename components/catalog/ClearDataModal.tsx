@@ -44,13 +44,13 @@ export function ClearDataModal({ isOpen, onClose, onConfirm }: ClearDataModalPro
             <h3 id="clear-data-title" className="text-base font-bold text-slate-900">
               Clear Local Progress?
             </h3>
-            <p className="text-xs text-slate-500">
+            <p className="text-sm text-slate-500">
               This action cannot be undone.
             </p>
           </div>
         </div>
 
-        <p className="text-xs text-slate-600 leading-relaxed">
+        <p className="text-sm text-slate-600 leading-relaxed">
           This will wipe all locally stored lesson progress, completed checkmarks, and queued active-recall retry states from your device. This only removes data on this phone. If you joined the pilot, your name and email stay on the pilot list until you ask for them to be deleted.
         </p>
 
@@ -58,7 +58,7 @@ export function ClearDataModal({ isOpen, onClose, onConfirm }: ClearDataModalPro
           <button
             type="button"
             onClick={onClose}
-            className="w-full sm:w-1/2 min-h-tap px-4 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition"
+            className="w-full sm:w-1/2 min-h-tap px-4 py-2.5 rounded-xl border border-slate-200 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition"
           >
             Cancel
           </button>
@@ -69,7 +69,7 @@ export function ClearDataModal({ isOpen, onClose, onConfirm }: ClearDataModalPro
               onConfirm();
               onClose();
             }}
-            className="w-full sm:w-1/2 min-h-tap px-4 py-2.5 rounded-xl bg-rose-600 text-white text-xs font-bold hover:bg-rose-700 transition flex items-center justify-center gap-1.5 shadow-sm"
+            className="w-full sm:w-1/2 min-h-tap px-4 py-2.5 rounded-xl bg-rose-600 text-white text-sm font-bold hover:bg-rose-700 transition flex items-center justify-center gap-1.5 shadow-sm"
           >
             <Trash2 className="w-3.5 h-3.5" />
             <span>Clear All Data</span>

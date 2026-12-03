@@ -49,7 +49,7 @@ export function AITutorDrawer({
             <h2 id="ai-tutor-title" className="text-sm font-bold text-slate-900">
               AI Tutor Guidance
             </h2>
-            <span className="text-[10px] text-slate-500 font-medium">
+            <span className="text-xs text-slate-500 font-medium">
               Contextual hints &bull; Zero API latency
             </span>
           </div>
@@ -67,7 +67,7 @@ export function AITutorDrawer({
             <BookOpen className="w-4 h-4 text-blue-600" />
             <span>Concept Recap</span>
           </div>
-          <p className="text-xs text-blue-950 leading-relaxed">
+          <p className="text-sm text-blue-950 leading-relaxed">
             {aiTutor?.recap}
           </p>
         </div>
@@ -79,7 +79,7 @@ export function AITutorDrawer({
             <Lightbulb className="w-4 h-4 text-amber-600" />
             <span>Coach Explanation</span>
           </div>
-          <p className="text-xs text-amber-950 leading-relaxed">
+          <p className="text-sm text-amber-950 leading-relaxed">
             {aiTutor?.explain}
           </p>
         </div>
@@ -91,7 +91,7 @@ export function AITutorDrawer({
             <CheckCircle2 className="w-4 h-4 text-emerald-600" />
             <span>Milestone Review</span>
           </div>
-          <p className="text-xs text-emerald-950 leading-relaxed">
+          <p className="text-sm text-emerald-950 leading-relaxed">
             {aiTutor?.review}
           </p>
         </div>
@@ -103,7 +103,7 @@ export function AITutorDrawer({
           <h3 id="tutor-example" className="text-xs font-bold uppercase tracking-wide text-slate-700">
             Example
           </h3>
-          <p className="text-xs sm:text-sm text-slate-800 leading-relaxed">{aiTutor.example}</p>
+          <p className="text-sm text-slate-800 leading-relaxed">{aiTutor.example}</p>
         </section>
       )}
       {aiTutor?.walkThrough && (
@@ -114,10 +114,10 @@ export function AITutorDrawer({
           <h3 id="tutor-walk-through" className="text-xs font-bold uppercase tracking-wide text-slate-700">
             Walk through it
           </h3>
-          <p className="text-xs sm:text-sm font-semibold text-slate-900">{aiTutor.walkThrough.title}</p>
+          <p className="text-sm font-semibold text-slate-900">{aiTutor.walkThrough.title}</p>
           <ol className="space-y-2.5 list-decimal pl-5 marker:font-bold marker:text-brand-700">
             {aiTutor.walkThrough.steps.map((step) => (
-              <li key={step} className="text-xs sm:text-sm text-slate-800 leading-relaxed pl-1">
+              <li key={step} className="text-sm text-slate-800 leading-relaxed pl-1">
                 {step}
               </li>
             ))}
@@ -130,7 +130,7 @@ export function AITutorDrawer({
             <AlertTriangle className="w-3.5 h-3.5 text-amber-600" aria-hidden="true" />
             Watch out
           </h3>
-          <p className="text-xs sm:text-sm text-slate-800 leading-relaxed">{aiTutor.watchOut}</p>
+          <p className="text-sm text-slate-800 leading-relaxed">{aiTutor.watchOut}</p>
         </section>
       )}
       {aiTutor?.tryThis && (
@@ -138,13 +138,13 @@ export function AITutorDrawer({
           <h3 id="tutor-try-this" className="text-xs font-bold uppercase tracking-wide text-slate-700">
             Try this
           </h3>
-          <p className="text-xs sm:text-sm text-slate-800 leading-relaxed">{aiTutor.tryThis}</p>
+          <p className="text-sm text-slate-800 leading-relaxed">{aiTutor.tryThis}</p>
         </section>
       )}
 
       {/* General Guidance notes if no specific hint */}
       {!hasRecap && !hasExplain && !hasReview && !aiTutor?.example && !aiTutor?.walkThrough && !aiTutor?.watchOut && !aiTutor?.tryThis && (
-        <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200 text-xs text-slate-600 leading-relaxed space-y-2">
+        <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200 text-sm text-slate-600 leading-relaxed space-y-2">
           <p className="font-semibold text-slate-800">
             You&apos;re doing great!
           </p>

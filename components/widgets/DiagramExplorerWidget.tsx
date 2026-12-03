@@ -79,7 +79,7 @@ export default function DiagramExplorerWidget({
 
       {/* Node Selection Tabs / Pills (Thumb Ergonomics >= 44x44px) */}
       <div className="space-y-2">
-        <p className="text-xs sm:text-sm font-semibold text-slate-700">
+        <p className="text-sm font-semibold text-slate-700">
           {data.instruction}
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
@@ -92,7 +92,7 @@ export default function DiagramExplorerWidget({
                 key={node.id}
                 type="button"
                 onClick={() => handleSelectNode(node.id)}
-                className={`min-h-tap p-3 rounded-xl border text-xs sm:text-sm font-bold transition flex items-center justify-between gap-2 active:scale-98 text-left ${
+                className={`min-h-tap p-3 rounded-xl border text-sm font-bold transition flex items-center justify-between gap-2 active:scale-98 text-left ${
                   isActive
                     ? "bg-brand-600 text-white border-brand-600 shadow-sm ring-2 ring-brand-200"
                     : isVisited
@@ -125,11 +125,11 @@ export default function DiagramExplorerWidget({
               {activeNode.title}
             </h3>
           </div>
-          <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
+          <p className="text-sm text-slate-700 leading-relaxed font-normal">
             {activeNode.definition}
           </p>
           {activeNode.bonusFact && (
-            <div className="p-2.5 bg-slate-50 rounded-xl border border-slate-100 text-xs text-slate-600 font-medium">
+            <div className="p-2.5 bg-slate-50 rounded-xl border border-slate-100 text-sm text-slate-600 font-medium">
               <span className="font-bold text-slate-800">Key Insight: </span>
               {activeNode.bonusFact}
             </div>
@@ -144,13 +144,13 @@ export default function DiagramExplorerWidget({
             <button
               type="button"
               onClick={handleCompleteManual}
-              className="w-full min-h-tap px-4 py-3.5 rounded-full font-bold text-xs sm:text-sm flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white shadow-sm transition active:scale-98 cursor-pointer"
+              className="w-full min-h-tap px-4 py-3.5 rounded-full font-bold text-sm flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white shadow-sm transition active:scale-98 cursor-pointer"
             >
               <CheckCircle2 className="w-4 h-4" />
               <span>Continue with Inspection Complete</span>
             </button>
           ) : (
-            <div className="w-full min-h-tap p-3 rounded-full bg-slate-100 border border-slate-200 text-center flex items-center justify-center gap-2 text-xs font-semibold text-slate-700">
+            <div className="w-full min-h-tap p-3 rounded-full bg-slate-100 border border-slate-200 text-center flex items-center justify-center gap-2 text-sm font-semibold text-slate-700">
               <span>
                 Tap the remaining {data.nodes.length - visitedNodeIds.length}{" "}
                 step(s) above to unlock Continue.

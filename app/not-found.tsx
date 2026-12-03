@@ -32,7 +32,7 @@ export default function NotFound() {
           <h1 className="font-display text-3xl sm:text-4xl text-slate-900 tracking-tight">
             Lost in the Architecture?
           </h1>
-          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-sm mx-auto">
+          <p className="text-sm text-slate-600 leading-relaxed max-w-sm mx-auto">
             The page or tutorial you were looking for doesn&apos;t exist, was moved, or hasn&apos;t been published yet.
           </p>
         </div>
@@ -40,7 +40,7 @@ export default function NotFound() {
         <div className="pt-2">
           <Link
             href="/"
-            className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 active:scale-98 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-sm"
+            className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 active:scale-98 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm"
           >
             <BookOpen className="w-4 h-4" />
             <span>Return to Course Catalog</span>
@@ -50,7 +50,7 @@ export default function NotFound() {
       </main>
 
       {/* Footer copyright */}
-      <footer className="max-w-xl w-full mx-auto pb-4 text-center text-[11px] text-slate-400">
+      <footer className="max-w-xl w-full mx-auto pb-4 text-center text-xs text-slate-400">
         &copy; {new Date().getFullYear()} Learn with Asejik. Low-data interactive education.
       </footer>
     </div>

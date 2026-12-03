@@ -18,7 +18,7 @@ export interface RelatedCourse {
   firstLessonSlug: string;
 }
 
-const EYEBROW = "font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-700";
+const EYEBROW = "font-mono text-xs font-semibold uppercase tracking-[0.12em] text-brand-700";
 
 function Frame({ children, onOpenLessons }: { children: ReactNode; onOpenLessons: () => void }) {
   return (
@@ -80,7 +80,7 @@ export function CourseOverview({ course }: { course: Course }) {
     <>
       <p className="text-[15px] sm:text-base leading-relaxed text-slate-700">{course.overview.about}</p>
       <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5 space-y-3">
-        <h2 className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600">
+        <h2 className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-slate-600">
           What you will learn
         </h2>
         <Bullets items={course.overview.youWillLearn} icon={<Target className="w-4 h-4" />} />
@@ -161,7 +161,7 @@ export function LessonRecapCard({
         </div>
         {lesson.keyTerms.length > 0 && (
           <div className="space-y-2">
-            <h2 className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600">
+            <h2 className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-slate-600">
               Key terms
             </h2>
             <ul className="flex flex-wrap gap-1.5">
@@ -197,7 +197,7 @@ export function CourseFinishCard({ course, related, onContinue, onOpenLessons }:
         </h1>
 
         <div className="space-y-2">
-          <h2 className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600">
+          <h2 className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-slate-600">
             The big picture
           </h2>
           <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5">
@@ -206,7 +206,7 @@ export function CourseFinishCard({ course, related, onContinue, onOpenLessons }:
         </div>
 
         <div className="space-y-2">
-          <h2 className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600">
+          <h2 className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-slate-600">
             Do this now
           </h2>
           <div className="rounded-2xl bg-brand-50 border border-brand-100 p-4 sm:p-5">
@@ -215,7 +215,7 @@ export function CourseFinishCard({ course, related, onContinue, onOpenLessons }:
         </div>
 
         <div className="space-y-2">
-          <h2 className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600">
+          <h2 className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-slate-600">
             Next steps
           </h2>
           <p className="flex gap-3 text-[15px] sm:text-base leading-relaxed text-slate-700">
@@ -226,7 +226,7 @@ export function CourseFinishCard({ course, related, onContinue, onOpenLessons }:
 
         {related && (
           <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5 space-y-2">
-            <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-600 flex items-center gap-1.5">
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-slate-600 flex items-center gap-1.5">
               <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
               Try this next
             </p>

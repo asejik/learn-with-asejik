@@ -101,14 +101,14 @@ export default function MatchPairsWidget({
             {matchedPairIds.length} of {totalPairs} Paired
           </span>
         </div>
-        <p className="text-xs sm:text-sm font-semibold text-slate-700">
+        <p className="text-sm font-semibold text-slate-700">
           {data.instruction}
         </p>
       </div>
 
       {/* Mismatch Alert Banner */}
       {isMismatch && (
-        <div className="p-2.5 rounded-xl bg-amber-50 border border-amber-300 text-amber-900 text-xs font-bold flex items-center gap-2 animate-shake">
+        <div className="p-2.5 rounded-xl bg-amber-50 border border-amber-300 text-amber-900 text-sm font-bold flex items-center gap-2 animate-shake">
           <AlertCircle className="w-4 h-4 text-amber-600 shrink-0" />
           <span>Not quite a match. Try pairing another combination.</span>
         </div>
@@ -118,7 +118,7 @@ export default function MatchPairsWidget({
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
         {/* Left Column */}
         <div className="space-y-2">
-          <span className="text-[11px] font-bold uppercase tracking-wider text-slate-600 block px-1">
+          <span className="text-xs font-bold uppercase tracking-wider text-slate-600 block px-1">
             1. Pick an item
           </span>
           <div className="space-y-2">
@@ -132,7 +132,7 @@ export default function MatchPairsWidget({
                   type="button"
                   disabled={isMatched || isAnswered}
                   onClick={() => handleSelectLeft(pair.id)}
-                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-full border text-left text-xs sm:text-sm font-bold transition flex items-center justify-between gap-2 active:scale-98 ${
+                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-full border text-left text-sm font-bold transition flex items-center justify-between gap-2 active:scale-98 ${
                     isMatched
                       ? "bg-emerald-50 text-emerald-900 border-emerald-300 opacity-90 cursor-default"
                       : isSelected
@@ -154,7 +154,7 @@ export default function MatchPairsWidget({
 
         {/* Right Column */}
         <div className="space-y-2">
-          <span className="text-[11px] font-bold uppercase tracking-wider text-slate-600 block px-1">
+          <span className="text-xs font-bold uppercase tracking-wider text-slate-600 block px-1">
             2. Pick its match
           </span>
           <div className="space-y-2">
@@ -168,7 +168,7 @@ export default function MatchPairsWidget({
                   type="button"
                   disabled={isMatched || isAnswered}
                   onClick={() => handleSelectRight(pair.id)}
-                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-xl border border-dashed text-left text-xs sm:text-sm font-semibold transition flex items-center justify-between gap-2 active:scale-98 ${
+                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-xl border border-dashed text-left text-sm font-semibold transition flex items-center justify-between gap-2 active:scale-98 ${
                     isMatched
                       ? "bg-emerald-50 text-emerald-900 border-emerald-300 opacity-90 cursor-default"
                       : isSelected
@@ -191,7 +191,7 @@ export default function MatchPairsWidget({
 
       {/* Completion Pill */}
       {isComplete && (
-        <div className="p-3 bg-emerald-50 rounded-xl border border-emerald-200 text-center text-xs font-bold text-emerald-900 flex items-center justify-center gap-2">
+        <div className="p-3 bg-emerald-50 rounded-xl border border-emerald-200 text-center text-sm font-bold text-emerald-900 flex items-center justify-center gap-2">
           <Check className="w-4 h-4 text-emerald-700 stroke-[3]" />
           <span>All pairs successfully matched! Continue below.</span>
         </div>

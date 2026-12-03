@@ -124,7 +124,7 @@ export default function SwipeDeckWidget({
             Card {Math.min(currentCardIndex + 1, totalCards)} of {totalCards}
           </span>
         </div>
-        <p className="text-xs sm:text-sm font-semibold text-slate-700">
+        <p className="text-sm font-semibold text-slate-700">
           {data.instruction}
         </p>
       </div>
@@ -191,12 +191,12 @@ export default function SwipeDeckWidget({
           >
             {/* Swipe Direction Hint Badges */}
             {dragOffset > 30 && (
-              <span className="absolute top-3 right-3 text-[11px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
+              <span className="absolute top-3 right-3 text-xs font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
                 TRUE
               </span>
             )}
             {dragOffset < -30 && (
-              <span className="absolute top-3 left-3 text-[11px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">
+              <span className="absolute top-3 left-3 text-xs font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">
                 FALSE
               </span>
             )}
@@ -205,7 +205,7 @@ export default function SwipeDeckWidget({
             <div className="space-y-2 mt-2">
               <div className="flex items-center gap-1.5 text-slate-600">
                 <HelpCircle className="w-3.5 h-3.5" />
-                <span className="text-[11px] font-bold uppercase tracking-wider">
+                <span className="text-xs font-bold uppercase tracking-wider">
                   Statement
                 </span>
               </div>
@@ -216,7 +216,7 @@ export default function SwipeDeckWidget({
 
             {lastResult ? (
               <p
-                className={`mt-4 inline-flex items-center justify-center gap-1.5 text-xs font-extrabold ${
+                className={`mt-4 inline-flex items-center justify-center gap-1.5 text-sm font-extrabold ${
                   lastResult.isCorrect ? "text-emerald-800" : "text-amber-800"
                 }`}
               >
@@ -228,7 +228,7 @@ export default function SwipeDeckWidget({
                 {lastResult.isCorrect ? "Spot on" : "Not quite"}
               </p>
             ) : (
-              <p className="hidden [@media(pointer:coarse)]:block text-[11px] text-slate-600 text-center font-medium mt-4">
+              <p className="hidden [@media(pointer:coarse)]:block text-xs text-slate-600 text-center font-medium mt-4">
                 Swipe right for True • Swipe left for False
               </p>
             )}
@@ -241,7 +241,7 @@ export default function SwipeDeckWidget({
               <button
                 type="button"
                 onClick={() => handleAnswer(false)}
-                className="min-h-tap px-4 py-3.5 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 active:scale-98 text-amber-900 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition cursor-pointer shadow-2xs"
+                className="min-h-tap px-4 py-3.5 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 active:scale-98 text-amber-900 font-extrabold text-sm flex items-center justify-center gap-2 transition cursor-pointer shadow-2xs"
               >
                 <X className="w-4 h-4 stroke-[3]" />
                 <span>False / No</span>
@@ -250,7 +250,7 @@ export default function SwipeDeckWidget({
               <button
                 type="button"
                 onClick={() => handleAnswer(true)}
-                className="min-h-tap px-4 py-3.5 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-emerald-100 active:scale-98 text-emerald-900 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition cursor-pointer shadow-2xs"
+                className="min-h-tap px-4 py-3.5 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-emerald-100 active:scale-98 text-emerald-900 font-extrabold text-sm flex items-center justify-center gap-2 transition cursor-pointer shadow-2xs"
               >
                 <Check className="w-4 h-4 stroke-[3]" />
                 <span>True / Yes</span>
@@ -270,7 +270,7 @@ export default function SwipeDeckWidget({
                 }`}
               >
                 <p
-                  className={`inline-flex items-center gap-1.5 text-xs font-extrabold ${
+                  className={`inline-flex items-center gap-1.5 text-sm font-extrabold ${
                     a.isCorrect ? "text-emerald-800" : "text-amber-800"
                   }`}
                 >
@@ -284,12 +284,12 @@ export default function SwipeDeckWidget({
                 <p className="text-sm font-semibold text-slate-900 leading-snug">
                   &ldquo;{a.statement}&rdquo;
                 </p>
-                <p className="text-xs leading-relaxed text-slate-700">
+                <p className="text-sm leading-relaxed text-slate-700">
                   You said {a.userAnswer ? "True" : "False"}.{" "}
                   {a.explanation}
                 </p>
                 {a.isCorrect && (
-                  <p className="text-xs leading-normal rounded-lg bg-emerald-100/70 border border-emerald-200 text-emerald-900 p-2">
+                  <p className="text-sm leading-normal rounded-lg bg-emerald-100/70 border border-emerald-200 text-emerald-900 p-2">
                     <span className="font-bold">Bonus Insight: </span>
                     {a.bonusFact}
                   </p>

@@ -208,7 +208,7 @@ export function CatalogView({ initialCourses }: CatalogViewProps) {
 
         {/* Trust strip: only claims that are true of how the site works */}
         <section aria-label="Why it is easy to use" className="bg-slate-900 text-slate-50">
-          <ul className={`max-w-5xl mx-auto px-4 py-4 grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-between gap-x-6 gap-y-2 ${LABEL} text-[11px]`}>
+          <ul className={`max-w-5xl mx-auto px-4 py-4 grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-between gap-x-6 gap-y-2 ${LABEL}`}>
             {["No account required", "Works offline", "Light on data", "Made for phones"].map((t) => (
               <li key={t} className="inline-flex items-center gap-1.5">
                 <Check className="w-3.5 h-3.5 text-brand-500" aria-hidden="true" />

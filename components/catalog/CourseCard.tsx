@@ -13,7 +13,7 @@ interface CourseCardProps {
   resumeLessonSlug?: string;
 }
 
-const META = "font-mono text-[11px] sm:text-xs uppercase tracking-[0.12em]";
+const META = "font-mono text-xs uppercase tracking-[0.12em]";
 
 /** One numbered row of the course list. */
 export function CourseCard({ course, label, progressPercent = 0, started = false, resumeLessonSlug }: CourseCardProps) {

@@ -81,7 +81,7 @@ export function TagFilterBar({
         <button
           type="button"
           onClick={onClearTags}
-          className={`min-h-tap px-4 py-2 rounded-full text-xs font-semibold transition flex items-center justify-center border ${
+          className={`min-h-tap px-4 py-2 rounded-full text-sm font-semibold transition flex items-center justify-center border ${
             isAllSelected
               ? "bg-slate-900 text-white border-slate-900 shadow-sm"
               : "bg-white text-slate-700 border-slate-200 hover:border-slate-300 hover:bg-slate-50"
@@ -98,7 +98,7 @@ export function TagFilterBar({
               key={tag}
               type="button"
               onClick={() => onToggleTag(tag)}
-              className={`min-h-tap px-3.5 py-2 rounded-full text-xs font-semibold transition flex items-center gap-1.5 border capitalize ${
+              className={`min-h-tap px-3.5 py-2 rounded-full text-sm font-semibold transition flex items-center gap-1.5 border capitalize ${
                 isSelected
                   ? "bg-brand-600 text-white border-brand-600 shadow-sm"
                   : "bg-white text-slate-700 border-slate-200 hover:border-slate-300 hover:bg-slate-50"
@@ -106,7 +106,7 @@ export function TagFilterBar({
               aria-pressed={isSelected}
             >
               <span>{tag}</span>
-              {isSelected && <span className="text-[10px]">&times;</span>}
+              {isSelected && <span className="text-xs">&times;</span>}
             </button>
           );
         })}
