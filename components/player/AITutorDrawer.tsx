@@ -50,7 +50,7 @@ export function AITutorDrawer({
               AI Tutor Guidance
             </h2>
             <span className="text-xs text-slate-500 font-medium">
-              Contextual hints &bull; Zero API latency
+              Hints written for this screen
             </span>
           </div>
         </>

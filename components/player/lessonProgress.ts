@@ -91,10 +91,10 @@ export function planRetry(
   return { sequence: next, screensBefore: insertIndex - currentIndex - 1 };
 }
 
-/** Badge text for a queued retry, e.g. "Retry next" or "Retry after 3 screens". */
+/** Badge text for a queued retry, e.g. "Comes back next" or "Comes back after 3 screens". */
 export function retryLabel(screensBefore: number): string {
-  if (screensBefore === 0) return "Retry next";
-  return `Retry after ${screensBefore} screen${screensBefore === 1 ? "" : "s"}`;
+  if (screensBefore === 0) return "Comes back next";
+  return `Comes back after ${screensBefore} screen${screensBefore === 1 ? "" : "s"}`;
 }
 
 /** True when the screen at this position is a retry, not the first attempt. */

@@ -458,3 +458,7 @@ No text is below 12px now, and only labels, badges and counters use 12px. Senten
 ## 2026-12-03: Light animations (pilot batch 5, part 1)
 
 Tapping a diagram step now highlights its shape and fades the others (all 12 interactive diagrams; the schema requires a shape for every step). Dashed arrows in the APIs lesson move in the direction data travels. The feedback panel, drawers, wrong-match shake and fades now animate: their class names were used before but never defined, so they did nothing. Every animation switches off when the device asks for reduced motion. CSS only, no new packages. Trial video not done (needs a real clip).
+
+## 2026-12-03: Small wording fixes
+
+Retry badge "Retry after 3 screens" is now "Comes back after 3 screens"; the returning question is labelled "Second try: you missed this earlier" instead of "Active Recall Retry". The tutor drawer says "Hints written for this screen" instead of "Contextual hints • Zero API latency". Diagram screens say "Tap the other 2 steps above" or "Tap the last step above" instead of "step(s)", and the button reads "Continue". The home page's "6 to 8 minutes" is kept: current estimates average 6.5 to 8 minutes a lesson.
