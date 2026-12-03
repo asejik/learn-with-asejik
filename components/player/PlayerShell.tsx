@@ -93,7 +93,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
           <p>Taking longer than usual. Check your connection, then reload.</p>
           <a
             href=""
-            className="mt-2 inline-flex items-center justify-center min-h-tap px-5 rounded-full bg-brand-600 text-white text-sm font-bold hover:bg-brand-700 transition"
+            className="mt-2 inline-flex items-center justify-center min-h-tap px-5 rounded-xl bg-brand-400 text-slate-900 text-sm font-bold hover:bg-brand-300 transition border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
           >
             Reload
           </a>

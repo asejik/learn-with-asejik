@@ -25,13 +25,13 @@ export function CatalogHeader({ courseCount, lessonCount }: CatalogHeaderProps) 
         <div className="mt-7 sm:mt-8 flex flex-wrap gap-3">
           <a
             href="#courses"
-            className="min-h-[52px] px-7 inline-flex items-center rounded-full bg-brand-600 text-white text-base font-semibold hover:bg-brand-700 active:bg-brand-800 transition"
+            className="min-h-[52px] px-7 inline-flex items-center rounded-xl bg-brand-400 text-slate-900 text-base font-semibold hover:bg-brand-300 transition border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
           >
             Browse courses
           </a>
           <a
             href="#how"
-            className="min-h-[52px] px-7 inline-flex items-center rounded-full border-[1.5px] border-slate-900 text-slate-900 text-base font-semibold hover:bg-white transition"
+            className="min-h-[52px] px-7 inline-flex items-center rounded-xl border-2 border-slate-900 bg-white text-slate-900 text-base font-semibold hover:bg-brand-50 transition shadow-pop-sm active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
           >
             How it works
           </a>

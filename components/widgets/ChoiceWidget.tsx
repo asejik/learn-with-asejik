@@ -75,10 +75,10 @@ export default function ChoiceWidget({
               type="button"
               disabled={isAnswered}
               onClick={() => handleToggle(opt.id)}
-              className={`w-full min-h-tap p-4 rounded-2xl border text-left text-sm font-semibold transition flex items-center justify-between gap-3 active:scale-99 ${
+              className={`w-full min-h-tap p-4 rounded-2xl border-2 text-left text-sm font-semibold transition flex items-center justify-between gap-3 active:scale-99 ${
                 isSelected
-                  ? "bg-brand-50 border-brand-600 text-brand-950 ring-1 ring-brand-600 shadow-2xs"
-                  : "bg-white border-slate-300 text-slate-800 shadow-2xs hover:bg-brand-50 hover:border-brand-600"
+                  ? "bg-brand-100 border-slate-900 text-slate-900 shadow-pop"
+                  : "bg-white border-slate-900 text-slate-800 shadow-pop-sm hover:bg-brand-50"
               } ${isAnswered ? "opacity-60 cursor-not-allowed" : "cursor-pointer"}`}
             >
               <span className="leading-relaxed flex-1">{opt.text}</span>
@@ -91,7 +91,7 @@ export default function ChoiceWidget({
                     : "rounded-full"
                 } ${
                   isSelected
-                    ? "bg-brand-600 border-brand-600 text-white"
+                    ? "bg-brand-400 border-slate-900 text-slate-900 shadow-pop-sm"
                     : "border-slate-300 bg-white"
                 }`}
               >
@@ -114,10 +114,10 @@ export default function ChoiceWidget({
             type="button"
             disabled={selectedIds.length === 0}
             onClick={handleSubmit}
-            className={`w-full min-h-tap px-4 py-3.5 rounded-full font-bold text-sm flex items-center justify-center gap-2 transition active:scale-98 ${
+            className={`w-full min-h-tap px-4 py-3.5 rounded-xl font-bold text-sm flex items-center justify-center gap-2 transition ${
               selectedIds.length > 0
-                ? "bg-brand-600 hover:bg-brand-700 text-white shadow-sm cursor-pointer"
-                : "bg-slate-200 text-slate-400 cursor-not-allowed"
+                ? "bg-brand-400 hover:bg-brand-300 text-slate-900 cursor-pointer border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
+                : "bg-slate-200 text-slate-500 border-2 border-slate-300 cursor-not-allowed"
             }`}
           >
             <CheckCircle2 className="w-4 h-4" />

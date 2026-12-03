@@ -72,10 +72,10 @@ export default function ClozeWidget({
                 type="button"
                 disabled={isAnswered}
                 onClick={() => setSelectedWord(opt)}
-                className={`min-h-tap p-3 rounded-xl border text-sm font-bold transition flex items-center justify-center text-center select-none active:scale-98 ${
+                className={`min-h-tap p-3 rounded-xl border-2 text-sm font-bold transition flex items-center justify-center text-center select-none active:scale-98 ${
                   isSelected
-                    ? "bg-brand-600 text-white border-brand-600 shadow-sm ring-2 ring-brand-200"
-                    : "bg-white text-slate-800 border-slate-300 shadow-2xs hover:bg-brand-50 hover:border-brand-600"
+                    ? "bg-brand-400 text-slate-900 border-slate-900 shadow-pop-sm"
+                    : "bg-white text-slate-800 border-slate-900 shadow-pop-sm hover:bg-brand-50"
                 } ${isAnswered ? "opacity-60 cursor-not-allowed" : "cursor-pointer"}`}
               >
                 {opt}
@@ -92,14 +92,14 @@ export default function ClozeWidget({
             type="button"
             disabled={!selectedWord}
             onClick={handleSubmit}
-            className={`w-full min-h-tap px-4 py-3.5 rounded-full font-bold text-sm flex items-center justify-center gap-2 transition active:scale-98 ${
+            className={`w-full min-h-tap px-4 py-3.5 rounded-xl font-bold text-sm flex items-center justify-center gap-2 transition ${
               selectedWord
-                ? "bg-brand-600 hover:bg-brand-700 text-white shadow-sm cursor-pointer"
-                : "bg-slate-200 text-slate-400 cursor-not-allowed"
+                ? "bg-brand-400 hover:bg-brand-300 text-slate-900 cursor-pointer border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
+                : "bg-slate-200 text-slate-500 border-2 border-slate-300 cursor-not-allowed"
             }`}
           >
             <CheckCircle2 className="w-4 h-4" />
-            <span>Check Blank Answer</span>
+            <span>Check answer</span>
           </button>
         </div>
       )}

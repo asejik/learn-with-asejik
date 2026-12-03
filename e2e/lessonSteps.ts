@@ -39,7 +39,7 @@ export async function answer(page: Page, index: number, correct = true) {
       return;
     case 2:
       await page.getByRole("button", { name: correct ? "contract" : "cable", exact: true }).click();
-      await page.getByRole("button", { name: "Check Blank Answer" }).click();
+      await page.getByRole("button", { name: "Check answer", exact: true }).click();
       break;
     case 3:
       await page.getByRole("button", { name: correct ? /^The app sends/ : /^Your smartphone/ }).click();

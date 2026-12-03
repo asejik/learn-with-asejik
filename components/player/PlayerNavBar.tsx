@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { X, Sparkles, ArrowLeft, ListOrdered } from "lucide-react";
+import { X, Lightbulb, ArrowLeft, ListOrdered } from "lucide-react";
 
 interface PlayerNavBarProps {
   totalScreens: number;
@@ -59,9 +59,9 @@ export function PlayerNavBar({
               key={idx}
               className={`flex-1 h-1.5 rounded-full transition-all duration-300 ${
                 isCompleted
-                  ? "bg-brand-600"
+                  ? "bg-brand-400 ring-1 ring-slate-900"
                   : isCurrent
-                  ? "bg-brand-600 ring-2 ring-brand-200"
+                  ? "bg-brand-400 ring-2 ring-slate-900"
                   : "bg-slate-200"
               }`}
             />
@@ -88,10 +88,10 @@ export function PlayerNavBar({
         <button
           type="button"
           onClick={onOpenAITutor}
-          className="min-h-tap px-3 py-1.5 rounded-xl bg-brand-50 border border-brand-200 text-brand-700 hover:bg-brand-100 text-xs font-bold transition flex items-center gap-1.5 shadow-2xs"
+          className="min-h-tap px-3 py-1.5 rounded-xl bg-white border-2 border-slate-900 text-slate-900 hover:bg-brand-50 text-xs font-bold transition flex items-center gap-1.5 shadow-pop-sm"
           aria-label={`Open AI Tutor ${aiTutorLabel}`}
         >
-          <Sparkles className="w-3.5 h-3.5 text-brand-600" />
+          <Lightbulb className="w-3.5 h-3.5 text-brand-600" />
           <span>{aiTutorLabel}</span>
         </button>
       </div>

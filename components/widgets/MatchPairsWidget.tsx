@@ -132,14 +132,14 @@ export default function MatchPairsWidget({
                   type="button"
                   disabled={isMatched || isAnswered}
                   onClick={() => handleSelectLeft(pair.id)}
-                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-full border text-left text-sm font-bold transition flex items-center justify-between gap-2 active:scale-98 ${
+                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-full border-2 text-left text-sm font-bold transition flex items-center justify-between gap-2 active:scale-98 ${
                     isMatched
                       ? "bg-emerald-50 text-emerald-900 border-emerald-300 opacity-90 cursor-default"
                       : isSelected
                       ? isMismatch
                         ? "bg-amber-50 text-amber-900 border-amber-500 ring-2 ring-amber-300"
-                        : "bg-brand-600 text-white border-brand-600 ring-2 ring-brand-200 shadow-sm"
-                      : "bg-white text-slate-800 border-slate-300 shadow-2xs hover:bg-brand-50 hover:border-brand-600"
+                        : "bg-brand-400 text-slate-900 border-slate-900 shadow-pop-sm"
+                      : "bg-white text-slate-800 border-slate-900 shadow-pop-sm hover:bg-brand-50"
                   }`}
                 >
                   <span className="leading-snug flex-1">{pair.left}</span>
@@ -168,13 +168,13 @@ export default function MatchPairsWidget({
                   type="button"
                   disabled={isMatched || isAnswered}
                   onClick={() => handleSelectRight(pair.id)}
-                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-xl border border-dashed text-left text-sm font-semibold transition flex items-center justify-between gap-2 active:scale-98 ${
+                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-xl border-2 border-dashed text-left text-sm font-semibold transition flex items-center justify-between gap-2 active:scale-98 ${
                     isMatched
                       ? "bg-emerald-50 text-emerald-900 border-emerald-300 opacity-90 cursor-default"
                       : isSelected
                       ? isMismatch
                         ? "bg-amber-50 text-amber-900 border-amber-500 ring-2 ring-amber-300"
-                        : "bg-brand-600 text-white border-brand-600 ring-2 ring-brand-200 shadow-sm"
+                        : "bg-brand-400 text-slate-900 border-slate-900 shadow-pop-sm"
                       : "bg-slate-100 text-slate-800 border-slate-400 hover:bg-slate-50 hover:border-slate-300"
                   }`}
                 >
@@ -193,7 +193,7 @@ export default function MatchPairsWidget({
       {isComplete && (
         <div className="p-3 bg-emerald-50 rounded-xl border border-emerald-200 text-center text-sm font-bold text-emerald-900 flex items-center justify-center gap-2">
           <Check className="w-4 h-4 text-emerald-700 stroke-[3]" />
-          <span>All pairs successfully matched! Continue below.</span>
+          <span>All matched. Tap Continue.</span>
         </div>
       )}
     </div>

@@ -139,7 +139,7 @@ export default function AnimationWidget({
   };
 
   const button =
-    "min-h-tap min-w-tap px-4 rounded-full border border-slate-300 bg-white text-sm font-bold text-slate-800 shadow-2xs transition hover:border-brand-600 hover:bg-brand-50 disabled:opacity-40 disabled:cursor-not-allowed flex items-center justify-center gap-1.5";
+    "min-h-tap min-w-tap px-4 rounded-full border-2 border-slate-900 bg-white text-sm font-bold text-slate-800 shadow-pop-sm transition hover:bg-brand-50 disabled:opacity-40 disabled:cursor-not-allowed flex items-center justify-center gap-1.5";
 
   return (
     <div className="space-y-4">

@@ -20,7 +20,7 @@ export function SiteHeader() {
           </a>
           <a
             href="#courses"
-            className="min-h-tap px-5 inline-flex items-center rounded-full bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition"
+            className="min-h-tap px-5 inline-flex items-center rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition"
           >
             Start learning
           </a>

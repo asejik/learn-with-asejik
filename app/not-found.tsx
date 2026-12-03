@@ -10,7 +10,7 @@ export default function NotFound() {
           href="/"
           className="flex items-center gap-2 group focus:outline-none focus:ring-2 focus:ring-brand-500 rounded-lg p-1"
         >
-          <div className="w-8 h-8 rounded-xl bg-brand-600 flex items-center justify-center text-white font-black text-sm shadow-sm group-hover:bg-brand-700 transition">
+          <div className="w-8 h-8 rounded-xl bg-brand-400 flex items-center justify-center text-slate-900 font-black text-sm border-2 border-slate-900 group-hover:bg-brand-300 transition shadow-pop-sm">
             A
           </div>
           <span className="font-extrabold text-slate-900 tracking-tight text-sm group-hover:text-brand-600 transition">
@@ -40,7 +40,7 @@ export default function NotFound() {
         <div className="pt-2">
           <Link
             href="/"
-            className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 active:scale-98 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm"
+            className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-brand-400 hover:bg-brand-300 text-slate-900 font-bold text-sm transition flex items-center justify-center gap-2 border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
           >
             <BookOpen className="w-4 h-4" />
             <span>Return to Course Catalog</span>

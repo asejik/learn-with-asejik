@@ -250,7 +250,7 @@ export function CatalogView({ initialCourses }: CatalogViewProps) {
               <button
                 type="button"
                 onClick={handleClearTags}
-                className="min-h-tap px-5 py-2 bg-brand-600 text-white rounded-full text-sm font-semibold hover:bg-brand-700 transition"
+                className="min-h-tap px-5 py-2 bg-brand-400 text-slate-900 rounded-xl text-sm font-semibold hover:bg-brand-300 transition border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
               >
                 Reset all filters
               </button>

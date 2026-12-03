@@ -133,12 +133,12 @@ export function FeedbackPanel({
           <button
             type="button"
             onClick={onContinue}
-            className={`w-full min-h-tap px-4 py-3 rounded-full font-bold text-sm flex items-center justify-center gap-2 transition shadow-sm ${
+            className={`w-full min-h-tap px-4 py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2 transition border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm ${
               isCorrect
                 ? "bg-emerald-700 hover:bg-emerald-800 text-white"
                 : isIncorrect
                 ? "bg-amber-700 hover:bg-amber-800 text-white"
-                : "bg-brand-600 hover:bg-brand-700 text-white"
+                : "bg-brand-400 hover:bg-brand-300 text-slate-900"
             }`}
           >
             <span>{continueLabel ?? (isLastScreen ? "Complete Lesson" : "Continue")}</span>

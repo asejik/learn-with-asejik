@@ -4,8 +4,8 @@
   "description": "Fast, mobile-first, low-data interactive learning platform.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f6efe3",
-  "theme_color": "#f6efe3",
+  "background_color": "#fbf8f2",
+  "theme_color": "#fbf8f2",
   "orientation": "portrait-primary",
   "icons": [
     { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },

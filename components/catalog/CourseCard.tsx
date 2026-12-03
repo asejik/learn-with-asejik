@@ -73,9 +73,9 @@ export function CourseCard({ course, label, progressPercent = 0, started = false
             </span>
             <span className="font-mono text-slate-700">{progressPercent}%</span>
           </div>
-          <div className="w-full h-1.5 bg-slate-200 rounded-full overflow-hidden">
+          <div className="w-full h-3 bg-white border-2 border-slate-900 rounded-full overflow-hidden">
             <div
-              className={`h-full transition-all duration-300 ${isCompleted ? "bg-emerald-600" : "bg-brand-600"}`}
+              className={`h-full transition-all duration-300 ${isCompleted ? "bg-emerald-600" : "bg-brand-400"}`}
               style={{ width: `${progressPercent}%` }}
               role="progressbar"
               aria-label="Course progress"
@@ -88,10 +88,10 @@ export function CourseCard({ course, label, progressPercent = 0, started = false
 
         <Link
           href={destinationHref}
-          className={`w-full min-h-tap px-5 py-2.5 rounded-full font-semibold text-[15px] flex items-center justify-center gap-2 transition ${
+          className={`w-full min-h-tap px-5 py-2.5 rounded-xl font-semibold text-[15px] flex items-center justify-center gap-2 transition ${
             isCompleted
-              ? "border-[1.5px] border-slate-900 text-slate-900 hover:bg-white"
-              : "bg-brand-600 text-white hover:bg-brand-700 active:bg-brand-800"
+              ? "border-2 border-slate-900 bg-white text-slate-900 shadow-pop-sm hover:bg-brand-50"
+              : "bg-brand-400 text-slate-900 hover:bg-brand-300 border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
           }`}
         >
           <span>{isCompleted ? "Review again" : isStarted ? `Resume ${noun}` : `Start ${noun}`}</span>

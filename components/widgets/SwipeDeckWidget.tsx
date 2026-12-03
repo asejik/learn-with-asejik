@@ -117,7 +117,7 @@ export default function SwipeDeckWidget({
           <div className="flex items-center gap-2">
             <Layers className="w-4 h-4 text-brand-600" />
             <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-              Interactive Card Deck
+              Swipe through
             </span>
           </div>
           <span className="text-xs font-extrabold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">

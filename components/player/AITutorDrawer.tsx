@@ -1,6 +1,6 @@
 "use client";
 
-import { Sparkles, BookOpen, Lightbulb, CheckCircle2, AlertTriangle } from "lucide-react";
+import { BookOpen, Lightbulb, CheckCircle2, AlertTriangle } from "lucide-react";
 import { SlideOverDrawer } from "./SlideOverDrawer";
 
 interface AITutorDrawerProps {
@@ -43,7 +43,7 @@ export function AITutorDrawer({
       header={
         <>
           <div className="w-8 h-8 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center">
-            <Sparkles className="w-4 h-4 text-brand-600" />
+            <Lightbulb className="w-4 h-4 text-brand-600" />
           </div>
           <div>
             <h2 id="ai-tutor-title" className="text-sm font-bold text-slate-900">
