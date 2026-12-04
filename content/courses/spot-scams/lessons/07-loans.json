@@ -130,6 +130,7 @@
       "widgetData": {
         "instruction": "This app is made up. Tap what you would do.",
         "caller": "Loan app",
+        "channel": "app",
         "turns": [
           {
             "id": "turn-1",

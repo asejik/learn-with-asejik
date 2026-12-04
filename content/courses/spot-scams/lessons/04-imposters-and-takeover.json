@@ -68,6 +68,7 @@
       "widgetData": {
         "instruction": "These messages are made up. Tap what you would do.",
         "caller": "Chat: Sis",
+        "channel": "message",
         "turns": [
           {
             "id": "turn-1",

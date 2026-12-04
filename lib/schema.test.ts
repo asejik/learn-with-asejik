@@ -186,11 +186,14 @@ describe("strict content rules", () => {
     const data = {
       instruction: "Reply.",
       caller: "Call",
+      channel: "call",
       turns: ["one", "two"].map((id) => ({ id, line: id, replies: [reply("a", true), reply("b", false)] })),
       explanation: "Hang up.",
       bonusFact: "Call back.",
     };
     expect(ConversationWidgetDataSchema.safeParse(data).success).toBe(true);
+    expect(ConversationWidgetDataSchema.safeParse({ ...data, channel: "letter" }).success).toBe(false);
+    expect(ConversationWidgetDataSchema.safeParse({ ...data, channel: undefined }).success).toBe(false);
     data.turns[1].replies[0].isBest = false;
     expect(issueMessages(ConversationWidgetDataSchema.safeParse(data)).join()).toContain("exactly one best reply");
   });

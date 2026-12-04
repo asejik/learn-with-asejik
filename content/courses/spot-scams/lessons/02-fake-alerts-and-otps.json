@@ -72,6 +72,7 @@
       "widgetData": {
         "instruction": "This is a made-up call. Tap the reply you would give.",
         "caller": "Incoming call",
+        "channel": "call",
         "turns": [
           {
             "id": "turn-1",

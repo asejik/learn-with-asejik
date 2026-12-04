@@ -68,6 +68,7 @@
       "widgetData": {
         "instruction": "This is a made-up sale. Tap what you would do.",
         "caller": "Your buyer",
+        "channel": "message",
         "turns": [
           {
             "id": "turn-1",

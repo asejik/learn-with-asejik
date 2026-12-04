@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { AlertTriangle, CheckCircle2, Phone } from "lucide-react";
+import { AlertTriangle, Bot, CheckCircle2, MessageCircle, Phone, Smartphone } from "lucide-react";
 import type { ConversationWidgetData } from "@/lib/schema";
 import { BaseWidgetProps, CardFeedbackHandler } from "./types";
+
+const CHANNEL_ICONS = { call: Phone, message: MessageCircle, app: Smartphone, chatbot: Bot } as const;
 
 /**
  * A call or chat, one message at a time: the learner picks a reply, gets
@@ -21,6 +23,7 @@ export default function ConversationWidget({
   const [turn, setTurn] = useState(0);
   const latest = useRef<HTMLLIElement>(null);
   const total = data.turns.length;
+  const ChannelIcon = CHANNEL_ICONS[data.channel];
 
   useEffect(() => {
     if (turn > 0) latest.current?.scrollIntoView({ block: "nearest" });
@@ -58,7 +61,7 @@ export default function ConversationWidget({
     <div className="space-y-5">
       <div className="space-y-1">
         <div className="flex items-center gap-2">
-          <Phone className="w-4 h-4 text-brand-600" aria-hidden="true" />
+          <ChannelIcon className="w-4 h-4 text-brand-600" aria-hidden="true" />
           <span className="text-xs font-bold uppercase tracking-wider text-slate-600">{data.caller}</span>
         </div>
         <p className="text-sm font-semibold text-slate-700">{data.instruction}</p>

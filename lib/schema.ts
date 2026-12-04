@@ -266,6 +266,8 @@ export const ConversationWidgetDataSchema = z.strictObject({
   instruction: z.string().min(1),
   /** Who is speaking, e.g. "Incoming call" */
   caller: z.string().min(1),
+  /** Sets the header icon: a phone call, text messages, an app screen or an AI chatbot */
+  channel: z.enum(["call", "message", "app", "chatbot"]),
   turns: z.array(ConversationTurnSchema).min(2),
   explanation: AnswerExplanationSchema,
   bonusFact: z.string().min(1),
