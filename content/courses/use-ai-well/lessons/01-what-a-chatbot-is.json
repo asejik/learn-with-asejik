@@ -64,6 +64,29 @@
       }
     },
     {
+      "id": "screen-1b-animation",
+      "title": "Guess the Next Word",
+      "widgetType": "animation",
+      "aiTutor": {
+        "explain": "Watch how the chatbot builds its answer: it scores the possible next words, picks the likeliest, and repeats. Nothing in those steps checks whether the result is true.",
+        "watchOut": "In the last moment the bars are all short, yet the answer comes out just as confident. A confident tone tells you nothing about whether the answer is right."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap Play to watch. Use the arrows to go through it one moment at a time.",
+        "poster": "<svg class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='60' y='20' width='240' height='200' rx='16' fill='#4a4037'/><rect x='68' y='30' width='224' height='180' rx='8' fill='#fbf7ef'/><rect x='68' y='30' width='224' height='30' rx='8' fill='#e0f2fe'/><text x='180' y='50' font-size='14' text-anchor='middle' fill='#0c4a6e' font-weight='bold'>Chatbot</text><rect x='68' y='70' width='216' height='30' rx='12' fill='#ede9fe' stroke='#a78bfa' stroke-width='2'/><text x='176.0' y='90' font-size='14' text-anchor='middle' fill='#3b0764'>The capital of Nigeria is ...</text><rect x='80' y='120' width='60' height='30' rx='12' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><circle cx='98' cy='135' r='4' fill='#64748b'/><circle cx='110' cy='135' r='4' fill='#64748b'/><circle cx='122' cy='135' r='4' fill='#64748b'/></svg>",
+        "animationFile": "next-word.json",
+        "captions": [
+          "The chatbot looks at the words you typed.",
+          "It scores the words most likely to come next.",
+          "It picks the likeliest word, then does the same for the word after it.",
+          "When no word is likely, it still picks one and sounds just as sure. That is how a made-up answer happens."
+        ],
+        "explanation": "A chatbot builds its answer one likely word at a time. Nothing in that process checks the facts, so when no word is likely, it still writes something that sounds sure.",
+        "bonusFact": "This is why an exact number about a small place deserves a strong check: the chatbot may have had nothing real to go on."
+      }
+    },
+    {
       "id": "screen-2-choice",
       "title": "Sure Does Not Mean Right",
       "widgetType": "choice",
