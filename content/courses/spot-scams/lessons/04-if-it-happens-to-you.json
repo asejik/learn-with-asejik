@@ -178,6 +178,7 @@
       "widgetData": {
         "instruction": "These messages are made up. Tap your reply.",
         "caller": "Chat: Unknown",
+        "channel": "message",
         "turns": [
           {
             "id": "turn-1",

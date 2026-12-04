@@ -71,6 +71,7 @@
       "widgetData": {
         "instruction": "These messages are made up. Tap your reply.",
         "caller": "Chat: Recruiter",
+        "channel": "message",
         "turns": [
           {
             "id": "turn-1",

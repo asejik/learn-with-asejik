@@ -124,6 +124,7 @@
       "widgetData": {
         "instruction": "These messages are made up. Tap what Ada should do.",
         "caller": "Messages to Ada",
+        "channel": "message",
         "turns": [
           {
             "id": "turn-1",
