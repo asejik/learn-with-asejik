@@ -113,7 +113,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
 
   return (
     <div className="min-h-screen bg-slate-50 flex flex-col justify-between py-8 px-4 sm:px-6">
-      <main className="max-w-xl w-full mx-auto space-y-6 text-center">
+      <main id="main-content" tabIndex={-1} className="outline-none max-w-xl w-full mx-auto space-y-6 text-center">
         {/* Celebration Header */}
         <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto shadow-sm">
           <CheckCircle2 className="w-8 h-8" />

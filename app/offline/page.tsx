@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function OfflinePage() {
   return (
-    <main className="flex-1 max-w-md w-full mx-auto px-4 py-16 flex flex-col items-center text-center gap-4">
+    <main id="main-content" tabIndex={-1} className="outline-none flex-1 max-w-md w-full mx-auto px-4 py-16 flex flex-col items-center text-center gap-4">
       <div className="w-12 h-12 rounded-full bg-amber-50 flex items-center justify-center">
         <WifiOff className="w-6 h-6 text-amber-600" aria-hidden="true" />
       </div>

@@ -56,3 +56,17 @@ test("the clear-data box keeps focus inside and returns it on close", async ({ p
   await expect(page.getByRole("dialog")).toBeHidden();
   await expect(opener).toBeFocused();
 });
+
+// P16-U05: the first Tab shows "Skip to content", and Enter moves focus to the page's main content
+for (const url of ["/", "/courses/how-apis-work/01-what-is-an-api"]) {
+  test(`skip link jumps to the main content on ${url}`, async ({ page }) => {
+    await page.goto(url);
+    await expect(page.locator("main")).toBeVisible();
+    await page.keyboard.press("Tab");
+    const skip = page.getByRole("link", { name: "Skip to content" });
+    await expect(skip).toBeFocused();
+    await expect(skip).toBeInViewport();
+    await page.keyboard.press("Enter");
+    await expect(page.locator("main#main-content")).toBeFocused();
+  });
+}

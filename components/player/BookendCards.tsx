@@ -41,7 +41,7 @@ function Frame({ children, onOpenLessons }: { children: ReactNode; onOpenLessons
           <span>Lessons</span>
         </button>
       </nav>
-      <main className="flex-1 max-w-2xl w-full mx-auto px-4 pb-10 pt-2 space-y-6">{children}</main>
+      <main id="main-content" tabIndex={-1} className="outline-none flex-1 max-w-2xl w-full mx-auto px-4 pb-10 pt-2 space-y-6">{children}</main>
     </div>
   );
 }

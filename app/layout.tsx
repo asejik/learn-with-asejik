@@ -66,6 +66,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${fraunces.variable} ${dmSans.variable} font-sans min-h-screen antialiased flex flex-col`}>
+        {/* First on every page: lets keyboard learners jump past the header and filters */}
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:inline-flex focus:items-center focus:min-h-tap focus:px-4 rounded-xl bg-brand-400 text-slate-900 font-semibold border-2 border-slate-900 shadow-pop-sm"
+        >
+          Skip to content
+        </a>
         {children}
         <PWARegister />
       </body>
