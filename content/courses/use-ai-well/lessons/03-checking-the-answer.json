@@ -1,7 +1,7 @@
 {
   "slug": "03-checking-the-answer",
   "title": "Checking the Answer",
-  "chapterId": "ch2",
+  "chapterId": "ch3",
   "keyTerms": [
     "Verify",
     "Source",
@@ -12,7 +12,8 @@
     "Names, numbers, dates, quotes and links are the parts most likely to be wrong.",
     "Spot the risky parts, ask for its basis, cross-check elsewhere, then decide what to use.",
     "Do not use the same chatbot to confirm its own answer.",
-    "For health, law or money, also ask a qualified person."
+    "For health, law or money, also ask a qualified person.",
+    "Try this today: pick one number or date from a recent AI answer, and check it on an official site or with a trusted person."
   ],
   "screens": [
     {
@@ -180,41 +181,45 @@
       }
     },
     {
-      "id": "screen-5-match",
-      "title": "Match the Check",
-      "widgetType": "matchPairs",
+      "id": "screen-5-inspect",
+      "title": "Inspect the Reply",
+      "widgetType": "diagramExplorer",
       "aiTutor": {
-        "review": "Match each claim to a good way to check it. The best check is a separate, reliable source, such as an official website, a pharmacist or a trusted book.",
-        "example": "A quote attributed to a famous person: search for the exact words together with the person's name, and see if a trusted site or book gives the same source.",
-        "watchOut": "Do not use a link the chatbot gave you as your only proof. Open it, and check that the page exists and says what the chatbot claimed."
+        "explain": "Every part of this reply sounds equally sure. Tap each part to see why it needs checking, and where to check it.",
+        "watchOut": "The more exact a claim looks, such as a date, a web address or a fee, the more it needs checking."
       },
       "glossary": [],
       "widgetData": {
-        "instruction": "Match each claim to a good way to check it:",
-        "pairs": [
+        "instruction": "Tolu asked a chatbot about a scholarship and a fever. Tap each part of its confident reply:",
+        "diagramSvg": "<svg viewBox='0 0 380 232' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='5' y='5' width='370' height='222' rx='14' fill='#f8fafc' stroke='#94a3b8' stroke-width='2'/><text x='20' y='29' font-size='14' fill='#475569' font-weight='bold'>Chatbot</text><g data-node='node-date'><rect x='15' y='42' width='350' height='40' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='27' y='67' font-size='14' fill='#92400e'>Applications close on 30 June.</text></g><g data-node='node-link'><rect x='15' y='90' width='350' height='40' rx='8' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='27' y='115' font-size='14' fill='#0369a1'>Apply at scholarship-ng-apply.com</text></g><g data-node='node-fee'><rect x='15' y='138' width='350' height='40' rx='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='27' y='163' font-size='14' fill='#991b1b'>There is a 5,000 naira fee.</text></g><g data-node='node-health'><rect x='15' y='186' width='350' height='40' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='27' y='211' font-size='14' fill='#15803d'>Ginger tea will cure your fever.</text></g></svg>",
+        "nodes": [
           {
-            "id": "p1",
-            "left": "A statistic with a percentage",
-            "right": "Find it on the official source's own site"
+            "id": "node-date",
+            "label": "Date",
+            "title": "Dates must be exactly right",
+            "definition": "A date must be exactly right, and a chatbot can give an old or invented one. Confirm the closing date on the scholarship's official notice or website."
           },
           {
-            "id": "p2",
-            "left": "A quote from a famous person",
-            "right": "Search for the quote in a trusted book or site"
+            "id": "node-link",
+            "label": "Link",
+            "title": "Links can be invented",
+            "definition": "Chatbots can invent web addresses that look real. Find the scholarship yourself through the organisation's official website, not through a link in the reply."
           },
           {
-            "id": "p3",
-            "left": "A web link it gave you",
-            "right": "Open it and see if the page exists"
+            "id": "node-fee",
+            "label": "Fee",
+            "title": "An invented fee can lead to a scam",
+            "definition": "An invented fee can lead you straight to a scam. Confirm any payment with the organisation itself before you pay anything."
           },
           {
-            "id": "p4",
-            "left": "Advice about a medicine",
-            "right": "Ask a pharmacist or a doctor"
+            "id": "node-health",
+            "label": "Health",
+            "title": "Health needs a qualified person",
+            "definition": "A fever can be a sign of malaria or another illness that needs testing and treatment. For health questions, ask a doctor, nurse or pharmacist."
           }
         ],
-        "explanation": "Each check in this exercise uses a separate, reliable source rather than the chatbot itself.",
-        "bonusFact": "Check a claim at its original source where you can, not on a page that only repeats it."
+        "completionMessage": "All four parts of the reply sounded equally sure, and all four needed checking: the date and the link on the official website, the fee with the organisation, and the health claim with a qualified person.",
+        "completionBonusFact": "Check a claim at its original source where you can, not on a page that only repeats it."
       }
     },
     {

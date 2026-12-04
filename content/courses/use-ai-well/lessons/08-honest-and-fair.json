@@ -1,0 +1,196 @@
+{
+  "slug": "08-honest-and-fair",
+  "title": "Using AI Honestly and Fairly",
+  "chapterId": "ch3",
+  "keyTerms": [
+    "Disclosure",
+    "Bias"
+  ],
+  "intro": "Learn to follow your school's rules on AI, say honestly when AI helped, and notice answers that do not fit your life or are unfair to people.",
+  "recap": [
+    "There is no single rule on AI for every school. Ask your teacher or department what is allowed.",
+    "Say honestly when AI helped. One plain sentence is enough.",
+    "AI answers can fit other countries better than yours, or repeat unfair ideas. Add your place, budget and needs.",
+    "You are responsible for what you share, even if AI helped write it.",
+    "Try this today: the next time AI helps you write something you share, add one plain sentence saying so."
+  ],
+  "screens": [
+    {
+      "id": "l8-s1",
+      "title": "Tolu's Assignment",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Rules on AI differ between schools, departments and even teachers. The safe way is to ask before you use it, and to say when you did.",
+        "example": "A disclosure can be as short as: \"I used an AI chatbot to explain the topic and check my grammar. The ideas and words are my own.\""
+      },
+      "glossary": [
+        {
+          "term": "Disclosure",
+          "definition": "Saying openly that you used a tool, such as an AI chatbot, and what you used it for.",
+          "example": "At the end of her essay, Tolu writes: \"I used an AI chatbot to check my grammar.\""
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Made-up story: Tolu's essay is due tomorrow. A classmate says, \"Just ask AI to write it and hand it in.\" Tolu is not sure that is allowed.",
+          "In Nigeria, there is no single rule on AI for every school and exam. Each school, department or teacher sets its own. Handing in AI writing as your own work is usually treated like copying someone else's work.",
+          "Two habits keep you safe:\n- **Ask first:** ask your teacher or department what AI use is allowed.\n- **Say so:** say honestly when AI helped, even if you changed the text.",
+          "Saying that AI helped is called a disclosure. It can be one plain sentence, such as \"I used an AI chatbot to check my grammar.\""
+        ]
+      }
+    },
+    {
+      "id": "l8-s2",
+      "title": "Your Words, Your Thinking",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The line is about who did the thinking. Help with understanding or polishing is different from handing the whole job to a chatbot.",
+        "watchOut": "Copying an AI answer and changing a few words does not make the thinking yours."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Using AI to explain a topic, suggest ideas or check your grammar is very different from asking it to write the whole piece. In the first case, the thinking is still yours.",
+          "Your own thinking is also what exams test. In the exam hall there is no chatbot, so the practice you skip now shows up there."
+        ]
+      }
+    },
+    {
+      "id": "l8-s3",
+      "title": "Honest Use or Not?",
+      "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. Ask yourself who did the thinking, and whether the people reading would feel misled."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "Handing in a school assignment paragraph written by AI as your own work is fine if nobody checks.",
+            "isTrue": false,
+            "explanation": "Passing off AI writing as your own is dishonest whether or not anyone checks, and schools usually treat it like copying. Ask what is allowed, and say when AI helped.",
+            "bonusFact": "Some teachers allow AI for ideas or grammar if you say so. Asking first can open the door to honest use."
+          },
+          {
+            "id": "c2",
+            "statement": "Asking AI to explain a hard topic, then writing the essay yourself, is usually honest use.",
+            "isTrue": true,
+            "explanation": "The thinking and the writing are yours, and the chatbot only helped you understand. Still check your school's rules, and say that AI helped if they ask you to.",
+            "bonusFact": "Writing in your own words after an explanation is also one of the best ways to learn the topic."
+          },
+          {
+            "id": "c3",
+            "statement": "A scholarship essay should tell your own story in your own words.",
+            "isTrue": true,
+            "explanation": "A scholarship essay is how the panel gets to know you. Your own story in your own words is what they are looking for.",
+            "bonusFact": "You can still ask a chatbot to point out spelling mistakes after you have written the essay yourself."
+          },
+          {
+            "id": "c4",
+            "statement": "Using AI to suggest words for a friend's birthday message, then making it your own, is fine.",
+            "isTrue": true,
+            "explanation": "A personal message has no rules against help. Changing the suggestion so it sounds like you keeps it warm and honest.",
+            "bonusFact": "Add one detail only you know, such as a shared memory, so the message feels truly yours."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l8-s4",
+      "title": "When Answers Do Not Fit",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A chatbot reflects the text it learned from. Where that text says little about your place or people, the answers can fit you poorly, or carry unfair ideas.",
+        "tryThis": "Ask a chatbot for a cheap meal plan, once without your city and once with it, and compare the two answers."
+      },
+      "glossary": [
+        {
+          "term": "Bias",
+          "definition": "When an answer leans one way without a good reason, such as fitting one country better than others, or repeating an unfair idea about a group of people.",
+          "example": "A chatbot suggests foods that are cheap in Europe but costly in a Nigerian market."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A chatbot learned from huge amounts of text, much of it written in other countries. So its answers can fit life somewhere else better than your own. They can also repeat unfair ideas about groups of people. This is called bias: an answer that leans one way without a good reason.",
+          "Made-up story: Mama Ngozi asks for a cheap meal plan for her family. The plan is full of foods that are costly or hard to find in her market. She asks again: \"I live in Onitsha. My budget is [amount] a week. Use foods from a Nigerian market, such as beans, garri and vegetables.\" The new plan fits.",
+          "When an answer does not fit your life, add your place, your budget and what is available. When an answer says something unfair about people, do not repeat it."
+        ]
+      }
+    },
+    {
+      "id": "l8-s5",
+      "title": "The Meal Plan",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Think about what the chatbot did not know when it wrote the first plan.",
+        "watchOut": "Giving up on a tool after one poor answer means losing a helper that often improves with one clear follow-up."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Mama Ngozi's meal plan is full of foods that are costly or hard to find in her market. What is the best next step?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "Follow the plan anyway, because the chatbot knows best."
+          },
+          {
+            "id": "opt-2",
+            "text": "Ask again with her city, her budget and foods from her market."
+          },
+          {
+            "id": "opt-3",
+            "text": "Stop using AI, because it does not work in Nigeria."
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "The first plan did not fit because the chatbot did not know where Mama Ngozi lives or what she can buy. Adding her city, her budget and local foods gives it what it needs to make a plan that fits.",
+        "bonusFact": "Adding your place and budget helps with many questions, from meal plans to school fees and travel."
+      }
+    },
+    {
+      "id": "l8-s6",
+      "title": "You Answer for It",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "This screen brings the whole course together in four habits.",
+        "tryThis": "Pick one of the four habits and use it every time you open a chatbot this week."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Whatever you share, post or hand in, you are responsible for it, even if AI wrote part of it. Read it, check the facts, and make sure it says what you mean.",
+          "That brings the whole course together:\n- **Ask clearly:** give context, a goal and a format.\n- **Check the answer:** confirm names, numbers, dates and links somewhere else.\n- **Keep secrets out:** no passwords, codes or private details.\n- **Be honest:** say when AI helped."
+        ]
+      }
+    },
+    {
+      "id": "l8-s7",
+      "title": "Course Wrap-Up",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "review": "One last sentence to finish the course. It ties the lessons together: ask clearly, check what comes back, and keep secrets out.",
+        "tryThis": "Pick one habit from this course and try it for a week."
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the final rule:",
+        "template": "Ask clearly, {blank} the answer, and never type secrets.",
+        "options": [
+          "check",
+          "copy",
+          "hide",
+          "post"
+        ],
+        "correctAnswer": "check",
+        "explanation": "These three habits cover the course: ask with context and a goal, check what comes back, and keep private data out. Together they make a chatbot a safe, useful helper.",
+        "bonusFact": "Teaching one friend what you learned here is a great way to remember it, and it spreads safer habits to someone you care about."
+      }
+    }
+  ]
+}

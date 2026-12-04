@@ -12,7 +12,8 @@
     "A chatbot writes the words that are most likely to come next. It does not know things the way a person does.",
     "It is good for drafting, explaining, summarising and brainstorming.",
     "It can invent names, numbers and sources. This is called a hallucination.",
-    "Use it for what it does well, and check the rest."
+    "Use it for what it does well, and check the rest.",
+    "Try this today: ask a chatbot about something you know well, and spot one mistake or gap in its answer."
   ],
   "screens": [
     {

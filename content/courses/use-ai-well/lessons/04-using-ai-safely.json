@@ -1,18 +1,19 @@
 {
   "slug": "04-using-ai-safely",
   "title": "Using AI Safely",
-  "chapterId": "ch2",
+  "chapterId": "ch3",
   "keyTerms": [
     "Private data",
     "Privacy settings",
     "Honesty"
   ],
-  "intro": "Learn what never to type into a chatbot, how to use placeholders, and how to stay honest about when AI helped.",
+  "intro": "Learn what never to type or photograph in a chatbot, how to use placeholders, and how scammers use AI to trick people.",
   "recap": [
     "Treat a chatbot like a stranger's notebook. Do not write private things in it.",
-    "Never type passwords, OTPs, PINs, card or ID numbers, or other people's private details.",
+    "Never type or photograph passwords, OTPs, PINs, card or ID numbers, or other people's private details.",
     "Use placeholders such as [Name] and add the real details yourself afterwards.",
-    "Follow your school's or workplace's rules, and say when AI helped."
+    "Scammers use AI too: cloned voices, fake AI trading bots and fake chatbot apps.",
+    "Try this today: open your chat history and delete any past chat that contains a real phone number or home address."
   ],
   "screens": [
     {
@@ -94,11 +95,25 @@
             "bonusFact": "Instead of pasting a friend's message, you can describe the situation in your own words."
           },
           {
-            "id": "c4",
-            "statement": "Your employer's confidential files are fine to paste in if the chatbot is free.",
+            "id": "c5",
+            "statement": "A photo of a shop receipt with your full card number showing is safe to send to a chatbot.",
             "isTrue": false,
-            "explanation": "A free chatbot is not necessarily private. Check your workplace rules before you put work documents into any AI tool.",
-            "bonusFact": "Read your workplace's rules, or ask your manager, before you paste work files into any AI tool."
+            "explanation": "A photo is shared like typed text, with every number on it. Cover the card number before you take the photo, or type only the part you need help with.",
+            "bonusFact": "Most questions about a receipt only need the items and the prices, not your card details."
+          },
+          {
+            "id": "c6",
+            "statement": "Sending a photo of your ID card so the chatbot can fill in a form for you is a good idea.",
+            "isTrue": false,
+            "explanation": "An ID card carries your name, photo and ID number, which someone could use to pretend to be you. Fill in the form yourself, and ask the chatbot only about the parts you do not understand.",
+            "bonusFact": "You can ask \"What does this question on the form mean?\" without sharing any of your own details."
+          },
+          {
+            "id": "c7",
+            "statement": "You can ask about a bank statement after covering your name and account number.",
+            "isTrue": true,
+            "explanation": "With your name and account number covered, the chatbot can still explain the words and charges on the statement without your private details.",
+            "bonusFact": "For a charge you do not recognise, call your bank on the number from your card or its official app."
           }
         ]
       }
@@ -134,6 +149,28 @@
         ],
         "explanation": "The prompt that leaves the names blank gives the chatbot everything it needs without your private details. You can fill in the names afterwards on your own copy, where nobody else sees them.",
         "bonusFact": "Using placeholders such as [Name] is an easy habit that keeps private details out of the chat. Replace them yourself when you copy the result."
+      }
+    },
+    {
+      "id": "screen-3b-reading",
+      "title": "AI Used Against You",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The same tools that help you write can help scammers sound more convincing. The defence is the same as for any scam: slow down and check another way.",
+        "tryThis": "Agree a family code word that a real relative would know, for urgent calls about money."
+      },
+      "glossary": [
+        {
+          "term": "Cloned voice",
+          "definition": "A copy of a real person's voice made by AI, often from a short recording, used to make a fake call or voice note.",
+          "example": "A voice note that sounds exactly like your brother asks you to send money urgently, but he never recorded it."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Scammers use AI too. Watch for three tricks:\n- **Cloned voices and fake videos:** a call or voice note that sounds like a relative, asking for money urgently. AI can copy a voice from a short recording.\n- **Fake AI trading bots and AI earning offers:** they promise profits from AI if you pay a deposit first.\n- **Fake chatbot apps:** copies of well-known chatbots, sent as files or links, that steal your details.",
+          "If a voice you know asks for money, hang up and call the person back on the number you already have. The course \"Spot Scams Before They Spot You\" lets you practise calls like this."
+        ]
       }
     },
     {
@@ -211,29 +248,6 @@
         ],
         "explanation": "Each habit closes one of the main ways that using AI can hurt you or other people.",
         "bonusFact": "Before you press send, reread your message and remove anything that identifies a real person."
-      }
-    },
-    {
-      "id": "screen-6-cloze",
-      "title": "Course Wrap-Up",
-      "widgetType": "cloze",
-      "aiTutor": {
-        "review": "One last sentence to finish the course. It ties the three lessons together: ask clearly, check what comes back, and keep secrets out.",
-        "tryThis": "Pick one habit from this course and try it for a week."
-      },
-      "glossary": [],
-      "widgetData": {
-        "prompt": "Complete the final rule:",
-        "template": "Ask clearly, {blank} the answer, and never type secrets.",
-        "options": [
-          "check",
-          "copy",
-          "hide",
-          "post"
-        ],
-        "correctAnswer": "check",
-        "explanation": "These three habits cover the course: ask with context and a goal, check what comes back, and keep private data out. Together they make a chatbot a safe, useful helper.",
-        "bonusFact": "Teaching one friend what you learned here is a great way to remember it, and it spreads safer habits to someone you care about."
       }
     }
   ]

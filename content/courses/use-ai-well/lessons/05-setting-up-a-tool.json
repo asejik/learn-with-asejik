@@ -1,0 +1,236 @@
+{
+  "slug": "05-setting-up-a-tool",
+  "title": "Choosing and Setting Up a Tool",
+  "chapterId": "ch1",
+  "keyTerms": [
+    "Free plan",
+    "Training setting",
+    "Temporary chat"
+  ],
+  "intro": "Pick a free AI chatbot from a safe place, learn the limits of free plans and the age rules, and change your privacy settings before you type anything personal.",
+  "recap": [
+    "Get a chatbot only from your phone's official app store or the company's own website.",
+    "Free plans have limits, and most chatbots need you to be at least 13 years old.",
+    "Where a tool has a training setting, turn it off.",
+    "Where there is no training setting, use a temporary chat if the tool offers one, and keep personal topics out.",
+    "Try this today: find the training setting in the tool you use, or its temporary chat if it has no such setting."
+  ],
+  "screens": [
+    {
+      "id": "l2-s1",
+      "title": "Tolu Picks a Chatbot",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The well-known chatbots work in a similar way: you type a question and get an answer. What matters most at the start is where you get the tool from, and how you set it up.",
+        "watchOut": "A \"free AI\" app sent as a file or a link is a common trick. It can look like a real chatbot while it collects your details."
+      },
+      "glossary": [
+        {
+          "term": "App store",
+          "definition": "The official shop on your phone for getting apps, such as Google Play on Android phones or the App Store on iPhones.",
+          "example": "Tolu searches for the chatbot by name in Google Play and checks that the company name under the app is the real one."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Made-up story: Tolu, a student in Ibadan, wants help revising for her exams. A friend says, \"Just download any AI app.\" Tolu finds one called \"AI Chat Pro Free\" on a website, as a file to install. Before she installs it, she stops to check.",
+          "Several well-known chatbots are free to start with:\n- **ChatGPT:** an app and a website.\n- **Google Gemini:** an app and a website, used with a Google account.\n- **Meta AI:** built into WhatsApp.\n- **Microsoft Copilot:** an app and a website.\nThese are examples, not a ranking. They all work in a similar way: you type, and the chatbot answers.",
+          "Get a chatbot only from your phone's official app store or the company's own website. A \"free AI\" app sent to you as a file or a link can be a fake that steals your details."
+        ]
+      }
+    },
+    {
+      "id": "l2-s2",
+      "title": "What Free Plans Give You",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Free plans are generous enough for everyday questions. The limits mostly matter when you send many messages in a short time, or many pictures and files.",
+        "tryThis": "If a chatbot tells you that you have reached a limit, note the time and try again later, or carry on with shorter questions."
+      },
+      "glossary": [
+        {
+          "term": "Free plan",
+          "definition": "The version of a tool you can use without paying. It usually has limits that the paid version does not.",
+          "example": "After many questions in one evening, the chatbot says Tolu must wait a few hours to use its best model again."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A free plan is the version you can use without paying. Free plans usually have limits, such as a set number of messages to the best model every few hours, or a cap on sending pictures and files. When you reach a limit, you wait, or the tool switches to a simpler model that gives shorter or weaker answers.",
+          "Most of these chatbots ask you to be at least 13 years old. For learners under 18, some need a parent's or guardian's permission, and some give fewer features. The rules are on each tool's own website.",
+          "Mobile data matters too. Typed messages use very little data. Voice chats, pictures and video use much more, so stick to typing when your data is low."
+        ]
+      }
+    },
+    {
+      "id": "l2-s3",
+      "title": "Tolu's Choice",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Think about which place you can trust to give you the real app, made by the real company.",
+        "watchOut": "A link shared in a WhatsApp group can be forwarded many times, so the person who shared it may not know where it came from."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Where should Tolu get her chatbot?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "The \"AI Chat Pro Free\" file from the website she found"
+          },
+          {
+            "id": "opt-2",
+            "text": "Her phone's official app store, or the company's own website"
+          },
+          {
+            "id": "opt-3",
+            "text": "A download link forwarded in her class WhatsApp group"
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "The official app store and the company's own website give you the real app. A file from an unknown website, or a forwarded link, can install a fake app that collects your details.",
+        "bonusFact": "In the app store, check the company name shown under the app. A copycat app often has a similar name and logo but a different maker."
+      }
+    },
+    {
+      "id": "l2-s4",
+      "title": "Your Chats Can Train the AI",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Training means a company uses many people's chats to make its AI better. Your chat could be read by a person or used in that process, so it is safer to switch this off for anything personal.",
+        "watchOut": "Setting names change after app updates. If you cannot find the exact name, look for words such as training, improve, activity or data in the privacy settings."
+      },
+      "glossary": [
+        {
+          "term": "Training setting",
+          "definition": "A switch in a chatbot's settings that decides whether the company may use your chats to improve its AI.",
+          "example": "Tolu opens the privacy settings and turns off \"Improve the model for everyone\" before she asks anything personal."
+        },
+        {
+          "term": "Temporary chat",
+          "definition": "A chat that is not saved to your chat history. Some tools call it incognito.",
+          "example": "Mama Ngozi uses a temporary chat when she asks about a family matter, so the chat is not kept in her history."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Many chatbot companies use people's chats to train, or improve, their AI. The training setting is the switch that decides whether your chats can be used this way. Turning it off is one of the first things to do.",
+          "The setting has a different name in each tool, and names can change after updates:\n- **ChatGPT:** \"Improve the model for everyone\".\n- **Google Gemini:** \"Keep Activity\".\n- **Microsoft Copilot:** \"Model training\", one switch for text and one for voice.\nLook for it in the tool's settings, under privacy or data.",
+          "Some tools have no training setting. Meta AI in WhatsApp, for example, does not offer one inside the app. There, use a temporary chat if the tool offers one (some tools call it incognito), and keep personal topics out completely."
+        ]
+      }
+    },
+    {
+      "id": "l2-s5",
+      "title": "Three Set-Up Steps",
+      "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Tap each step. Together they make a short routine you can do once, the first time you open a new chatbot.",
+        "tryThis": "Do this routine now in the chatbot you use most. It takes about two minutes."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap each step of the set-up routine:",
+        "diagramSvg": "<svg viewBox='0 0 380 100' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><g data-node='node-look'><rect x='5' y='15' width='110' height='70' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='60' y='55' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>Look</text></g><line x1='118' y1='50' x2='130' y2='50' stroke='#475569' stroke-width='2'/><g data-node='node-off'><rect x='133' y='15' width='110' height='70' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='188' y='55' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>Switch off</text></g><line x1='246' y1='50' x2='259' y2='50' stroke='#475569' stroke-width='2'/><g data-node='node-keep'><rect x='262' y='15' width='113' height='70' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='318' y='55' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>Keep out</text></g></svg>",
+        "nodes": [
+          {
+            "id": "node-look",
+            "label": "Look",
+            "title": "Look for the setting",
+            "definition": "Open the chatbot's settings and look under privacy or data for a training or activity setting."
+          },
+          {
+            "id": "node-off",
+            "label": "Switch off",
+            "title": "Switch the training setting off",
+            "definition": "If the training setting exists, turn it off. Your chats are then not used to improve the company's AI."
+          },
+          {
+            "id": "node-keep",
+            "label": "Keep out",
+            "title": "No setting? Keep personal topics out",
+            "definition": "If there is no training setting, use a temporary chat if the tool offers one, and leave personal topics out of that tool completely."
+          }
+        ],
+        "completionMessage": "Before you type anything personal into a new chatbot, look for the training setting, switch it off, and where there is no setting, keep personal topics out.",
+        "completionBonusFact": "Even with training switched off, a chat is still sent to the company's computers. Turning the setting off lowers the risk; it does not make a chat secret."
+      }
+    },
+    {
+      "id": "l2-s6",
+      "title": "Safe Set-Up or Risky?",
+      "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. For each one, ask who could see your chats or details as a result.",
+        "watchOut": "A shared login feels like a way to save money, but everyone who uses it can read every chat in it."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "Installing a \"free AI\" app that someone sent you as a file is a safe way to get a chatbot.",
+            "isTrue": false,
+            "explanation": "An app sent as a file skips the checks of the official app store, and it can be a fake that collects your details. Get the chatbot from the app store or the company's own website instead.",
+            "bonusFact": "If you have already installed an app from a file and it asks for your bank or social media details, delete the app and change those passwords."
+          },
+          {
+            "id": "c2",
+            "statement": "Sharing one chatbot login with your friends is harmless.",
+            "isTrue": false,
+            "explanation": "Everyone who uses a shared login can read the whole chat history, including anything personal you asked. Each person should have their own login.",
+            "bonusFact": "If you have shared a login in the past, change its password so that only you can open it."
+          },
+          {
+            "id": "c3",
+            "statement": "Turning off the training setting before you ask anything personal is a good habit.",
+            "isTrue": true,
+            "explanation": "With the training setting off, the company does not use your chats to improve its AI. That lowers the chance of a person reading your chat.",
+            "bonusFact": "Check the setting again after a big app update, because settings sometimes move or change name."
+          },
+          {
+            "id": "c4",
+            "statement": "In a tool with no training setting, a temporary chat and keeping personal topics out is the safest choice.",
+            "isTrue": true,
+            "explanation": "When you cannot switch training off, the safest choice is to avoid sharing anything personal. A temporary chat also keeps the chat out of your history.",
+            "bonusFact": "You can use one tool for everyday questions and choose a tool with a training setting for anything more personal."
+          },
+          {
+            "id": "c5",
+            "statement": "Voice chats use less mobile data than typed messages.",
+            "isTrue": false,
+            "explanation": "Typed messages are small. Voice chats, pictures and video use much more mobile data.",
+            "bonusFact": "If your data is low, type short questions and avoid sending pictures unless you really need to."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l2-s7",
+      "title": "Before You Type",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Finish the sentence about the first thing to do in a new chatbot.",
+        "tryThis": "Open the chatbot you use and find this setting now."
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the habit:",
+        "template": "Before you ask anything personal, turn off the {blank} setting.",
+        "options": [
+          "training",
+          "camera",
+          "sound",
+          "location"
+        ],
+        "correctAnswer": "training",
+        "explanation": "The training setting decides whether the company may use your chats to improve its AI. Turning it off is the first privacy step in any chatbot that offers it.",
+        "bonusFact": "Where a chatbot has no training setting, a temporary chat and keeping personal topics out do the same job."
+      }
+    }
+  ]
+}
