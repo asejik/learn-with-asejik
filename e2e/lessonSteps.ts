@@ -82,3 +82,21 @@ export async function answer(page: Page, index: number, correct = true) {
 export async function continueFromFeedback(page: Page) {
   await feedback(page).getByRole("button", { name: /Continue|Complete Lesson/ }).click();
 }
+
+/** Waits until the service worker has saved this page and every build file it loaded */
+export async function waitUntilSavedForOffline(page: Page) {
+  await expect
+    .poll(
+      () =>
+        page.evaluate(async () => {
+          const files = performance
+            .getEntriesByType("resource")
+            .map((e) => e.name)
+            .filter((n) => n.includes("/_next/static/") && n.endsWith(".js"));
+          const saved = await Promise.all([location.pathname, ...files].map((f) => caches.match(f)));
+          return files.length > 0 && saved.every(Boolean);
+        }),
+      { timeout: 20_000 }
+    )
+    .toBe(true);
+}

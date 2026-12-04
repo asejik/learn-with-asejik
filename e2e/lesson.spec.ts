@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
-import { TITLES, answer, continueFromFeedback, feedback, openLesson, passClosingCards } from "./lessonSteps";
+import { TITLES, answer, continueFromFeedback, feedback, openLesson, passClosingCards, waitUntilSavedForOffline } from "./lessonSteps";
 
 const heading = (page: Page) => page.getByRole("heading", { level: 1 });
 
@@ -378,21 +378,7 @@ test("an animation plays offline after it has been played once", async ({ page, 
   await openCardSwap(page);
   await page.getByRole("button", { name: /^Play animation/ }).click();
   await expect(page.getByRole("button", { name: "Pause" })).toBeVisible();
-  // Wait until the service worker has saved every build file this page loaded
-  await expect
-    .poll(
-      () =>
-        page.evaluate(async () => {
-          const files = performance
-            .getEntriesByType("resource")
-            .map((e) => e.name)
-            .filter((n) => n.includes("/_next/static/") && n.endsWith(".js"));
-          const saved = await Promise.all(files.map((f) => caches.match(f)));
-          return files.length > 0 && saved.every(Boolean);
-        }),
-      { timeout: 20_000 }
-    )
-    .toBe(true);
+  await waitUntilSavedForOffline(page);
 
   await context.setOffline(true);
   await page.reload();
