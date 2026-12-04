@@ -93,10 +93,13 @@ export async function waitUntilSavedForOffline(page: Page) {
             .getEntriesByType("resource")
             .map((e) => e.name)
             .filter((n) => n.includes("/_next/static/") && n.endsWith(".js"));
-          const saved = await Promise.all([location.pathname, ...files].map((f) => caches.match(f)));
-          return files.length > 0 && saved.every(Boolean);
+          if (files.length === 0) return ["(no build files loaded yet)"];
+          const wanted = [location.pathname, ...files];
+          const saved = await Promise.all(wanted.map((f) => caches.match(f)));
+          // Lists what is still missing, so a failure names the file
+          return wanted.filter((_, i) => !saved[i]);
         }),
       { timeout: 20_000 }
     )
-    .toBe(true);
+    .toEqual([]);
 }
