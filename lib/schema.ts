@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { findLabelOverflows } from "./svgLabelFit";
+import { unsafeSvgProblems } from "./svgSafety";
 import { formattingProblems } from "./inlineFormat";
 
 // URL-safe name used in addresses and file names
@@ -70,6 +71,9 @@ export const LessonSvgSchema = z
   .string()
   .min(1)
   .superRefine((svg, ctx) => {
+    for (const problem of unsafeSvgProblems(svg)) {
+      ctx.addIssue({ code: "custom", message: `Unsafe diagram markup: ${problem}` });
+    }
     for (const problem of findLabelOverflows(svg)) {
       ctx.addIssue({ code: "custom", message: `Diagram label check: ${problem}` });
     }
