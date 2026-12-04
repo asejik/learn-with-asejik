@@ -1,8 +1,9 @@
 import { defineConfig, devices } from "@playwright/test";
 
 // Browser tests run against the built static export (`npm run build` first),
-// served by `wrangler dev` exactly as in production. The signup secret is not
-// set, so tests can never reach the real roster.
+// served by `wrangler dev` exactly as in production. Wrangler would load
+// secrets from a local .env.local, including the real signup webhook, so the
+// test server is told not to: tests must never reach the real pilot roster.
 const PORT = 8798;
 
 export default defineConfig({
@@ -15,7 +16,9 @@ export default defineConfig({
   webServer: {
     command: `npx wrangler dev --port ${PORT}`,
     url: `http://localhost:${PORT}`,
-    reuseExistingServer: !process.env.CI,
+    // Always a fresh server with the setting below, never one started without it
+    reuseExistingServer: false,
+    env: { CLOUDFLARE_LOAD_DEV_VARS_FROM_DOT_ENV: "false" },
     timeout: 120_000,
   },
   projects: [

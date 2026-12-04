@@ -40,6 +40,8 @@ Support: Cloudflare (dash.cloudflare.com, Help), GitHub (support.github.com), Go
 
 **Check a signup worked**: open the Google Sheet; a new row has `receivedAt` within seconds.
 
+**Local `wrangler dev` talks to the real roster**: Wrangler loads secrets from `.env.local`, so `npm run start` on your computer posts real signups to the real Google Sheet. Delete any rows you create while testing. Browser tests (`npm run test:e2e`) are protected: Playwright starts Wrangler with `CLOUDFLARE_LOAD_DEV_VARS_FROM_DOT_ENV=false` and the signup test answers its own requests in the browser. Found 2026-12-04, after a test run sent up to 5 fake rows (Test Learner, test.learner@example.com).
+
 **Deploy a content fix**: edit the lesson JSON, push a branch, open a pull request, merge when CI passes; live within minutes.
 
 ## 3. Severity and first steps
