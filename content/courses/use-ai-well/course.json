@@ -1,26 +1,29 @@
 {
   "slug": "use-ai-well",
   "title": "Use AI Tools Well",
-  "summary": "Learn what AI chatbots can and cannot do, how to ask better questions, check answers and keep your private details safe.",
+  "summary": "Set up a free AI chatbot safely, ask better questions, use it for everyday jobs, check its answers and use it honestly.",
   "mode": "course",
-  "estimatedMinutes": 26,
-  "approxKbSize": 31,
+  "estimatedMinutes": 45,
+  "approxKbSize": 105,
   "canonicalTags": ["artificial intelligence", "digital literacy", "online safety"],
   "overview": {
-    "about": "AI chatbots can save you time, but they can also sound sure while being wrong. This course shows what chatbots are good at, how to ask better questions, how to check answers, and how to keep your private details safe.",
+    "about": "AI chatbots can save you time, but they can also sound sure while being wrong. This course shows how to set up a free chatbot safely, ask better questions, use it for everyday jobs, check its answers, and use it honestly.",
     "youWillLearn": [
-      "What an AI chatbot is, and what it cannot do",
-      "How to ask clear questions that get useful answers",
+      "What an AI chatbot is, and how to set one up safely",
+      "How to ask clear questions and improve the answer with follow-ups",
+      "Everyday jobs a chatbot can help with, from learning to planning",
       "A simple way to check an answer before you trust it",
-      "What never to type into a chatbot, and how to use it honestly"
+      "What never to type into a chatbot, and how to use it honestly and fairly"
     ]
   },
   "finish": {
     "recap": [
       "A chatbot predicts likely words. It is a fast drafter, not a source of truth.",
-      "A good prompt gives context, a goal and a format.",
+      "Get a chatbot from a safe place and turn off its training setting where it has one.",
+      "A good prompt gives context, a goal and a format, and follow-ups improve the answer.",
       "Check names, numbers, dates and links somewhere else before you rely on them.",
-      "Keep passwords, OTPs and private details out of every chat, and say when AI helped."
+      "Keep passwords, OTPs and private details out of every chat and every photo.",
+      "Follow your school's rules, say when AI helped, and notice answers that do not fit your life."
     ],
     "actionPoints": [
       "Pick one real task this week, such as a message or a summary, and try asking with context, goal and format.",
@@ -33,18 +36,28 @@
   "chapters": [
     {
       "id": "ch1",
-      "title": "Get Useful Answers",
+      "title": "Know the Tool",
       "lessons": [
         { "slug": "01-what-a-chatbot-is", "title": "What an AI Chatbot Is, and Is Not" },
-        { "slug": "02-asking-well", "title": "Asking Well: Better Questions, Better Answers" }
+        { "slug": "05-setting-up-a-tool", "title": "Choosing and Setting Up a Tool" }
       ]
     },
     {
       "id": "ch2",
-      "title": "Stay Safe and Accurate",
+      "title": "Get Useful Answers",
+      "lessons": [
+        { "slug": "02-asking-well", "title": "Asking Well: Better Questions, Better Answers" },
+        { "slug": "06-keep-the-conversation-going", "title": "Keep the Conversation Going" },
+        { "slug": "07-everyday-jobs", "title": "Everyday Jobs AI Helps With" }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "Stay Accurate and Safe",
       "lessons": [
         { "slug": "03-checking-the-answer", "title": "Checking the Answer" },
-        { "slug": "04-using-ai-safely", "title": "Using AI Safely" }
+        { "slug": "04-using-ai-safely", "title": "Using AI Safely" },
+        { "slug": "08-honest-and-fair", "title": "Using AI Honestly and Fairly" }
       ]
     }
   ]

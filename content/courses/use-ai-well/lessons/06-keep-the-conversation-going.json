@@ -1,0 +1,245 @@
+{
+  "slug": "06-keep-the-conversation-going",
+  "title": "Keep the Conversation Going",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Follow-up",
+    "New chat"
+  ],
+  "intro": "Turn a vague first answer into a useful one with follow-up messages, ask in your own language, and know when to start a new chat.",
+  "recap": [
+    "The first answer is only a start. Follow-ups can change the length, the tone or the detail.",
+    "Say exactly what to change, or let the chatbot ask you questions first.",
+    "Same task, same chat. New topic, new chat.",
+    "You can ask in your own language, but take extra care with important answers in Pidgin, Yoruba, Hausa or Igbo.",
+    "Try this today: ask one follow-up that changes the length or tone of an answer."
+  ],
+  "screens": [
+    {
+      "id": "l4-s1",
+      "title": "Mama Ngozi's First Try",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A chatbot keeps the earlier messages of a chat in view while it writes. That is why you can improve an answer step by step instead of starting again.",
+        "example": "\"Make it shorter\" works as a follow-up because the chatbot still has the long message from before. In a brand-new chat, it would not know what \"it\" means."
+      },
+      "glossary": [
+        {
+          "term": "Follow-up",
+          "definition": "A message you send in the same chat to change or improve the answer you just got.",
+          "example": "After a long, formal answer, Mama Ngozi sends a follow-up: \"Shorter and friendlier, please.\""
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Made-up story: Mama Ngozi sells fabric at a market in Onitsha. She asks a chatbot, \"Write a message for my customers.\" The answer is long and very formal, and it talks about a sale she is not having.",
+          "She almost gives up. But the first answer is only a start. A follow-up is a message you send in the same chat to change or improve the answer. The chatbot still has your earlier messages, so you do not need to explain everything again."
+        ]
+      }
+    },
+    {
+      "id": "l4-s2",
+      "title": "Follow-Ups That Work",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The clearer the follow-up, the better the next answer. Say what to change, not only that something is wrong.",
+        "tryThis": "Next time an answer is nearly right, send one follow-up from this list instead of starting again."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Useful follow-ups say exactly what to change:\n- **Length:** \"Make it shorter, three sentences at most.\"\n- **Tone:** \"Make it friendlier\" or \"Make it more formal\".\n- **Simpler words:** \"Explain it as if I am new to this.\"\n- **An example:** \"Write it in the style of this message: ...\"\n- **Questions first:** \"Before you write it, ask me three questions.\"",
+          "Asking the chatbot to ask you questions first helps when you are not sure what details it needs. Answer its questions, and the next draft fits your situation much better.",
+          "A follow-up such as \"Try again\" or \"This is wrong\" does not say what to change, so the chatbot has to guess again."
+        ]
+      }
+    },
+    {
+      "id": "l4-s3",
+      "title": "Same Chat or New Chat?",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Old messages in a chat keep shaping new answers. That helps while the task is the same, and causes mix-ups when the topic changes.",
+        "example": "Tolu asks about her biology notes, then, in the same chat, asks for a birthday message for her aunt. The birthday message mentions cells and the heart."
+      },
+      "glossary": [
+        {
+          "term": "New chat",
+          "definition": "A fresh conversation with no earlier messages. Most chatbots have a button for it, often with a plus sign or a pencil.",
+          "example": "Mama Ngozi opens a new chat to ask about her son's homework, instead of using the chat about her shop."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A chatbot reads the earlier messages in a chat when it writes each answer. That is why follow-ups work. It is also why a long chat about many topics can go wrong: old messages mix into new answers and cause strange mistakes.",
+          "A simple rule:\n- **Same chat:** you are still working on the same task.\n- **New chat:** you are starting a different task or topic.\nFor example, keep school notes and personal messages in separate chats."
+        ]
+      }
+    },
+    {
+      "id": "l4-s4",
+      "title": "Steer the Chat",
+      "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "At each step, pick the reply that tells the chatbot exactly what to change, or adds a detail it could not know.",
+        "watchOut": "A chatbot cannot know your shop number, your opening hours or what is really on sale. Those details must come from you."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "This is a made-up chat. Tap the reply Mama Ngozi should send.",
+        "caller": "AI chatbot",
+        "turns": [
+          {
+            "id": "turn-1",
+            "line": "Here is your message: \"Dear Valued Customers, we are delighted to announce our grand end-of-season clearance sale, with large discounts on all items in our store...\"",
+            "replies": [
+              {
+                "id": "a",
+                "text": "This is wrong. Try again.",
+                "isBest": false,
+                "feedback": "This follow-up does not say what is wrong, so the chatbot has to guess again and may make the same mistakes."
+              },
+              {
+                "id": "b",
+                "text": "Shorter and friendlier, please. There is no sale. New Ankara fabrics arrived today.",
+                "isBest": true,
+                "feedback": "This follow-up says exactly what to change: the length, the tone and the real news. The chatbot can now write the message Mama Ngozi needs."
+              },
+              {
+                "id": "c",
+                "text": "Thank you. I will send it now.",
+                "isBest": false,
+                "feedback": "The message announces a sale that Mama Ngozi is not having, so sending it would mislead her customers."
+              }
+            ]
+          },
+          {
+            "id": "turn-2",
+            "line": "Here is a new version: \"Hello! New Ankara fabrics just arrived at my shop today. Come and see the new colours before they are gone!\" Would you like any changes?",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Make it longer.",
+                "isBest": false,
+                "feedback": "A longer message is harder to read on a phone, and this follow-up does not add anything customers need to know."
+              },
+              {
+                "id": "b",
+                "text": "Write it again in a different way.",
+                "isBest": false,
+                "feedback": "The message is already close to right, so rewriting it from the start wastes the progress. It still needs details only Mama Ngozi knows."
+              },
+              {
+                "id": "c",
+                "text": "Add that I am at Shop 12, open from 8am to 6pm.",
+                "isBest": true,
+                "feedback": "The shop number and opening hours are details the chatbot could not know. Adding them makes the message useful to customers."
+              }
+            ]
+          },
+          {
+            "id": "turn-3",
+            "line": "Here it is: \"Hello! New Ankara fabrics just arrived at Shop 12. Come between 8am and 6pm and see the new colours before they are gone!\" Is there anything else?",
+            "replies": [
+              {
+                "id": "a",
+                "text": "Perfect, thank you. I will open a new chat for my next question, which is about something else.",
+                "isBest": true,
+                "feedback": "The message is finished, and a different topic belongs in a new chat, so the shop message does not mix into the next answer."
+              },
+              {
+                "id": "b",
+                "text": "Now help me with my son's homework on fractions.",
+                "isBest": false,
+                "feedback": "Homework is a different topic. In this chat, the earlier messages about fabric can mix into the answer, so a new chat works better."
+              }
+            ]
+          }
+        ],
+        "explanation": "Each good follow-up told the chatbot exactly what to change or added a detail it could not know. When the task was finished, a new topic went into a new chat.",
+        "bonusFact": "Three short, clear follow-ups often get a better result than one very long first question."
+      }
+    },
+    {
+      "id": "l4-s5",
+      "title": "Ask in Your Own Language",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Asking in the language you think in can make it easier to say what you need. The answer may need more care, especially for important matters.",
+        "tryThis": "Ask a chatbot to explain one idea from this lesson in the language you speak at home, and see how natural it sounds."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "You can ask in Pidgin, Yoruba, Hausa, Igbo or another language you are comfortable with, and you can ask for the answer in that language too. For example: \"Explain this in simple Pidgin.\"",
+          "Answers in these languages can be weaker than answers in English: some words may be wrong or sound unnatural. For anything important, also ask for the answer in English, or ask someone who speaks the language well to read it."
+        ]
+      }
+    },
+    {
+      "id": "l4-s6",
+      "title": "Follow-Up Habits",
+      "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false, using what you learned about follow-ups, new chats and languages."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "If the first answer is not right, you can tell the chatbot what to change in the same chat.",
+            "isTrue": true,
+            "explanation": "The chatbot still has your earlier messages, so a follow-up such as \"make it shorter\" changes the answer without starting again.",
+            "bonusFact": "Follow-ups that name one change at a time are the easiest for a chatbot to get right."
+          },
+          {
+            "id": "c2",
+            "statement": "\"Try again\" is the clearest follow-up you can send.",
+            "isTrue": false,
+            "explanation": "\"Try again\" does not say what to change, so the chatbot has to guess. Say what is wrong: the length, the tone, a fact or a missing detail.",
+            "bonusFact": "If you are not sure what to change, ask the chatbot to ask you three questions first."
+          },
+          {
+            "id": "c3",
+            "statement": "Keeping a whole week of different questions in one chat gives the best answers.",
+            "isTrue": false,
+            "explanation": "Old messages about other topics can mix into new answers and cause strange mistakes. Start a new chat for each new topic.",
+            "bonusFact": "Giving each chat a clear topic also makes it easier to find later."
+          },
+          {
+            "id": "c4",
+            "statement": "Answers in Yoruba, Hausa or Igbo are always as good as answers in English.",
+            "isTrue": false,
+            "explanation": "Answers in these languages can be weaker than in English, with words that are wrong or sound unnatural. Take extra care with important answers.",
+            "bonusFact": "For something important, ask for the answer in both English and your language, and compare them."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l4-s7",
+      "title": "One Topic, One Chat",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Finish the rule about when to start again.",
+        "tryThis": "Look at your chat list and notice whether any chat mixes very different topics."
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "When you start a different topic, open a {blank} chat.",
+        "options": [
+          "new",
+          "long",
+          "shared",
+          "old"
+        ],
+        "correctAnswer": "new",
+        "explanation": "A new chat has no earlier messages, so nothing from an old topic can mix into the new answers.",
+        "bonusFact": "Stay in the same chat while you are still improving the same answer, so your follow-ups keep working."
+      }
+    }
+  ]
+}

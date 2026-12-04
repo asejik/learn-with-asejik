@@ -1,0 +1,230 @@
+{
+  "slug": "07-everyday-jobs",
+  "title": "Everyday Jobs AI Helps With",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Summary",
+    "Quiz"
+  ],
+  "intro": "See six everyday jobs a chatbot can help with, from learning and planning to understanding a printed letter, and how to ask for each one safely.",
+  "recap": [
+    "A chatbot can help you learn, summarise, draft, plan, translate and understand a printed letter.",
+    "To learn, ask for a simple explanation and then a quiz.",
+    "Before you photograph a document, cover names, ID numbers, phone numbers and account numbers.",
+    "Check prices, translations and important letters yourself.",
+    "Try this today: ask a chatbot to quiz you on something you are learning."
+  ],
+  "screens": [
+    {
+      "id": "l5-s1",
+      "title": "Six Everyday Jobs",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Each job on the list matches a kind of request. Knowing the kind of request you need makes it easier to ask well.",
+        "tryThis": "Pick the job on this list that would save you the most time this week."
+      },
+      "glossary": [
+        {
+          "term": "Summary",
+          "definition": "A short version of a longer text that keeps only the main points.",
+          "example": "A two-page notice from a school becomes three short points: the date, the fee and what to bring."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Made-up story: Tolu is revising for exams, and Mama Ngozi is planning her week. They use the same chatbot for very different jobs.",
+          "Six everyday jobs a chatbot can help with:\n- **Learn:** \"Explain how the heart pumps blood in simple words, then quiz me with three questions.\"\n- **Summarise:** \"Give me a summary of this notice in three main points.\"\n- **Draft:** \"Help me write a short, kind birthday message to my aunt.\"\n- **Plan:** \"Make a week of simple family meals. My budget is [amount].\"\n- **Translate:** \"Translate this message into Hausa.\"\n- **Explain a picture:** take a photo of a printed letter or form and ask what it means."
+        ]
+      }
+    },
+    {
+      "id": "l5-s2",
+      "title": "Learn, Then Get Quizzed",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Answering questions makes your memory work harder than reading again, which helps the idea stay.",
+        "watchOut": "A chatbot can mark your quiz answers wrongly too. If its answer and your textbook disagree, trust the textbook and ask your teacher."
+      },
+      "glossary": [
+        {
+          "term": "Quiz",
+          "definition": "A few short questions to test what you know.",
+          "example": "\"Quiz me with three questions on the parts of the heart, one at a time, and tell me if I am right.\""
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "For learning, a chatbot works well as a patient tutor. First ask it to explain a topic in simple words. Then ask it to quiz you: \"Ask me three questions, one at a time, and tell me if I am right.\"",
+          "Answering questions yourself helps you remember better than only reading. Check important facts in your textbook or with your teacher, because a chatbot can still be wrong."
+        ]
+      }
+    },
+    {
+      "id": "l5-s3",
+      "title": "Pick the Prompt",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Look for the prompt that asks for an explanation and then a quiz, so Tolu does the thinking herself.",
+        "watchOut": "A prompt that asks the chatbot to do the work for you may save time today, but it does not help you learn for the exam."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Tolu wants to revise how the heart works for her biology exam. Which prompt helps her learn best?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "\"Tell me about biology.\""
+          },
+          {
+            "id": "opt-2",
+            "text": "\"Explain how the heart pumps blood in simple words, then ask me three questions to test me.\""
+          },
+          {
+            "id": "opt-3",
+            "text": "\"Write my biology assignment about the heart.\""
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "The second prompt names the topic, asks for simple words and ends with a quiz, so Tolu practises remembering the answers herself. \"Tell me about biology\" is too wide, and having the chatbot write her assignment teaches her nothing.",
+        "bonusFact": "If you get a quiz question wrong, ask the chatbot to explain that one part again, then ask for a new question on it."
+      }
+    },
+    {
+      "id": "l5-s4",
+      "title": "Ask About a Photo, Safely",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The chatbot needs the words of the letter to explain it. It does not need your name, your numbers or your address.",
+        "tryThis": "Practise on a harmless printed page first, such as a food label or a notice on a wall."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Many chatbots can read a photo. Mama Ngozi gets a printed letter from her local council about a new market fee. She takes a photo and asks, \"Explain this letter in simple words. What do I need to do, and by when?\"",
+          "**Before you take the photo:** cover names, ID numbers such as your NIN, phone numbers and account numbers with a piece of paper. The chatbot needs the words of the letter, not your details.",
+          "For an important letter, use the answer to understand it, then confirm what to do with the office that sent it."
+        ]
+      }
+    },
+    {
+      "id": "l5-s5",
+      "title": "Good Job for AI?",
+      "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. Think about what could go wrong, and what you would still need to check."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "Asking a chatbot to summarise a long notice into three main points is a good use.",
+            "isTrue": true,
+            "explanation": "Summarising is a language job that chatbots do well, and you can check the summary against the notice in a minute.",
+            "bonusFact": "Ask the summary to include any dates, fees and deadlines, then check those three against the notice itself."
+          },
+          {
+            "id": "c2",
+            "statement": "A photo of your bank statement with the account number showing is fine, because the chatbot only reads it.",
+            "isTrue": false,
+            "explanation": "The photo is sent to the company's computers with every number on it. Cover the account number, your name and anything else that identifies you before you take the photo.",
+            "bonusFact": "A strip of paper over the private parts works well, and it costs nothing."
+          },
+          {
+            "id": "c3",
+            "statement": "A chatbot can plan a week of meals, but you should check the prices in your own market.",
+            "isTrue": true,
+            "explanation": "A chatbot does not know today's prices in your market, so the plan is a starting point. Your own market tells you what it really costs.",
+            "bonusFact": "Tell the chatbot your city and the foods your family likes, and the plan will fit your life better."
+          },
+          {
+            "id": "c4",
+            "statement": "A chatbot's translation of an important document can be used without anyone checking it.",
+            "isTrue": false,
+            "explanation": "A translation can change the meaning of an important sentence without you noticing. Ask someone who knows both languages well to check it.",
+            "bonusFact": "For everyday messages, a chatbot translation is usually good enough to understand the main idea."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l5-s6",
+      "title": "Match the Job",
+      "widgetType": "matchPairs",
+      "aiTutor": {
+        "review": "Match each everyday job to the request that does it best. Each request names exactly what the person wants back.",
+        "watchOut": "Two requests may look similar. Look at what each one asks the chatbot to give back."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Match each job to the best request:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Revise for a test",
+            "right": "Explain it simply, then quiz me"
+          },
+          {
+            "id": "p2",
+            "left": "Understand a long notice",
+            "right": "Give me the three main points"
+          },
+          {
+            "id": "p3",
+            "left": "Plan the week's food",
+            "right": "Make a meal plan within my budget"
+          },
+          {
+            "id": "p4",
+            "left": "Reply to a relative",
+            "right": "Help me write a short, kind message"
+          }
+        ],
+        "explanation": "Each request names what the person wants back: a quiz, three points, a plan within a budget or a short message. A clear request gets a useful answer.",
+        "bonusFact": "If a job does not fit any of these, describe what you want back, such as a list, a table or one short paragraph."
+      }
+    },
+    {
+      "id": "l5-s7",
+      "title": "Your Judgement Stays",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Small jobs are easy to check, so they are the best way to learn where a chatbot helps you and where it does not."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "In every job, the chatbot makes the first draft and you make the decisions. You know your budget, your market, your family and your exam.",
+          "Start with small jobs that are easy to check, such as a summary, a quiz or a short message. You will soon learn where the tool helps you most."
+        ]
+      }
+    },
+    {
+      "id": "l5-s8",
+      "title": "Learn It Your Way",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Finish the sentence about using a chatbot to learn.",
+        "tryThis": "Ask a chatbot for a three-question quiz on something you learned this week."
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the tip:",
+        "template": "To learn something, ask the chatbot to explain it simply, then to {blank} you.",
+        "options": [
+          "quiz",
+          "praise",
+          "follow",
+          "copy"
+        ],
+        "correctAnswer": "quiz",
+        "explanation": "A quiz makes you answer from memory, which helps the idea stay. The explanation comes first, so you know what you are being asked about.",
+        "bonusFact": "Ask for one question at a time, so you answer before you see the next one."
+      }
+    }
+  ]
+}

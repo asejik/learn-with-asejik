@@ -1,7 +1,7 @@
 {
   "slug": "02-asking-well",
   "title": "Asking Well: Better Questions, Better Answers",
-  "chapterId": "ch1",
+  "chapterId": "ch2",
   "keyTerms": [
     "Prompt",
     "Context",
@@ -13,7 +13,8 @@
     "A chatbot cannot read your mind, so say what you need.",
     "Context: who you are, who the answer is for, and the situation.",
     "Goal: the exact job you want done. Format: the length, tone and shape.",
-    "If the first answer is not right, reply and ask it to change something."
+    "If the first answer is not right, reply and ask it to change something.",
+    "Try this today: rewrite one question you asked a chatbot before, with context, a goal and a format."
   ],
   "screens": [
     {
