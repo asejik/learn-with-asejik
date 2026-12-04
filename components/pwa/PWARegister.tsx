@@ -3,7 +3,7 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import { WifiOff, Wifi } from "lucide-react";
-import { saveThisPageForOffline } from "./saveForOffline";
+import { saveFilesThatBypassTheWorker, saveThisPageForOffline } from "./saveForOffline";
 
 // Online status read straight from the browser, so it is right on first render
 function subscribeToNetwork(onChange: () => void) {
@@ -37,6 +37,10 @@ export function PWARegister() {
       cancelled = true;
     };
   }, [pathname]);
+
+  // Files that load before the worker takes control are missed by both the
+  // save above and the worker, so save the page again when one arrives
+  useEffect(() => saveFilesThatBypassTheWorker(() => window.location.pathname), []);
 
   useEffect(() => {
     // 1. Register Service Worker in production/client
