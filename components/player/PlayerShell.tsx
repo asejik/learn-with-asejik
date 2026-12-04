@@ -236,7 +236,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
       )}
 
       {/* 2. Main Screen Interaction Area */}
-      <main className="flex-1 max-w-2xl w-full mx-auto px-4 py-6 sm:py-8 flex flex-col justify-between">
+      <main id="main-content" tabIndex={-1} className="outline-none flex-1 max-w-2xl w-full mx-auto px-4 py-6 sm:py-8 flex flex-col justify-between">
         {/* Keyed by position, so a retry of the same question starts fresh
             instead of showing the previous attempt's answer */}
         <div key={`${machine.viewIndex}-${screen.id}`} className="space-y-5">

@@ -10,7 +10,7 @@ export const metadata = {
 
 export default function PrivacyPage() {
   return (
-    <main className="max-w-4xl w-full mx-auto px-4 py-8 sm:py-12">
+    <main id="main-content" tabIndex={-1} className="outline-none max-w-4xl w-full mx-auto px-4 py-8 sm:py-12">
       {/* Back button */}
       <div className="mb-6">
         <Link
