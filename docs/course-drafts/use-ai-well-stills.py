@@ -149,7 +149,7 @@ FRAMES["C"] = ("Cover it first", "Scene, lesson 5", [
     ("The chatbot explains it simply. She confirms with the council office.", svg(
         phone(40, 6, 280, 250, "Chatbot"),
         bubble(308, 52, "What does this letter mean?", me=True),
-        bubble(56, 96, "A new market fee starts in March."),
+        bubble(56, 96, "New market fee from March."),
         bubble(56, 136, "Confirm with the council."))),
 ])
 

@@ -553,3 +553,9 @@ New animation screen after "A Very Fast Guesser": a question on a phone, bars sc
 New scene screen in Using AI Safely, after "AI Used Against You": four pictures drawn from the approved stills (D1 to D4). Emeka posts a short voice note online; a scammer uses AI to copy his voice; you get a call in his voice asking for 50,000 naira now; you hang up, call him back on his saved number, and he never called. Plain SVG frames in the lesson file, no download. Lesson 7 restarts for anyone part-way through it. Course size figure 135 to 142 KB.
 - VERIFIED: type check, lint, 262 unit tests, build with content validation, 66 browser tests; scene stepped with the arrows at 375px and played at 1280px, no console errors.
 - UNVERIFIED: reduced-motion playback viewed by eye (the scene widget's existing behaviour is used unchanged).
+
+## 2026-12-05: "Cover It First" scene (Use AI Tools Well lesson 5)
+
+New scene screen in Everyday Jobs AI Helps With, after "Ask About a Photo, Safely": four pictures drawn from the approved stills (C1 to C4). Mama Ngozi's council letter shows her name, NIN and phone number; she lays a strip of paper over them; the photo frame takes in only the letter's words; the chatbot explains it and she confirms with the council office. The chatbot's reply in the last picture was shortened to "New market fee from March." so its bubble fits inside the phone (fixed in docs/course-drafts/use-ai-well-stills.py). Plain SVG frames in the lesson file, no download. Lesson 5 restarts for anyone part-way through it. Course size figure 142 to 149 KB.
+- VERIFIED: type check, lint, 262 unit tests, build with content validation, 66 browser tests; scene stepped with the arrows at 375px and played at 1280px, no console errors.
+- UNVERIFIED: reduced-motion playback viewed by eye (the scene widget's existing behaviour is used unchanged).
