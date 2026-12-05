@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
-import { TITLES, answer, continueFromFeedback, feedback, openLesson, passClosingCards, waitUntilSavedForOffline } from "./lessonSteps";
+import { TITLES, answer, continueFromFeedback, feedback, openLesson, passClosingCards, playLastLesson, waitUntilSavedForOffline } from "./lessonSteps";
 
 const heading = (page: Page) => page.getByRole("heading", { level: 1 });
 
@@ -50,13 +50,27 @@ test.describe("lesson player", () => {
     await expect(form).not.toHaveAttribute("target", /.+/);
     expect((await form.boundingBox())?.height).toBeGreaterThanOrEqual(44);
     await expect(page.getByRole("button", { name: /Great lesson|Needs work/ })).toHaveCount(0);
-    // One-lesson tutorial: nothing follows, and the catalog shows it complete
-    await expect(page.getByText(/Tutorial Completed/)).toBeVisible();
-    await expect(page.getByRole("link", { name: /Next lesson/ })).toHaveCount(0);
+    // Lesson 1 of 6: the next lesson follows, and the catalog shows one sixth done
+    await expect(page.getByText("Lesson Completed")).toBeVisible();
+    await expect(page.getByRole("link", { name: "Next lesson: APIs Hiding in Your Day" })).toHaveAttribute(
+      "href",
+      "/courses/how-apis-work/02-apis-in-your-day"
+    );
     // Storage works here, so no warning
     await expect(page.getByText(/could not be saved on this phone/)).toHaveCount(0);
     await page.goto("/");
-    await expect(page.getByText("100%")).toBeVisible();
+    await expect(page.locator("li", { hasText: "How APIs Work" })).toContainText("17%");
+  });
+
+  test("the course's last lesson ends with the course finish card, then the completion screen", async ({ page }) => {
+    test.setTimeout(60_000);
+    await playLastLesson(page);
+    await page.getByRole("button", { name: "Continue" }).click();
+    await expect(page.getByText("The big picture")).toBeVisible();
+    await page.getByRole("button", { name: "Continue" }).click();
+    await expect(page.getByRole("heading", { name: /Join the pilot/ })).toBeVisible();
+    await expect(page.getByText(/Course Completed/)).toBeVisible();
+    await expect(page.getByRole("link", { name: /Next lesson/ })).toHaveCount(0);
   });
 
   test("Continue is hidden until the learner answers, and a wrong answer shows amber feedback", async ({ page }) => {

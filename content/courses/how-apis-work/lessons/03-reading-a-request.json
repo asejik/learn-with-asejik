@@ -1,0 +1,183 @@
+{
+  "slug": "03-reading-a-request",
+  "title": "Reading a Request",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Endpoint",
+    "Method (GET, POST, PATCH, DELETE)",
+    "Headers",
+    "Body"
+  ],
+  "intro": "Look inside a real request, part by part: where it goes, what action it asks for, who is asking and what it carries. No code to write, only to read.",
+  "recap": [
+    "Every request has an address (the endpoint), a method, headers and often a body.",
+    "GET reads, POST creates, PUT or PATCH changes, and DELETE removes.",
+    "Headers carry extra details, such as the app's key; the body carries the content, usually as JSON.",
+    "Try this today: look at a web address in your browser and spot any part after a question mark."
+  ],
+  "screens": [
+    {
+      "id": "l3-s1",
+      "title": "Four Parts of a Request",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "This lesson opens up one request so you can read each part. You will never need to write one.",
+        "example": "When Dayo's app places an order, the address says \"orders\", the method says \"create\", the headers say it is Dayo's app, and the body says which shoes."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Dayo is building a small app so that Kemi's regular customers can order shoes again in a few taps. Every request his app sends has four parts:\n- **Address:** where the request goes.\n- **Method:** the action it asks for, such as read or create.\n- **Headers:** extra details, such as who is asking.\n- **Body:** the content being sent, if there is any.",
+          "Think of posting a parcel: the address on the front, a note saying what to do with it, the sender's details, and the item inside."
+        ]
+      }
+    },
+    {
+      "id": "l3-s2",
+      "title": "Address and Method",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The same address can do different jobs depending on the method. GET on the orders address reads the orders; POST on it creates a new one.",
+        "watchOut": "GET only reads. If an action changes something, such as placing or cancelling an order, it uses another method."
+      },
+      "glossary": [
+        {
+          "term": "Endpoint",
+          "definition": "The web address of one thing an API offers, such as the list of orders.",
+          "example": "kemishoes.example/orders is the endpoint for Kemi's orders."
+        },
+        {
+          "term": "Method",
+          "definition": "The word at the start of a request that says what action it asks for, such as GET to read or POST to create.",
+          "example": "Dayo's app uses GET to show a customer's past orders."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "The **address**, also called the endpoint, is the web address of one thing the API offers. For Kemi's shop, the list of orders might live at kemishoes.example/orders. Details after a question mark narrow the request: weather.example/today?city=Lagos asks for Lagos only.",
+          "The **method** is the action. The four you will meet most:\n- **GET:** read something, such as the list of orders.\n- **POST:** create something new, such as a new order.\n- **PUT or PATCH:** change something that exists, such as a delivery address.\n- **DELETE:** remove something, such as a cancelled order."
+        ]
+      }
+    },
+    {
+      "id": "l3-s3",
+      "title": "Headers and Body",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Headers say who is asking and how the content is written. The body is the content itself.",
+        "watchOut": "The key in the header is a secret. Anyone who copies it can send requests as if they were Dayo's app."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "**Headers** are short notes that travel with the request. The most important one usually carries the app's key, the secret code from lesson 1 that tells the service which app is asking. Other headers say what format the content is in, such as JSON.",
+          "The **body** is the content. When Dayo's app places an order, the body says which shoes and what size, written as JSON. A GET request usually has no body, because it only asks to read something."
+        ]
+      }
+    },
+    {
+      "id": "l3-s4",
+      "title": "Inside Dayo's Request",
+      "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Tap the method, the address, the header and the body. Each part answers one question: what action, where, who is asking, and what is being sent.",
+        "tryThis": "Before you tap the body, guess what it will contain for a new order."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap each part of Dayo's request before continuing:",
+        "diagramSvg": "<svg viewBox='0 0 380 220' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='10' width='360' height='200' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><g data-node='node-method'><rect x='26' y='26' width='76' height='40' rx='8' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='64' y='51' font-size='16' text-anchor='middle' fill='#0369a1' font-weight='bold'>POST</text></g><g data-node='node-address'><rect x='114' y='26' width='240' height='40' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='234' y='51' font-size='14' text-anchor='middle' fill='#334155'>kemishoes.example/orders</text></g><g data-node='node-header'><rect x='26' y='78' width='328' height='40' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='103' font-size='14' text-anchor='middle' fill='#92400e'>Key: ••••••••••••</text></g><g data-node='node-body'><rect x='26' y='130' width='328' height='64' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='44' y='156' font-size='14' text-anchor='start' fill='#15803d'>\"item\": \"Black shoes\",</text><text x='44' y='180' font-size='14' text-anchor='start' fill='#15803d'>\"size\": 41</text></g></svg>",
+        "nodes": [
+          {
+            "id": "node-method",
+            "label": "Method: POST",
+            "title": "The Method",
+            "definition": "POST means \"create something new\". Dayo's app is creating a new order.",
+            "bonusFact": "If the customer later cancelled, the app would send DELETE for that order instead."
+          },
+          {
+            "id": "node-address",
+            "label": "Address",
+            "title": "The Address (Endpoint)",
+            "definition": "kemishoes.example/orders is where the request goes: the orders part of Kemi's shop API.",
+            "bonusFact": "A real address starts with https://, which means the request travels in a protected, scrambled form."
+          },
+          {
+            "id": "node-header",
+            "label": "Header: the key",
+            "title": "A Header",
+            "definition": "This header carries the app's key, so the shop knows the request comes from Dayo's app and allows it. The key is hidden here because it is a secret.",
+            "bonusFact": "If the key is missing or wrong, the reply is 401 Unauthorized, the code you met in lesson 1."
+          },
+          {
+            "id": "node-body",
+            "label": "Body",
+            "title": "The Body",
+            "definition": "The body carries the new order as JSON: the item is black shoes, and the size is 41.",
+            "bonusFact": "Text values such as \"Black shoes\" sit inside quotation marks; numbers such as 41 do not."
+          }
+        ],
+        "completionMessage": "You have read all four parts: POST is the action, the address is where it goes, the header shows which app is asking, and the body carries the new order.",
+        "completionBonusFact": "Developers read requests like this every day when something goes wrong. Now you can follow along."
+      }
+    },
+    {
+      "id": "l3-s5",
+      "title": "Match the Method",
+      "widgetType": "matchPairs",
+      "aiTutor": {
+        "review": "Match each shop action to the method that does it. Ask yourself: does the action read, create, change or remove something?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Match each action in Kemi's shop to its method:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Show my past orders",
+            "right": "GET"
+          },
+          {
+            "id": "p2",
+            "left": "Place a new order",
+            "right": "POST"
+          },
+          {
+            "id": "p3",
+            "left": "Change my delivery address",
+            "right": "PATCH"
+          },
+          {
+            "id": "p4",
+            "left": "Cancel an order",
+            "right": "DELETE"
+          }
+        ],
+        "explanation": "Reading the past orders uses GET, creating a new order uses POST, changing the delivery address on an order uses PATCH, and removing an order uses DELETE.",
+        "bonusFact": "PUT also changes something that exists. Many APIs use PUT to replace a whole record and PATCH to change only part of it."
+      }
+    },
+    {
+      "id": "l3-s6",
+      "title": "Seeing the Orders",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Think about whether showing a list reads, creates, changes or removes anything."
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the sentence:",
+        "template": "To show Kemi her list of orders, Dayo's app sends a {blank} request.",
+        "options": [
+          "GET",
+          "POST",
+          "DELETE",
+          "PATCH"
+        ],
+        "correctAnswer": "GET",
+        "explanation": "Showing the list only reads the orders and changes nothing, so the request uses GET. GET requests usually have no body.",
+        "bonusFact": "When you open a web page, your browser sends a GET request for that page."
+      }
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "02-apis-in-your-day",
+  "title": "APIs Hiding in Your Day",
+  "chapterId": "ch1",
+  "keyTerms": [
+    "Payment Service",
+    "Sign in with Google",
+    "One Tap, Several APIs",
+    "Paid APIs"
+  ],
+  "intro": "Follow one online payment from a shop to a bank and back, and find the APIs already working behind the apps on your phone.",
+  "recap": [
+    "One tap in an app can start several API calls between different services.",
+    "An online shop usually asks a payment service, which asks the buyer's bank, and the answer comes back the same way.",
+    "Sign in with Google, live maps and one-time codes by text all work through APIs.",
+    "Companies offer APIs to reach more people, and many charge for them.",
+    "Try this today: find a \"Sign in with Google\" button in one app you use, and name the two services talking to each other."
+  ],
+  "screens": [
+    {
+      "id": "l2-s1",
+      "title": "One Tap, Several Services",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "This lesson shows that most apps are built from several services working together, each reached through an API.",
+        "example": "Kemi's shop page shows the shoes, the payment service handles the card, and the bank holds the money. Each does one job well."
+      },
+      "glossary": [
+        {
+          "term": "Payment service",
+          "definition": "A company that takes card, bank transfer and other payments for shops and apps, and tells the shop whether each payment worked.",
+          "example": "Paystack and Flutterwave are payment services used by many Nigerian online shops."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Made-up story: Kemi sells shoes online from Lagos. Her cousin Dayo is learning to build apps, and he helps her understand what happens behind her shop page.",
+          "When a customer taps Pay on Kemi's page, her shop does not handle the money itself. It sends a request to a payment service, such as Paystack or Flutterwave in Nigeria, or the equivalent in your country.",
+          "The payment service asks the customer's bank whether the payment can go through, and the answer travels back to the shop. One tap, three systems, and each one talks to the next through an API."
+        ]
+      }
+    },
+    {
+      "id": "l2-s2-scene",
+      "title": "A Payment, Step by Step",
+      "widgetType": "scene",
+      "aiTutor": {
+        "explain": "Watch which box lights up at each step. Each arrow is one request or one response sent through an API.",
+        "watchOut": "The shop does not talk to the bank directly. The payment service sits in the middle, so the shop never handles the buyer's card or bank details."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap Play to watch. Use the arrows to go through it one step at a time.",
+        "scenes": [
+          {
+            "id": "scene-1",
+            "svg": "<svg class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='14' y='44' width='96' height='80' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='62' y='79' font-size='15' text-anchor='middle' fill='#0369a1' font-weight='bold'>Kemi's</text><text x='62' y='99' font-size='15' text-anchor='middle' fill='#0369a1' font-weight='bold'>shop</text><rect x='132' y='44' width='96' height='80' rx='10' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='180' y='79' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>Payment</text><text x='180' y='99' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>service</text><rect x='250' y='44' width='96' height='80' rx='10' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='298' y='79' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>Buyer's</text><text x='298' y='99' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>bank</text><path d='M115 74 H122' stroke='#94a3b8' stroke-width='3'/><polygon points='122,69 128,74 122,79' fill='#94a3b8'/><path d='M233 74 H240' stroke='#94a3b8' stroke-width='3'/><polygon points='240,69 246,74 240,79' fill='#94a3b8'/><path d='M128 96 H120' stroke='#94a3b8' stroke-width='3'/><polygon points='120,91 114,96 120,101' fill='#94a3b8'/><path d='M246 96 H238' stroke='#94a3b8' stroke-width='3'/><polygon points='238,91 232,96 238,101' fill='#94a3b8'/><rect x='30' y='154' width='300' height='64' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='180' y='181' font-size='15' text-anchor='middle' fill='#1b1612' font-weight='bold'>A customer taps Pay</text><text x='180' y='203' font-size='15' text-anchor='middle' fill='#1b1612'>₦25,000 for black shoes</text></svg>",
+            "caption": "A customer taps Pay on Kemi's shop page to buy black shoes for ₦25,000."
+          },
+          {
+            "id": "scene-2",
+            "svg": "<svg class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='14' y='44' width='96' height='80' rx='10' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='62' y='79' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>Kemi's</text><text x='62' y='99' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>shop</text><rect x='132' y='44' width='96' height='80' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='180' y='79' font-size='15' text-anchor='middle' fill='#0369a1' font-weight='bold'>Payment</text><text x='180' y='99' font-size='15' text-anchor='middle' fill='#0369a1' font-weight='bold'>service</text><rect x='250' y='44' width='96' height='80' rx='10' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='298' y='79' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>Buyer's</text><text x='298' y='99' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>bank</text><path d='M115 74 H122' stroke='#0284c7' stroke-width='3'/><polygon points='122,69 128,74 122,79' fill='#0284c7'/><path d='M233 74 H240' stroke='#94a3b8' stroke-width='3'/><polygon points='240,69 246,74 240,79' fill='#94a3b8'/><path d='M128 96 H120' stroke='#94a3b8' stroke-width='3'/><polygon points='120,91 114,96 120,101' fill='#94a3b8'/><path d='M246 96 H238' stroke='#94a3b8' stroke-width='3'/><polygon points='238,91 232,96 238,101' fill='#94a3b8'/><rect x='30' y='154' width='300' height='64' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='180' y='181' font-size='15' text-anchor='middle' fill='#1b1612' font-weight='bold'>Shop to payment service:</text><text x='180' y='203' font-size='15' text-anchor='middle' fill='#1b1612'>\"Charge this card ₦25,000.\"</text></svg>",
+            "caption": "Kemi's shop sends a request to the payment service through its API."
+          },
+          {
+            "id": "scene-3",
+            "svg": "<svg class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='14' y='44' width='96' height='80' rx='10' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='62' y='79' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>Kemi's</text><text x='62' y='99' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>shop</text><rect x='132' y='44' width='96' height='80' rx='10' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='180' y='79' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>Payment</text><text x='180' y='99' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>service</text><rect x='250' y='44' width='96' height='80' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='298' y='79' font-size='15' text-anchor='middle' fill='#0369a1' font-weight='bold'>Buyer's</text><text x='298' y='99' font-size='15' text-anchor='middle' fill='#0369a1' font-weight='bold'>bank</text><path d='M115 74 H122' stroke='#0284c7' stroke-width='3'/><polygon points='122,69 128,74 122,79' fill='#0284c7'/><path d='M233 74 H240' stroke='#0284c7' stroke-width='3'/><polygon points='240,69 246,74 240,79' fill='#0284c7'/><path d='M128 96 H120' stroke='#94a3b8' stroke-width='3'/><polygon points='120,91 114,96 120,101' fill='#94a3b8'/><path d='M246 96 H238' stroke='#94a3b8' stroke-width='3'/><polygon points='238,91 232,96 238,101' fill='#94a3b8'/><rect x='30' y='154' width='300' height='64' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='180' y='181' font-size='15' text-anchor='middle' fill='#1b1612' font-weight='bold'>Payment service to bank:</text><text x='180' y='203' font-size='15' text-anchor='middle' fill='#1b1612'>\"Can this buyer pay?\"</text></svg>",
+            "caption": "The payment service sends its own request to the buyer's bank."
+          },
+          {
+            "id": "scene-4",
+            "svg": "<svg class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='14' y='44' width='96' height='80' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='62' y='79' font-size='15' text-anchor='middle' fill='#15803d' font-weight='bold'>Kemi's</text><text x='62' y='99' font-size='15' text-anchor='middle' fill='#15803d' font-weight='bold'>shop</text><rect x='132' y='44' width='96' height='80' rx='10' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='180' y='79' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>Payment</text><text x='180' y='99' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>service</text><rect x='250' y='44' width='96' height='80' rx='10' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='298' y='79' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>Buyer's</text><text x='298' y='99' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>bank</text><path d='M115 74 H122' stroke='#94a3b8' stroke-width='3'/><polygon points='122,69 128,74 122,79' fill='#94a3b8'/><path d='M233 74 H240' stroke='#94a3b8' stroke-width='3'/><polygon points='240,69 246,74 240,79' fill='#94a3b8'/><path d='M128 96 H120' stroke='#16a34a' stroke-width='3'/><polygon points='120,91 114,96 120,101' fill='#16a34a'/><path d='M246 96 H238' stroke='#16a34a' stroke-width='3'/><polygon points='238,91 232,96 238,101' fill='#16a34a'/><rect x='30' y='154' width='300' height='64' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='180' y='181' font-size='15' text-anchor='middle' fill='#1b1612' font-weight='bold'>The answers come back:</text><text x='180' y='203' font-size='15' text-anchor='middle' fill='#1b1612'>\"Approved.\" \"Paid.\"</text></svg>",
+            "caption": "The bank answers the payment service, and the payment service answers the shop. Kemi's page shows that the order is confirmed."
+          }
+        ],
+        "explanation": "One tap on Pay started two requests and two responses: shop to payment service, payment service to bank, then back again. Kemi's shop never sees the buyer's bank details, because the payment service handles that part.",
+        "bonusFact": "This is why a payment can say \"processing\" for a few seconds: the shop is waiting for answers from two other systems."
+      }
+    },
+    {
+      "id": "l2-s3",
+      "title": "APIs You Already Use",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Every item on the list is one app asking another service for something it does not do itself.",
+        "tryThis": "Think of the last code you received by text. Which app asked for it to be sent?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "You use APIs many times a day without seeing them:\n- **Sign in with Google:** the app asks Google to confirm who you are, so you do not need a new password. The app never sees your Google password.\n- **Live maps:** a ride or delivery app asks a map service for the map, the route and the time it will take.\n- **One-time codes:** when an app texts you a code, it often asks a text-message company's API to send it.\n- **Airtime in your bank app:** the bank's app asks another system, often through a company in between, to add airtime to your line.",
+          "Each of these apps does its own main job and asks other services for the rest."
+        ]
+      }
+    },
+    {
+      "id": "l2-s4",
+      "title": "Behind a Food Delivery App",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Ask which part is the delivery company's own job, and which parts other companies already do well.",
+        "watchOut": "No app copies a bank's database. A bank only answers requests that come through its own checks."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "A food delivery app shows restaurants near you, a live map of your rider and a card payment page. How does the app most likely work?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "The app's company built its own maps, its own card payment system and its own bank."
+          },
+          {
+            "id": "opt-2",
+            "text": "The app keeps its own list of restaurants, and uses APIs from a map service and a payment service for the rest."
+          },
+          {
+            "id": "opt-3",
+            "text": "The app copies the bank's database onto your phone, so it can take payments without asking anyone."
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "The delivery company's own job is the restaurant list and the orders. Maps and payments are hard to build well, so it asks specialist services through their APIs, just as Kemi's shop does.",
+        "bonusFact": "Using other services' APIs lets a small team launch an app in months instead of years."
+      }
+    },
+    {
+      "id": "l2-s5",
+      "title": "Why Companies Share APIs",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "An API is a product. The company that offers it gains users or earns money each time other apps use it.",
+        "example": "A map service may let an app show a set number of maps for free each month, then charge for each map after that."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Why would a company let other apps use its service? Because more people end up using it. Every shop that adds Paystack or Flutterwave brings that payment service more customers.",
+          "Many APIs are not free. Some give a free amount of requests and then charge for each request or for a monthly plan. A payment service usually charges a small fee on each successful payment instead.",
+          "So when an app adds a feature such as live maps, it often pays another company for every map it shows you."
+        ]
+      }
+    },
+    {
+      "id": "l2-s6",
+      "title": "Behind the Apps: True or False?",
+      "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. Think about the payment scene: who asks whom, and what each side sees."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "When you pay on a small online shop, the shop usually connects to your bank directly.",
+            "isTrue": false,
+            "explanation": "Most small shops use a payment service, such as Paystack or Flutterwave, which connects to the banks and tells the shop whether the payment worked.",
+            "bonusFact": "Because the payment service handles the card, the shop never needs to store your card number."
+          },
+          {
+            "id": "c2",
+            "statement": "One tap in an app can start several API calls between different services.",
+            "isTrue": true,
+            "explanation": "A single tap on Pay started requests from the shop to the payment service and from the payment service to the bank, and a response came back from each.",
+            "bonusFact": "A busy app can make dozens of API calls just to show you its home screen."
+          },
+          {
+            "id": "c3",
+            "statement": "Signing in with Google gives the app your Google password.",
+            "isTrue": false,
+            "explanation": "Google confirms who you are and tells the app. The app gets the details you agreed to share, such as your name and email address, but never your password.",
+            "bonusFact": "You can see every app you have signed in to with Google in your Google account's security settings."
+          }
+        ]
+      }
+    }
+  ]
+}
