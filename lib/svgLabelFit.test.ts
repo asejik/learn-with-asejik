@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { estimateTextWidth, findLabelOverflows } from "./svgLabelFit";
+import { estimateTextWidth, findCrowdedShapes, findLabelOverflows } from "./svgLabelFit";
 
 // Widths measured in the browser on learn.asejik.com (Inter, SVG units),
 // 2026-11-22, in bold except "(Waiter)" (regular). Bold is the widest weight
@@ -91,5 +91,50 @@ describe("findLabelOverflows", () => {
         "<text x='70' y='60' font-size='12'><tspan>Two</tspan><tspan>lines</tspan></text>"
     );
     expect(findLabelOverflows(nested)[0]).toContain("nested tags");
+  });
+});
+
+describe("findCrowdedShapes", () => {
+  // The phone screen from the "Guess the Next Word" poster (owner report, 2026-12-05)
+  const screen = "<rect x='68' y='30' width='224' height='180' rx='8' fill='#fbf7ef'/>";
+  const phone = (body: string) => `<svg viewBox='0 0 360 262'>${screen}${body}</svg>`;
+
+  it("flags the chat bubble that touched the phone screen's edge", () => {
+    const original = phone("<rect x='68' y='70' width='216' height='30' rx='12' fill='#ede9fe' stroke='#a78bfa' stroke-width='2'/>");
+    const problems = findCrowdedShapes(original);
+    expect(problems).toHaveLength(1);
+    expect(problems[0]).toContain("left gap -1");
+  });
+
+  it("flags a bubble with a gap smaller than the padding", () => {
+    const tight = phone("<rect x='72' y='70' width='150' height='30' fill='#fff'/>");
+    expect(findCrowdedShapes(tight)[0]).toContain("left gap 4");
+  });
+
+  it("accepts a bubble with room on every side", () => {
+    const roomy = phone("<rect x='76' y='70' width='150' height='30' fill='#fff' stroke='#000' stroke-width='2'/>");
+    expect(findCrowdedShapes(roomy)).toEqual([]);
+  });
+
+  it("accepts a header bar flush with the top of its screen", () => {
+    expect(findCrowdedShapes(phone("<rect x='68' y='30' width='224' height='30' rx='8' fill='#e0f2fe'/>"))).toEqual([]);
+  });
+
+  it("does not check outlines drawn over other shapes", () => {
+    expect(findCrowdedShapes(phone("<rect x='60' y='120' width='236' height='60' fill='none' stroke='#000'/>"))).toEqual([]);
+  });
+
+  it("does not check details on a small drawn object such as a bank card", () => {
+    const card = "<svg><rect x='193' y='118' width='36' height='23' fill='#0284c7'/><rect x='198' y='125' width='8' height='7' fill='#fcd34d'/></svg>";
+    expect(findCrowdedShapes(card)).toEqual([]);
+  });
+
+  it("does not treat a long ground line as sitting in a short bar", () => {
+    const bars = "<svg><rect x='60' y='180' width='60' height='30' fill='#94a3b8'/><rect x='40' y='209' width='280' height='2' fill='#c4b6a1'/></svg>";
+    expect(findCrowdedShapes(bars)).toEqual([]);
+  });
+
+  it("flags a circle that touches its box", () => {
+    expect(findCrowdedShapes(phone("<circle cx='72' cy='100' r='4' fill='#000'/>"))[0]).toContain("circle");
   });
 });

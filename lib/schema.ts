@@ -1,5 +1,6 @@
 import { z } from "zod";
-import { findLabelOverflows } from "./svgLabelFit";
+import { findCrowdedShapes, findLabelOverflows } from "./svgLabelFit";
+import { lottieMomentSvgs } from "./lottieFrames";
 import { unsafeSvgProblems } from "./svgSafety";
 import { formattingProblems } from "./inlineFormat";
 
@@ -66,7 +67,8 @@ const GlossarySchema = z
   )
   .default([]);
 
-// Lesson diagrams: every label must fit inside its shape with padding
+// Lesson diagrams: every label must fit inside its shape with padding, and
+// every box must keep a gap from the edge of the box it sits in
 export const LessonSvgSchema = z
   .string()
   .min(1)
@@ -76,6 +78,9 @@ export const LessonSvgSchema = z
     }
     for (const problem of findLabelOverflows(svg)) {
       ctx.addIssue({ code: "custom", message: `Diagram label check: ${problem}` });
+    }
+    for (const problem of findCrowdedShapes(svg)) {
+      ctx.addIssue({ code: "custom", message: `Diagram spacing check: ${problem}` });
     }
   });
 
@@ -308,6 +313,14 @@ export const LottieAnimationSchema = z
       }
       if (m.tm + m.dr > a.op) {
         ctx.addIssue({ code: "custom", message: "A marker runs past the end of the animation", path: ["markers", i] });
+      }
+    });
+    // The same label and spacing checks as lesson diagrams, on each moment's settled frame
+    const { svgs, problems } = lottieMomentSvgs(a);
+    for (const problem of problems) ctx.addIssue({ code: "custom", message: `Animation drawing check: ${problem}`, path: ["layers"] });
+    svgs.forEach((svg, i) => {
+      for (const problem of [...findLabelOverflows(svg), ...findCrowdedShapes(svg)]) {
+        ctx.addIssue({ code: "custom", message: `Animation moment ${i + 1}: ${problem}`, path: ["markers", i] });
       }
     });
   });

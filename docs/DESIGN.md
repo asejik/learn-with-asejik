@@ -110,6 +110,9 @@ Every interactive touch target (buttons, choice options, tag pills, drawer toggl
 - `space-6` = `24px` (major section gaps, desktop padding)
 - `space-8` = `32px` (screen top/bottom margins)
 
+### 4.3 Breathing Room (no element touches an edge)
+Nothing touches or crosses the edge of the container it sits in: a chat bubble keeps space from the phone screen, a row keeps space from its card, a label keeps space from its shape. In lesson drawings (SVG units) the minimum is 6 between a box and its container and 4 between a label and its shape; the build fails below that. Matching items line up and keep equal space on both sides. The only exception is a full-width header or footer bar lying flush along its container's edge.
+
 ---
 
 ## 5. Shape, Depth & Elevation

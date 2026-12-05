@@ -38,6 +38,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 ## Visuals and media
 
 - [ ] Diagrams are inline SVG, with their contents centred in their box both ways and no large empty area.
+- [ ] Nothing touches an edge: every box, bubble or dot keeps at least 6 units of space from the edge of the box it sits in (a chat bubble inside a phone screen, a row inside a card), and every label keeps 4 units inside its shape. Matching items line up and sit the same distance from both sides: in a chat, the learner's messages sit as far in from the right as the replies sit from the left. Only a header bar spanning the full width may sit flush against an edge. The build checks this for lesson drawings and for every moment of an animation (lib/svgLabelFit.ts, lib/lottieFrames.ts); still look at each picture zoomed in, because the check cannot see paths or overlapping shapes.
 - [ ] Diagram text shows at 12px or more on a 375px phone: font-size × 343 ÷ viewBox width ≥ 12 (for a 380-wide viewBox, use font-size 14 or more).
 - [ ] In an interactive diagram, each step's shape and its text sit in `<g data-node='node-id'>` so tapping the step highlights it. Dashed arrows get `class='flow'` only where the direction is the lesson.
 - [ ] Each interactive screen has one instruction, placed directly above the thing to tap. A picture that cannot be tapped is not described as tappable.
@@ -47,7 +48,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 
 ## Before publishing
 
-- [ ] Viewed at 375px and 1280px: no cut-off text and no sideways scrolling.
+- [ ] Viewed at 375px and 1280px: no cut-off text, no sideways scrolling, and nothing touching or crossing an edge. Zoom in on every drawing and every moment of an animation.
 - [ ] A lesson stays under 200 KB, not counting optional media.
 - [ ] Adding, removing or reordering screens restarts anyone part-way through that lesson. Decide this is acceptable.
 - [ ] Type check, lint, build and tests pass.

@@ -21,7 +21,7 @@ M1, M2, M3, M4 = (0, 120), (120, 240), (240, 360), (360, END)
 
 QUESTION = "The capital of Nigeria is ..."
 Q_W = round(est(QUESTION) + 24)
-Q_X = 284 - Q_W
+Q_X = 304 - Q_W  # right edge 7 units in from the screen, matching the 56 left edge of replies
 ANSWER = "Abuja."
 A_W = round(est(ANSWER) + 24)
 BASE = 210
@@ -37,13 +37,13 @@ def poster():
     t = lambda x, y, s, c, b=True: (f"<text x='{x}' y='{y}' font-size='14' text-anchor='middle' fill='{c}'"
                                      + (" font-weight='bold'" if b else "") + f">{s}</text>")
     return ("<svg class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'>"
-            f"<rect x='60' y='20' width='240' height='200' rx='16' fill='{PHONE}'/>"
-            f"<rect x='68' y='30' width='224' height='180' rx='8' fill='{PAPER}'/>"
-            f"<rect x='68' y='30' width='224' height='30' rx='8' fill='{SCREEN}'/>" + t(180, 50, "Chatbot", SCREEN_INK)
+            f"<rect x='40' y='20' width='280' height='200' rx='16' fill='{PHONE}'/>"
+            f"<rect x='48' y='30' width='264' height='180' rx='8' fill='{PAPER}'/>"
+            f"<rect x='48' y='30' width='264' height='30' rx='8' fill='{SCREEN}'/>" + t(180, 50, "Chatbot", SCREEN_INK)
             + f"<rect x='{Q_X}' y='70' width='{Q_W}' height='30' rx='12' fill='{ME_BG}' stroke='{ME_EDGE}' stroke-width='2'/>"
             + t(Q_X + Q_W / 2, 90, QUESTION, ME_INK, False)
-            + f"<rect x='80' y='120' width='60' height='30' rx='12' fill='{BOT_BG}' stroke='{BOT_EDGE}' stroke-width='2'/>"
-            + "".join(f"<circle cx='{98 + i * 12}' cy='135' r='4' fill='{MUTED}'/>" for i in range(3))
+            + f"<rect x='56' y='120' width='60' height='30' rx='12' fill='{BOT_BG}' stroke='{BOT_EDGE}' stroke-width='2'/>"
+            + "".join(f"<circle cx='{74 + i * 12}' cy='135' r='4' fill='{MUTED}'/>" for i in range(3))
             + "</svg>")
 
 
@@ -75,20 +75,20 @@ d.layer("baseline", [rect(40, BASE - 1, 280, 2, 0, hexc(GROUND))], o=d.shown(M2,
 
 # Moments 1 and 3: the chat on the phone
 d.label("One word at a time", 180, 200, hexc(MUTED), o=d.shown((285, 360)), bold=False)
-d.label(ANSWER, 80 + A_W / 2, 140, hexc(INK), o=d.shown((262, 360)))
-d.layer("answer bubble", [rect(80, 120, A_W, 30, 12, hexc(BOT_BG), (hexc(BOT_EDGE), 2))], o=d.shown((262, 360)))
+d.label(ANSWER, 56 + A_W / 2, 140, hexc(INK), o=d.shown((262, 360)))
+d.layer("answer bubble", [rect(56, 120, A_W, 30, 12, hexc(BOT_BG), (hexc(BOT_EDGE), 2))], o=d.shown((262, 360)))
 for i in range(3):
     blink = [(0, 100, "hold")]
     for f in range(10 + i * 6, 110, 30):
         blink += [(f, 100), (f + 8, 30), (f + 16, 100, "hold")]
     blink.append((END, 100))
-    d.layer(f"dot {i + 1}", [circle(98 + i * 12, 135, 4, hexc(MUTED))], o=d.shown((0, 120), (240, 256)))
+    d.layer(f"dot {i + 1}", [circle(74 + i * 12, 135, 4, hexc(MUTED))], o=d.shown((0, 120), (240, 256)))
     d.layers[-1]["shapes"][0]["it"][1]["o"] = anim(blink)  # the dot blinks while the chatbot "types"
-d.layer("typing bubble", [rect(80, 120, 60, 30, 12, hexc(BOT_BG), (hexc(BOT_EDGE), 2))], o=d.shown((0, 120), (240, 256)))
+d.layer("typing bubble", [rect(56, 120, 60, 30, 12, hexc(BOT_BG), (hexc(BOT_EDGE), 2))], o=d.shown((0, 120), (240, 256)))
 d.label(QUESTION, Q_X + Q_W / 2, 90, hexc(ME_INK), o=d.shown(M1, M3), bold=False)
 d.layer("question bubble", [rect(Q_X, 70, Q_W, 30, 12, hexc(ME_BG), (hexc(ME_EDGE), 2))], o=d.shown(M1, M3))
 d.label("Chatbot", 180, 50, hexc(SCREEN_INK), o=d.shown(M1, M3))
-d.layer("phone", [rect(68, 30, 224, 30, 8, hexc(SCREEN)), rect(68, 30, 224, 180, 8, hexc(PAPER)),
-                  rect(60, 20, 240, 200, 16, hexc(PHONE))], o=d.shown(M1, M3))
+d.layer("phone", [rect(48, 30, 264, 30, 8, hexc(SCREEN)), rect(48, 30, 264, 180, 8, hexc(PAPER)),
+                  rect(40, 20, 280, 200, 16, hexc(PHONE))], o=d.shown(M1, M3))
 
 d.write(Path(__file__).resolve().parents[2] / "content/courses/use-ai-well/animations/next-word.json", [M1, M2, M3, M4])

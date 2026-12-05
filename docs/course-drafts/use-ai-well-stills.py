@@ -83,17 +83,17 @@ FRAMES = {}
 # A. Guess the next word (Lottie key frames)
 FRAMES["A"] = ("Guess the next word", "Lottie, lesson 1", [
     ("It looks at your words.", svg(
-        phone(60, 20, 240, 200, "Chatbot"),
-        bubble(288, 70, "The capital of Nigeria is ...", me=True),
-        box(80, 120, 60, 30, BOT_BG, "#94a3b8", rx=12), "<circle cx='98' cy='135' r='4' fill='#64748b'/><circle cx='110' cy='135' r='4' fill='#64748b'/><circle cx='122' cy='135' r='4' fill='#64748b'/>")),
+        phone(40, 20, 280, 200, "Chatbot"),
+        bubble(304, 70, "The capital of Nigeria is ...", me=True),
+        box(56, 120, 60, 30, BOT_BG, "#94a3b8", rx=12), "<circle cx='74' cy='135' r='4' fill='#64748b'/><circle cx='86' cy='135' r='4' fill='#64748b'/><circle cx='98' cy='135' r='4' fill='#64748b'/>")),
     ("It scores the words most likely to come next.", svg(
         text(180, 26, "Next word?", INK, bold=True),
         bar(60, 210, 140, "Abuja", GREEN, "92%"), bar(150, 210, 24, "Lagos", "#94a3b8", "6%"), bar(240, 210, 10, "Kano", "#94a3b8", "2%"),
         f"<line x1='40' y1='210' x2='320' y2='210' stroke='{GROUND}' stroke-width='2'/>")),
     ("It picks one, then does the same for the next word.", svg(
-        phone(60, 20, 240, 200, "Chatbot"),
-        bubble(288, 60, "The capital of Nigeria is ...", me=True),
-        bubble(76, 110, "Abuja.", bold=True),
+        phone(40, 20, 280, 200, "Chatbot"),
+        bubble(304, 60, "The capital of Nigeria is ...", me=True),
+        bubble(56, 110, "Abuja.", bold=True),
         text(180, 200, "One word at a time", "#64748b"))),
     ("When no word is likely, it still picks one, and sounds just as sure.", svg(
         text(180, 26, "My town's population last year was ...", INK, bold=True),
@@ -106,25 +106,25 @@ FRAMES["A"] = ("Guess the next word", "Lottie, lesson 1", [
 FRAMES["B"] = ("The chat remembers", "Lottie, lesson 4", [
     ("A vague request gets a long, formal draft.", svg(
         phone(40, 6, 280, 250, "Chat: my shop"),
-        box(308 - round(est("for my customers.") + 24), 52, round(est("for my customers.") + 24), 48, ME_BG, "#a78bfa", rx=12),
-        text(308 - round(est("for my customers.") + 24) / 2, 72, "Write a message", "#3b0764"),
-        text(308 - round(est("for my customers.") + 24) / 2, 90, "for my customers.", "#3b0764"),
+        box(304 - round(est("for my customers.") + 24), 52, round(est("for my customers.") + 24), 48, ME_BG, "#a78bfa", rx=12),
+        text(304 - round(est("for my customers.") + 24) / 2, 72, "Write a message", "#3b0764"),
+        text(304 - round(est("for my customers.") + 24) / 2, 90, "for my customers.", "#3b0764"),
         box(56, 110, 230, 124, BOT_BG, "#94a3b8", rx=12),
         text(171, 134, "Dear Valued Customers,", INK, bold=True),
         *[box(70, 146 + i * 16, 200 - (i % 2) * 40, 8, "#cbd5e1", rx=4) for i in range(5)])),
     ("A clear follow-up changes the draft.", svg(
         phone(40, 6, 280, 250, "Chat: my shop"),
-        bubble(308, 52, "Shorter and friendlier, please.", me=True),
+        bubble(304, 52, "Shorter and friendlier, please.", me=True),
         bubble(56, 96, "New Ankara fabrics, Shop 12!", bold=True),
         label(180, 150, "Shorter and friendlier", GREEN_BG, GREEN, GREEN, bold=True))),
     ("A new topic in the same chat picks up old words.", svg(
         phone(40, 6, 280, 250, "Chat: my shop"),
-        bubble(308, 52, "Help with fractions homework.", me=True),
+        bubble(304, 52, "Help with fractions homework.", me=True),
         bubble(56, 96, "Half a yard of Ankara plus ..."),
         label(180, 150, "Old topic mixed in", RED_BG, RED, RED, bold=True))),
     ("A new chat starts clean.", svg(
         phone(40, 6, 280, 250, "New chat"),
-        bubble(308, 52, "Help with fractions homework.", me=True),
+        bubble(304, 52, "Help with fractions homework.", me=True),
         bubble(56, 96, "1/2 + 1/4 = 3/4", bold=True),
         label(180, 150, "No old words", GREEN_BG, GREEN, GREEN, bold=True))),
 ])
@@ -150,14 +150,15 @@ FRAMES["C"] = ("Cover it first", "Scene, lesson 5", [
     ("The photo shows the words of the letter, not her details.", svg(letter(covered=True, framed=True))),
     ("The chatbot explains it simply. She confirms with the council office.", svg(
         phone(40, 6, 280, 250, "Chatbot"),
-        bubble(308, 52, "What does this letter mean?", me=True),
+        bubble(304, 52, "What does this letter mean?", me=True),
         bubble(56, 96, "New market fee from March."),
         bubble(56, 136, "Confirm with the council."))),
 ])
 
 # D. The voice on the phone (scene, lesson 7)
-def small_phone(x, y, header):
-    return box(x, y, 160, 200, PHONE, rx=14) + box(x + 8, y + 10, 144, 180, PAPER, rx=8) + box(x + 8, y + 10, 144, 30, SCREEN, rx=8) + text(x + 80, y + 30, header, SCREEN_INK, bold=True)
+def small_phone(x, y, header, w=190):
+    return (box(x, y, w, 200, PHONE, rx=14) + box(x + 8, y + 10, w - 16, 180, PAPER, rx=8)
+            + box(x + 8, y + 10, w - 16, 30, SCREEN, rx=8) + text(x + w / 2, y + 30, header, SCREEN_INK, bold=True))
 
 FRAMES["D"] = ("The voice on the phone", "Scene, lesson 7", [
     ("Emeka posts a short voice note online.", svg(
@@ -170,12 +171,12 @@ FRAMES["D"] = ("The voice on the phone", "Scene, lesson 7", [
         box(50, 180, 260, 14, "#6b5a43", rx=4))),
     ("You get a call in Emeka's voice: \"Send 50,000 now!\"", svg(
         person(80, HER, "You"),
-        small_phone(175, 25, "Call: Emeka"),
+        small_phone(160, 25, "Call: Emeka"),
         label(255, 90, "It's me, Emeka!", BOT_BG, "#94a3b8", INK),
         label(255, 130, "Send 50,000 now!", RED_BG, RED, RED, bold=True, pad=8), ground())),
     ("You hang up and call Emeka back on his saved number. He never called.", svg(
         person(80, HER, "You"),
-        small_phone(175, 25, "Saved: Emeka"),
+        small_phone(160, 25, "Saved: Emeka"),
         label(255, 90, "I'm fine!", GREEN_BG, GREEN, GREEN, bold=True),
         label(255, 130, "I never called.", BOT_BG, "#94a3b8", INK), ground())),
 ])
