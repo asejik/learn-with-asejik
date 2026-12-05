@@ -25,7 +25,7 @@ def bubble_box(x, t, me):
     """Left edge and width of a chat bubble: its left edge at x, or its right edge for me=True."""
     w = round(est(t) + 24)
     left = x - w if me else x
-    assert SCREEN_L + 4 <= left and left + w <= SCREEN_R - 4, f"bubble does not fit the phone: {t}"
+    assert SCREEN_L + 8 <= left and left + w <= SCREEN_R - 8, f"bubble does not fit the phone: {t}"
     return left, w
 
 
@@ -36,7 +36,7 @@ def pill_box(t):
 
 def poster():
     """Frame 0 as SVG: the phone, Mama Ngozi's first request and the typing dots."""
-    left, w = bubble_box(308, max(REQ_1, key=est), True)
+    left, w = bubble_box(304, max(REQ_1, key=est), True)
     return ("<svg class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'>"
             f"<rect x='40' y='6' width='280' height='250' rx='16' fill='{PHONE}'/>"
             f"<rect x='48' y='16' width='264' height='230' rx='8' fill='{PAPER}'/>"
@@ -82,11 +82,11 @@ bubble(REPLY_4, 56, 96, False, [(400, END)], bold=True)
 # Moment 3: a new topic in the old chat picks up old words
 pill("Old topic mixed in", RED, RED_BG, [(290, 360)])
 bubble(REPLY_3, 56, 96, False, [(270, 360)])
-bubble(REQ_3, 308, 52, True, [(240, 360), (366, END)])
+bubble(REQ_3, 304, 52, True, [(240, 360), (366, END)])
 # Moment 2: a clear follow-up changes the draft
 pill("Shorter and friendlier", GREEN, GREEN_BG, [(170, 240)])
 bubble(REPLY_2, 56, 96, False, [(150, 240)], bold=True)
-bubble(REQ_2, 308, 52, True, [M2])
+bubble(REQ_2, 304, 52, True, [M2])
 
 
 
@@ -112,7 +112,7 @@ draft = [rect(70, 146 + i * 16, 200 - (i % 2) * 40, 8, 4, hexc(LINE)) for i in r
 d.layer("long draft", draft, o=d.shown((30, 140)), a=st([171, 110, 0]), p=st([171, 110, 0]),
         s=anim([(0, [100, 0, 100], "hold"), (30, [100, 0, 100]), (50, [100, 100, 100], "hold"),
                 (126, [100, 100, 100]), (146, [100, 20, 100], "hold"), (END, [100, 20, 100])]))
-left, w = bubble_box(308, max(REQ_1, key=est), True)
+left, w = bubble_box(304, max(REQ_1, key=est), True)
 for n, t in enumerate(REQ_1):
     d.label(t, left + w / 2, 72 + n * 18, hexc(ME_INK), o=d.shown(M1), bold=False)
 d.layer("first request", [rect(left, 52, w, 48, 12, hexc(ME_BG), (hexc(ME_EDGE), 2))], o=d.shown(M1))

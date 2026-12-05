@@ -55,6 +55,8 @@ interface Circle {
   cy: number;
   r: number;
   stroke: number;
+  /** Has a visible border (a stroke attribute other than none) */
+  stroked: boolean;
 }
 
 interface Rect {
@@ -64,6 +66,9 @@ interface Rect {
   width: number;
   height: number;
   stroke: number;
+  stroked: boolean;
+  /** fill='none': an outline drawn over other shapes, such as a camera frame */
+  outline: boolean;
 }
 
 type Shape = Circle | Rect;
@@ -82,6 +87,7 @@ function readShapes(svg: string, problems: string[]): Shape[] {
   for (const match of Array.from(svg.matchAll(/<(circle|rect)\b([^>]*)\/?>/g))) {
     const attributes = parseAttributes(match[2]);
     const stroke = numberAttribute(attributes, "stroke-width", 1) ?? 1;
+    const stroked = attributes.stroke !== undefined && attributes.stroke !== "none";
     if (match[1] === "circle") {
       const cx = numberAttribute(attributes, "cx", 0);
       const cy = numberAttribute(attributes, "cy", 0);
@@ -90,7 +96,7 @@ function readShapes(svg: string, problems: string[]): Shape[] {
         problems.push(`A circle has a missing or non-numeric size: <circle${match[2]}>`);
         continue;
       }
-      shapes.push({ kind: "circle", cx, cy, r, stroke });
+      shapes.push({ kind: "circle", cx, cy, r, stroke, stroked });
     } else {
       const x = numberAttribute(attributes, "x", 0);
       const y = numberAttribute(attributes, "y", 0);
@@ -100,7 +106,7 @@ function readShapes(svg: string, problems: string[]): Shape[] {
         problems.push(`A rectangle has a missing or non-numeric size: <rect${match[2]}>`);
         continue;
       }
-      shapes.push({ kind: "rect", x, y, width, height, stroke });
+      shapes.push({ kind: "rect", x, y, width, height, stroke, stroked, outline: attributes.fill === "none" });
     }
   }
   return shapes;
@@ -196,6 +202,80 @@ export function findLabelOverflows(svg: string): string[] {
       if (!holders.includes(shape) && overlaps(label, shape)) {
         problems.push(`Label "${label.text}" runs into a ${shape.kind} it does not sit in.`);
       }
+    }
+  }
+  return problems;
+}
+
+/** Minimum gap between a shape and the edge of the box it sits in, in SVG units */
+export const BOX_PADDING = 6;
+const SMALL_OBJECT = { width: 48, height: 24 };
+
+/**
+ * Returns a description of every shape that touches or crosses the edge of the
+ * rectangle it sits in (owner report, 2026-12-05: a chat bubble touching the
+ * phone screen's edge). A shape sits in the smallest larger rectangle under its
+ * centre. Its outer edge (stroke included) must keep BOX_PADDING from that
+ * rectangle's inner edge, except a bar spanning the rectangle's full width or
+ * height that lies flush along its edge, as a header bar does on a screen. Outlines
+ * (fill='none') are overlays and are not checked, and nor are details on a
+ * small drawn object (see SMALL_OBJECT).
+ */
+export function findCrowdedShapes(svg: string): string[] {
+  const problems: string[] = [];
+  const shapes = readShapes(svg, problems);
+  const box = (s: Shape) =>
+    s.kind === "circle"
+      ? { left: s.cx - s.r, top: s.cy - s.r, right: s.cx + s.r, bottom: s.cy + s.r }
+      : { left: s.x, top: s.y, right: s.x + s.width, bottom: s.y + s.height };
+  const area = (s: Shape) => {
+    const b = box(s);
+    return (b.right - b.left) * (b.bottom - b.top);
+  };
+  for (const shape of shapes) {
+    if (shape.kind === "rect" && shape.outline) continue;
+    const b = box(shape);
+    const centreX = (b.left + b.right) / 2;
+    const centreY = (b.top + b.bottom) / 2;
+    const parents = shapes.filter(
+      (other): other is Rect =>
+        other !== shape &&
+        other.kind === "rect" &&
+        !other.outline &&
+        // a parent is at least as large in both directions (a long ground line does not sit in a short bar)
+        other.width >= b.right - b.left &&
+        other.height >= b.bottom - b.top &&
+        area(other) > area(shape) &&
+        containsPoint(other, centreX, centreY)
+    );
+    if (parents.length === 0) continue;
+    const parent = parents.reduce((smallest, other) => (area(other) < area(smallest) ? other : smallest));
+    // A parent smaller than this is a small drawn object (a bank card, an icon),
+    // where a detail can sit near the edge on purpose
+    if (parent.width < SMALL_OBJECT.width || parent.height < SMALL_OBJECT.height) continue;
+    const p = box(parent);
+    const outer = shape.stroked ? shape.stroke / 2 : 0;
+    const inner = parent.stroked ? parent.stroke / 2 : 0;
+    const gaps = {
+      left: b.left - outer - (p.left + inner),
+      top: b.top - outer - (p.top + inner),
+      right: p.right - inner - (b.right + outer),
+      bottom: p.bottom - inner - (b.bottom + outer),
+    };
+    // A bar spanning the parent's full width or height (a header, a footer)
+    // that lies flush along the parent's edge is deliberate
+    const spans = shape.kind === "rect" && (shape.width === parent.width || shape.height === parent.height);
+    const flush = (side: keyof typeof gaps) => spans && outer === 0 && Math.abs(b[side] - p[side]) < 0.5;
+    const tight = (Object.keys(gaps) as Array<keyof typeof gaps>).filter(
+      (side) => gaps[side] < BOX_PADDING && !flush(side)
+    );
+    if (tight.length > 0) {
+      const name = shape.kind === "rect" ? `${shape.width}x${shape.height} rectangle at (${shape.x}, ${shape.y})` : `circle at (${shape.cx}, ${shape.cy})`;
+      problems.push(
+        `The ${name} is too close to the edge of the ${parent.width}x${parent.height} rectangle it sits in (${tight
+          .map((side) => `${side} gap ${Math.round(gaps[side] * 10) / 10}`)
+          .join(", ")}; needs ${BOX_PADDING}).`
+      );
     }
   }
   return problems;
