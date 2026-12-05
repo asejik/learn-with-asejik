@@ -77,6 +77,29 @@
       }
     },
     {
+      "id": "l4-s3b-animation",
+      "title": "The Chat Remembers",
+      "widgetType": "animation",
+      "aiTutor": {
+        "explain": "Watch what the chatbot does with the earlier messages: they help while Mama Ngozi works on her shop message, and get in the way when she switches to homework in the same chat.",
+        "watchOut": "The mixed-up answer in the third moment still sounds sure of itself. When an answer brings in something from an earlier topic, start a new chat."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap Play to watch. Use the arrows to go through it one moment at a time.",
+        "poster": "<svg class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='40' y='6' width='280' height='250' rx='16' fill='#4a4037'/><rect x='48' y='16' width='264' height='230' rx='8' fill='#fbf7ef'/><rect x='48' y='16' width='264' height='30' rx='8' fill='#e0f2fe'/><text x='180' y='36' font-size='14' text-anchor='middle' fill='#0c4a6e' font-weight='bold'>Chat: my shop</text><rect x='151' y='52' width='157' height='48' rx='12' fill='#ede9fe' stroke='#a78bfa' stroke-width='2'/><text x='229.5' y='72' font-size='14' text-anchor='middle' fill='#3b0764'>Write a message</text><text x='229.5' y='90' font-size='14' text-anchor='middle' fill='#3b0764'>for my customers.</text><rect x='56' y='110' width='60' height='30' rx='12' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><circle cx='74' cy='125' r='4' fill='#64748b'/><circle cx='86' cy='125' r='4' fill='#64748b'/><circle cx='98' cy='125' r='4' fill='#64748b'/></svg>",
+        "animationFile": "chat-remembers.json",
+        "captions": [
+          "Mama Ngozi's first request is vague, so she gets a long, formal draft.",
+          "A clear follow-up in the same chat changes the draft: shorter and friendlier.",
+          "She asks about her son's homework in the same chat, and words about fabric get mixed into the maths.",
+          "She opens a new chat, and the maths answer comes back clean."
+        ],
+        "explanation": "A chatbot reads the earlier messages in a chat each time it answers. Follow-ups use that to improve an answer; a new topic is better in a new chat, where old messages cannot mix in.",
+        "bonusFact": "A very long chat can also make a chatbot lose track of details from the start. If answers start to drift, open a new chat and give it a short summary of what you need."
+      }
+    },
+    {
       "id": "l4-s4",
       "title": "Steer the Chat",
       "widgetType": "conversation",

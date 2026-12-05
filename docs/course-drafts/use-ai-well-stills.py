@@ -106,14 +106,16 @@ FRAMES["A"] = ("Guess the next word", "Lottie, lesson 1", [
 FRAMES["B"] = ("The chat remembers", "Lottie, lesson 4", [
     ("A vague request gets a long, formal draft.", svg(
         phone(40, 6, 280, 250, "Chat: my shop"),
-        bubble(308, 52, "Write a message for my customers.", me=True),
-        box(56, 92, 230, 140, BOT_BG, "#94a3b8", rx=12),
-        text(70, 116, "Dear Valued Customers,", INK, anchor="start", bold=True),
-        *[box(70, 128 + i * 18, 200 - (i % 2) * 40, 8, "#cbd5e1", rx=4) for i in range(5)])),
+        box(308 - round(est("for my customers.") + 24), 52, round(est("for my customers.") + 24), 48, ME_BG, "#a78bfa", rx=12),
+        text(308 - round(est("for my customers.") + 24) / 2, 72, "Write a message", "#3b0764"),
+        text(308 - round(est("for my customers.") + 24) / 2, 90, "for my customers.", "#3b0764"),
+        box(56, 110, 230, 124, BOT_BG, "#94a3b8", rx=12),
+        text(171, 134, "Dear Valued Customers,", INK, bold=True),
+        *[box(70, 146 + i * 16, 200 - (i % 2) * 40, 8, "#cbd5e1", rx=4) for i in range(5)])),
     ("A clear follow-up changes the draft.", svg(
         phone(40, 6, 280, 250, "Chat: my shop"),
         bubble(308, 52, "Shorter and friendlier, please.", me=True),
-        bubble(56, 96, "New Ankara fabrics at Shop 12!", bold=True),
+        bubble(56, 96, "New Ankara fabrics, Shop 12!", bold=True),
         label(180, 150, "Shorter and friendlier", GREEN_BG, GREEN, GREEN, bold=True))),
     ("A new topic in the same chat picks up old words.", svg(
         phone(40, 6, 280, 250, "Chat: my shop"),
