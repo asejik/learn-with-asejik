@@ -1,6 +1,6 @@
 # Use AI Tools Well: animation plan
 
-Status: approved by the owner (2026-12-04), stills approved (use-ai-well-stills.html, drawn by use-ai-well-stills.py). Built: A (scripts/animations/next-word.py), D (scene in lesson 7).
+Status: approved by the owner (2026-12-04), stills approved (use-ai-well-stills.html, drawn by use-ai-well-stills.py). Built: A (scripts/animations/next-word.py), D (scene in lesson 7), C (scene in lesson 5).
 
 ## The two tools we already have
 
