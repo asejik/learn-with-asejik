@@ -40,6 +40,38 @@
       }
     },
     {
+      "id": "l2-s1b-scene",
+      "title": "Where Did This App Come From?",
+      "widgetType": "scene",
+      "aiTutor": {
+        "explain": "A real chatbot app never needs your Google password or a WhatsApp code to work. A request for either one is a strong sign the app is fake.",
+        "tryThis": "Open your phone's app store, search for a chatbot by name, and find the maker's name under it before you tap Install."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap Play to watch. Use the arrows to go through it one moment at a time.",
+        "scenes": [
+          {
+            "id": "scene-1",
+            "svg": "<svg class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='40' y='6' width='280' height='250' rx='16' fill='#4a4037'/><rect x='48' y='16' width='264' height='230' rx='8' fill='#fbf7ef'/><rect x='48' y='16' width='264' height='30' rx='8' fill='#e0f2fe'/><text x='180.0' y='36' font-size='14' text-anchor='middle' fill='#0c4a6e' font-weight='bold'>Class group</text><text x='66' y='64' font-size='14' text-anchor='start' fill='#64748b'>Forwarded</text><rect x='56' y='72' width='213' height='30' rx='12' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='162.5' y='92' font-size='14' text-anchor='middle' fill='#1b1612'>Free AI for exams! Install:</text><rect x='56' y='112' width='160' height='30' rx='12' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='136.0' y='132' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>AIChatProFree.apk</text></svg>",
+            "caption": "A forwarded message offers a free AI app as a file to install."
+          },
+          {
+            "id": "scene-2",
+            "svg": "<svg class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='40' y='6' width='280' height='250' rx='16' fill='#4a4037'/><rect x='48' y='16' width='264' height='230' rx='8' fill='#fbf7ef'/><rect x='48' y='16' width='264' height='30' rx='8' fill='#e0f2fe'/><text x='180.0' y='36' font-size='14' text-anchor='middle' fill='#0c4a6e' font-weight='bold'>AI Chat Pro Free</text><text x='180' y='76' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>Log in to continue</text><rect x='70' y='92' width='220' height='32' rx='6' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='82' y='113' font-size='14' text-anchor='start' fill='#64748b'>Google password</text><rect x='70' y='134' width='220' height='32' rx='6' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='82' y='155' font-size='14' text-anchor='start' fill='#64748b'>WhatsApp code</text><rect x='134' y='190' width='91' height='28' rx='8' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='180' y='209.0' font-size='14' text-anchor='middle' fill='#b91c1c' font-weight='bold'>Fake app</text></svg>",
+            "caption": "Fake apps like this one ask for your Google password and your WhatsApp code."
+          },
+          {
+            "id": "scene-3",
+            "svg": "<svg class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='40' y='6' width='280' height='250' rx='16' fill='#4a4037'/><rect x='48' y='16' width='264' height='230' rx='8' fill='#fbf7ef'/><rect x='48' y='16' width='264' height='30' rx='8' fill='#e0f2fe'/><text x='180.0' y='36' font-size='14' text-anchor='middle' fill='#0c4a6e' font-weight='bold'>App store</text><rect x='56' y='52' width='248' height='30' rx='15' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='72' y='72' font-size='14' text-anchor='start' fill='#1b1612'>ChatGPT</text><rect x='56' y='96' width='248' height='64' rx='10' fill='#ffffff' stroke='#15803d' stroke-width='2'/><text x='72' y='122' font-size='14' text-anchor='start' fill='#1b1612' font-weight='bold'>ChatGPT</text><text x='72' y='144' font-size='14' text-anchor='start' fill='#15803d'>Maker: OpenAI</text><path d='M277 128 L282 133 L291 122' stroke='#15803d' stroke-width='3' fill='none' stroke-linecap='round'/></svg>",
+            "caption": "Tolu searches her phone's official app store instead, and checks the maker's name under the app."
+          }
+        ],
+        "explanation": "An app sent as a file can be a fake built to steal your accounts. Get a chatbot only from your phone's official app store or the company's own website, and check the maker's name first.",
+        "bonusFact": "WhatsApp sends you a code when someone tries to set up your number on a new phone. Anyone who asks you for that code is trying to take over your account."
+      }
+    },
+    {
       "id": "l2-s2",
       "title": "What Free Plans Give You",
       "widgetType": "reading",
