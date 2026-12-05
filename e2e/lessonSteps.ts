@@ -22,12 +22,44 @@ export async function openLesson(page: Page) {
   await expect(page.getByRole("heading", { level: 1, name: TITLES[0] })).toBeVisible();
 }
 
-/** After the last screen: passes the lesson recap and the course finish card */
+/** After the last screen of lesson 1: passes the lesson recap. Lesson 1 is not the
+ *  course's last lesson, so no course finish card follows (see LAST_LESSON_URL). */
 export async function passClosingCards(page: Page) {
   await expect(page.getByRole("heading", { name: "What you learned" })).toBeVisible();
   await page.getByRole("button", { name: "Continue" }).click();
-  await expect(page.getByText("The big picture")).toBeVisible();
-  await page.getByRole("button", { name: "Continue" }).click();
+}
+
+// The course's last lesson, how-apis-work/06-connect-without-code: its end shows the course finish card
+export const LAST_LESSON_URL = "/courses/how-apis-work/06-connect-without-code";
+
+/** Plays the last lesson from its opening card to its lesson recap card */
+export async function playLastLesson(page: Page, onScreen: (label: string) => Promise<void> = async () => {}) {
+  await page.goto(LAST_LESSON_URL);
+  await page.getByRole("button", { name: "Start lesson" }).click();
+  const readings = ["When This Happens, Do That", "Webhooks: The Service Calls You", "No-Code Tools"];
+  for (const title of readings) {
+    await expect(page.getByRole("heading", { level: 1, name: title })).toBeVisible();
+    await onScreen(title);
+    await page.getByRole("button", { name: "Continue", exact: true }).click();
+  }
+  await expect(page.getByRole("heading", { level: 1, name: "Match the When and the Do" })).toBeVisible();
+  const pairs: Array<[string, string]> = [
+    ["A customer pays", "Add the sale to the sales sheet"],
+    ["Someone fills in the order form", "Email the order to Kemi"],
+    ["A shoe size runs low in stock", "Remind Kemi to reorder it"],
+  ];
+  for (const [left, right] of pairs) {
+    await page.getByRole("button", { name: left, exact: true }).click();
+    await page.getByRole("button", { name: right, exact: true }).click();
+  }
+  await continueFromFeedback(page);
+  await expect(page.getByRole("heading", { level: 1, name: "Reading a Developer Page" })).toBeVisible();
+  await page.getByRole("button", { name: "Continue", exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Kemi's Flow in Order" })).toBeVisible();
+  await page.getByRole("button", { name: /^The customer pays/ }).click();
+  await page.getByRole("button", { name: "Check Answer" }).click();
+  await continueFromFeedback(page);
+  await expect(page.getByRole("heading", { name: "What you learned" })).toBeVisible();
 }
 
 /** Answers screen `index` (wrongly if `correct` is false, cloze and choice only). Stops before Continue. */

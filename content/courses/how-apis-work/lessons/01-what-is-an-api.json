@@ -14,7 +14,8 @@
     "An API takes your request to a remote system and brings back only the data you asked for.",
     "The client and the server follow agreed rules, like a contract.",
     "Requests and responses travel as HTTP messages, and responses usually carry JSON.",
-    "Status codes such as 200, 401, 404 and 500 tell you what happened."
+    "Status codes such as 200, 401, 404 and 500 tell you what happened.",
+    "Try this today: open an app that shows live information, such as weather or a map, and name what it must be asking for from somewhere else."
   ],
   "screens": [
     {

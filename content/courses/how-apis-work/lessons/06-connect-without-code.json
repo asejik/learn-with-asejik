@@ -1,0 +1,170 @@
+{
+  "slug": "06-connect-without-code",
+  "title": "Connect Apps Without Code",
+  "chapterId": "ch3",
+  "keyTerms": [
+    "Trigger and Action",
+    "Webhook",
+    "No-Code Tools",
+    "Developer Page"
+  ],
+  "intro": "Describe a job as \"when this happens, do that\", see how webhooks let a service call your app, and connect two services with a no-code tool.",
+  "recap": [
+    "A no-code flow is a trigger (when this happens) and one or more actions (do that).",
+    "A webhook is a service calling your app the moment something happens, instead of your app asking again and again.",
+    "No-code tools such as Zapier and Make connect services through their APIs, with free plans that have a monthly limit.",
+    "A service's developer page tells you what it offers, the key it needs, its limits and its prices.",
+    "Try this today: write one \"when this happens, do that\" for a task you repeat every week."
+  ],
+  "screens": [
+    {
+      "id": "l6-s1",
+      "title": "When This Happens, Do That",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "This last lesson puts APIs to work for you: connecting services so a repeated job runs by itself.",
+        "example": "When a new message arrives on the shop's order form, send it to Kemi's email. The form is the trigger; the email is the action."
+      },
+      "glossary": [
+        {
+          "term": "Trigger",
+          "definition": "The event that starts an automatic flow: the \"when\" in \"when this happens, do that\".",
+          "example": "A successful payment is the trigger in Kemi's flow."
+        },
+        {
+          "term": "Action",
+          "definition": "A step that runs after the trigger: the \"do\" in \"when this happens, do that\".",
+          "example": "Adding a row to the sales sheet is an action."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Every evening, Kemi copies each new payment into her sales sheet and checks her email for new orders. Dayo tells her that APIs can do this for her, without any code.",
+          "The idea is one sentence: **when** this happens, **do** that. The \"when\" is called the trigger. The \"do\" is called the action, and there can be more than one.",
+          "Kemi's flow: when a customer pays, add a row to her sales sheet, then email her the order."
+        ],
+        "svgIllustration": "<svg viewBox='0 0 380 120' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='18' width='104' height='84' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='62' y='42' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>WHEN</text><text x='62' y='66' font-size='15' text-anchor='middle' fill='#0369a1'>A customer</text><text x='62' y='86' font-size='15' text-anchor='middle' fill='#0369a1'>pays</text><path class='flow' d='M119 60 H127' stroke='#94a3b8' stroke-width='3' stroke-dasharray='4'/><polygon points='127,55 133,60 127,65' fill='#94a3b8'/><rect x='138' y='18' width='104' height='84' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='190' y='42' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>DO</text><text x='190' y='66' font-size='15' text-anchor='middle' fill='#15803d'>Add a row</text><text x='190' y='86' font-size='15' text-anchor='middle' fill='#15803d'>to sheet</text><path class='flow' d='M247 60 H255' stroke='#94a3b8' stroke-width='3' stroke-dasharray='4'/><polygon points='255,55 261,60 255,65' fill='#94a3b8'/><rect x='266' y='18' width='104' height='84' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='318' y='42' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>DO</text><text x='318' y='66' font-size='15' text-anchor='middle' fill='#15803d'>Email</text><text x='318' y='86' font-size='15' text-anchor='middle' fill='#15803d'>Kemi</text></svg>"
+      }
+    },
+    {
+      "id": "l6-s2",
+      "title": "Webhooks: The Service Calls You",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "With a webhook, the service starts the conversation. Your app waits and is told when something happens.",
+        "watchOut": "Anyone could try to send a fake message to a webhook address, so services sign their webhooks with a secret, and good tools check that signature."
+      },
+      "glossary": [
+        {
+          "term": "Webhook",
+          "definition": "A message a service sends to your app's web address the moment something happens, such as a successful payment.",
+          "example": "The payment service sends Kemi's flow a webhook when a customer pays."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "How does Kemi's flow know the moment a customer pays? One way is to ask the payment service again and again: \"Has anyone paid yet?\" That wastes requests and can run into the rate limit.",
+          "The better way is a **webhook**. Kemi gives the payment service a web address. The moment a payment succeeds, the payment service sends a message to that address with the payment details as JSON.",
+          "Paystack and Flutterwave both offer webhooks, as do many other services. It is like asking a shop to call you when your order is ready, instead of calling them every hour."
+        ]
+      }
+    },
+    {
+      "id": "l6-s3",
+      "title": "No-Code Tools",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A no-code tool does the API work for you: it receives the trigger and sends a request for each action.",
+        "tryThis": "Search the list of apps a no-code tool supports for two services you already use."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "No-code tools such as Zapier and Make connect services through their APIs. You choose the trigger and the actions from menus, sign in to each service, and the tool sends the requests for you.",
+          "Both have free plans with a monthly limit on how many steps run, and paid plans for more. Plans change, so check the tool's pricing page before you build.",
+          "Before you build, check that the tool supports every service in your flow. If a service is missing, the tool may still accept its webhooks."
+        ]
+      }
+    },
+    {
+      "id": "l6-s4",
+      "title": "Match the When and the Do",
+      "widgetType": "matchPairs",
+      "aiTutor": {
+        "review": "For each trigger, ask what Kemi would do by hand right after it happens."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Match each trigger with a sensible action for Kemi's shop:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "A customer pays",
+            "right": "Add the sale to the sales sheet"
+          },
+          {
+            "id": "p2",
+            "left": "Someone fills in the order form",
+            "right": "Email the order to Kemi"
+          },
+          {
+            "id": "p3",
+            "left": "A shoe size runs low in stock",
+            "right": "Remind Kemi to reorder it"
+          }
+        ],
+        "explanation": "Each action follows from its trigger: a payment becomes a sale on the sheet, a filled-in form becomes an email to Kemi, and low stock becomes a reminder to reorder.",
+        "bonusFact": "Start with one small flow and watch it for a week before you add more steps."
+      }
+    },
+    {
+      "id": "l6-s5",
+      "title": "Reading a Developer Page",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A developer page is the API's contract written down: what you may ask for, what you must send, and what you will get back.",
+        "tryThis": "Open the developer page of a service you use and find whether it has a test mode."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Every service with an API has a developer page, often called its docs. You do not need to read it all. Look for four things:\n- **What it offers:** the endpoints, such as payments or refunds.\n- **Keys:** how to get a key, and whether there is a test mode.\n- **Limits:** how many requests you may send, the rate limit.\n- **Prices:** what is free and what costs money.",
+          "Kemi now reads her payment service's developer page before saying yes to any new tool that wants to connect to her shop."
+        ]
+      }
+    },
+    {
+      "id": "l6-s6",
+      "title": "Kemi's Flow in Order",
+      "widgetType": "choice",
+      "aiTutor": {
+        "review": "Start with the trigger. What has to happen before anything else can run?",
+        "watchOut": "No tool needs Kemi's bank password. Services connect with keys and permissions she can remove at any time."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Which order shows how Kemi's finished flow runs?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "The no-code tool emails Kemi, then the customer pays, then the payment service sends a webhook."
+          },
+          {
+            "id": "opt-2",
+            "text": "The customer pays, the payment service sends a webhook, then the no-code tool adds a row and emails Kemi."
+          },
+          {
+            "id": "opt-3",
+            "text": "The no-code tool asks the bank for Kemi's password, then adds a row to the sales sheet."
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "The payment is the trigger, so it comes first. The webhook tells the no-code tool at once, and the tool then runs the two actions: the new row and the email.",
+        "bonusFact": "Kemi now spends her evenings on her customers instead of copying payments into a sheet."
+      }
+    }
+  ]
+}

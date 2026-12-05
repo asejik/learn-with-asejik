@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { test, expect, type Page } from "@playwright/test";
-import { TITLES, answer, continueFromFeedback, openLesson } from "./lessonSteps";
+import { TITLES, answer, continueFromFeedback, openLesson, playLastLesson } from "./lessonSteps";
 
 // Serious and critical WCAG A/AA problems fail the test
 async function scan(page: Page, label: string) {
@@ -37,11 +37,20 @@ test("every lesson screen and its feedback panel", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "What you learned" })).toBeVisible();
   await scan(page, "lesson recap card");
   await page.getByRole("button", { name: "Continue" }).click();
+  await expect(page.getByRole("heading", { name: /Join the pilot/ })).toBeVisible();
+  await scan(page, "completion screen");
+});
+
+test("the course's last lesson, its finish card and completion screen", async ({ page }) => {
+  test.setTimeout(120_000);
+  await playLastLesson(page, (title) => scan(page, title));
+  await scan(page, "last lesson recap card");
+  await page.getByRole("button", { name: "Continue" }).click();
   await expect(page.getByText("The big picture")).toBeVisible();
   await scan(page, "course finish card");
   await page.getByRole("button", { name: "Continue" }).click();
   await expect(page.getByRole("heading", { name: /Join the pilot/ })).toBeVisible();
-  await scan(page, "completion screen");
+  await scan(page, "course completion screen");
 });
 
 test("the wrong-answer (amber) feedback panel", async ({ page }) => {

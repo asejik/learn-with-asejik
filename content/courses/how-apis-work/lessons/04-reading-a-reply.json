@@ -1,0 +1,246 @@
+{
+  "slug": "04-reading-a-reply",
+  "title": "Reading a Reply",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Status Code Families",
+    "429 Too Many Requests",
+    "503 Service Unavailable",
+    "JSON Names and Values"
+  ],
+  "intro": "Learn to read a reply: what the first digit of a status code tells you, which side should act, and how to find the facts inside a JSON answer.",
+  "recap": [
+    "The first digit of a status code says what happened: 2 worked, 3 look elsewhere, 4 request problem, 5 server problem.",
+    "400, 401, 403 and 429 point to the request; 500 and 503 point to the server.",
+    "JSON holds names and values: text in quotation marks, numbers without, lists in square brackets.",
+    "Try this today: when an app shows an error number, read the first digit and decide which side it points to."
+  ],
+  "screens": [
+    {
+      "id": "l4-s1",
+      "title": "The First Digit Tells You",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "This lesson builds on the codes from lesson 1. The first digit tells you which side should act.",
+        "example": "404 starts with 4, so the request asked for something that is not there. 500 starts with 5, so the server failed."
+      },
+      "glossary": [
+        {
+          "term": "Status code",
+          "definition": "A three-digit number at the start of every reply that says what happened to the request.",
+          "example": "200 means the request worked; 404 means the thing asked for was not found."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Some evenings, Kemi's checkout fails, and she does not know whom to call. Dayo shows her that every reply starts with a three-digit status code, and the first digit is the best clue:",
+          "- **2:** it worked.\n- **3:** look somewhere else, for example because the thing has moved.\n- **4:** the request had a problem, so the side that sent it should fix it.\n- **5:** the server had a problem, so the service that received it should fix it."
+        ],
+        "svgIllustration": "<svg viewBox='0 0 380 148' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='12' y='12' width='172' height='56' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='98' y='36' font-size='16' text-anchor='middle' fill='#15803d' font-weight='bold'>2xx</text><text x='98' y='56' font-size='14' text-anchor='middle' fill='#15803d'>It worked</text><rect x='196' y='12' width='172' height='56' rx='10' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='282' y='36' font-size='16' text-anchor='middle' fill='#334155' font-weight='bold'>3xx</text><text x='282' y='56' font-size='14' text-anchor='middle' fill='#334155'>Look elsewhere</text><rect x='12' y='80' width='172' height='56' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='98' y='104' font-size='16' text-anchor='middle' fill='#92400e' font-weight='bold'>4xx</text><text x='98' y='124' font-size='14' text-anchor='middle' fill='#92400e'>Request problem</text><rect x='196' y='80' width='172' height='56' rx='10' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='282' y='104' font-size='16' text-anchor='middle' fill='#991b1b' font-weight='bold'>5xx</text><text x='282' y='124' font-size='14' text-anchor='middle' fill='#991b1b'>Server problem</text></svg>"
+      }
+    },
+    {
+      "id": "l4-s2",
+      "title": "Codes Worth Knowing",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Codes starting with 4 point back at whoever sent the request. Codes starting with 5 point at the service.",
+        "watchOut": "429 is not a broken server. It means the requests came too fast, and they will work again after a short wait."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "You met 200, 401, 404 and 500 in lesson 1. Here are five more you will often see:\n- **201 Created:** the new thing was made, such as a new order after a POST.\n- **400 Bad Request:** the request was badly formed, for example a size written as words instead of a number.\n- **403 Forbidden:** the service knows who is asking, but that app or person is not allowed to do this.\n- **429 Too Many Requests:** too many requests in a short time, so wait before trying again.\n- **503 Service Unavailable:** the server is busy or down for now, so try again later.",
+          "The difference between 401 and 403: 401 means the service does not know who you are, and 403 means it knows who you are but will not let you do this."
+        ]
+      }
+    },
+    {
+      "id": "l4-s3",
+      "title": "Kemi's Checkout Keeps Failing",
+      "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "For each code, read the first digit first. 4 points to whoever sent the request; 5 points to the service.",
+        "tryThis": "Before you pick a reply, say the code's name aloud: 429 Too Many Requests, 503 Service Unavailable, 401 Unauthorized, 400 Bad Request."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Dayo sends Kemi the codes from her shop. Pick the best reply each time.",
+        "caller": "Dayo",
+        "channel": "message",
+        "turns": [
+          {
+            "id": "t1",
+            "line": "Tonight the payment service sent back 429 many times. What do you think that means?",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "Too many requests in a short time. My shop should slow down and try again after a short wait.",
+                "isBest": true,
+                "feedback": "429 means Too Many Requests. The payment service limits how fast one shop can send requests, so the shop should wait before trying again."
+              },
+              {
+                "id": "r2",
+                "text": "The customers' cards have no money on them.",
+                "isBest": false,
+                "feedback": "A card without enough money gives a declined payment, not 429. 429 means the shop sent too many requests too quickly."
+              },
+              {
+                "id": "r3",
+                "text": "My shop page has been deleted.",
+                "isBest": false,
+                "feedback": "A missing page would give 404. 429 means Too Many Requests, so the shop should slow down and try again later."
+              }
+            ]
+          },
+          {
+            "id": "t2",
+            "line": "Later it sent 503 for a few minutes. Who should act?",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "The payment service. Its server is busy or down for now, so I wait and try again.",
+                "isBest": true,
+                "feedback": "503 starts with 5, so the problem is on the payment service's side. It usually passes, and many services post updates on a status page."
+              },
+              {
+                "id": "r2",
+                "text": "My customers. They should all change their cards.",
+                "isBest": false,
+                "feedback": "503 starts with 5, which points to the server, not the customers. The payment service is busy or down for now."
+              },
+              {
+                "id": "r3",
+                "text": "Me. I need to rebuild my whole shop.",
+                "isBest": false,
+                "feedback": "503 starts with 5, so the payment service's server is the one with the problem. Kemi's shop does not need to change."
+              }
+            ]
+          },
+          {
+            "id": "t3",
+            "line": "This morning my app asked for your orders and got 401. What is wrong?",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "The app's key is missing or wrong, so you should check the key in the request.",
+                "isBest": true,
+                "feedback": "401 Unauthorized means the service does not know who is asking. The key in the header is missing, wrong or switched off."
+              },
+              {
+                "id": "r2",
+                "text": "All my orders have been deleted.",
+                "isBest": false,
+                "feedback": "Deleted orders would not give 401. 401 means the service could not confirm who was asking, so Dayo should check the app's key."
+              },
+              {
+                "id": "r3",
+                "text": "The shop's server crashed.",
+                "isBest": false,
+                "feedback": "A crashed server gives a code starting with 5, such as 500. 401 means the key in the request is missing or wrong."
+              }
+            ]
+          },
+          {
+            "id": "t4",
+            "line": "Last one. I sent a size as \"forty-one\" instead of 41 and got 400.",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "The request was badly formed. Your app should send the size as a number.",
+                "isBest": true,
+                "feedback": "400 Bad Request means the service could not use what was sent. Sending 41 as a number, as the API expects, fixes it."
+              },
+              {
+                "id": "r2",
+                "text": "The service is down, so try again later.",
+                "isBest": false,
+                "feedback": "A service that is down gives 503. 400 means the request itself was wrong, so trying again unchanged will fail again."
+              }
+            ]
+          }
+        ],
+        "explanation": "Each code pointed to a side: 429 meant slow down, 503 meant the payment service had a problem, 401 meant Dayo's key was wrong, and 400 meant his request was badly formed.",
+        "bonusFact": "When you report a problem to a service's support team, include the status code. It tells them where to look first."
+      }
+    },
+    {
+      "id": "l4-s4",
+      "title": "Reading JSON",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Read each line as \"name: value\". The status is paid, the amount is 25000, and the items are a list of two things.",
+        "watchOut": "Amounts in JSON have no naira sign or commas. Some payment services even send amounts in kobo, so check the service's developer page for what the number means."
+      },
+      "glossary": [
+        {
+          "term": "JSON",
+          "definition": "A short, plain-text way of writing data as names and values, used by most APIs.",
+          "example": "\"status\": \"paid\" is one name and its value."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "After the status code, a reply usually carries data as JSON. Here is the reply Kemi's shop gets for one order. JSON is a list of names and values:\n- **Names** are on the left, in quotation marks, such as \"status\".\n- **Text values** are in quotation marks too, such as \"paid\".\n- **Numbers** have no quotation marks, such as 25000.\n- **Lists** sit inside square brackets [ ], with commas between the items.",
+          "Curly brackets { } hold the whole group together."
+        ],
+        "svgIllustration": "<svg viewBox='0 0 380 170' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='28' y='10' width='324' height='150' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='48' y='40' font-size='14' text-anchor='start' fill='#334155'>{</text><text x='68' y='64' font-size='14' text-anchor='start' fill='#334155'>\"status\": \"paid\",</text><text x='68' y='88' font-size='14' text-anchor='start' fill='#334155'>\"amount\": 25000,</text><text x='68' y='112' font-size='14' text-anchor='start' fill='#334155'>\"items\": [\"Black shoes\", \"Socks\"]</text><text x='48' y='136' font-size='14' text-anchor='start' fill='#334155'>}</text></svg>"
+      }
+    },
+    {
+      "id": "l4-s5",
+      "title": "How Much Was Paid?",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Find the line whose name says how much was paid.",
+        "watchOut": "2 is how many items are in the list, not the amount."
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Use the JSON reply from the last screen:",
+        "template": "The reply says the customer paid {blank} naira.",
+        "options": [
+          "25000",
+          "2",
+          "41",
+          "200"
+        ],
+        "correctAnswer": "25000",
+        "explanation": "The line \"amount\": 25000 holds the amount. The number has no quotation marks because it is a number, not text.",
+        "bonusFact": "Apps turn 25000 into ₦25,000 only when they show it to you. Inside the JSON, it stays a plain number."
+      }
+    },
+    {
+      "id": "l4-s6",
+      "title": "Find the List",
+      "widgetType": "choice",
+      "aiTutor": {
+        "review": "Look for square brackets: they hold a list."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Which line of the reply holds a list?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "\"status\": \"paid\""
+          },
+          {
+            "id": "opt-2",
+            "text": "\"amount\": 25000"
+          },
+          {
+            "id": "opt-3",
+            "text": "\"items\": [\"Black shoes\", \"Socks\"]"
+          }
+        ],
+        "correctOptionIds": [
+          "opt-3"
+        ],
+        "explanation": "Square brackets mark a list. The items line holds two things, black shoes and socks, separated by a comma.",
+        "bonusFact": "A list can hold any number of items, so the same reply works for an order of one pair of shoes or ten."
+      }
+    }
+  ]
+}
