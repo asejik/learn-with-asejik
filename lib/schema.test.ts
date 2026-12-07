@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { describe, it, expect } from "vitest";
-import { CourseSchema, LessonSchema, ChoiceWidgetDataSchema, ConversationWidgetDataSchema, AnimationWidgetDataSchema } from "./schema";
+import { CourseSchema, LessonSchema, ChoiceWidgetDataSchema, ConversationWidgetDataSchema, AnimationWidgetDataSchema, ReadingWidgetDataSchema } from "./schema";
 import { getLesson } from "./content";
 
 // Guards the content rules so a library upgrade cannot quietly loosen them.
@@ -259,5 +259,21 @@ describe("animation screens", () => {
 
   it("rejects an animation file name that is a path", () => {
     expect(AnimationWidgetDataSchema.safeParse({ ...data, animationFile: "../secret.json" }).success).toBe(false);
+  });
+});
+
+describe("prompt cards on reading screens", () => {
+  const reading = (prompt?: string) => ReadingWidgetDataSchema.safeParse({ paragraphs: ["Try this."], prompt });
+
+  it("accepts a plain prompt with brackets and line breaks, and no prompt at all", () => {
+    expect(reading("Explain [topic] in simple words.\nThen quiz me with three questions.").success).toBe(true);
+    expect(reading().success).toBe(true);
+  });
+
+  it("rejects an empty, overlong or formatted prompt", () => {
+    expect(reading("   ").success).toBe(false);
+    expect(reading("x".repeat(601)).success).toBe(false);
+    expect(reading("Explain **this** simply.").success).toBe(false);
+    expect(reading("Explain `this` simply.").success).toBe(false);
   });
 });

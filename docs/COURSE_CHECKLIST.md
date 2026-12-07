@@ -20,6 +20,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] Facts are checked. No statistic without a source.
 - [ ] Written for Nigerian learners first, readable anywhere: when naming a Nigerian body, code or number, add "or the equivalent in your country".
 - [ ] Phone menus differ by model and version: name the setting (for example "Linked devices", "two-step verification"), not the taps to reach it.
+- [ ] A prompt the learner should try in a chatbot goes in the reading screen's `prompt` field (shown on a card with a Copy button), not in a paragraph, so nobody has to retype it on a phone. Use [brackets] for the parts the learner fills in.
 
 ## Questions and feedback
 

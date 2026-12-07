@@ -144,6 +144,9 @@ Cards that do different jobs never look the same. Three surfaces, used the same 
 
 A short uppercase label names a group of tap cards when it follows something to read ("Choose a reply", "Select the missing term").
 
+### 5.2 Prompt card
+A prompt for the learner to try in a chatbot (reading screens, `prompt` field; components/widgets/PromptCard.tsx). The uppercase label "Prompt to try", then the prompt on a read surface (`bg-surface-read rounded-2xl`, line breaks kept, always selectable), then a secondary "Copy prompt" button (white, `border-2 border-slate-900 shadow-pop-sm rounded-xl`, at least 44px). The result shows below it in a status line, colour always paired with an icon: green `CheckCircle2` "Copied. Paste it into your chatbot.", or amber `AlertTriangle` when the browser blocks copying, which also selects the prompt so the learner can copy it by hand.
+
 ---
 
 ## 6. Motion Philosophy & Durations

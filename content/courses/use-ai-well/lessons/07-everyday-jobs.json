@@ -54,9 +54,10 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "For learning, a chatbot works well as a patient tutor. First ask it to explain a topic in simple words. Then ask it to quiz you: \"Ask me three questions, one at a time, and tell me if I am right.\"",
+          "For learning, a chatbot works well as a patient tutor. First ask it to explain a topic in simple words. Then ask it to quiz you, one question at a time. Try the prompt below with something you are learning, and put your topic in place of [topic].",
           "Answering questions yourself helps you remember better than only reading. Check important facts in your textbook or with your teacher, because a chatbot can still be wrong."
-        ]
+        ],
+        "prompt": "Explain [topic] to me in simple words. Then ask me three questions about it, one at a time, and tell me if each answer is right."
       }
     },
     {
