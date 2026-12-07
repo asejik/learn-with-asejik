@@ -1,0 +1,150 @@
+{
+  "slug": "03-minutes-and-summaries",
+  "title": "Minutes and Summaries",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Minutes",
+    "Action Points",
+    "Invented Details",
+    "Summaries With Sources"
+  ],
+  "intro": "Turn rough meeting notes into minutes with action points, cut a long document down to the points that matter, and catch the details AI makes up.",
+  "recap": [
+    "Minutes list the decisions, who does what and by when.",
+    "Tell the chatbot to use only your notes, and to write [not agreed] instead of guessing.",
+    "AI fills gaps with things nobody said: check every name, date and figure against your notes.",
+    "For a long document, ask for a set number of points, each with the page or section it came from.",
+    "Use it today: turn the notes from your last meeting, or one long notice, into three action points."
+  ],
+  "screens": [
+    {
+      "id": "w3-s1",
+      "title": "Notes Into Minutes",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "\"Use only what is in the notes\" and \"write [not agreed]\" stop the chatbot from filling gaps with guesses.",
+        "watchOut": "Notes from a meeting about staff, pay or customers may need placeholders first, as in lesson 1."
+      },
+      "glossary": [
+        {
+          "term": "Minutes",
+          "definition": "The written record of a meeting: what was decided, and who will do what by when.",
+          "example": "Chidi sends the minutes to everyone who attended, so they all agree on the next steps."
+        },
+        {
+          "term": "action points",
+          "definition": "The tasks agreed in a meeting, each with a person and a deadline.",
+          "example": "\"Ngozi calls the transporter by Wednesday\" is an action point."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "After the Monday operations meeting, Chidi has rough notes: \"Ngozi to call the transporter. Fuel costs up, review routes next week, no date fixed. Chidi to send minutes today.\"",
+          "**Minutes** are the written record of a meeting. Good minutes list the decisions, then the **action points**: who does what, by when. A chatbot can turn rough notes into that shape in seconds, if you tell it to use only what is in the notes."
+        ],
+        "prompt": "Turn these meeting notes into minutes. List the decisions, then the action points, each with who does it and by when. Use only what is in the notes. If something is missing, write [not agreed] instead of guessing. Notes: [paste your notes, with private details replaced]."
+      }
+    },
+    {
+      "id": "w3-s2",
+      "title": "AI Fills the Gaps",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Wrong minutes become the official record. People act on them, so one invented deadline can cause real trouble.",
+        "example": "Notes say \"fuel costs up\"; AI minutes say \"fuel costs up 18%\". Nobody gave that figure."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "When notes are short, a chatbot tends to fill the gaps so the minutes look complete. It may give a task to the wrong person, add a date nobody agreed, or invent a figure that sounds exact.",
+          "So before you send AI-written minutes, check every name, date and figure against your own notes. If it is not in your notes, it was not said."
+        ]
+      }
+    },
+    {
+      "id": "w3-s3",
+      "title": "Check the Minutes",
+      "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Compare each line with the notes: Ngozi calls the transporter; route review next week, no date fixed; fuel costs up; Chidi sends the minutes today.",
+        "tryThis": "Before tapping, guess which lines are wrong."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap each line of the AI-written minutes and compare it with Chidi's notes:",
+        "diagramSvg": "<svg viewBox='0 0 380 256' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='10' width='360' height='236' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='190' y='38' font-size='15' text-anchor='middle' fill='#1b1612' font-weight='bold'>Minutes (AI draft)</text><g data-node='node-who'><rect x='26' y='54' width='328' height='40' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='40' y='79' font-size='14' text-anchor='start' fill='#334155'>Tunde will call the transporter.</text></g><g data-node='node-date'><rect x='26' y='102' width='328' height='40' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='40' y='127' font-size='14' text-anchor='start' fill='#334155'>Route review: Friday 12 December.</text></g><g data-node='node-figure'><rect x='26' y='150' width='328' height='40' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='40' y='175' font-size='14' text-anchor='start' fill='#334155'>Fuel costs are up 18%.</text></g><g data-node='node-send'><rect x='26' y='198' width='328' height='40' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='40' y='223' font-size='14' text-anchor='start' fill='#334155'>Chidi sends the minutes today.</text></g></svg>",
+        "nodes": [
+          {
+            "id": "node-who",
+            "label": "Who calls",
+            "title": "Wrong person",
+            "definition": "The notes say Ngozi will call the transporter, not Tunde. The chatbot gave the task to the wrong person, so Chidi changes it to Ngozi.",
+            "bonusFact": "A wrong name in the minutes means the task may never get done, because each person thinks the other is doing it."
+          },
+          {
+            "id": "node-date",
+            "label": "Route review date",
+            "title": "A date nobody agreed",
+            "definition": "The notes say \"next week, no date fixed\". The chatbot invented Friday 12 December. Chidi writes \"next week: date [not agreed]\".",
+            "bonusFact": "Writing [not agreed] in minutes reminds everyone to settle the date at the next meeting."
+          },
+          {
+            "id": "node-figure",
+            "label": "Fuel cost",
+            "title": "An invented figure",
+            "definition": "The notes only say fuel costs are up. Nobody said 18%. Chidi removes the figure and writes \"fuel costs are up\".",
+            "bonusFact": "Exact-looking figures are the easiest invention to miss, because they sound researched."
+          },
+          {
+            "id": "node-send",
+            "label": "Sending the minutes",
+            "title": "Correct",
+            "definition": "The notes say Chidi will send the minutes today. This line matches, so it stays as it is.",
+            "bonusFact": "Checking is not only finding mistakes: confirming the correct lines is part of the job too."
+          }
+        ],
+        "completionMessage": "Chidi checked all four lines: one wrong person, one invented date and one invented figure fixed, and one correct line kept.",
+        "completionBonusFact": "Three of the four lines needed fixing. That is why AI-written minutes are always a draft until you check them."
+      }
+    },
+    {
+      "id": "w3-s4",
+      "title": "Long Documents, Few Points",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Asking for the page or section turns every point into something you can check in a minute.",
+        "watchOut": "If the summary gives a page that does not say what the point claims, the point may be invented."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Summaries work the same way. A civil servant who receives a 12-page government circular can ask for the five points that matter to their department, each with the page or section it came from, so every point can be checked in the original.",
+          "Only paste a document that is public, or use a work version your employer approved. A confidential circular stays out of a free chatbot."
+        ],
+        "prompt": "Summarise this document in five action points for [my department]. For each point, give the page or section it comes from, so I can check it. Document: [paste the text, with private details removed]."
+      }
+    },
+    {
+      "id": "w3-s5",
+      "title": "The Check",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Think of the three kinds of mistake in Chidi's minutes."
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "Every name, date and {blank} in AI-written minutes must be checked against your notes.",
+        "options": [
+          "figure",
+          "font",
+          "colour",
+          "heading"
+        ],
+        "correctAnswer": "figure",
+        "explanation": "Names, dates and figures are the details a chatbot most often gets wrong or invents, and they are the details people act on.",
+        "bonusFact": "If a figure in the minutes is not in your notes, ask the person who would know before you keep it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "06-plans-and-customer-messages",
+  "title": "Plans and Customer Messages",
+  "chapterId": "ch3",
+  "keyTerms": [
+    "Checklists",
+    "Price List Messages",
+    "Quick Replies",
+    "Claims You Can Stand By"
+  ],
+  "intro": "Plan a busy season with a checklist, write a price list message and replies to common questions, and check prices and claims before anything reaches a customer.",
+  "recap": [
+    "A chatbot can turn your dates and jobs into a week-by-week checklist.",
+    "For a price list message, give your real prices, your deadline and your tone.",
+    "Save good answers to common questions as quick replies in WhatsApp Business, or the app you use.",
+    "Prices, dates and claims come from you: check every one before you post.",
+    "Use it today: ask AI to draft one customer message you send often, with your own prices filled in."
+  ],
+  "screens": [
+    {
+      "id": "w6-s1",
+      "title": "A Busy Season Ahead",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A checklist is a planning job, and chatbots are good at putting many tasks in order.",
+        "watchOut": "Check the plan against what you know: market days, power cuts and how long your own cooking takes."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Aisha has six weddings in December, on top of her usual orders. She asks a chatbot to turn her dates into a week-by-week checklist: what to buy, what to cook ahead and when to book extra hands.",
+          "She gives it her real numbers: how many weddings, how many guests, and which days are fixed. The chatbot organises; Aisha decides."
+        ],
+        "prompt": "I run a small catering business in [city]. In [month] I have [number] weddings, on [dates], for about [number] guests each. Make a week-by-week checklist for buying, cooking and delivery. Keep it short enough to read on a phone."
+      }
+    },
+    {
+      "id": "w6-s2",
+      "title": "A Price List Message",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The chatbot shapes the message; Aisha supplies every price and date.",
+        "tryThis": "Look for quick replies in the business tools of WhatsApp Business, or the saved replies of the app you use."
+      },
+      "glossary": [
+        {
+          "term": "quick reply",
+          "definition": "A saved message in WhatsApp Business that you can send by typing / in a chat and picking it.",
+          "example": "Aisha saves her price list as a quick reply and sends it in two taps."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Aisha wants a short message she can send to customers on WhatsApp Business, or the app you use. She gives the chatbot her real prices, the order deadline and the tone she wants: warm and simple, like a message from her.",
+          "WhatsApp Business lets her save a good message as a **quick reply**: she types / in a chat and picks it, instead of typing it again."
+        ],
+        "svgIllustration": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-sm mx-auto my-2'><rect x='40' y='6' width='280' height='238' rx='16' fill='#4a4037'/><rect x='48' y='16' width='264' height='218' rx='8' fill='#fbf7ef'/><rect x='48' y='16' width='264' height='30' rx='8' fill='#dcfce7'/><text x='180' y='36' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>Aisha's Kitchen</text><rect x='60' y='60' width='240' height='160' rx='12' fill='#ede9fe' stroke='#a78bfa' stroke-width='2'/><text x='76' y='90' font-size='14' text-anchor='start' fill='#3b0764' font-weight='bold'>Wedding season menu</text><text x='76' y='118' font-size='14' text-anchor='start' fill='#3b0764'>Jollof rice tray: ₦45,000</text><text x='76' y='146' font-size='14' text-anchor='start' fill='#3b0764'>Fried rice tray: ₦48,000</text><text x='76' y='174' font-size='14' text-anchor='start' fill='#3b0764'>Small chops x100: ₦30,000</text><text x='76' y='202' font-size='14' text-anchor='start' fill='#3b0764'>Orders close 7 days before.</text></svg>",
+        "prompt": "Write a short WhatsApp message for my catering customers. Use only these prices: [dish and price, one per line]. Say that orders close [number] days before the event. Tone: warm and simple, like a message from me, not an advert. Under 80 words."
+      }
+    },
+    {
+      "id": "w6-s3",
+      "title": "Common Questions, Ready Answers",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Writing the true answers first keeps every saved reply accurate.",
+        "example": "\"Do you deliver to Nasarawa GRA?\" becomes \"Yes, we deliver anywhere in Kano city. Delivery is [fee].\""
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Customers ask Aisha the same questions every week: which areas she delivers to, how much deposit she needs, and how many people one tray feeds. She writes the true answers in a list, and asks a chatbot to turn each one into a short, friendly reply.",
+          "She also asks for menu descriptions: two lines for each dish, in plain words, with no promises she cannot keep."
+        ],
+        "prompt": "Here are questions my customers often ask, with my true answers: [question and answer, one per line]. Turn each answer into a short, friendly reply I can save and reuse. Do not add any fact I have not given."
+      }
+    },
+    {
+      "id": "w6-s4",
+      "title": "Pick the Best Prompt",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Look for the prompt that gives the chatbot Aisha's real facts.",
+        "watchOut": "\"Add good prices\" asks the chatbot to make them up."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Aisha wants a price list message she can send today. Which prompt will get her a message she can use?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "\"Write a price list for a caterer.\""
+          },
+          {
+            "id": "opt-2",
+            "text": "\"Write a short WhatsApp message for my catering customers using only these prices: Jollof rice tray ₦45,000, Fried rice tray ₦48,000. Orders close 7 days before the event. Warm and simple, under 80 words.\""
+          },
+          {
+            "id": "opt-3",
+            "text": "\"Make my food sound amazing and add good prices.\""
+          }
+        ],
+        "correctOptionIds": [
+          "opt-2"
+        ],
+        "explanation": "The second prompt gives her real prices, her deadline, the tone and the length. The first gives nothing to work with, and the third asks the chatbot to invent prices.",
+        "bonusFact": "Never let a chatbot choose your prices. It does not know your costs or your market."
+      }
+    },
+    {
+      "id": "w6-s5",
+      "title": "Check Before You Post",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The chatbot cannot know your current prices or limits. You are the only check.",
+        "tryThis": "Compare the last message you sent customers with your price list. Do they match?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Before any message reaches a customer, check it against your own list:\n- **Prices:** every price matches your list.\n- **Dates:** deadlines and delivery days are right.\n- **Claims:** remove words you cannot stand by, such as \"the best in Kano\" or \"free delivery anywhere\".\n- **Voice:** it sounds like you.",
+          "A wrong price in a sent message is hard to take back: customers will hold you to it."
+        ]
+      }
+    },
+    {
+      "id": "w6-s6",
+      "title": "What Should Aisha Do?",
+      "widgetType": "choice",
+      "aiTutor": {
+        "review": "Check the price, the delivery promise and the claim, one at a time."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "The AI draft says: \"Jollof rice tray ₦40,000, the best in Kano, delivered free anywhere!\" Aisha's real price is ₦45,000, and she delivers free only within the city. What should she do?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "Fix the price to ₦45,000, say free delivery is within the city only, and remove \"the best in Kano\" unless she can stand by it."
+          },
+          {
+            "id": "opt-2",
+            "text": "Send it as it is: customers like a bargain."
+          },
+          {
+            "id": "opt-3",
+            "text": "Fix the price only, and leave the rest."
+          }
+        ],
+        "correctOptionIds": [
+          "opt-1"
+        ],
+        "explanation": "The draft has three problems: a wrong price, a delivery promise she cannot keep, and a claim she may not be able to stand by. All three need fixing before it is sent.",
+        "bonusFact": "Once a price list is right, save it as a quick reply, so the correct version is always the one you send."
+      }
+    }
+  ]
+}

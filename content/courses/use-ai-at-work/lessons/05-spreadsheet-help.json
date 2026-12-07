@@ -1,0 +1,141 @@
+{
+  "slug": "05-spreadsheet-help",
+  "title": "Spreadsheet Help",
+  "chapterId": "ch3",
+  "keyTerms": [
+    "Describe the Columns",
+    "SUM, SUMIF and IF",
+    "Test on a Few Rows",
+    "Formula Errors"
+  ],
+  "intro": "Get spreadsheet formulas from AI without pasting your data: describe your columns, ask for SUM, SUMIF or IF, test on a few rows, and fix a formula that breaks.",
+  "recap": [
+    "Describe your columns and say whether you use Excel or Google Sheets; do not paste your data.",
+    "SUM adds a column, SUMIF adds only the rows that match, and IF marks rows that pass a test.",
+    "Test a new formula on a few rows you can add up yourself before you trust it.",
+    "If a formula breaks, paste the formula and the exact error back to the chatbot, and check for curly quotation marks.",
+    "Use it today: ask AI to explain one formula in a spreadsheet you use."
+  ],
+  "screens": [
+    {
+      "id": "w5-s1",
+      "title": "Describe the Columns, Not the Data",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A formula only needs to know where things are, not what they are, so a description of the columns is enough.",
+        "watchOut": "Say which app you use. Most simple formulas are the same in both, but some are not."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Aisha keeps her catering orders in a spreadsheet: the date in column A, the customer in column B and the amount in naira in column C. She wants the total for each customer.",
+          "She does not paste her orders into the chatbot: they hold her customers' names and her income. She describes the columns instead, and says whether she uses Excel or Google Sheets. That is all a chatbot needs to write a formula."
+        ],
+        "svgIllustration": "<svg viewBox='0 0 380 194' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><text x='66' y='26' font-size='14' text-anchor='middle' fill='#334155' font-weight='bold'>A</text><text x='178' y='26' font-size='14' text-anchor='middle' fill='#334155' font-weight='bold'>B</text><text x='302' y='26' font-size='14' text-anchor='middle' fill='#334155' font-weight='bold'>C</text><rect x='19' y='38' width='94' height='30' rx='2' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='27' y='58' font-size='14' text-anchor='start' fill='#334155' font-weight='bold'>Date</text><rect x='121' y='38' width='114' height='30' rx='2' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='129' y='58' font-size='14' text-anchor='start' fill='#334155' font-weight='bold'>Customer</text><rect x='243' y='38' width='118' height='30' rx='2' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='251' y='58' font-size='14' text-anchor='start' fill='#334155' font-weight='bold'>Amount (₦)</text><rect x='19' y='74' width='94' height='30' rx='2' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='27' y='94' font-size='14' text-anchor='start' fill='#334155'>2 Dec</text><rect x='121' y='74' width='114' height='30' rx='2' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='129' y='94' font-size='14' text-anchor='start' fill='#334155'>Mrs Musa</text><rect x='243' y='74' width='118' height='30' rx='2' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='353' y='94' font-size='14' text-anchor='end' fill='#334155'>45,000</text><rect x='19' y='110' width='94' height='30' rx='2' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='27' y='130' font-size='14' text-anchor='start' fill='#334155'>3 Dec</text><rect x='121' y='110' width='114' height='30' rx='2' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='129' y='130' font-size='14' text-anchor='start' fill='#334155'>Bala Foods</text><rect x='243' y='110' width='118' height='30' rx='2' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='353' y='130' font-size='14' text-anchor='end' fill='#334155'>120,000</text><rect x='19' y='146' width='94' height='30' rx='2' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='27' y='166' font-size='14' text-anchor='start' fill='#334155'>5 Dec</text><rect x='121' y='146' width='114' height='30' rx='2' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='129' y='166' font-size='14' text-anchor='start' fill='#334155'>Mrs Musa</text><rect x='243' y='146' width='118' height='30' rx='2' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='353' y='166' font-size='14' text-anchor='end' fill='#334155'>30,000</text></svg>",
+        "prompt": "My spreadsheet has dates in column A, customer names in column B and amounts in naira in column C, in rows 2 to 200. I use [Excel or Google Sheets]. Write a formula that adds up all the amounts for the customer whose name is in cell E2. Explain each part in simple words."
+      }
+    },
+    {
+      "id": "w5-s2",
+      "title": "Three Formulas Worth Knowing",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "C2:C200 means \"from cell C2 down to C200\". The commas separate the parts the formula needs.",
+        "example": "Aisha puts Mrs Musa's name in E2 and the SUMIF formula in F2. F2 shows everything Mrs Musa has ordered."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Three formulas cover many small-business jobs, and they work the same way in Excel and Google Sheets:\n- **SUM:** =SUM(C2:C200) adds every amount in column C.\n- **SUMIF:** =SUMIF(B2:B200, E2, C2:C200) adds the amounts only on rows where the customer in column B matches the name in E2.\n- **IF:** =IF(C2>50000, \"Big order\", \"\") writes \"Big order\" next to any order over ₦50,000.",
+          "If you do not understand a formula someone else wrote, paste the formula itself and ask the chatbot to explain each part."
+        ]
+      }
+    },
+    {
+      "id": "w5-s3",
+      "title": "Test on a Few Rows",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A small test you can check by hand catches a wrong range or column before it spoils a whole report.",
+        "watchOut": "If the formula and your hand total differ, ask the chatbot why, and paste both numbers."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "A formula can look right and still add the wrong cells. Before you trust it, test it on a few rows you can add up yourself.",
+          "Aisha copies three of Mrs Musa's orders into a new sheet and adds them by hand: ₦45,000 + ₦30,000 + ₦25,000 = ₦100,000. The formula also shows 100,000, so she trusts it on the full list."
+        ]
+      }
+    },
+    {
+      "id": "w5-s4",
+      "title": "Match the Job to the Formula",
+      "widgetType": "matchPairs",
+      "aiTutor": {
+        "review": "SUM adds everything, SUMIF adds what matches, IF tests one thing."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Match each job to the formula that does it:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Total of all orders",
+            "right": "=SUM(C2:C200)"
+          },
+          {
+            "id": "p2",
+            "left": "Total for one customer",
+            "right": "=SUMIF(B2:B200, E2, C2:C200)"
+          },
+          {
+            "id": "p3",
+            "left": "Mark orders over ₦50,000",
+            "right": "=IF(C2>50000, \"Big order\", \"\")"
+          }
+        ],
+        "explanation": "SUM adds a whole column, SUMIF adds only the rows that match one customer, and IF checks one order and writes a label when it is over ₦50,000.",
+        "bonusFact": "Drag the IF formula down the column and it checks every order, one row at a time."
+      }
+    },
+    {
+      "id": "w5-s5",
+      "title": "When a Formula Breaks",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The exact error and the exact formula are what the chatbot needs to find the problem.",
+        "watchOut": "Phone keyboards often type curly quotation marks. If a formula with text in it breaks, check its quotation marks first."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Sometimes a pasted formula shows an error instead of a number:\n- **#NAME?:** the spreadsheet does not recognise a word in the formula, often a misspelt function or text missing its quotation marks.\n- **#VALUE!:** the formula got the wrong kind of value, such as text where it needs a number.\n- **#REF!:** the formula points to a cell that no longer exists, often after a column was deleted.",
+          "To fix it, copy the formula and the exact error back into the chatbot, and say whether you use Excel or Google Sheets. One more trap: formulas need straight quotation marks (\"). Curly ones (“ ”) copied from a chat or notes app cause errors, so retype them in the spreadsheet."
+        ],
+        "prompt": "This formula shows the error [paste the error, such as #NAME?] in [Excel or Google Sheets]: [paste the formula]. My columns are: [describe them]. What is wrong, and what is the fixed formula?"
+      }
+    },
+    {
+      "id": "w5-s6",
+      "title": "Before You Trust It",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Think of what Aisha did with Mrs Musa's three orders."
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the habit:",
+        "template": "Before you trust a new formula, test it on a few rows you can add up {blank}.",
+        "options": [
+          "yourself",
+          "later",
+          "online",
+          "twice"
+        ],
+        "correctAnswer": "yourself",
+        "explanation": "Adding a few rows by hand gives you a total you know is right. If the formula matches it, the formula is probably right for the whole list.",
+        "bonusFact": "Keep the small test sheet. If someone changes the formula later, you can test it again in seconds."
+      }
+    }
+  ]
+}

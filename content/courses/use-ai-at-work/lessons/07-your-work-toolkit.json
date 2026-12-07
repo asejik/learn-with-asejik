@@ -1,0 +1,140 @@
+{
+  "slug": "07-your-work-toolkit",
+  "title": "Your Work Toolkit",
+  "chapterId": "ch3",
+  "keyTerms": [
+    "Saved Prompts",
+    "The 30-Second Check",
+    "When Not to Use AI",
+    "Being Open About AI"
+  ],
+  "intro": "Keep the prompts that work, run a 30-second check before anything goes out, and know the work decisions that stay with you.",
+  "recap": [
+    "Save your best prompts, with [brackets], in a note on your phone.",
+    "Before anything goes out, check names, numbers, dates, promises, tone and leftover [brackets].",
+    "Do not use AI for decisions about people, legal or financial sign-off, or anything you could not explain.",
+    "Say honestly when AI helped, if your workplace expects it.",
+    "Use it today: save your three most useful prompts from this course in a note."
+  ],
+  "screens": [
+    {
+      "id": "w7-s1",
+      "title": "Keep the Prompts That Work",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A saved prompt is a tool you have already tested, so it gives reliable results.",
+        "tryThis": "Copy this checking prompt into your notes now: it works for any draft."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "When a prompt gives a good result, save it. Keep the [brackets] in, so you can fill in new details next time. A note on your phone is enough.",
+          "Chidi keeps five: the late delivery reply, the minutes prompt, the day-off message, the summary prompt and the check below. Each one saves him ten minutes a week."
+        ],
+        "prompt": "Before I send this, check it against my notes. List any name, number or date that does not match, any promise I did not make, any stiff or odd phrase, and any [brackets] left in. My notes: [paste your notes]. The draft: [paste the draft]."
+      }
+    },
+    {
+      "id": "w7-s2",
+      "title": "The 30-Second Check",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The six checks cover the details chatbots most often get wrong or leave unfinished.",
+        "example": "Chidi's reply to Mrs Bello passed only after he filled in [time]."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Whatever the task, check six things before anything goes out under your name:\n- **Names:** the right people.\n- **Numbers:** amounts and figures you supplied.\n- **Dates:** deadlines and days that were agreed.\n- **Promises:** nothing you did not offer.\n- **Tone:** it sounds like you.\n- **No leftover [brackets]:** every placeholder filled in.",
+          "It takes 30 seconds, and it catches the mistakes in this course: the wrong person, the invented promise, the made-up figure and the unfilled bracket."
+        ],
+        "svgIllustration": "<svg viewBox='0 0 380 292' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='10' width='360' height='272' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='190' y='38' font-size='15' text-anchor='middle' fill='#1b1612' font-weight='bold'>The 30-second check</text><rect x='26' y='52' width='328' height='32' rx='6' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><rect x='36' y='60' width='16' height='16' rx='3' fill='#ffffff' stroke='#16a34a' stroke-width='2'/><text x='64' y='73' font-size='14' text-anchor='start' fill='#15803d'>Names</text><rect x='26' y='90' width='328' height='32' rx='6' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><rect x='36' y='98' width='16' height='16' rx='3' fill='#ffffff' stroke='#16a34a' stroke-width='2'/><text x='64' y='111' font-size='14' text-anchor='start' fill='#15803d'>Numbers</text><rect x='26' y='128' width='328' height='32' rx='6' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><rect x='36' y='136' width='16' height='16' rx='3' fill='#ffffff' stroke='#16a34a' stroke-width='2'/><text x='64' y='149' font-size='14' text-anchor='start' fill='#15803d'>Dates</text><rect x='26' y='166' width='328' height='32' rx='6' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><rect x='36' y='174' width='16' height='16' rx='3' fill='#ffffff' stroke='#16a34a' stroke-width='2'/><text x='64' y='187' font-size='14' text-anchor='start' fill='#15803d'>Promises</text><rect x='26' y='204' width='328' height='32' rx='6' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><rect x='36' y='212' width='16' height='16' rx='3' fill='#ffffff' stroke='#16a34a' stroke-width='2'/><text x='64' y='225' font-size='14' text-anchor='start' fill='#15803d'>Tone</text><rect x='26' y='242' width='328' height='32' rx='6' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><rect x='36' y='250' width='16' height='16' rx='3' fill='#ffffff' stroke='#d97706' stroke-width='2'/><text x='64' y='263' font-size='14' text-anchor='start' fill='#92400e'>No leftover [brackets]</text></svg>"
+      }
+    },
+    {
+      "id": "w7-s3",
+      "title": "When Not to Use AI",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "AI can help you write, but a decision that affects someone's job or money needs your judgement and your name.",
+        "watchOut": "Even a well-written AI draft of a warning letter carries your decision. Make the decision first, yourself."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Some work stays with you, even if AI could write it:\n- **Decisions about people:** hiring, discipline and performance reviews.\n- **Sign-off:** legal agreements and financial approvals.\n- **Anything you could not explain:** if your manager asks why, you must be able to answer.",
+          "And if your workplace expects it, say honestly when AI helped, for example \"drafted with an AI tool, checked by me\"."
+        ]
+      }
+    },
+    {
+      "id": "w7-s4",
+      "title": "The Right Move",
+      "widgetType": "matchPairs",
+      "aiTutor": {
+        "review": "Ask of each situation: is there private data, and is it a decision about a person?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Match each work situation to the right move:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Reply to a common customer question",
+            "right": "Use AI, then check it"
+          },
+          {
+            "id": "p2",
+            "left": "Summarise a complaint that names the customer",
+            "right": "Replace the details, then use AI"
+          },
+          {
+            "id": "p3",
+            "left": "Decide which staff member to discipline",
+            "right": "Do it yourself"
+          }
+        ],
+        "explanation": "A common reply is a safe job for AI with a check. A complaint with a name needs placeholders first. A decision about a person stays with you.",
+        "bonusFact": "If you are unsure which move fits, ask: would I be comfortable if my manager saw exactly what I pasted?"
+      }
+    },
+    {
+      "id": "w7-s5",
+      "title": "Your Toolkit",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Three prompts you actually use are worth more than twenty you never open.",
+        "tryThis": "Go back to any lesson, tap Copy prompt and paste it into your notes."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "You now have a prompt for each task in this course:\n- **A reply to an angry client** (lesson 2).\n- **A message to your manager** (lesson 2).\n- **Minutes from rough notes** (lesson 3).\n- **A summary with page references** (lesson 3).\n- **A CV matched to an advert, and interview practice** (lesson 4).\n- **A formula, and a fix for a broken one** (lesson 5).\n- **A price list message and saved replies** (lesson 6).",
+          "Pick the three you will use most and save them in a note today. Every one still ends the same way: you check it, and you send it."
+        ]
+      }
+    },
+    {
+      "id": "w7-s6",
+      "title": "The Last Check",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Think of the last line in Chidi's reply to Mrs Bello."
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the check:",
+        "template": "Before you send, make sure no {blank} are left in the text.",
+        "options": [
+          "brackets",
+          "commas",
+          "capitals",
+          "spaces"
+        ],
+        "correctAnswer": "brackets",
+        "explanation": "A leftover bracket, such as [time] or [Customer A], shows the reader an unfinished template. Fill in every one with the real detail.",
+        "bonusFact": "Search the text for [ before you send: it finds every placeholder in seconds."
+      }
+    }
+  ]
+}
