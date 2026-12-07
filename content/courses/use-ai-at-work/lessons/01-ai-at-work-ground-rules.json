@@ -1,0 +1,173 @@
+{
+  "slug": "01-ai-at-work-ground-rules",
+  "title": "AI at Work: The Ground Rules",
+  "chapterId": "ch1",
+  "keyTerms": [
+    "Workplace AI Rules",
+    "Work Version of a Tool",
+    "Confidential Data",
+    "Placeholders"
+  ],
+  "intro": "Before you use AI on a work task: check your workplace's rules, keep private work data out, and learn the safe swap that lets you get help without leaking anything.",
+  "recap": [
+    "Check whether your workplace has rules on AI tools, and ask your manager if it does not.",
+    "Customer and staff details, salaries, passwords, unpublished figures and confidential papers never go into a free chatbot.",
+    "Work versions of AI tools keep your chats out of training, but your employer can still see them.",
+    "Replace names and numbers with placeholders such as [Customer A] before you paste anything.",
+    "Use it today: find out whether your workplace has a rule on AI tools, or ask your manager."
+  ],
+  "screens": [
+    {
+      "id": "w1-s1",
+      "title": "Three Workers, One Tool",
+      "widgetType": "reading",
+      "aiTutor": {
+        "recap": "This course is about real work tasks. Each lesson gives you a task, a prompt to copy, and the checks that matter.",
+        "watchOut": "If you have not taken Use AI Tools Well, you can still follow this course. Each idea you need is explained where it first appears."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Made-up story: Chidi is an admin officer at a logistics company in Lagos. Aisha runs a small catering business in Kano. Femi has just finished his NYSC year (national youth service) and is looking for his first job.",
+          "All three want an AI chatbot to help with work. A chatbot writes by predicting likely words, so it can sound sure and still be wrong. It makes the first draft; you check it and decide.",
+          "Every lesson in this course follows one real task, gives you a prompt to try on your own phone, and shows what to check before anything goes out under your name."
+        ]
+      }
+    },
+    {
+      "id": "w1-s2",
+      "title": "Check Your Workplace Rules",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A work version protects the company's data from being used for training, but it is still a work system that your employer can check.",
+        "tryThis": "Look for an AI or IT section in your staff handbook or intranet."
+      },
+      "glossary": [
+        {
+          "term": "work version",
+          "definition": "An AI tool set up by your employer with a work login, under the company's own agreement with the tool's maker.",
+          "example": "Copilot with a work login is a work version; the free app on your personal phone is not."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Some workplaces ban AI tools, some allow them for certain tasks, and some give staff a **work version**: a tool such as Copilot with a work login, or a business plan of ChatGPT, set up by the employer.",
+          "A work version does not use your chats to train the AI. Your employer can still see and keep those chats, so treat a work chat like a work email. Only use a work version your employer gave you.",
+          "If your workplace has no rule yet, ask your manager before you use AI on work tasks."
+        ]
+      }
+    },
+    {
+      "id": "w1-s3",
+      "title": "What Never Goes In",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Anything typed into a free chatbot leaves your workplace and goes to the tool's company, where it may be kept.",
+        "watchOut": "A screenshot counts too. A photo of a customer list is still a customer list."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Never paste these into a free chatbot:\n- **People's details:** customers' and staff names, phone numbers, addresses and account numbers.\n- **Pay:** salaries and staff records.\n- **Secrets:** passwords and keys.\n- **Unpublished figures:** sales, budgets or results not yet made public.\n- **Confidential papers:** contracts and anything marked confidential.",
+          "Nigeria's data protection law, the Nigeria Data Protection Act 2023 (or the equivalent in your country), makes organisations responsible for keeping people's personal data safe. Pasting a customer list into a chatbot can break the law, not only a workplace rule.",
+          "And whatever you send, you are responsible for it, even if AI wrote it."
+        ]
+      }
+    },
+    {
+      "id": "w1-s4",
+      "title": "The Safe Swap",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Placeholders keep the shape of the message without the private parts, so the chatbot can still help.",
+        "tryThis": "Copy the prompt, paste a harmless message into it, and see how the chatbot keeps the placeholders."
+      },
+      "glossary": [
+        {
+          "term": "placeholder",
+          "definition": "A word in square brackets that stands in for a real detail, such as [Customer A] for a name.",
+          "example": "\"[Customer A] paid [amount] on [date]\" keeps the meaning without the private details."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "You can still get help with a real message. Replace every name and number with a **placeholder**, a word in square brackets such as [Customer A] or [amount]. The chatbot does not need the real details to help with the wording.",
+          "When you get the answer, put the real details back in yourself, outside the chatbot."
+        ],
+        "svgIllustration": "<svg viewBox='0 0 380 196' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='10' width='360' height='84' rx='12' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='26' y='36' font-size='14' text-anchor='start' fill='#991b1b' font-weight='bold'>BEFORE: do not paste</text><text x='26' y='58' font-size='14' text-anchor='start' fill='#991b1b'>Mrs Adaeze Obi, 0803 555 0142:</text><text x='26' y='78' font-size='14' text-anchor='start' fill='#991b1b'>\"Order 4471 is three days late!\"</text><rect x='10' y='102' width='360' height='84' rx='12' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='26' y='128' font-size='14' text-anchor='start' fill='#15803d' font-weight='bold'>AFTER: safe to paste</text><text x='26' y='150' font-size='14' text-anchor='start' fill='#15803d'>[Customer A], [phone]:</text><text x='26' y='170' font-size='14' text-anchor='start' fill='#15803d'>\"Order [number] is three days late!\"</text></svg>",
+        "prompt": "Here is a customer complaint. I replaced the private details with placeholders: [paste the complaint]. Write a short, polite reply that says sorry and explains what we will do next. Keep the placeholders as they are."
+      }
+    },
+    {
+      "id": "w1-s5",
+      "title": "OK to Paste?",
+      "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "For each item, ask: does it name a person, or reveal something the company has not made public?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each one OK to paste into a free chatbot? True means OK.",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "A job advert that was published in a newspaper.",
+            "isTrue": true,
+            "explanation": "A published advert is already public, so pasting it shares nothing private.",
+            "bonusFact": "Public text such as adverts, notices and published reports is the safest material to start with."
+          },
+          {
+            "id": "c2",
+            "statement": "A customer's complaint with her full name and phone number in it.",
+            "isTrue": false,
+            "explanation": "Her name and phone number are personal data. Replace them with placeholders, such as [Customer A] and [phone], before you paste.",
+            "bonusFact": "The chatbot can write just as good a reply without knowing who the customer is."
+          },
+          {
+            "id": "c3",
+            "statement": "The same complaint, with the name and number replaced by [Customer A] and [phone].",
+            "isTrue": true,
+            "explanation": "With the details swapped out, the complaint no longer identifies anyone, so the chatbot can help with the wording safely.",
+            "bonusFact": "Put the real details back yourself, outside the chatbot, before you send the reply."
+          },
+          {
+            "id": "c4",
+            "statement": "Next quarter's sales figures, before the company has published them.",
+            "isTrue": false,
+            "explanation": "Unpublished figures are confidential company information. Keep them out of a free chatbot, even with names removed.",
+            "bonusFact": "If you need help with a report on them, describe what you need without the real figures, or use a work version your employer approved."
+          },
+          {
+            "id": "c5",
+            "statement": "A meeting agenda with topics only, no names or figures.",
+            "isTrue": true,
+            "explanation": "Topics on their own, such as \"delivery routes\" or \"staff training\", identify no one and reveal no secret figures.",
+            "bonusFact": "If an agenda item would reveal a secret plan, such as a closure, leave that item out."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w1-s6",
+      "title": "Before You Paste",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Think back to the safe swap: what goes in square brackets?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "Before you paste a customer's message, replace their name and number with {blank} such as [Customer A].",
+        "options": [
+          "placeholders",
+          "nicknames",
+          "emojis",
+          "initials"
+        ],
+        "correctAnswer": "placeholders",
+        "explanation": "Placeholders in square brackets stand in for the real details, so the chatbot can help with the wording without seeing who the customer is.",
+        "bonusFact": "Initials can still identify someone in a small business or office, which is why full placeholders are safer."
+      }
+    }
+  ]
+}

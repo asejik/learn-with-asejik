@@ -1,0 +1,205 @@
+{
+  "slug": "02-emails-and-messages",
+  "title": "Emails and Messages",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "The Work Prompt",
+    "Tone",
+    "Invented Promises",
+    "Sound Like Yourself"
+  ],
+  "intro": "Use a chatbot to answer an angry client: give it the facts, set the tone, keep out promises you cannot keep, and make the reply sound like you.",
+  "recap": [
+    "A work prompt says who it is to, what you want to happen, the tone, the length and the facts.",
+    "Ask for two versions, or a different tone, until it fits.",
+    "Keep only facts you supplied: remove any date, amount or promise the chatbot invented.",
+    "Cut stiff openings, fill every [bracket] and read it aloud before you send.",
+    "Use it today: use the same prompt with a different tone to draft a short message to your manager."
+  ],
+  "screens": [
+    {
+      "id": "w2-s1",
+      "title": "An Angry Client",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The more of the five things you give, the less the chatbot has to guess.",
+        "watchOut": "Replace the client's name with a placeholder, as in lesson 1, and put it back yourself before you send."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Mrs Bello's 40 cartons were due on Monday. It is now Wednesday, and she has sent Chidi an angry email. The truck broke down, and the driver says the cartons will arrive on Thursday.",
+          "A good work prompt gives the chatbot five things:\n- **Who it is to:** a client whose delivery is late.\n- **What you want to happen:** she stays a customer.\n- **The tone:** polite, sorry and clear.\n- **The length:** under 120 words.\n- **The facts:** only the ones you supply."
+        ],
+        "prompt": "Write a reply to a client whose delivery is late. Facts: it was due on [date], it will now arrive on [new date], because [reason]. I want her to stay with us. Tone: polite, sorry and clear. Length: under 120 words. Do not promise anything I have not listed."
+      }
+    },
+    {
+      "id": "w2-s2",
+      "title": "Two Versions, Then the Right Tone",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Asking for a change is quicker than writing a new prompt. The chatbot remembers the earlier draft in the same chat.",
+        "example": "\"Make it firmer: we will not refund the delivery fee, but we will deliver on Thursday.\""
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Ask for two versions and pick the better one, or ask for a change: \"more polite but firm\", \"shorter\", \"warmer\".",
+          "Check every fact in the reply. A chatbot sometimes adds a date, an amount or a **promise** you never made, such as a refund or free delivery, because it sounds helpful. Remove anything you did not supply."
+        ]
+      }
+    },
+    {
+      "id": "w2-s3",
+      "title": "Sound Like Yourself",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The client should hear you, not a template. Short, plain and polite usually works best.",
+        "tryThis": "Read your last work email aloud. Is there one phrase you would never say in person?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Chatbots often write in a stiff, foreign office style: \"I hope this email finds you well\", \"Kindly be advised\", \"Per my last email\". In a Nigerian office or a WhatsApp chat, that can sound cold or odd. Cut it, and write the way you would speak to that person.",
+          "Then check for leftover [brackets]. A reply that says \"arrives on [new date]\" tells the client you used a template. Read it aloud once before you send: anything you would not say, change."
+        ],
+        "svgIllustration": "<svg viewBox='0 0 380 220' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='10' width='360' height='200' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><rect x='26' y='26' width='328' height='52' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='40' y='48' font-size='14' text-anchor='start' fill='#92400e'>I hope this email finds you well.</text><text x='40' y='68' font-size='14' text-anchor='start' fill='#92400e' font-weight='bold'>Stiff: cut it</text><rect x='26' y='88' width='328' height='52' rx='8' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='40' y='110' font-size='14' text-anchor='start' fill='#991b1b'>They will arrive on [new date].</text><text x='40' y='130' font-size='14' text-anchor='start' fill='#991b1b' font-weight='bold'>Leftover bracket: fill it in</text><rect x='26' y='150' width='328' height='52' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='40' y='172' font-size='14' text-anchor='start' fill='#15803d'>We are sorry your cartons are late.</text><text x='40' y='192' font-size='14' text-anchor='start' fill='#15803d' font-weight='bold'>Clear and polite: keep it</text></svg>"
+      }
+    },
+    {
+      "id": "w2-s4",
+      "title": "Fixing the Draft",
+      "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "At each step, ask: does this draft say only true things, in a way Chidi would say them?",
+        "watchOut": "The chatbot cannot send anything. Chidi copies the final text into his own email."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Chidi is improving the reply with a chatbot. Pick his best next message each time.",
+        "caller": "Chatbot",
+        "channel": "chatbot",
+        "turns": [
+          {
+            "id": "t1",
+            "line": "Draft: \"I hope this email finds you well. We deeply regret any inconvenience caused and assure you of our utmost commitment to excellence in all our logistics operations...\"",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "Make it shorter and plainer, and say clearly when the cartons will arrive.",
+                "isBest": true,
+                "feedback": "The draft is stiff and never says when the cartons arrive, which is what Mrs Bello wants to know. Asking for short, plain and clear fixes all three."
+              },
+              {
+                "id": "r2",
+                "text": "That is perfect. I will send it as it is.",
+                "isBest": false,
+                "feedback": "The draft never says when the cartons will arrive, and its stiff opening sounds like a template. Ask for a shorter, plainer version with the arrival day."
+              },
+              {
+                "id": "r3",
+                "text": "Make it longer and more formal.",
+                "isBest": false,
+                "feedback": "Longer and more formal would bury the one fact she needs. Ask for shorter and plainer, with the arrival day."
+              }
+            ]
+          },
+          {
+            "id": "t2",
+            "line": "Shorter version: \"Dear Mrs Bello, we are sorry your 40 cartons are late. They will arrive on Thursday. To make up for it, you will get free delivery for a year.\"",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "Remove the free delivery for a year. We never offered that.",
+                "isBest": true,
+                "feedback": "The chatbot invented the free delivery. Chidi cannot promise it, and sending it would commit the company to something nobody agreed."
+              },
+              {
+                "id": "r2",
+                "text": "Good. Free delivery will keep her happy.",
+                "isBest": false,
+                "feedback": "Chidi never offered free delivery, and he has no authority to. An invented promise in a sent email can cost the company money."
+              },
+              {
+                "id": "r3",
+                "text": "Add a discount on her next order too.",
+                "isBest": false,
+                "feedback": "Adding another promise makes it worse. Only offer what the company has agreed, and remove the invented free delivery."
+              }
+            ]
+          },
+          {
+            "id": "t3",
+            "line": "\"Dear Mrs Bello, we are sorry your 40 cartons are late. They will arrive on Thursday at [time]. Thank you for your patience. Chidi, Customer Support\"",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "I will ask the driver for the time and put it in place of [time] before I send it.",
+                "isBest": true,
+                "feedback": "A leftover bracket shows the client a template. Chidi fills in the real time from the driver, then sends it."
+              },
+              {
+                "id": "r2",
+                "text": "Send it as it is.",
+                "isBest": false,
+                "feedback": "The reply still says [time]. Mrs Bello would see an unfinished template. Fill in the real time first."
+              }
+            ]
+          }
+        ],
+        "explanation": "Chidi made the draft short and plain, removed a promise he never made, and filled in the last bracket with a real fact. The final reply is his, not the chatbot's.",
+        "bonusFact": "Keep the final version in your sent mail as a model: next time, you can paste it into the prompt as an example of your style."
+      }
+    },
+    {
+      "id": "w2-s5",
+      "title": "Which Opening Sounds Right?",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Pick the opening Chidi would say if he called her."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Chidi writes to a client he chats with on WhatsApp every week. Which opening sounds most natural?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "\"Good morning, Mrs Bello.\""
+          },
+          {
+            "id": "opt-2",
+            "text": "\"I hope this message finds you in the best of health and in high spirits.\""
+          },
+          {
+            "id": "opt-3",
+            "text": "\"Per my last email, kindly be advised as follows:\""
+          }
+        ],
+        "correctOptionIds": [
+          "opt-1"
+        ],
+        "explanation": "A simple greeting matches how Chidi already talks to her. The other two are stiff template phrases that would sound strange from him.",
+        "bonusFact": "If you want the chatbot to match your style, paste one message you wrote yourself and say \"write like this\"."
+      }
+    },
+    {
+      "id": "w2-s6",
+      "title": "The Same Prompt, a Different Tone",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Who, what you want, tone, length and facts: the same five things work for any message.",
+        "tryThis": "Use this prompt for a real request this week, then edit the result so it sounds like you."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "The same work prompt works for messages inside your workplace. Only the person, the tone and the facts change.",
+          "To ask your manager for a day off, the tone is respectful and direct, and the message is short. Say what you will finish before you go."
+        ],
+        "prompt": "Write a short message to my manager asking for a day off on [date] for [reason]. I will finish [task] before then. Tone: respectful and direct. Under 60 words."
+      }
+    }
+  ]
+}

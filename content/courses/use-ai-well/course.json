@@ -30,8 +30,8 @@
       "The next time a chatbot gives you a fact, check it in one separate, reliable place.",
       "Share the rule \"never type secrets\" with someone who uses AI tools."
     ],
-    "nextSteps": "Practise on small, low-risk tasks first. Use AI for drafts and ideas, and keep the final check for yourself. If a message ever asks you to share a code or pay first, the scams course will help you slow down.",
-    "relatedCourse": "spot-scams"
+    "nextSteps": "Practise on small, low-risk tasks first. Use AI for drafts and ideas, and keep the final check for yourself. To use AI on real work tasks, such as emails, minutes, your CV and customer messages, take Use AI at Work next. If a message ever asks you to share a code or pay first, the scams course will help you slow down.",
+    "relatedCourse": "use-ai-at-work"
   },
   "chapters": [
     {

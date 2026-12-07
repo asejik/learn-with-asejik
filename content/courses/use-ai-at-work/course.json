@@ -1,0 +1,87 @@
+{
+  "slug": "use-ai-at-work",
+  "title": "Use AI at Work: Real Tasks, Done Safely",
+  "summary": "Use a free AI chatbot for emails, minutes, your CV, spreadsheets and customer messages, without leaking work data.",
+  "mode": "course",
+  "estimatedMinutes": 40,
+  "approxKbSize": 69,
+  "canonicalTags": [
+    "artificial intelligence",
+    "workplace skills",
+    "productivity"
+  ],
+  "overview": {
+    "about": "Pilot learners asked for this course most. Each lesson takes one real work task, gives you a prompt to copy and try on your phone, and shows what to check before anything goes out under your name. No paid tools needed.",
+    "youWillLearn": [
+      "What you may and may not paste into a chatbot at work",
+      "How to draft emails, minutes and summaries, and catch what AI invents",
+      "How to match your CV to a job and practise for the interview honestly",
+      "How to get spreadsheet formulas and customer messages without sharing your data",
+      "Which work decisions stay with you"
+    ]
+  },
+  "finish": {
+    "recap": [
+      "Check your workplace's rules, and keep private work data out of free chatbots.",
+      "Placeholders such as [Customer A] let you get help without sharing who it is about.",
+      "Give the chatbot your real facts, tone and length; remove anything it invents.",
+      "Every name, number, date and promise is checked before it goes out under your name.",
+      "Decisions about people, and anything you could not explain, stay with you."
+    ],
+    "actionPoints": [
+      "Save your three most useful prompts from this course in a note on your phone.",
+      "Use the 30-second check on the next message you draft with AI.",
+      "Ask your manager whether your workplace has a rule on AI tools."
+    ],
+    "nextSteps": "Start with one small task this week, such as a reply or a set of minutes, and use the checking prompt before you send. If you have not taken Use AI Tools Well, it covers setting up a chatbot safely and checking its answers in more depth.",
+    "relatedCourse": "use-ai-well"
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "Ground Rules",
+      "lessons": [
+        {
+          "slug": "01-ai-at-work-ground-rules",
+          "title": "AI at Work: The Ground Rules"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "Writing Tasks",
+      "lessons": [
+        {
+          "slug": "02-emails-and-messages",
+          "title": "Emails and Messages"
+        },
+        {
+          "slug": "03-minutes-and-summaries",
+          "title": "Minutes and Summaries"
+        },
+        {
+          "slug": "04-cv-and-interviews",
+          "title": "CV, Cover Letter and Interview Practice"
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "Numbers, Plans and Your Business",
+      "lessons": [
+        {
+          "slug": "05-spreadsheet-help",
+          "title": "Spreadsheet Help"
+        },
+        {
+          "slug": "06-plans-and-customer-messages",
+          "title": "Plans and Customer Messages"
+        },
+        {
+          "slug": "07-your-work-toolkit",
+          "title": "Your Work Toolkit"
+        }
+      ]
+    }
+  ]
+}

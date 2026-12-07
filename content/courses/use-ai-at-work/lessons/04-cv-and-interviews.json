@@ -1,0 +1,154 @@
+{
+  "slug": "04-cv-and-interviews",
+  "title": "CV, Cover Letter and Interview Practice",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Matching the Advert",
+    "Inflated Claims",
+    "Cover Letter",
+    "Interview Practice"
+  ],
+  "intro": "Use AI to match your CV to a job advert and practise for the interview, while catching the lines where it makes your experience sound bigger than it was.",
+  "recap": [
+    "Paste the advert and your CV, with your phone number and address removed, and ask AI to reword your real duties.",
+    "AI tends to inflate: \"assisted\" becomes \"managed\", and tools or results appear that you never had.",
+    "Every line in your CV and cover letter must be true of you, because employers check.",
+    "Practise the interview with AI, then answer the real one yourself.",
+    "Use it today: ask AI for three interview questions for a job you want, and answer one aloud."
+  ],
+  "screens": [
+    {
+      "id": "w4-s1",
+      "title": "Femi's First Application",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Rewording real duties in the advert's words is honest and helps your CV get noticed.",
+        "watchOut": "Remove your phone number, address and ID numbers before you paste your CV. The chatbot does not need them."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Femi spent his NYSC year assisting the admin officer at a local government office. He filed records, typed letters in Microsoft Word and kept the visitors' book. Now he is applying to be an admin assistant at a microfinance bank.",
+          "The advert asks for filing, typing, Excel skills and customer service. Femi matches most of it, but he has not used Excel at work yet. A chatbot can help him reword his real duties to match the advert, as long as it adds nothing he did not do."
+        ],
+        "svgIllustration": "<svg viewBox='0 0 380 172' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='12' y='10' width='172' height='152' rx='12' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='26' y='36' font-size='14' text-anchor='start' fill='#0369a1' font-weight='bold'>THE JOB ADVERT</text><text x='26' y='62' font-size='14' text-anchor='start' fill='#0369a1'>Filing</text><text x='26' y='86' font-size='14' text-anchor='start' fill='#0369a1'>Typing letters</text><text x='26' y='110' font-size='14' text-anchor='start' fill='#0369a1'>Excel skills</text><text x='26' y='134' font-size='14' text-anchor='start' fill='#0369a1'>Customer service</text><rect x='196' y='10' width='172' height='152' rx='12' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='210' y='36' font-size='14' text-anchor='start' fill='#15803d' font-weight='bold'>FEMI'S DUTIES</text><text x='210' y='62' font-size='14' text-anchor='start' fill='#15803d'>Filing records</text><text x='210' y='86' font-size='14' text-anchor='start' fill='#15803d'>Typing letters</text><text x='210' y='110' font-size='14' text-anchor='start' fill='#15803d'>Visitors' book</text><text x='210' y='134' font-size='14' text-anchor='start' fill='#15803d'>No Excel yet</text></svg>",
+        "prompt": "Here is a job advert: [paste the advert]. Here is my CV, with my phone number and address removed: [paste your CV]. Suggest how to reword my real duties to match the advert. Do not add any skill, tool or result that is not in my CV."
+      }
+    },
+    {
+      "id": "w4-s2",
+      "title": "AI Makes You Sound Bigger",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "An honest CV that matches the advert's words beats an inflated one that falls apart in the interview.",
+        "example": "If the advert asks for Excel and you have not used it, say you are learning it, or take a free short course first."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Chatbots tend to make your experience sound bigger. \"Assisted\" becomes \"managed\", a tool from the advert appears in your skills, and results such as \"cut costs by 40%\" appear from nowhere.",
+          "Employers check: in the interview, with your references, and sometimes with a short test. A claim you cannot back up can cost you the job, or the job you get. Every line must be true of you."
+        ]
+      }
+    },
+    {
+      "id": "w4-s3",
+      "title": "Spot the Problems",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Compare each line with Femi's three real duties. Anything bigger or new is a problem.",
+        "watchOut": "More than one line is wrong. Pick all of them before you check."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Femi's real duties: filing records, typing letters in Microsoft Word, and keeping the visitors' book. The chatbot drafted these lines for his cover letter. Pick every line that is not true of Femi.",
+        "isMultiSelect": true,
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "\"During my NYSC year, I managed the administrative office of a local government council.\""
+          },
+          {
+            "id": "opt-2",
+            "text": "\"I filed records and typed official letters in Microsoft Word.\""
+          },
+          {
+            "id": "opt-3",
+            "text": "\"I built Excel reports to track the council's budget.\""
+          },
+          {
+            "id": "opt-4",
+            "text": "\"I welcomed visitors and kept the visitors' book up to date.\""
+          },
+          {
+            "id": "opt-5",
+            "text": "\"My work cut the office's paperwork backlog by 40%.\""
+          }
+        ],
+        "correctOptionIds": [
+          "opt-1",
+          "opt-3",
+          "opt-5"
+        ],
+        "explanation": "Femi assisted the office; he did not manage it. He never used Excel there, and nobody measured a 40% cut. The lines about filing, typing and the visitors' book are true, so they stay.",
+        "bonusFact": "A true line can still sound strong: \"I kept the visitors' book accurate for a busy office of 30 staff\" is better than an invented result, if it is true."
+      }
+    },
+    {
+      "id": "w4-s4",
+      "title": "A Cover Letter From Real Experience",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Giving only real facts keeps the letter honest from the start, so there is less to remove later.",
+        "tryThis": "Ask for two versions and combine the best sentences from each."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "For a cover letter, give the chatbot only your real facts: the job, your duties, and one thing you did well. Ask for plain words and a short length.",
+          "Then read it as the employer would: is every sentence something you could explain in an interview?"
+        ],
+        "prompt": "Write a short cover letter for the job of [job title] at [organisation]. Use only these facts about me: [your real duties, and one thing you did well]. Keep it under 200 words, in plain words."
+      }
+    },
+    {
+      "id": "w4-s5",
+      "title": "Practise the Interview",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Practice builds your own answers, so they come naturally in the real interview.",
+        "tryThis": "Answer at least one practice question aloud, as you would in the room."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "A chatbot makes a patient interview partner. Ask it for likely questions, one at a time, answer aloud or in writing, and ask how to improve each answer.",
+          "In the real interview, including an online one, answer yourself. Reading AI answers during a live interview is treated as cheating, and interviewers often notice."
+        ],
+        "prompt": "I have an interview for the job of [job title]. Ask me five likely questions, one at a time, and wait for my answer each time. After each answer, tell me one thing I did well and one way to improve it."
+      }
+    },
+    {
+      "id": "w4-s6",
+      "title": "The CV Rule",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Think of the lines Femi removed from his cover letter."
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "Every line in your CV must be {blank} of you, because employers check.",
+        "options": [
+          "true",
+          "typical",
+          "flattering",
+          "hopeful"
+        ],
+        "correctAnswer": "true",
+        "explanation": "Employers check claims in the interview, with references and sometimes with a test. A true line holds up; an inflated one does not.",
+        "bonusFact": "If a chatbot suggests a skill you do not have, turn it into a plan: \"I am learning Excel\" is true and still useful."
+      }
+    }
+  ]
+}
