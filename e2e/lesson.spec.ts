@@ -402,3 +402,35 @@ test("an animation plays offline after it has been played once", async ({ page, 
   await expect(momentCaption(page)).toContainText("2 of 5.", { timeout: 6_000 });
   await context.setOffline(false);
 });
+
+test.describe("prompt card", () => {
+  const PROMPT_LESSON = "/courses/use-ai-well/07-everyday-jobs";
+  const PROMPT =
+    "Explain [topic] to me in simple words. Then ask me three questions about it, one at a time, and tell me if each answer is right.";
+
+  async function openPromptScreen(page: Page) {
+    await page.goto(PROMPT_LESSON);
+    await page.getByRole("button", { name: "Start lesson" }).click();
+    await page.getByRole("button", { name: "Continue", exact: true }).click();
+    await expect(heading(page)).toHaveText("Learn, Then Get Quizzed");
+  }
+
+  test("Copy prompt puts the exact prompt on the clipboard", async ({ page, context }) => {
+    await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+    await openPromptScreen(page);
+    await expect(page.getByTestId("prompt-text")).toHaveText(PROMPT);
+    const button = page.getByRole("button", { name: "Copy prompt" });
+    expect((await button.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+    await button.click();
+    await expect(page.getByRole("status").filter({ hasText: "Copied. Paste it into your chatbot." })).toBeVisible();
+    expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(PROMPT);
+  });
+
+  test("when copying is blocked, the prompt is selected and the learner is told how to copy it", async ({ page }) => {
+    await page.addInitScript(() => Object.defineProperty(navigator, "clipboard", { value: undefined, configurable: true }));
+    await openPromptScreen(page);
+    await page.getByRole("button", { name: "Copy prompt" }).click();
+    await expect(page.getByRole("status").filter({ hasText: "Copying is blocked on this browser" })).toBeVisible();
+    expect(await page.evaluate(() => window.getSelection()?.toString())).toBe(PROMPT);
+  });
+});

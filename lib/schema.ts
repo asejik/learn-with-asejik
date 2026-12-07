@@ -93,6 +93,17 @@ export const ReadingWidgetDataSchema = z.strictObject({
     })
   ),
   svgIllustration: LessonSvgSchema.optional(),
+  // A prompt for the learner to try in a chatbot, shown on a card with a Copy
+  // button. Plain text exactly as copied: line breaks allowed, no formatting.
+  prompt: z
+    .string()
+    .trim()
+    .min(1)
+    .max(600, "A prompt must be 600 characters or fewer")
+    .refine((t) => !t.includes("**") && !t.includes("`"), {
+      message: "A prompt is copied as plain text, so it cannot use ** or backticks",
+    })
+    .optional(),
   audioClip: z
     .object({
       url: z.string().min(1),

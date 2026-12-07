@@ -7,6 +7,7 @@ import { z } from "zod";
 import { ReadingWidgetDataSchema } from "@/lib/schema";
 import { splitByGlossary } from "@/lib/glossaryMatch";
 import { parseParagraph, Span } from "@/lib/inlineFormat";
+import PromptCard from "./PromptCard";
 
 type ReadingData = z.infer<typeof ReadingWidgetDataSchema>;
 
@@ -81,6 +82,9 @@ export default function ReadingWidget({
           )
         )}
       </div>
+
+      {/* Optional prompt to try in a chatbot, with a Copy button */}
+      {data.prompt && <PromptCard text={data.prompt} />}
 
       {/* Click-to-Play Optional Audio (Never autoplayed or preloaded) */}
       {data.audioClip && (

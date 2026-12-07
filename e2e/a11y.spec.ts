@@ -60,3 +60,14 @@ test("the wrong-answer (amber) feedback panel", async ({ page }) => {
   await answer(page, 2, false);
   await scan(page, "amber feedback");
 });
+
+test("a reading screen with a prompt card, before and after copying", async ({ page }) => {
+  await page.goto("/courses/use-ai-well/07-everyday-jobs");
+  await page.getByRole("button", { name: "Start lesson" }).click();
+  await page.getByRole("button", { name: "Continue", exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Learn, Then Get Quizzed" })).toBeVisible();
+  await scan(page, "prompt card");
+  await page.getByRole("button", { name: "Copy prompt" }).click();
+  await expect(page.getByRole("status").filter({ hasText: /Copied|Copying is blocked/ })).toBeVisible();
+  await scan(page, "prompt card after copying");
+});
