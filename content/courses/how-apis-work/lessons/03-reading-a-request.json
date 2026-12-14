@@ -159,24 +159,24 @@
     },
     {
       "id": "l3-s6",
-      "title": "Seeing the Orders",
+      "title": "Where the Order Travels",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Think about whether showing a list reads, creates, changes or removes anything."
+        "review": "Think about which part of a request carries the content being sent."
       },
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the sentence:",
-        "template": "To show Kemi her list of orders, Dayo's app sends a {blank} request.",
+        "template": "When Dayo's app places an order, the shoes and the size travel in the request's {blank}.",
         "options": [
-          "GET",
-          "POST",
-          "DELETE",
-          "PATCH"
+          "body",
+          "header",
+          "address",
+          "method"
         ],
-        "correctAnswer": "GET",
-        "explanation": "Showing the list only reads the orders and changes nothing, so the request uses GET. GET requests usually have no body.",
-        "bonusFact": "When you open a web page, your browser sends a GET request for that page."
+        "correctAnswer": "body",
+        "explanation": "The body carries the content being sent. For a new order, that is the shoes and the size, written as JSON. The header says who is asking, the address says where the request goes, and the method says what action it asks for.",
+        "bonusFact": "A GET request usually has no body, because it only asks to read something."
       }
     }
   ]

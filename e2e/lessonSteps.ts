@@ -8,8 +8,8 @@ export const TITLES = [
   "From Your Phone to the Server",
   "The Contract Between Systems",
   "Real-World API In Action",
-  "API Myths vs. Realities",
   "The Request-Response Lifecycle",
+  "API Myths vs. Realities",
   "HTTP Status Code Matching",
 ];
 
@@ -56,7 +56,12 @@ export async function playLastLesson(page: Page, onScreen: (label: string) => Pr
   await expect(page.getByRole("heading", { level: 1, name: "Reading a Developer Page" })).toBeVisible();
   await page.getByRole("button", { name: "Continue", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Kemi's Flow in Order" })).toBeVisible();
-  await page.getByRole("button", { name: /^The customer pays/ }).click();
+  await page
+    .getByRole("button", {
+      name: "The customer pays, the payment service sends a webhook, then the no-code tool adds a row and emails Kemi.",
+      exact: true,
+    })
+    .click();
   await page.getByRole("button", { name: "Check Answer" }).click();
   await continueFromFeedback(page);
   await expect(page.getByRole("heading", { name: "What you learned" })).toBeVisible();
@@ -77,7 +82,7 @@ export async function answer(page: Page, index: number, correct = true) {
       await page.getByRole("button", { name: correct ? /^The app sends/ : /^Your smartphone/ }).click();
       await page.getByRole("button", { name: "Check Answer" }).click();
       break;
-    case 4:
+    case 5:
       // Each card gets its own feedback; the button moves to the next card
       const deck = [true, false, true];
       for (let i = 0; i < deck.length; i++) {
@@ -88,7 +93,7 @@ export async function answer(page: Page, index: number, correct = true) {
         else await feedback(page).getByRole("button", { name: "See results" }).click();
       }
       break;
-    case 5:
+    case 4:
       for (const label of ["1. Request", "2. Server Processing", "3. Response"]) {
         await page.getByRole("button", { name: label }).click();
       }

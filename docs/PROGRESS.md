@@ -644,3 +644,13 @@ Owner read-through report on How APIs Work; every claim checked against the less
 - Lesson 6: free plans differ (Zapier: one trigger and one action, no webhooks; Make: longer flows, every step counts including the trigger), with no plan numbers; webhooks may be paid on some tools. The finish card says one trigger and one action works on every free plan.
 - Every screen id is unchanged, so nobody loses their place.
 - Not done, by agreement: skipping outline boxes in the label check (would weaken it), moving the 12px check (CI already enforces it), an orphan-file check (all Spot Scams files are real chapters), comma changes (no house rule).
+
+## 2026-12-15: How APIs Work review, part 2 (teaching)
+
+- Lesson 1: title "What Is an API?" (was "Understanding APIs & Data Exchange"); no more "tutorial" wording; key terms are the ones it teaches (API, Client and Server, Request and Response, JSON, Status Codes); a JSON glossary entry where JSON first appears; the waiter drawing has return arrows; the diagram screen now sits between the choice and swipe questions, so no more than two questions run in a row.
+- Lesson 2: the food delivery question's wrong answers are plausible mistakes (building maps and payments from scratch; downloading menus and the map once).
+- Lesson 3: the last question asks where the order's shoes and size travel (the body), instead of repeating GET.
+- Lesson 4: the JSON reply shows "currency": "NGN" and the screen says the amount is in whole naira; the "How Much Was Paid?" question quotes the reply itself, so it stands on its own after a retry.
+- Lesson 5: the swipe screen is "Keys and Permissions: True or False?" (was "Safe or Risky?" above True/False buttons).
+- Lesson 6: the flow-order question's new wrong answer is a plausible wrong order (the webhook last), not a bank password.
+- Every screen id is unchanged. A pure reorder keeps a learner's saved place (they finish in the old order); only adding, removing or renaming a screen restarts them.

@@ -99,7 +99,7 @@
       "widgetType": "choice",
       "aiTutor": {
         "explain": "Ask which part is the delivery company's own job, and which parts other companies already do well.",
-        "watchOut": "No app copies a bank's database. A bank only answers requests that come through its own checks."
+        "watchOut": "Live things, such as where your rider is, change every second, so the app has to ask for them each time. It cannot download them once."
       },
       "glossary": [],
       "widgetData": {
@@ -108,7 +108,7 @@
         "options": [
           {
             "id": "opt-1",
-            "text": "The app's company built its own maps, its own card payment system and its own bank."
+            "text": "The app's company built its own maps and its own card payment system from scratch."
           },
           {
             "id": "opt-2",
@@ -116,7 +116,7 @@
           },
           {
             "id": "opt-3",
-            "text": "The app copies the bank's database onto your phone, so it can take payments without asking anyone."
+            "text": "The app downloads every restaurant's menu and the whole city map once, then works without asking anyone."
           }
         ],
         "correctOptionIds": [

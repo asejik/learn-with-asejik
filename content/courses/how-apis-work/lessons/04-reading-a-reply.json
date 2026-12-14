@@ -169,8 +169,8 @@
       "title": "Reading JSON",
       "widgetType": "reading",
       "aiTutor": {
-        "explain": "Read each line as \"name: value\". The status is paid, the amount is 25000, and the items are a list of two things.",
-        "watchOut": "Amounts in JSON have no naira sign or commas. Some payment services even send amounts in kobo, so check the service's developer page for what the number means."
+        "explain": "Read each line as \"name: value\". The status is paid, the amount is 25000, the currency is NGN (naira), and the items are a list of two things.",
+        "watchOut": "Amounts in JSON have no naira sign or commas. Some payment services send amounts in kobo instead of naira, so check the service's developer page for what the number means."
       },
       "glossary": [
         {
@@ -182,9 +182,9 @@
       "widgetData": {
         "paragraphs": [
           "After the status code, a reply usually carries data as JSON. Here is the reply Kemi's shop gets for one order. JSON is a list of names and values:\n- **Names** are on the left, in quotation marks, such as \"status\".\n- **Text values** are in quotation marks too, such as \"paid\".\n- **Numbers** have no quotation marks, such as 25000.\n- **Lists** sit inside square brackets [ ], with commas between the items.",
-          "Curly brackets { } hold the whole group together."
+          "Curly brackets { } hold the whole group together. In this reply, \"currency\": \"NGN\" means Nigerian naira, and the amount is in whole naira."
         ],
-        "svgIllustration": "<svg viewBox='0 0 380 170' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='28' y='10' width='324' height='150' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='48' y='40' font-size='14' text-anchor='start' fill='#334155'>{</text><text x='68' y='64' font-size='14' text-anchor='start' fill='#334155'>\"status\": \"paid\",</text><text x='68' y='88' font-size='14' text-anchor='start' fill='#334155'>\"amount\": 25000,</text><text x='68' y='112' font-size='14' text-anchor='start' fill='#334155'>\"items\": [\"Black shoes\", \"Socks\"]</text><text x='48' y='136' font-size='14' text-anchor='start' fill='#334155'>}</text></svg>"
+        "svgIllustration": "<svg viewBox='0 0 380 194' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='28' y='10' width='324' height='174' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='48' y='40' font-size='14' text-anchor='start' fill='#334155'>{</text><text x='68' y='64' font-size='14' text-anchor='start' fill='#334155'>\"status\": \"paid\",</text><text x='68' y='88' font-size='14' text-anchor='start' fill='#334155'>\"amount\": 25000,</text><text x='68' y='112' font-size='14' text-anchor='start' fill='#334155'>\"currency\": \"NGN\",</text><text x='68' y='136' font-size='14' text-anchor='start' fill='#334155'>\"items\": [\"Black shoes\", \"Socks\"]</text><text x='48' y='160' font-size='14' text-anchor='start' fill='#334155'>}</text></svg>"
       }
     },
     {
@@ -197,7 +197,7 @@
       },
       "glossary": [],
       "widgetData": {
-        "prompt": "Use the JSON reply from the last screen:",
+        "prompt": "The reply says: \"status\": \"paid\", \"amount\": 25000, \"currency\": \"NGN\", \"items\": [\"Black shoes\", \"Socks\"].",
         "template": "The reply says the customer paid {blank} naira.",
         "options": [
           "25000",
