@@ -96,7 +96,12 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
       : !introSeen && machine.currentIndex === 0 && !machine.isReviewing
         ? "intro"
         : "screen";
-  const viewKey = view === "screen" ? `screen-${machine.viewIndex}-${machine.currentScreen.id}` : view;
+  // "restoring" keeps focus where it is when the saved place arrives (see below)
+  const viewKey = machine.isRestoring
+    ? "restoring"
+    : view === "screen"
+      ? `screen-${machine.viewIndex}-${machine.currentScreen.id}`
+      : view;
 
   // On each view change, move focus to the new heading so keyboard and
   // screen-reader learners start at the top of it. Not on the first view of
@@ -105,7 +110,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
   useEffect(() => {
     const previous = shownKey.current;
     shownKey.current = viewKey;
-    if (previous === null || previous === viewKey) return;
+    if (previous === null || previous === "restoring" || previous === viewKey) return;
     // Without preventScroll the heading scrolls to the very top, under the sticky bar
     document.querySelector<HTMLElement>('h1[tabindex="-1"]')?.focus({ preventScroll: true });
     window.scrollTo(0, 0);

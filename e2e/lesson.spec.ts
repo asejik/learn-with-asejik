@@ -2,6 +2,7 @@ import { test, expect, type Page } from "@playwright/test";
 import { TITLES, answer, answerMultiSelectPartly, continueFromFeedback, feedback, openLesson, passClosingCards, playLastLesson, waitUntilSavedForOffline } from "./lessonSteps";
 
 const heading = (page: Page) => page.getByRole("heading", { level: 1 });
+const TITLES_LESSON_2 = "APIs Hiding in Your Day";
 
 test("catalog: buttons and links are at least 44px", async ({ page }) => {
   await page.goto("/");
@@ -147,6 +148,32 @@ test.describe("lesson player", () => {
     await expect(list.getByText("What you will learn")).toBeVisible();
     await list.getByRole("button", { name: "Back to lesson" }).click();
     await expect(heading(page)).toHaveText(TITLES[1]);
+  });
+
+  test("before scripts run, the opening card shows with Start waiting", async ({ browser }) => {
+    // What a slow phone shows first: the page's own HTML, before any script arrives
+    const context = await browser.newContext({ javaScriptEnabled: false });
+    const page = await context.newPage();
+    await page.goto("/courses/how-apis-work/02-apis-in-your-day");
+    await expect(heading(page)).toHaveText(TITLES_LESSON_2);
+    await expect(page.getByRole("button", { name: "Checking your place…" })).toBeDisabled();
+    await expect(page.getByText("Restoring your place")).toHaveCount(0);
+    await context.close();
+  });
+
+  test("if the phone's storage never answers, Start unlocks and says progress will not be saved", async ({ page }) => {
+    // Storage that stays locked: opening it never succeeds or fails
+    await page.addInitScript(() => {
+      IDBFactory.prototype.open = function () {
+        return {} as IDBOpenDBRequest;
+      };
+    });
+    await page.goto("/courses/how-apis-work/02-apis-in-your-day");
+    const start = page.getByRole("button", { name: "Start lesson" });
+    await expect(start).toBeEnabled({ timeout: 10_000 });
+    await expect(page.getByRole("alert").filter({ hasText: /could not be saved on this phone/ })).toBeVisible();
+    await start.click();
+    await expect(heading(page)).not.toHaveText(TITLES_LESSON_2);
   });
 
   test("the lessons list opens finished lessons and keeps later ones locked", async ({ page }) => {

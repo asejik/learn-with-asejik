@@ -45,7 +45,7 @@ button, a, input, select {
 }
 
 /* Appears by itself after a delay, with no script: if the page's scripts never
-   arrive, the server-rendered "Restoring" screen shows a way out. */
+   arrive, the server-rendered opening card (Start still waiting) shows a way out. */
 @keyframes reveal-late {
   to {
     opacity: 1;
