@@ -105,7 +105,7 @@ export const ReadingWidgetDataSchema = z.strictObject({
     })
     .optional(),
   audioClip: z
-    .object({
+    .strictObject({
       url: z.string().min(1),
       durationSeconds: z.number().optional(),
       label: z.string().optional(),
@@ -117,8 +117,9 @@ export const ReadingWidgetDataSchema = z.strictObject({
 // feedback panel heading gives the verdict. So they must not open with one.
 // A verdict is the word followed by punctuation ("Correct!", "Not quite:"),
 // so sentences like "Wrong credentials return 401" are still allowed.
+// Swipe cards show "True"/"False" as the verdict, so those count too.
 const VERDICT_OPENING =
-  /^\s*(correct|incorrect|exactly|wrong|spot\s+on|well\s+done|not\s+quite|that['’]s\s+right|that['’]s\s+wrong)\s*[!.,:;—–-]/i;
+  /^\s*(correct|incorrect|exactly|wrong|true|false|spot\s+on|well\s+done|not\s+quite|that['’]s\s+right|that['’]s\s+wrong)\s*[!.,:;—–-]/i;
 
 export const AnswerExplanationSchema = z
   .string()
@@ -198,7 +199,7 @@ export const SwipeCardSchema = z.strictObject({
   id: z.string().min(1),
   statement: z.string().min(1),
   isTrue: z.boolean(),
-  explanation: z.string().min(1),
+  explanation: AnswerExplanationSchema,
   // Shown with "Spot on" when the learner gets this card right
   bonusFact: z.string().min(1),
 });

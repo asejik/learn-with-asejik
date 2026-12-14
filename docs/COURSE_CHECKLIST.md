@@ -14,7 +14,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] Plain words. Any technical term is explained where it first appears.
 - [ ] No screen is long enough to feel like a wall of text. Split it in two if it is.
 - [ ] Every question has been read as a first-time learner would read it. The automated test only covers fill-in-the-blank answers.
-- [ ] No more than two question screens in a row without some teaching (new courses). Reading, diagram, scene and animation screens count as teaching.
+- [ ] No more than two question screens in a row without some teaching. Reading, diagram, scene and animation screens count as teaching. A test checks every lesson (lib/pacingContent.test.ts).
 - [ ] Questions are practice, not a test: the lesson says so, and the number of questions suits the amount of teaching.
 - [ ] Facts are checked. No statistic without a source. Check the free-plan limits of any tool or workflow the lesson shows (for example, whether the free plan allows the number of steps or the webhooks used), and keep simplified stories realistic about security (for example, a secret key never sits inside an app on a customer's phone).
 - [ ] Written for Nigerian learners first, readable anywhere: when naming a Nigerian body, code or number, add "or the equivalent in your country".
@@ -53,7 +53,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 ## Before publishing
 
 - [ ] Viewed at 375px and 1280px: no cut-off text, no sideways scrolling, and nothing touching or crossing an edge. Zoom in on every drawing and every moment of an animation.
-- [ ] A lesson stays under 200 KB, not counting optional media.
+- [ ] A lesson stays under 200 KB, not counting optional media. The build fails if a lesson file plus its animation files is over the limit.
 - [ ] Adding, removing or renaming a screen id restarts anyone part-way through that lesson. Decide this is acceptable. Reordering screens, or changing a screen's text while keeping its id, keeps their place (they finish in the old order).
 - [ ] Type check, lint, build and tests pass.
 - [ ] Do not promise learners something the app does not do. For example, a rating kept on the phone never reaches the owner.
