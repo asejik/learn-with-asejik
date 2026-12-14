@@ -121,7 +121,7 @@
     },
     {
       "id": "screen-3-swipe",
-      "title": "Good At, Bad At",
+      "title": "Chatbot Strengths: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
         "explain": "Decide whether each statement is true or false. Ask yourself whether the task is about language, where a rough draft helps, or about exact facts, where being wrong can hurt.",

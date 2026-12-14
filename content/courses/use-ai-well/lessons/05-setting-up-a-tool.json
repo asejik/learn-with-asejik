@@ -193,7 +193,7 @@
     },
     {
       "id": "l2-s6",
-      "title": "Safe Set-Up or Risky?",
+      "title": "Setting Up Safely: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
         "explain": "Decide whether each statement is true or false. For each one, ask who could see your chats or details as a result.",

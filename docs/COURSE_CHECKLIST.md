@@ -7,7 +7,6 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] Course content is drafted first (what the learner needs to know and be able to do).
 - [ ] Then the delivery is planned for this course: which screens and activities suit it. The standard format is the base, not a rigid template; adjust and be creative.
 - [ ] Every course keeps recaps.
-- [ ] The three existing courses were concept tests. They are to be expanded, using these steps.
 
 ## Teaching
 
@@ -17,7 +16,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] Every question has been read as a first-time learner would read it. The automated test only covers fill-in-the-blank answers.
 - [ ] No more than two question screens in a row without some teaching (new courses). Reading, diagram, scene and animation screens count as teaching.
 - [ ] Questions are practice, not a test: the lesson says so, and the number of questions suits the amount of teaching.
-- [ ] Facts are checked. No statistic without a source.
+- [ ] Facts are checked. No statistic without a source. Check the free-plan limits of any tool or workflow the lesson shows (for example, whether the free plan allows the number of steps or the webhooks used), and keep simplified stories realistic about security (for example, a secret key never sits inside an app on a customer's phone).
 - [ ] Written for Nigerian learners first, readable anywhere: when naming a Nigerian body, code or number, add "or the equivalent in your country".
 - [ ] Phone menus differ by model and version: name the setting (for example "Linked devices", "two-step verification"), not the taps to reach it.
 - [ ] A prompt the learner should try in a chatbot goes in the reading screen's `prompt` field (shown on a card with a Copy button), not in a paragraph, so nobody has to retype it on a phone. Use [brackets] for the parts the learner fills in.
@@ -28,6 +27,9 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] Feedback is written in full sentences that make sense on their own. No shorthand such as "You can still stop": say what can be stopped and how. Name the thing instead of writing "it" or "this" when the reader could be unsure.
 - [ ] When a reading paragraph lists three or more things (steps, signs, options), put each on its own line starting with "- ". Give labelled items a bold label: `- **Contact:** a call, text or friend request.` Only reading paragraphs support this; other fields stay plain text.
 - [ ] Explanations do not start with "True!" or "False!" where the screen already shows the verdict.
+- [ ] Every question screen stands on its own. It never says "from the last screen" or relies on text or data the learner can no longer see, because a missed question comes back later, after other screens.
+- [ ] A screen's title matches its answer buttons. No either/or title ("Safe or Risky?") above True/False buttons; use a topic title such as "Keys and Permissions: True or False?". A yes/no title is fine.
+- [ ] Wrong options sound plausible to someone who skipped the reading: on choice and chat screens, in fill-in-the-blank word banks and in swipe statements. No option is wrong just because it is silly.
 - [ ] No course-specific wording is written into the app's code. Headings, labels and tips either come from the lesson file or make sense for every course.
 
 ## Course details
@@ -52,6 +54,6 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 
 - [ ] Viewed at 375px and 1280px: no cut-off text, no sideways scrolling, and nothing touching or crossing an edge. Zoom in on every drawing and every moment of an animation.
 - [ ] A lesson stays under 200 KB, not counting optional media.
-- [ ] Adding, removing or reordering screens restarts anyone part-way through that lesson. Decide this is acceptable.
+- [ ] Adding, removing or renaming a screen id restarts anyone part-way through that lesson. Decide this is acceptable. Reordering screens, or changing a screen's text while keeping its id, keeps their place (they finish in the old order).
 - [ ] Type check, lint, build and tests pass.
 - [ ] Do not promise learners something the app does not do. For example, a rating kept on the phone never reaches the owner.
