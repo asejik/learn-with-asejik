@@ -199,8 +199,8 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
     >
       {/* 1. Top Navigation Bar */}
       <PlayerNavBar
-        totalScreens={machine.totalScreens}
-        currentIndex={machine.viewIndex}
+        totalScreens={machine.progress.total}
+        currentIndex={machine.progress.position - 1}
         onBack={machine.viewIndex > 0 ? machine.previousScreen : undefined}
         aiTutorLabel={machine.aiTutorLabel}
         onOpenAITutor={() => setIsAITutorOpen(true)}
@@ -259,7 +259,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
               {machine.isRetry && (
                 <span className="inline-flex items-center gap-1 text-xs font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">
                   <RotateCcw className="w-2.5 h-2.5" />
-                  <span>Second try: you missed this earlier</span>
+                  <span>Try again: you missed this earlier</span>
                 </span>
               )}
             </div>
@@ -278,6 +278,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
             onExplored={machine.showInfo}
             onCardFeedback={machine.showCardFeedback}
             isAnswered={isAnswered}
+            revealAnswer={machine.feedbackState.revealAnswer === true}
             onContinue={handleContinue}
           />
         </div>
@@ -294,6 +295,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
         continueLabel={machine.feedbackState.continueLabel}
         summary={machine.feedbackState.summary}
         detail={machine.feedbackState.detail}
+        revealAnswer={machine.feedbackState.revealAnswer === true}
       />
 
       {/* 4. AI Tutor Slide-Over Drawer */}

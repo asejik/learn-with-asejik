@@ -36,9 +36,11 @@ export function partialLessons(states: SavedLessonPosition[]): Record<string, Pa
   for (const s of states) {
     if (typeof s.positionSavedAt !== "number") continue;
     if (typeof s.completedAt === "number" && s.positionSavedAt <= s.completedAt) continue;
-    const total = s.sequence?.length ?? 0;
-    const index = s.currentScreenIndex ?? 0;
-    const fraction = total > 0 ? Math.min(0.95, Math.max(0, index / total)) : 0;
+    // Count the lesson's own screens, so a queued retry never lowers the share
+    const sequence = s.sequence ?? [];
+    const total = new Set(sequence).size;
+    const reached = new Set(sequence.slice(0, Math.max(0, s.currentScreenIndex ?? 0))).size;
+    const fraction = total > 0 ? Math.min(0.95, reached / total) : 0;
     out[s.lessonSlug] = { fraction, savedAt: s.positionSavedAt };
   }
   return out;

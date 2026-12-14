@@ -70,6 +70,14 @@ describe("courseProgress", () => {
       expect(last.a.fraction).toBeLessThan(1);
     });
 
+    it("a queued retry does not lower an open lesson's share", () => {
+      // Same place as above (3 of 6 screens reached), with two retries queued ahead
+      const withRetries = partialLessons([
+        { lessonSlug: "b", currentScreenIndex: 3, sequence: ["1", "2", "3", "4", "2", "5", "6", "2"], positionSavedAt: 200 },
+      ]);
+      expect(withRetries.b.fraction).toBe(0.5);
+    });
+
     it("a lesson opened on its first screen is started but at 0%", () => {
       const fresh = partialLessons([{ lessonSlug: "a", currentScreenIndex: 0, sequence: ["1", "2"], positionSavedAt: 1 }]);
       expect(coursePercent(course, [], fresh)).toBe(0);

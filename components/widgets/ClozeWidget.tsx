@@ -12,6 +12,7 @@ export default function ClozeWidget({
   data,
   onSubmitAnswer,
   isAnswered,
+  revealAnswer = false,
 }: BaseWidgetProps<ClozeData>) {
   const [selectedWord, setSelectedWord] = useState<string | null>(null);
 
@@ -57,6 +58,16 @@ export default function ClozeWidget({
           </React.Fragment>
         ))}
       </div>
+
+      {/* From the second miss, say the right word in full (icon and words, not colour alone) */}
+      {revealAnswer && (
+        <p className="flex items-center gap-2 rounded-2xl border-2 border-dashed border-emerald-600 bg-emerald-50 p-4 text-sm font-semibold text-emerald-800">
+          <CheckCircle2 aria-hidden="true" className="w-4 h-4 shrink-0" />
+          <span>
+            The right answer: <strong>{data.correctAnswer}</strong>
+          </span>
+        </p>
+      )}
 
       {/* Tapable Word Option Bank (min-h-tap >= 44px) */}
       <div className="space-y-2 pt-1">

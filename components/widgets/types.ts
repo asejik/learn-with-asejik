@@ -18,6 +18,8 @@ export interface BaseWidgetProps<T> {
     detail?: string;
   }) => void;
   isAnswered: boolean;
+  /** Set after a wrong answer on the second try or later: show the right answer */
+  revealAnswer?: boolean;
   onContinue?: () => void;
 }
 

@@ -286,6 +286,7 @@ export default function SwipeDeckWidget({
                 </p>
                 <p className="text-sm leading-relaxed text-slate-700">
                   You said {a.userAnswer ? "True" : "False"}.{" "}
+                  {!a.isCorrect && `The answer is ${a.userAnswer ? "False" : "True"}. `}
                   {a.explanation}
                 </p>
                 {a.isCorrect && (

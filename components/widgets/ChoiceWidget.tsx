@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { AlertTriangle, Check, CheckCircle2, HelpCircle } from "lucide-react";
+import { AlertTriangle, Check, CheckCircle2, CircleDashed, HelpCircle } from "lucide-react";
 import { BaseWidgetProps } from "./types";
 import { z } from "zod";
 import { ChoiceWidgetDataSchema } from "@/lib/schema";
@@ -13,6 +13,7 @@ export default function ChoiceWidget({
   data,
   onSubmitAnswer,
   isAnswered,
+  revealAnswer = false,
 }: BaseWidgetProps<ChoiceData>) {
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
 
@@ -75,7 +76,7 @@ export default function ChoiceWidget({
         {data.options.map((opt) => {
           const isSelected = selectedIds.includes(opt.id);
           // After Check, each pick says whether it was an answer (icon and words, not colour alone)
-          const mark = isAnswered ? markChoice(opt.id, data.correctOptionIds, selectedIds) : null;
+          const mark = isAnswered ? markChoice(opt.id, data.correctOptionIds, selectedIds, revealAnswer) : null;
 
           return (
             <button
@@ -89,6 +90,8 @@ export default function ChoiceWidget({
                   ? "bg-emerald-50 border-emerald-600 text-slate-900 shadow-pop-sm"
                   : mark === "wrong-pick"
                   ? "bg-amber-50 border-amber-600 text-slate-900 shadow-pop-sm"
+                  : mark === "missed"
+                  ? "bg-emerald-50 border-dashed border-emerald-600 text-slate-900 shadow-pop-sm"
                   : isSelected
                   ? "bg-brand-100 border-slate-900 text-slate-900 shadow-pop"
                   : "bg-white border-slate-900 text-slate-800 shadow-pop-sm hover:bg-brand-50"
@@ -99,11 +102,13 @@ export default function ChoiceWidget({
                 {mark && (
                   <span
                     className={`flex items-center gap-1.5 text-xs font-bold ${
-                      mark === "right-pick" ? "text-emerald-800" : "text-amber-800"
+                      mark === "wrong-pick" ? "text-amber-800" : "text-emerald-800"
                     }`}
                   >
                     {mark === "right-pick" ? (
                       <CheckCircle2 aria-hidden="true" className="w-4 h-4 shrink-0" />
+                    ) : mark === "missed" ? (
+                      <CircleDashed aria-hidden="true" className="w-4 h-4 shrink-0" />
                     ) : (
                       <AlertTriangle aria-hidden="true" className="w-4 h-4 shrink-0" />
                     )}

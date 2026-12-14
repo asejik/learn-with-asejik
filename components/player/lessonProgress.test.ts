@@ -1,5 +1,16 @@
 import { describe, it, expect, vi } from "vitest";
-import { isRetryAttempt, planRetry, readWithTimeout, restorePlayerPosition, retryLabel } from "./lessonProgress";
+import {
+  MAX_ATTEMPTS_PER_SCREEN,
+  attemptNumber,
+  isRetryAttempt,
+  lessonProgressPosition,
+  planRetry,
+  readWithTimeout,
+  restorePlayerPosition,
+  retryLabel,
+  shouldRevealAnswer,
+  shouldRevealInReview,
+} from "./lessonProgress";
 
 const SCREEN_IDS = ["s1", "s2", "s3", "s4", "s5"];
 
@@ -109,23 +120,89 @@ describe("planRetry", () => {
     });
   });
 
-  it("does not queue a question a second time, so the lesson always ends", () => {
-    const withRetry = [...LESSON, "s2"];
-    expect(planRetry(withRetry, 6, "s2")).toBeNull();
+  it("queues a missed retry again, until the question has had 4 tries", () => {
+    expect(MAX_ATTEMPTS_PER_SCREEN).toBe(4);
+    // s2 missed on its first try (index 1), then on its retry (index 5)
+    const second = ["s1", "s2", "s3", "s4", "s5", "s2", "s6"];
+    expect(planRetry(second, 5, "s2")).toEqual({
+      sequence: ["s1", "s2", "s3", "s4", "s5", "s2", "s6", "s2"],
+      screensBefore: 1,
+    });
+    // The fourth try missed: nothing more is queued
+    const fourth = [...LESSON, "s2", "s2", "s2"];
+    expect(planRetry(fourth, fourth.length - 1, "s2")).toBeNull();
   });
 
-  it("never grows an old saved sequence that already holds extra copies", () => {
-    const oldSave = [...LESSON, "s2", "s2", "s2"];
-    expect(planRetry(oldSave, 1, "s2")).toBeNull();
+  it("does not queue a second copy when one is already waiting (a reload while the feedback was open)", () => {
+    const queued = ["s1", "s2", "s3", "s4", "s5", "s2", "s6"];
+    expect(planRetry(queued, 1, "s2")).toEqual({ sequence: queued, screensBefore: 3, alreadyQueued: true });
+  });
+
+  it("never grows an old saved sequence that already holds the most copies", () => {
+    const oldSave = [...LESSON, "s2", "s2", "s2", "s2"];
     expect(planRetry(oldSave, oldSave.length - 1, "s2")).toBeNull();
   });
 
-  it("finishes even if every answer, first try and retry, is wrong", () => {
+  it("finishes even if every try of every question is wrong", () => {
     let sequence = [...LESSON];
     for (let index = 0; index < sequence.length; index++) {
       sequence = planRetry(sequence, index, sequence[index])?.sequence ?? sequence;
     }
-    expect(sequence).toHaveLength(LESSON.length * 2);
+    expect(sequence).toHaveLength(LESSON.length * MAX_ATTEMPTS_PER_SCREEN);
+  });
+
+  it("a last-screen question missed every time comes back next, up to its cap", () => {
+    let sequence = [...LESSON];
+    for (let index = LESSON.length - 1; index < sequence.length; index++) {
+      const plan = planRetry(sequence, index, "s6");
+      if (plan) expect(plan.screensBefore).toBe(0);
+      sequence = plan?.sequence ?? sequence;
+    }
+    expect(sequence).toHaveLength(LESSON.length + MAX_ATTEMPTS_PER_SCREEN - 1);
+  });
+});
+
+describe("attemptNumber and shouldRevealAnswer", () => {
+  const SEQ = ["s1", "s2", "s3", "s2", "s4", "s2"];
+
+  it("counts which try of its question each position is", () => {
+    expect(attemptNumber(SEQ, 1)).toBe(1);
+    expect(attemptNumber(SEQ, 3)).toBe(2);
+    expect(attemptNumber(SEQ, 5)).toBe(3);
+  });
+
+  it("shows the answer from the second miss, not the first", () => {
+    expect(shouldRevealAnswer(SEQ, 1)).toBe(false);
+    expect(shouldRevealAnswer(SEQ, 3)).toBe(true);
+    expect(shouldRevealAnswer(SEQ, 5)).toBe(true);
+  });
+});
+
+describe("shouldRevealInReview", () => {
+  it("does not spoil a first retry that is still to come", () => {
+    // s2 missed once (index 1), its retry waits at index 5; the learner is at index 3
+    const seq = ["s1", "s2", "s3", "s4", "s5", "s2", "s6"];
+    expect(shouldRevealInReview(seq, 3, "s2")).toBe(false);
+  });
+
+  it("shows the answer once the waiting try would show it, or when none is waiting", () => {
+    // Missed twice: the third try (index 7) will show the answer anyway
+    const twice = ["s1", "s2", "s3", "s4", "s5", "s2", "s6", "s2"];
+    expect(shouldRevealInReview(twice, 7, "s2")).toBe(true);
+    // Answered right on its retry: nothing waiting
+    const done = ["s1", "s2", "s3", "s4", "s5", "s2", "s6"];
+    expect(shouldRevealInReview(done, 6, "s2")).toBe(true);
+  });
+});
+
+describe("lessonProgressPosition", () => {
+  it("counts the lesson's own screens, so retries never move the bar back", () => {
+    const seq = ["s1", "s2", "s3", "s2", "s4", "s2"];
+    expect(lessonProgressPosition(seq, 0)).toEqual({ position: 1, total: 4 });
+    expect(lessonProgressPosition(seq, 2)).toEqual({ position: 3, total: 4 });
+    // On the retry of s2 the bar stays where it was
+    expect(lessonProgressPosition(seq, 3)).toEqual({ position: 3, total: 4 });
+    expect(lessonProgressPosition(seq, 5)).toEqual({ position: 4, total: 4 });
   });
 });
 

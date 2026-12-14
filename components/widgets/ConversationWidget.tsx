@@ -17,6 +17,7 @@ export default function ConversationWidget({
   onSubmitAnswer,
   onCardFeedback,
   isAnswered,
+  revealAnswer = false,
 }: BaseWidgetProps<ConversationWidgetData> & { onCardFeedback: CardFeedbackHandler }) {
   // Chosen reply ids, one per turn
   const [picks, setPicks] = useState<string[]>([]);
@@ -70,6 +71,8 @@ export default function ConversationWidget({
       <ol className="space-y-3" aria-live="polite">
         {data.turns.slice(0, turn + 1).map((t, i) => {
           const picked = t.replies.find((r) => r.id === picks[i]);
+          // From the second miss, show the best reply under each reply that was not
+          const best = revealAnswer && picked && !picked.isBest ? t.replies.find((r) => r.isBest) : undefined;
           return (
             <li key={t.id} ref={i === turn ? latest : undefined} className="space-y-3">
               <p className="mr-8 rounded-2xl rounded-tl-sm bg-surface-read p-4 text-base leading-relaxed text-slate-900">
@@ -77,6 +80,7 @@ export default function ConversationWidget({
                 {t.line}
               </p>
               {picked ? (
+                <>
                 <div
                   className={`ml-8 flex gap-2 rounded-2xl rounded-tr-sm border p-4 text-sm leading-relaxed ${
                     picked.isBest
@@ -91,6 +95,16 @@ export default function ConversationWidget({
                   )}
                   <span>{picked.text}</span>
                 </div>
+                {best && (
+                  <div className="ml-8 flex gap-2 rounded-2xl rounded-tr-sm border-2 border-dashed border-emerald-600 bg-emerald-50 p-4 text-sm leading-relaxed text-emerald-900">
+                    <CheckCircle2 className="mt-0.5 w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span>
+                      <span className="font-bold">Best reply: </span>
+                      {best.text}
+                    </span>
+                  </div>
+                )}
+                </>
               ) : (
                 !isAnswered && (
                   <div className="space-y-2.5" role="group" aria-labelledby={`reply-${t.id}`}>
