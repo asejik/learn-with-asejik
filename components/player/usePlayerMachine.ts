@@ -80,6 +80,8 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
         if (cancelled) return;
         if (read.timedOut) {
           restoreTimedOut.current = true;
+          // This visit will not save (it could overwrite a slow store), so say so
+          setStorageFailed(true);
           console.warn("[Player] Saved lesson progress did not load in time; starting fresh");
           return;
         }
@@ -97,6 +99,7 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
       .catch((err: unknown) => {
         const reason = err instanceof Error ? err.name : "UnknownError";
         console.warn(`[Player] Could not read saved lesson progress (${reason}); starting fresh`);
+        setStorageFailed(true);
       })
       .finally(() => {
         if (!cancelled) setIsRestoring(false);

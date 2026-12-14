@@ -61,15 +61,24 @@ function Bullets({ items, icon }: { items: string[]; icon: ReactNode }) {
   );
 }
 
-function PrimaryButton({ onClick, children }: { onClick: () => void; children: ReactNode }) {
+function PrimaryButton({
+  onClick,
+  children,
+  disabled = false,
+}: {
+  onClick: () => void;
+  children: ReactNode;
+  disabled?: boolean;
+}) {
   return (
     <button
       type="button"
       onClick={onClick}
-      className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-brand-400 hover:bg-brand-300 text-slate-900 font-bold text-sm transition flex items-center justify-center gap-2 border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
+      disabled={disabled}
+      className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-brand-400 hover:bg-brand-300 text-slate-900 font-bold text-sm transition flex items-center justify-center gap-2 border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm disabled:cursor-wait disabled:bg-slate-200 disabled:text-slate-600 disabled:border-slate-400 disabled:shadow-none disabled:translate-x-0 disabled:translate-y-0"
     >
       {children}
-      <ArrowRight className="w-4 h-4" />
+      {!disabled && <ArrowRight className="w-4 h-4" />}
     </button>
   );
 }
@@ -105,9 +114,22 @@ interface LessonIntroCardProps {
   lessonCount: string | null;
   onStart: () => void;
   onOpenLessons: () => void;
+  /** True while the learner's saved place is still being read: Start waits, so a tap cannot race the restore */
+  checkingPlace?: boolean;
+  /** Shown above Start, such as a storage warning */
+  notice?: ReactNode;
 }
 
-export function LessonIntroCard({ course, lesson, isFirstLesson, lessonCount, onStart, onOpenLessons }: LessonIntroCardProps) {
+export function LessonIntroCard({
+  course,
+  lesson,
+  isFirstLesson,
+  lessonCount,
+  onStart,
+  onOpenLessons,
+  checkingPlace = false,
+  notice,
+}: LessonIntroCardProps) {
   return (
     <Frame onOpenLessons={onOpenLessons}>
       {isFirstLesson && (
@@ -134,7 +156,25 @@ export function LessonIntroCard({ course, lesson, isFirstLesson, lessonCount, on
         <p className="text-[15px] sm:text-base leading-relaxed text-slate-700">{lesson.intro}</p>
       </section>
 
-      <PrimaryButton onClick={onStart}>Start lesson</PrimaryButton>
+      {notice}
+
+      <div className="space-y-3">
+        <PrimaryButton onClick={onStart} disabled={checkingPlace}>
+          {checkingPlace ? "Checking your place…" : "Start lesson"}
+        </PrimaryButton>
+        {checkingPlace && (
+          // Only appears if the place is still being checked after 8 seconds (see globals.css)
+          <div className="reveal-late space-y-2 text-center text-sm text-slate-600">
+            <p>Taking longer than usual. Check your connection, then reload.</p>
+            <a
+              href=""
+              className="inline-flex items-center justify-center min-h-tap px-5 rounded-xl bg-white text-slate-900 text-sm font-bold hover:bg-slate-100 transition border-2 border-slate-900"
+            >
+              Reload
+            </a>
+          </div>
+        )}
+      </div>
     </Frame>
   );
 }
