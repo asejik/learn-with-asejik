@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
-import { TITLES, answer, continueFromFeedback, feedback, openLesson, passClosingCards, playLastLesson, waitUntilSavedForOffline } from "./lessonSteps";
+import { TITLES, answer, answerMultiSelectPartly, continueFromFeedback, feedback, openLesson, passClosingCards, playLastLesson, waitUntilSavedForOffline } from "./lessonSteps";
 
 const heading = (page: Page) => page.getByRole("heading", { level: 1 });
 
@@ -401,6 +401,16 @@ test("an animation plays offline after it has been played once", async ({ page, 
   await expect(page.getByRole("button", { name: "Pause" })).toBeVisible();
   await expect(momentCaption(page)).toContainText("2 of 5.", { timeout: 6_000 });
   await context.setOffline(false);
+});
+
+test("a wrong multi-select answer marks each pick and counts what was found", async ({ page }) => {
+  await answerMultiSelectPartly(page);
+  await expect(feedback(page)).toContainText("Not quite right");
+  await expect(feedback(page)).toContainText("You found 1 of the 3 answers. 1 of your picks is not an answer.");
+  // Each pick says what it was, in words; lines not picked stay unmarked
+  await expect(page.getByRole("button", { name: /managed the administrative office/ })).toContainText("Right pick");
+  await expect(page.getByRole("button", { name: /filed records/ })).toContainText("Not one of the answers");
+  await expect(page.getByRole("button", { name: /built Excel reports/ })).not.toContainText(/Right pick|Not one of the answers/);
 });
 
 test.describe("prompt card", () => {

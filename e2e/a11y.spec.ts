@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { test, expect, type Page } from "@playwright/test";
-import { TITLES, answer, continueFromFeedback, openLesson, playLastLesson } from "./lessonSteps";
+import { TITLES, answer, answerMultiSelectPartly, continueFromFeedback, openLesson, playLastLesson } from "./lessonSteps";
 
 // Serious and critical WCAG A/AA problems fail the test
 async function scan(page: Page, label: string) {
@@ -15,6 +15,11 @@ async function scan(page: Page, label: string) {
     label
   ).toEqual([]);
 }
+
+test("a wrong multi-select answer with its marked picks", async ({ page }) => {
+  await answerMultiSelectPartly(page);
+  await scan(page, "multi-select marks");
+});
 
 test("catalog, privacy and course pages", async ({ page }) => {
   for (const url of ["/", "/privacy", "/courses/how-apis-work"]) {
