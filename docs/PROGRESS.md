@@ -633,3 +633,14 @@ Owner missed a question twice and could still end the lesson. Owner-approved cha
 - The retry badge says "Try again: you missed this earlier" (was "Second try").
 - VERIFIED: type check, lint, 320 unit tests (the 3 "comes back once" tests replaced by tests of the new rule, plus tests for the reveal, the reload guard and both percentages), build, browser tests: full run 79 of 80 (one timing failure in an unchanged desktop test), then the lesson and accessibility specs twice over at 375px and 1280px after the review fixes, 108 of 108; new browser test: miss, miss again with the answer shown, then right and the lesson ends. Each reveal (multi-select, chat, fill-in-the-blank, swipe) viewed in the built-in browser at 375px, fill-in-the-blank also at 1280px, no console errors. Independent review: 2 logic findings (review mode showed the answer early; a repeat miss at the same place did not show it) and 1 wording finding fixed.
 - UNVERIFIED: on a real Android phone.
+
+## 2026-12-14: How APIs Work review, part 1 (facts)
+
+Owner read-through report on How APIs Work; every claim checked against the lessons, the code and official docs (Paystack, Flutterwave, Zapier, Make), then re-checked by a second agent. Fixed:
+- Lesson 1: 401 means the key or login is "missing or wrong" (matches Lesson 4); its tutor note no longer says "not allowed in" (that is 403). 404's match answer no longer uses "endpoint" (taught in Lesson 3) and covers missing items; "500 Server Error" is now "500 Internal Server Error".
+- Lesson 2 drawing: the shop asks the payment service to "Start a ₦25,000 payment." instead of "Charge this card", since the shop never sees card details.
+- Lesson 3: Dayo's customer app no longer carries a secret key (anything in a phone app can be copied out). The header carries the customer's login token, explained on the Headers and Body screen; the tutor note says a shop's own secret keys stay on its server. The request drawing shows "Login token" and the body's curly brackets. Lesson 4's 401 chat turn and Lesson 5's tutor example follow.
+- Lesson 5: payment services give a public key (checkout page, safe to show) and a secret key (server only); the lesson is about the secret key. A leaked key: make a new one and switch the old one off at once (some dashboards ask when the old key should stop working). "Bank PIN" is now "password".
+- Lesson 6: free plans differ (Zapier: one trigger and one action, no webhooks; Make: longer flows, every step counts including the trigger), with no plan numbers; webhooks may be paid on some tools. The finish card says one trigger and one action works on every free plan.
+- Every screen id is unchanged, so nobody loses their place.
+- Not done, by agreement: skipping outline boxes in the label check (would weaken it), moving the 12px check (CI already enforces it), an orphan-file check (all Spot Scams files are real chapters), comma changes (no house rule).

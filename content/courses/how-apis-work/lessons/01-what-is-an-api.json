@@ -206,7 +206,7 @@
             "id": "node-response",
             "label": "3. Response",
             "title": "HTTP Response",
-            "definition": "The server sends back a status code, a short number that says what happened, usually with the data. 200 OK: it worked. 401 Unauthorized: the key or login is missing. 404 Not Found: what you asked for does not exist. 500 Server Error: the server itself failed.",
+            "definition": "The server sends back a status code, a short number that says what happened, usually with the data. 200 OK: it worked. 401 Unauthorized: the key or login is missing or wrong. 404 Not Found: what you asked for does not exist. 500 Internal Server Error: the server itself failed.",
             "bonusFact": "When a request fails, the response usually includes an error message that explains what went wrong."
           }
         ],
@@ -221,7 +221,7 @@
       "aiTutor": {
         "review": "Almost done. Match each standard status code with its real-world outcome to complete this tutorial. The first digit is a good clue: 2 means success, 4 means the request had a problem, and 5 means the server had one.",
         "example": "You open a page that has been removed and see 404. The server worked fine; it simply has nothing at that address.",
-        "watchOut": "401 and 404 can look alike on screen, but they mean different things. 401 means you are not allowed in, 404 means there is nothing there to open."
+        "watchOut": "401 and 404 can look alike on screen, but they mean different things. 401 means the service could not confirm who is asking, 404 means there is nothing there to open."
       },
       "glossary": [],
       "widgetData": {
@@ -235,20 +235,20 @@
           {
             "id": "p2",
             "left": "401 Unauthorized",
-            "right": "API key or user login is missing"
+            "right": "API key or user login is missing or wrong"
           },
           {
             "id": "p3",
             "left": "404 Not Found",
-            "right": "The requested endpoint does not exist"
+            "right": "What you asked for (the page or item) does not exist"
           },
           {
             "id": "p4",
-            "left": "500 Server Error",
+            "left": "500 Internal Server Error",
             "right": "The remote server crashed or failed internally"
           }
         ],
-        "explanation": "Standard status codes let developers see at once whether a request worked (200), was refused because the key or login was missing (401), asked for something that does not exist (404), or made the server fail (500).",
+        "explanation": "Standard status codes let developers see at once whether a request worked (200), was refused because the key or login was missing or wrong (401), asked for something that does not exist (404), or made the server fail (500).",
         "bonusFact": "Status codes are an agreed web standard, so apps built by different teams all understand a 404 in the same way."
       }
     }
