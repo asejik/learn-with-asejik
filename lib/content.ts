@@ -4,6 +4,18 @@ import { CourseSchema, LessonSchema, Course, Lesson } from "./schema";
 
 const COURSES_DIRECTORY = path.join(process.cwd(), "content", "courses");
 
+/** A lesson's own files (its JSON plus any animation JSON it carries) must stay under 200 KB (AGENTS.md) */
+export const LESSON_SIZE_LIMIT_BYTES = 200 * 1024;
+
+/** Fails the build when a lesson's files on disk are over the size limit */
+export function checkLessonSize(bytes: number, label: string): void {
+  if (bytes > LESSON_SIZE_LIMIT_BYTES) {
+    throw new Error(
+      `[Content Size Error] Lesson ${label} is ${(bytes / 1024).toFixed(1)} KB with its animations; the limit is ${LESSON_SIZE_LIMIT_BYTES / 1024} KB.`
+    );
+  }
+}
+
 /**
  * Reads and validates a course.json file by its slug.
  */
@@ -105,6 +117,7 @@ export function getAllCourses(): Course[] {
 function readLessonFile(courseSlug: string, lessonSlug: string): unknown {
   const lessonFilePath = path.join(COURSES_DIRECTORY, courseSlug, "lessons", `${lessonSlug}.json`);
   const json = JSON.parse(fs.readFileSync(lessonFilePath, "utf-8"));
+  let bytes = fs.statSync(lessonFilePath).size;
   for (const screen of Array.isArray(json?.screens) ? json.screens : []) {
     const name = screen?.widgetType === "animation" ? screen.widgetData?.animationFile : undefined;
     // Plain names only (the schema says the same), so a path cannot leave the folder
@@ -114,7 +127,9 @@ function readLessonFile(courseSlug: string, lessonSlug: string): unknown {
       throw new Error(`Animation file not found at: ${file} (lesson ${courseSlug}/${lessonSlug}, screen ${screen.id})`);
     }
     screen.widgetData.animation = JSON.parse(fs.readFileSync(file, "utf-8"));
+    bytes += fs.statSync(file).size;
   }
+  checkLessonSize(bytes, `${courseSlug}/${lessonSlug}`);
   return json;
 }
 

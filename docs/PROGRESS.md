@@ -661,3 +661,12 @@ Owner read-through report on How APIs Work; every claim checked against the less
 - Corrected the checklist: reordering screens or changing their text keeps a learner's place; only adding, removing or renaming a screen id restarts them (checked in lessonProgress.ts restorePlayerPosition).
 - The "three existing courses were concept tests" note moved out of the reusable checklist into docs/PROJECT_PLAN.md (Decision 6).
 - Nine swipe screens had either/or titles above True/False buttons; renamed to "<topic>: True or False?" (Spot Scams lessons 1, 3, 5 and 9; Use AI Tools Well lessons 1, 3, 4, 5 and 8). Titles only; screen ids unchanged.
+
+## 2026-12-15: How APIs Work review, part 4 (content checks)
+
+- Swipe card explanations may not open with a verdict such as "True!" or "False!" (the card already shows it); "true" and "false" join the shared verdict list, so the same applies to every answer explanation.
+- A reading screen's audio clip settings are checked as strictly as the rest (an unknown setting fails). Reading screens with no paragraphs stay allowed.
+- The drawing label check reads XML entities (&amp;, &lt;, &#8358;) as the characters they show, so they no longer cause false "label too wide" failures; nested-tag detection still runs on the raw text.
+- The build fails if a lesson file plus its animation files is over 200 KB (lib/content.ts checkLessonSize).
+- A test (lib/pacingContent.test.ts) checks every lesson has no more than two question screens in a row; the checklist rule now covers all courses. Use AI Tools Well lessons 1 and 2 had four in a row; reordered (no screen added or renamed, so saved places are kept), checked that no question moved ahead of what it needs: lesson 1 is now reading, swipe, match, animation, choice, fill-in; lesson 2 is reading, choice, swipe, diagram, match, fill-in.
+- Already covered, no change: lesson files missing from course.json already fail the build (checkCourseFiles); the 12px drawing text rule is enforced by lib/textSize.test.ts in CI.

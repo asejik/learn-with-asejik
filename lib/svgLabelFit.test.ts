@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { estimateTextWidth, findCrowdedShapes, findLabelOverflows } from "./svgLabelFit";
+import { decodeEntities, estimateTextWidth, findCrowdedShapes, findLabelOverflows } from "./svgLabelFit";
 
 // Widths measured in the browser on learn.asejik.com (Inter, SVG units),
 // 2026-11-22, in bold except "(Waiter)" (regular). Bold is the widest weight
@@ -83,6 +83,22 @@ describe("findLabelOverflows", () => {
 
   it("counts characters outside the table as full width", () => {
     expect(estimateTextWidth("é", 10)).toBe(10);
+  });
+
+  it("measures entities as the characters they show", () => {
+    expect(decodeEntities("Q&amp;A &lt;3 &quot;hi&quot; &#8358;5 &#x20A6;5 &unknown;")).toBe('Q&A <3 "hi" ₦5 ₦5 &unknown;');
+    // "&amp;" is one character wide, so this label fits; measured raw it would not
+    const label = svg(
+      "<rect x='10' y='30' width='60' height='40' stroke-width='2'/>" +
+        "<text x='40' y='55' font-size='12' text-anchor='middle'>Q&amp;A ok</text>"
+    );
+    expect(findLabelOverflows(label)).toEqual([]);
+    // A decoded &lt; is text, not a nested tag
+    const lessThan = svg(
+      "<rect x='10' y='30' width='60' height='40' stroke-width='2'/>" +
+        "<text x='40' y='55' font-size='12' text-anchor='middle'>1 &lt; 2</text>"
+    );
+    expect(findLabelOverflows(lessThan)).toEqual([]);
   });
 
   it("fails closed on markup it cannot measure", () => {

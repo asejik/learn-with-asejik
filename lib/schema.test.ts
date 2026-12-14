@@ -77,6 +77,18 @@ describe("content schema", () => {
     }
   });
 
+  it("rejects a swipe card explanation that opens with True or False", () => {
+    const swipeIndex = lesson.screens.findIndex((s: { widgetType: string }) => s.widgetType === "swipeDeck");
+    for (const verdict of ["True! ", "False. ", "true, "]) {
+      const screens = structuredClone(lesson.screens);
+      const card = screens[swipeIndex].widgetData.cards[0];
+      card.explanation = verdict + card.explanation;
+      const result = LessonSchema.safeParse({ ...lesson, screens });
+      expect(result.success).toBe(false);
+      expect(issueMessages(result).join(" ")).toContain("must not start with a verdict");
+    }
+  });
+
   it("allows explanations that merely contain or start near those words", () => {
     const clozeIndex = lesson.screens.findIndex((s: { widgetType: string }) => s.widgetType === "cloze");
     for (const text of [
@@ -84,6 +96,8 @@ describe("content schema", () => {
       "An API returns the correct data.",
       "Exactly how an API answers depends on the request.",
       "Wrong credentials return a 401 status.",
+      "Truthful answers come from checked sources.",
+      "False alarms still need checking.",
     ]) {
       const screens = structuredClone(lesson.screens);
       screens[clozeIndex].widgetData.explanation = text;
@@ -268,6 +282,13 @@ describe("prompt cards on reading screens", () => {
   it("accepts a plain prompt with brackets and line breaks, and no prompt at all", () => {
     expect(reading("Explain [topic] in simple words.\nThen quiz me with three questions.").success).toBe(true);
     expect(reading().success).toBe(true);
+  });
+
+  it("rejects an audio clip with an unknown setting", () => {
+    const withAudio = (audioClip: Record<string, unknown>) =>
+      ReadingWidgetDataSchema.safeParse({ paragraphs: ["Listen."], audioClip });
+    expect(withAudio({ url: "/audio/a.opus", label: "Hear it" }).success).toBe(true);
+    expect(withAudio({ url: "/audio/a.opus", autoplay: true }).success).toBe(false);
   });
 
   it("rejects an empty, overlong or formatted prompt", () => {

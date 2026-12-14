@@ -34,6 +34,19 @@ export function estimateTextWidth(text: string, fontSize: number): number {
 
 type Attributes = Record<string, string>;
 
+const NAMED_ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'" };
+
+/** Turns XML entities (&amp;, &#8358;, &#x20A6;) into the characters they show, so width is measured on the real text */
+export function decodeEntities(text: string): string {
+  return text.replace(/&(#x[0-9a-f]+|#[0-9]+|[a-z]+);/gi, (entity, body: string) => {
+    if (body[0] === "#") {
+      const code = body[1] === "x" || body[1] === "X" ? parseInt(body.slice(2), 16) : parseInt(body.slice(1), 10);
+      return Number.isFinite(code) && code <= 0x10ffff ? String.fromCodePoint(code) : entity;
+    }
+    return NAMED_ENTITIES[body.toLowerCase()] ?? entity;
+  });
+}
+
 function parseAttributes(source: string): Attributes {
   const attributes: Attributes = {};
   for (const match of Array.from(source.matchAll(/([a-zA-Z-]+)\s*=\s*(["'])(.*?)\2/g))) {
@@ -115,12 +128,14 @@ function readShapes(svg: string, problems: string[]): Shape[] {
 function readLabels(svg: string, problems: string[]): Label[] {
   const labels: Label[] = [];
   for (const match of Array.from(svg.matchAll(/<text\b([^>]*)>([\s\S]*?)<\/text>/g))) {
-    const content = match[2];
-    if (content.includes("<")) {
+    const raw = match[2];
+    // Checked on the raw text, so a decoded &lt; is not mistaken for a tag
+    if (raw.includes("<")) {
       // Fail closed: nested markup (e.g. <tspan>) can't be measured here.
-      problems.push(`Label "${content}" uses nested tags; use one <text> element per line.`);
+      problems.push(`Label "${raw}" uses nested tags; use one <text> element per line.`);
       continue;
     }
+    const content = decodeEntities(raw);
     const attributes = parseAttributes(match[1]);
     const x = numberAttribute(attributes, "x", 0);
     const y = numberAttribute(attributes, "y", 0);

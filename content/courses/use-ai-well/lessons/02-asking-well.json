@@ -58,57 +58,6 @@
       }
     },
     {
-      "id": "screen-2-diagram",
-      "title": "Context, Goal, Format",
-      "widgetType": "diagramExplorer",
-      "aiTutor": {
-        "explain": "Tap each part. A good prompt can be one short paragraph with all three. You do not need fancy words; plain language that says what matters is enough.",
-        "example": "\"I sell phone accessories at a market stall (context). Write three friendly WhatsApp status lines about a weekend discount (goal). Keep each under 20 words (format).\"",
-        "watchOut": "Do not put private details in the context, such as an ID number or a home address. You can say \"a customer\" instead of the customer's name.",
-        "tryThis": "Rewrite one of your own vague requests with all three parts.",
-        "walkThrough": {
-          "title": "Improving a prompt, one part at a time",
-          "steps": [
-            "Start: \"Write something about my shop.\" The chatbot has to guess everything.",
-            "Add context: \"I sell phone accessories at a market stall.\" Now it knows who you are.",
-            "Add a goal: \"Write three friendly WhatsApp status lines about a weekend discount.\" Now it knows the job.",
-            "Add a format: \"Keep each one under 20 words.\" Now it knows the shape.",
-            "Send it. If one line is not right, reply with a change such as \"make the second one funnier\"."
-          ]
-        }
-      },
-      "glossary": [],
-      "widgetData": {
-        "instruction": "Tap each part of a good prompt:",
-        "diagramSvg": "<svg viewBox='0 0 380 120' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><g data-node='node-context'><rect x='10' y='30' width='100' height='60' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='60' y='65' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>Context</text></g><g data-node='node-goal'><rect x='140' y='30' width='100' height='60' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='65' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>Goal</text></g><g data-node='node-format'><rect x='270' y='30' width='100' height='60' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='320' y='65' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>Format</text></g></svg>",
-        "nodes": [
-          {
-            "id": "node-context",
-            "label": "Context",
-            "title": "Context: who and why",
-            "definition": "Say who you are, who the answer is for, and what the situation is. Example: \"I run a small tailoring shop and want to reply to a customer whose order is late.\"",
-            "bonusFact": "Never put private details in your context that you would not want stored. Lesson 4 of this course explains why."
-          },
-          {
-            "id": "node-goal",
-            "label": "Goal",
-            "title": "Goal: what you want",
-            "definition": "State the job clearly. \"Write a polite apology and offer a new delivery day\" is a goal. \"Help me with a message\" is not.",
-            "bonusFact": "One clear goal per prompt usually works better than three tangled ones."
-          },
-          {
-            "id": "node-format",
-            "label": "Format",
-            "title": "Format: how it should look",
-            "definition": "Say the length, tone and shape you want. For example: \"Under 80 words, friendly, in plain English, as a text message.\"",
-            "bonusFact": "If the first answer is not right, send a follow-up message that says what to change. Follow-up messages are a normal part of using a chatbot."
-          }
-        ],
-        "completionMessage": "You have now seen the three parts of a good prompt: context, goal and format.",
-        "completionBonusFact": "Treat the first reply as a draft and improve it with follow-up messages. Asking again is not a failure; it is how the tool is meant to be used."
-      }
-    },
-    {
       "id": "screen-3-choice",
       "title": "Pick the Stronger Prompt",
       "widgetType": "choice",
@@ -182,6 +131,57 @@
             "bonusFact": "Use placeholders like [Name], then fill in the real details yourself afterwards."
           }
         ]
+      }
+    },
+    {
+      "id": "screen-2-diagram",
+      "title": "Context, Goal, Format",
+      "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Tap each part. A good prompt can be one short paragraph with all three. You do not need fancy words; plain language that says what matters is enough.",
+        "example": "\"I sell phone accessories at a market stall (context). Write three friendly WhatsApp status lines about a weekend discount (goal). Keep each under 20 words (format).\"",
+        "watchOut": "Do not put private details in the context, such as an ID number or a home address. You can say \"a customer\" instead of the customer's name.",
+        "tryThis": "Rewrite one of your own vague requests with all three parts.",
+        "walkThrough": {
+          "title": "Improving a prompt, one part at a time",
+          "steps": [
+            "Start: \"Write something about my shop.\" The chatbot has to guess everything.",
+            "Add context: \"I sell phone accessories at a market stall.\" Now it knows who you are.",
+            "Add a goal: \"Write three friendly WhatsApp status lines about a weekend discount.\" Now it knows the job.",
+            "Add a format: \"Keep each one under 20 words.\" Now it knows the shape.",
+            "Send it. If one line is not right, reply with a change such as \"make the second one funnier\"."
+          ]
+        }
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap each part of a good prompt:",
+        "diagramSvg": "<svg viewBox='0 0 380 120' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><g data-node='node-context'><rect x='10' y='30' width='100' height='60' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='60' y='65' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>Context</text></g><g data-node='node-goal'><rect x='140' y='30' width='100' height='60' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='65' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>Goal</text></g><g data-node='node-format'><rect x='270' y='30' width='100' height='60' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='320' y='65' font-size='14' text-anchor='middle' fill='#15803d' font-weight='bold'>Format</text></g></svg>",
+        "nodes": [
+          {
+            "id": "node-context",
+            "label": "Context",
+            "title": "Context: who and why",
+            "definition": "Say who you are, who the answer is for, and what the situation is. Example: \"I run a small tailoring shop and want to reply to a customer whose order is late.\"",
+            "bonusFact": "Never put private details in your context that you would not want stored. Lesson 4 of this course explains why."
+          },
+          {
+            "id": "node-goal",
+            "label": "Goal",
+            "title": "Goal: what you want",
+            "definition": "State the job clearly. \"Write a polite apology and offer a new delivery day\" is a goal. \"Help me with a message\" is not.",
+            "bonusFact": "One clear goal per prompt usually works better than three tangled ones."
+          },
+          {
+            "id": "node-format",
+            "label": "Format",
+            "title": "Format: how it should look",
+            "definition": "Say the length, tone and shape you want. For example: \"Under 80 words, friendly, in plain English, as a text message.\"",
+            "bonusFact": "If the first answer is not right, send a follow-up message that says what to change. Follow-up messages are a normal part of using a chatbot."
+          }
+        ],
+        "completionMessage": "You have now seen the three parts of a good prompt: context, goal and format.",
+        "completionBonusFact": "Treat the first reply as a draft and improve it with follow-up messages. Asking again is not a failure; it is how the tool is meant to be used."
       }
     },
     {
