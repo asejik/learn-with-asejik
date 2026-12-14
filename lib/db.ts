@@ -42,6 +42,37 @@ const inMemoryFallback = {
 
 let dbPromise: Promise<IDBPDatabase> | null = null;
 
+/** How long opening storage may take before it counts as failed */
+export const DB_OPEN_TIMEOUT_MS = 5000;
+
+/**
+ * Opening storage can stay "blocked" without ever failing (another tab holds
+ * an old version open), which would leave every save waiting forever with no
+ * warning. Give up after `ms`; a connection that opens later is closed.
+ */
+export function openWithTimeout<T extends { close(): void }>(opening: Promise<T>, ms: number): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    let timedOut = false;
+    const timer = setTimeout(() => {
+      timedOut = true;
+      const error = new Error("Storage did not open in time");
+      error.name = "TimeoutError";
+      reject(error);
+    }, ms);
+    opening.then(
+      (db) => {
+        clearTimeout(timer);
+        if (timedOut) db.close();
+        else resolve(db);
+      },
+      (err: unknown) => {
+        clearTimeout(timer);
+        reject(err);
+      }
+    );
+  });
+}
+
 function getDb(): Promise<IDBPDatabase> | null {
   if (typeof window === "undefined") {
     return null;
@@ -52,7 +83,7 @@ function getDb(): Promise<IDBPDatabase> | null {
   }
 
   if (!dbPromise) {
-    dbPromise = openDB(DB_NAME, DB_VERSION, {
+    const opening = openDB(DB_NAME, DB_VERSION, {
       upgrade(db) {
         if (!db.objectStoreNames.contains("user_profile")) {
           db.createObjectStore("user_profile");
@@ -64,7 +95,8 @@ function getDb(): Promise<IDBPDatabase> | null {
           db.createObjectStore("lesson_state", { keyPath: "key" });
         }
       },
-    }).catch((err) => {
+    });
+    dbPromise = openWithTimeout(opening, DB_OPEN_TIMEOUT_MS).catch((err) => {
       // In case IndexedDB is blocked or quota exceeded, reset promise and use fallback
       console.warn("IndexedDB unavailable, falling back to in-memory session state:", err);
       dbPromise = null;

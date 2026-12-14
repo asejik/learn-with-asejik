@@ -83,8 +83,10 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
 
   // Which view is showing; each one has a single h1
   const isLastLesson = nextLesson(course, lesson.slug) === null;
+  // While the saved place is read, the opening card shows (with Start waiting),
+  // so the page has real content from the first paint, even before scripts run
   const view = machine.isRestoring
-    ? "restoring"
+    ? "intro"
     : machine.isLessonComplete
       ? !recapSeen
         ? "recap"
@@ -94,7 +96,12 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
       : !introSeen && machine.currentIndex === 0 && !machine.isReviewing
         ? "intro"
         : "screen";
-  const viewKey = view === "screen" ? `screen-${machine.viewIndex}-${machine.currentScreen.id}` : view;
+  // "restoring" keeps focus where it is when the saved place arrives (see below)
+  const viewKey = machine.isRestoring
+    ? "restoring"
+    : view === "screen"
+      ? `screen-${machine.viewIndex}-${machine.currentScreen.id}`
+      : view;
 
   // On each view change, move focus to the new heading so keyboard and
   // screen-reader learners start at the top of it. Not on the first view of
@@ -108,27 +115,6 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
     document.querySelector<HTMLElement>('h1[tabindex="-1"]')?.focus({ preventScroll: true });
     window.scrollTo(0, 0);
   }, [viewKey]);
-
-  // Wait for saved progress before showing a screen, so screen 1 doesn't flash
-  if (view === "restoring") {
-    return (
-      <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center gap-2 px-4 text-center">
-        <p role="status" className="text-sm font-semibold text-slate-500">
-          Restoring your place…
-        </p>
-        {/* Only appears if this screen is still up after 8 seconds (see globals.css) */}
-        <div className="reveal-late text-sm text-slate-600">
-          <p>Taking longer than usual. Check your connection, then reload.</p>
-          <a
-            href=""
-            className="mt-2 inline-flex items-center justify-center min-h-tap px-5 rounded-xl bg-brand-400 text-slate-900 text-sm font-bold hover:bg-brand-300 transition border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
-          >
-            Reload
-          </a>
-        </div>
-      </div>
-    );
-  }
 
   if (view === "recap") {
     return (
@@ -177,6 +163,8 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
           lessonCount={lessonCount}
           onStart={() => setIntroSeen(true)}
           onOpenLessons={openLessons}
+          checkingPlace={machine.isRestoring}
+          notice={machine.storageFailed ? <StorageWarning /> : undefined}
         />
         {lessonsDrawer}
       </>
