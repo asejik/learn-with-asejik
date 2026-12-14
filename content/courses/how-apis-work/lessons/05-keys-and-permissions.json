@@ -82,7 +82,7 @@
     },
     {
       "id": "l5-s4",
-      "title": "Safe or Risky?",
+      "title": "Keys and Permissions: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
         "explain": "For each card, ask: who could use this key or permission, and what could they do with it?"

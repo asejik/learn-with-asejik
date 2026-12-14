@@ -12,7 +12,7 @@ async function titleOf(courseSlug: string, lessonSlug: string) {
 describe("lesson page title", () => {
   it("is the lesson title, without the site name", async () => {
     const title = await titleOf("how-apis-work", "01-what-is-an-api");
-    expect(title).toBe("Understanding APIs & Data Exchange");
+    expect(title).toBe("What Is an API?");
     expect(String(title)).not.toContain(siteConfig.name);
   });
 

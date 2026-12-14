@@ -139,7 +139,7 @@
       "widgetType": "choice",
       "aiTutor": {
         "review": "Start with the trigger. What has to happen before anything else can run?",
-        "watchOut": "No tool needs Kemi's bank password. Services connect with keys and permissions she can remove at any time."
+        "watchOut": "The tool cannot act before it hears about the payment. The webhook is what tells it, so the webhook comes before the row and the email."
       },
       "glossary": [],
       "widgetData": {
@@ -156,7 +156,7 @@
           },
           {
             "id": "opt-3",
-            "text": "The no-code tool asks the bank for Kemi's password, then adds a row to the sales sheet."
+            "text": "The customer pays, the no-code tool adds a row and emails Kemi, then the payment service sends a webhook."
           }
         ],
         "correctOptionIds": [
