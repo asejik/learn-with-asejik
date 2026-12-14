@@ -35,6 +35,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] Topic tags describe this course. Read each one aloud against the title.
 - [ ] The summary is 140 characters or fewer.
 - [ ] The time estimate matches how long the course really takes.
+- [ ] Course text speaks only to the learner about the subject. Never mention how or why the course was made: no "pilot learners asked for this", "by popular request", feedback, the platform's plans or its owner.
 
 ## Visuals and media
 
