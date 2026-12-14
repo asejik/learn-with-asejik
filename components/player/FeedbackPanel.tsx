@@ -19,6 +19,8 @@ interface FeedbackPanelProps {
   summary?: PracticeSummary;
   /** One line on what this answer got right and wrong, e.g. which picks were answers */
   detail?: string;
+  /** The widget now shows the right answer (second miss or later) */
+  revealAnswer?: boolean;
 }
 
 export function FeedbackPanel({
@@ -31,6 +33,7 @@ export function FeedbackPanel({
   continueLabel,
   summary,
   detail,
+  revealAnswer = false,
 }: FeedbackPanelProps) {
   // Move focus to Continue when feedback opens, so Enter moves on; the
   // explanation is still read out through the live region
@@ -108,13 +111,20 @@ export function FeedbackPanel({
 
         {isIncorrect && (
           <p className="text-sm font-semibold">
+            {summary ? "You have finished this practice." : "A wrong answer is part of learning."}{" "}
+            {revealAnswer &&
+              (summary ? "The right answers are now shown on the screen. " : "The right answer is now shown on the screen. ")}
             {summary
               ? retryLabel
-                ? "You have finished this practice. It will come back shortly, so you can try the ones you missed again."
-                : "You have finished this practice. The results for each step are on the screen."
+                ? "It will come back shortly, so you can try the ones you missed again."
+                : revealAnswer
+                  ? ""
+                  : "The results for each step are on the screen."
               : retryLabel
-                ? "A wrong answer is part of learning. This question will come back shortly, so you can try it again."
-                : "A wrong answer is part of learning. The explanation below shows why."}
+                ? "This question will come back shortly, so you can try it again."
+                : revealAnswer
+                  ? ""
+                  : "The explanation below shows why."}
           </p>
         )}
 

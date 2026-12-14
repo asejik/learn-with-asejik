@@ -1,17 +1,28 @@
 // How each option of a choice question is marked once the learner taps Check.
 // Course-agnostic: the wording must make sense for any question.
 
-/** right-pick: picked and an answer; wrong-pick: picked but not an answer */
-export type ChoiceMark = "right-pick" | "wrong-pick" | null;
+/**
+ * right-pick: picked and an answer; wrong-pick: picked but not an answer;
+ * missed: an answer not picked, marked only when the answer is shown
+ * (second miss or later), so a first retry is still a real try.
+ */
+export type ChoiceMark = "right-pick" | "wrong-pick" | "missed" | null;
 
-export function markChoice(optionId: string, correctIds: string[], selectedIds: string[]): ChoiceMark {
-  if (!selectedIds.includes(optionId)) return null;
-  return correctIds.includes(optionId) ? "right-pick" : "wrong-pick";
+export function markChoice(
+  optionId: string,
+  correctIds: string[],
+  selectedIds: string[],
+  revealAnswer = false
+): ChoiceMark {
+  const isAnswer = correctIds.includes(optionId);
+  if (!selectedIds.includes(optionId)) return revealAnswer && isAnswer ? "missed" : null;
+  return isAnswer ? "right-pick" : "wrong-pick";
 }
 
 /** Label shown inside a marked option, so the mark never relies on colour alone */
 export function choiceMarkLabel(mark: Exclude<ChoiceMark, null>, isMultiSelect: boolean): string {
   if (mark === "right-pick") return "Right pick";
+  if (mark === "missed") return isMultiSelect ? "Missed: one of the answers" : "The right answer";
   return isMultiSelect ? "Not one of the answers" : "Not the answer";
 }
 

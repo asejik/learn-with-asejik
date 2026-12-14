@@ -63,12 +63,14 @@ export function restorePlayerPosition(
 }
 
 /**
- * Active-recall retry rules. A wrongly answered question comes back once,
- * three screens later (or at the end if fewer remain). A question that was
- * already retried is not queued again, so every lesson can be finished.
+ * Active-recall retry rules. A wrongly answered question comes back three
+ * screens later (or at the end if fewer remain), until it is answered right
+ * or has been tried MAX_ATTEMPTS_PER_SCREEN times. From the second miss the
+ * answer is shown (see shouldRevealAnswer), so the next try can always be
+ * passed; the cap still guarantees every lesson can be finished (OWN-01).
  */
 export const RETRY_GAP_SCREENS = 3;
-export const MAX_ATTEMPTS_PER_SCREEN = 2;
+export const MAX_ATTEMPTS_PER_SCREEN = 4;
 
 export interface RetryPlan {
   /** The screen order with the retry inserted */
@@ -82,6 +84,10 @@ export function planRetry(
   currentIndex: number,
   screenId: string
 ): RetryPlan | null {
+  // Already queued ahead (a reload while the feedback was open): keep that copy
+  const queued = sequence.indexOf(screenId, currentIndex + 1);
+  if (queued !== -1) return { sequence, screensBefore: queued - currentIndex - 1 };
+
   const timesScheduled = sequence.filter((id) => id === screenId).length;
   if (timesScheduled >= MAX_ATTEMPTS_PER_SCREEN) return null;
 
@@ -100,6 +106,28 @@ export function retryLabel(screensBefore: number): string {
 /** True when the screen at this position is a retry, not the first attempt. */
 export function isRetryAttempt(sequence: string[], index: number): boolean {
   return index > sequence.indexOf(sequence[index]);
+}
+
+/** Which try of its question the screen at this position is: 1 for the first. */
+export function attemptNumber(sequence: string[], index: number): number {
+  return sequence.slice(0, index + 1).filter((id) => id === sequence[index]).length;
+}
+
+/** A wrong answer on the second try or later shows the right answer. */
+export function shouldRevealAnswer(sequence: string[], index: number): boolean {
+  return attemptNumber(sequence, index) >= 2;
+}
+
+/**
+ * Progress through the lesson's own screens, not its retries: how many
+ * different screens have been reached up to this position (1-based), and
+ * how many screens the lesson has. Retries never move the bar backwards.
+ */
+export function lessonProgressPosition(sequence: string[], index: number): { position: number; total: number } {
+  return {
+    position: new Set(sequence.slice(0, index + 1)).size,
+    total: new Set(sequence).size,
+  };
 }
 
 /** How long to wait for saved progress before starting the lesson fresh. */

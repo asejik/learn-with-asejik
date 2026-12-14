@@ -86,25 +86,40 @@ test.describe("lesson player", () => {
     await expect(page.getByText("Practice", { exact: true })).toBeVisible();
   });
 
-  test("a wrong answer comes back once and the lesson still finishes", async ({ page }) => {
-    test.setTimeout(60_000); // a whole lesson walk, slower on a busy machine
+  test("a wrong answer comes back until right, shows the answer from the second miss, and the lesson finishes", async ({ page }) => {
+    test.setTimeout(90_000); // a whole lesson walk with two retries, slower on a busy machine
+    const progress = page.getByRole("progressbar", { name: "Lesson progress" });
     await openLesson(page);
-    await answer(page, 0);
-    await answer(page, 1);
-    await answer(page, 2, false);
+    for (let i = 0; i <= 2; i++) {
+      await answer(page, i);
+      if (i === 2) await continueFromFeedback(page);
+    }
+    // First miss: the pick is marked, the right answer is not shown yet
+    await expect(heading(page)).toHaveText(TITLES[3]);
+    await answer(page, 3, false);
+    await expect(feedback(page)).toContainText("This question will come back shortly");
+    await expect(feedback(page)).not.toContainText("The right answer is now shown");
+    await expect(page.getByText("The right answer", { exact: true })).toHaveCount(0);
     await continueFromFeedback(page);
-    for (let i = 3; i <= 5; i++) {
+    for (let i = 4; i <= 6; i++) {
       await expect(heading(page)).toHaveText(TITLES[i]);
       await answer(page, i);
       await continueFromFeedback(page);
     }
-    // Three screens later the same question returns as a retry
-    await expect(heading(page)).toHaveText(TITLES[2]);
-    await expect(page.getByText("Second try: you missed this earlier")).toBeVisible();
-    await answer(page, 2);
+    // Second miss on the retry: the right answer is shown and the question comes back next
+    await expect(heading(page)).toHaveText(TITLES[3]);
+    await expect(page.getByText("Try again: you missed this earlier")).toBeVisible();
+    await answer(page, 3, false);
+    await expect(feedback(page)).toContainText("The right answer is now shown on the screen.");
+    await expect(feedback(page)).toContainText("Comes back next");
+    await expect(page.getByRole("button", { name: /^The app sends/ })).toContainText("The right answer");
+    // Retries never move the progress bar back or add steps to it
+    await expect(progress).toHaveAttribute("aria-valuemax", String(TITLES.length));
     await continueFromFeedback(page);
-    await expect(heading(page)).toHaveText(TITLES[6]);
-    await answer(page, 6);
+    // Third try, answered right: the lesson finishes
+    await expect(heading(page)).toHaveText(TITLES[3]);
+    await answer(page, 3);
+    await expect(progress).toHaveAttribute("aria-valuenow", String(TITLES.length));
     await continueFromFeedback(page);
     await passClosingCards(page);
     await expect(page.getByRole("heading", { name: /Join the pilot/ })).toBeVisible();

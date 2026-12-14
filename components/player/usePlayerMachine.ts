@@ -7,9 +7,11 @@ import { saveCourseProgress, saveLessonState, getLessonState } from "@/lib/db";
 import {
   RESTORE_TIMEOUT_MS,
   isRetryAttempt,
+  lessonProgressPosition,
   planRetry,
   readWithTimeout,
   restorePlayerPosition,
+  shouldRevealAnswer,
 } from "./lessonProgress";
 
 const STORAGE_KEY_PROGRESS = "asejik_course_progress_v1";
@@ -27,6 +29,8 @@ export interface FeedbackState {
   summary?: PracticeSummary;
   /** One line on what this answer got right and wrong */
   detail?: string;
+  /** A wrong answer on the second try or later: the widget shows the right answer */
+  revealAnswer?: boolean;
 }
 
 export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLessons: number) {
@@ -171,6 +175,8 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
           retryAfterScreens: null,
           summary,
           detail,
+          // Looking back has no retry, so a wrong answer shows the right one
+          revealAnswer: !isCorrect,
         });
         return;
       }
@@ -185,8 +191,9 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
           detail,
         });
       } else {
-        // Active recall: the question comes back once (see planRetry)
+        // Active recall: the question comes back until right, up to its cap (see planRetry)
         const screenToRetry = currentScreen.id;
+        const revealAnswer = shouldRevealAnswer(sequence, currentIndex);
         const retry = planRetry(sequence, currentIndex, screenToRetry);
         if (retry) {
           setSequence(retry.sequence);
@@ -198,12 +205,13 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
           explanation:
             explanation ||
             (retry
-              ? "This question will come back for one more try."
+              ? "This question will come back shortly."
               : "Take a moment to review this concept, then continue."),
           bonusFact,
           retryAfterScreens: retry ? retry.screensBefore : null,
           summary,
           detail,
+          revealAnswer,
         });
       }
     },
@@ -339,6 +347,8 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
     viewIndex,
     isReviewing,
     totalScreens: sequence.length,
+    /** For the progress bar: the lesson's own screens, so retries never move it back */
+    progress: lessonProgressPosition(sequence, viewIndex),
     currentScreen,
     aiTutorLabel,
     isGated,

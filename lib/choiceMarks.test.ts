@@ -12,6 +12,15 @@ describe("markChoice", () => {
     expect(markChoice("opt-1", CORRECT, picked)).toBeNull();
     expect(markChoice("opt-4", CORRECT, picked)).toBeNull();
   });
+
+  it("marks missed answers only when the answer is shown", () => {
+    const picked = ["opt-2", "opt-3"];
+    expect(markChoice("opt-1", CORRECT, picked, true)).toBe("missed");
+    expect(markChoice("opt-5", CORRECT, picked, true)).toBe("missed");
+    expect(markChoice("opt-4", CORRECT, picked, true)).toBeNull();
+    expect(markChoice("opt-3", CORRECT, picked, true)).toBe("right-pick");
+    expect(markChoice("opt-2", CORRECT, picked, true)).toBe("wrong-pick");
+  });
 });
 
 describe("choiceMarkLabel", () => {
@@ -19,6 +28,8 @@ describe("choiceMarkLabel", () => {
     expect(choiceMarkLabel("right-pick", true)).toBe("Right pick");
     expect(choiceMarkLabel("wrong-pick", true)).toBe("Not one of the answers");
     expect(choiceMarkLabel("wrong-pick", false)).toBe("Not the answer");
+    expect(choiceMarkLabel("missed", true)).toBe("Missed: one of the answers");
+    expect(choiceMarkLabel("missed", false)).toBe("The right answer");
   });
 });
 
