@@ -81,8 +81,8 @@
       "widgetData": {
         "paragraphs": [
           "No-code tools such as Zapier and Make connect services through their APIs. You choose the trigger and the actions from menus, sign in to each service, and the tool sends the requests for you.",
-          "Both have free plans with a monthly limit on how many steps run, and paid plans for more. Plans change, so check the tool's pricing page before you build.",
-          "Before you build, check that the tool supports every service in your flow. If a service is missing, the tool may still accept its webhooks."
+          "Their free plans differ. Zapier's free plan runs one trigger and one action in each flow and does not include webhooks. Make's free plan allows longer flows, and every step counts towards its monthly limit, including the trigger. Plans change, so check the tool's pricing page before you build a flow like Kemi's.",
+          "Before you build, check that the tool supports every service in your flow. If a service is missing, the tool may still accept its webhooks, though some tools keep webhooks for paid plans."
         ]
       }
     },

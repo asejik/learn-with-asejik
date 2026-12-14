@@ -24,7 +24,7 @@
       "An API is a controlled doorway between systems, with a contract that says what you may ask for and what you get back.",
       "A request has an address, a method, headers and often a body.",
       "The first digit of a status code tells you which side should act, and JSON carries the data as names and values.",
-      "An API key is a password: keep it secret, and make a new one at once if it leaks.",
+      "A secret API key is a password: keep it secret, and if it leaks, make a new one and switch the old one off at once.",
       "A no-code flow is a trigger and actions, and webhooks let a service tell your app the moment something happens."
     ],
     "actionPoints": [
@@ -32,7 +32,7 @@
       "Open the list of apps connected to your Google account and remove any you no longer use.",
       "Write down one weekly task as \"when this happens, do that\", and see whether a no-code tool can run it for you."
     ],
-    "nextSteps": "Try a free plan of a no-code tool such as Zapier or Make with two services you already use, starting with one small flow. If you want to go further, read the developer page of one service you use and try its test mode.",
+    "nextSteps": "Try a free plan of a no-code tool such as Zapier or Make with two services you already use, starting with one small flow (one trigger and one action works on every free plan). If you want to go further, read the developer page of one service you use and try its test mode.",
     "relatedCourse": "use-ai-well"
   },
   "chapters": [

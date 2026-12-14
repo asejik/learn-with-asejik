@@ -119,25 +119,25 @@
           },
           {
             "id": "t3",
-            "line": "This morning my app asked for your orders and got 401. What is wrong?",
+            "line": "This morning my app asked for a customer's past orders and got 401. What is wrong?",
             "replies": [
               {
                 "id": "r1",
-                "text": "The app's key is missing or wrong, so you should check the key in the request.",
+                "text": "The customer's login token is missing or wrong, so you should check the token in the request.",
                 "isBest": true,
-                "feedback": "401 Unauthorized means the service does not know who is asking. The key in the header is missing, wrong or switched off."
+                "feedback": "401 Unauthorized means the service does not know who is asking. The login token in the header is missing, wrong or has run out."
               },
               {
                 "id": "r2",
                 "text": "All my orders have been deleted.",
                 "isBest": false,
-                "feedback": "Deleted orders would not give 401. 401 means the service could not confirm who was asking, so Dayo should check the app's key."
+                "feedback": "Deleted orders would not give 401. 401 means the service could not confirm who was asking, so Dayo should check the login token."
               },
               {
                 "id": "r3",
                 "text": "The shop's server crashed.",
                 "isBest": false,
-                "feedback": "A crashed server gives a code starting with 5, such as 500. 401 means the key in the request is missing or wrong."
+                "feedback": "A crashed server gives a code starting with 5, such as 500. 401 means the login token in the request is missing or wrong."
               }
             ]
           },
@@ -160,7 +160,7 @@
             ]
           }
         ],
-        "explanation": "Each code pointed to a side: 429 meant slow down, 503 meant the payment service had a problem, 401 meant Dayo's key was wrong, and 400 meant his request was badly formed.",
+        "explanation": "Each code pointed to a side: 429 meant slow down, 503 meant the payment service had a problem, 401 meant the login token was missing or wrong, and 400 meant his request was badly formed.",
         "bonusFact": "When you report a problem to a service's support team, include the status code. It tells them where to look first."
       }
     },

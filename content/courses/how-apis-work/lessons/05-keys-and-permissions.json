@@ -11,7 +11,7 @@
   "intro": "Treat API keys like passwords, know what to do if one leaks, read permission screens before you tap Allow, and see why services limit requests.",
   "recap": [
     "An API key lets an app use a service in your name, so keep it as secret as a password.",
-    "Practise with a test key; keep the live key private, and make a new one at once if it leaks.",
+    "Practise with test keys; keep the live secret key private, and if it leaks, make a new one and switch the old one off at once.",
     "Before you tap Allow, check that an app only asks for what it needs, and remove apps you no longer use.",
     "Services limit how many requests arrive in a short time, which is when you see 429.",
     "Try this today: open the list of apps connected to your Google account and remove one you no longer use."
@@ -29,14 +29,14 @@
         {
           "term": "API key",
           "definition": "A secret code that an app sends with its requests so the service knows which app or account is asking.",
-          "example": "Kemi's shop sends its key with every request to the payment service."
+          "example": "Kemi's shop server sends its secret key with every request to the payment service."
         }
       ],
       "widgetData": {
         "paragraphs": [
-          "Kemi's payment service gave her shop an API key: a long secret code that her shop sends in the header of every request. The key tells the payment service that the request really comes from Kemi's shop.",
-          "With a payment service, the key can do things with real money, such as check payments or send refunds. Anyone who has the key can do the same in Kemi's name.",
-          "So Kemi keeps it as secret as a bank PIN. She never posts it in a chat, a screenshot, a public code page or a message to someone offering help."
+          "Kemi's payment service gave her shop two API keys. The **public key** is used on the checkout page and is safe to show. The **secret key** is a long code that only her shop's server sends, in the header of every request. It tells the payment service that the request really comes from Kemi's shop. The rest of this lesson is about the secret key.",
+          "With a payment service, the secret key can do things with real money, such as check payments or send refunds. Anyone who has the key can do the same in Kemi's name.",
+          "So Kemi keeps it as secret as a password. She never posts it in a chat, a screenshot, a public code page or a message to someone offering help."
         ]
       }
     },
@@ -46,19 +46,19 @@
       "widgetType": "reading",
       "aiTutor": {
         "explain": "Test mode lets you try every step, including payments, with pretend money. Only the live key touches real money.",
-        "example": "Dayo builds the order app with the test key. When it works, Kemi puts the live key into her shop herself and does not share it with anyone."
+        "example": "Dayo tests the shop's checkout with the test keys. When it works, Kemi adds the live secret key to her shop's server herself and does not share it with anyone."
       },
       "glossary": [
         {
           "term": "Test mode",
           "definition": "A practice setting of a service where nothing real happens, such as payments with pretend money.",
-          "example": "Dayo checks his order app in test mode before any real customer uses it."
+          "example": "Dayo checks the shop's checkout in test mode before any real customer pays."
         }
       ],
       "widgetData": {
         "paragraphs": [
-          "Payment services such as Paystack and Flutterwave give two sets of keys. A **test key** works in test mode, where no real money moves, so Dayo can practise safely. A **live key** works with real money and real customers.",
-          "If a key leaks, act at once: go to the service's dashboard, where the keys are kept, and make new keys. The old key stops working, and the shop uses the new one from then on."
+          "Payment services such as Paystack and Flutterwave give two sets of keys, each with a public and a secret key. A **test key** works in test mode, where no real money moves, so Dayo can practise safely. A **live key** works with real money and real customers.",
+          "If a secret key leaks, act at once: go to the service's dashboard, where the keys are kept, make a new key and switch the old one off straight away. Some dashboards ask when the old key should stop working: choose now. The shop then uses the new key."
         ]
       }
     },
@@ -154,7 +154,7 @@
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the advice:",
-        "template": "If a live key leaks, go to the service's dashboard and make a {blank} key, so the old one stops working.",
+        "template": "If a live secret key leaks, go to the service's dashboard, make a {blank} key and switch the old one off at once.",
         "options": [
           "new",
           "longer",
@@ -162,7 +162,7 @@
           "test"
         ],
         "correctAnswer": "new",
-        "explanation": "Making new keys switches the old one off, so whoever copied it can no longer use it. The shop then uses the new key.",
+        "explanation": "A new key replaces the leaked one, and switching the old one off means whoever copied it can no longer use it. The shop then uses the new key.",
         "bonusFact": "Some services also let you make keys that can only do a few things, which limits the harm if one leaks."
       }
     }

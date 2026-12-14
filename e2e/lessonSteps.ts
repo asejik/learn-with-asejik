@@ -97,9 +97,9 @@ export async function answer(page: Page, index: number, correct = true) {
     case 6: {
       const pairs: Array<[string, string]> = [
         ["200 OK", "Request succeeded and data was returned"],
-        ["401 Unauthorized", "API key or user login is missing"],
-        ["404 Not Found", "The requested endpoint does not exist"],
-        ["500 Server Error", "The remote server crashed or failed internally"],
+        ["401 Unauthorized", "API key or user login is missing or wrong"],
+        ["404 Not Found", "What you asked for (the page or item) does not exist"],
+        ["500 Internal Server Error", "The remote server crashed or failed internally"],
       ];
       for (const [left, right] of pairs) {
         await page.getByRole("button", { name: left, exact: true }).click();
