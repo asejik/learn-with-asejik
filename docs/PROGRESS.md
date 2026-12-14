@@ -613,3 +613,12 @@ Facts checked before writing: Microsoft 365 Copilot with a work account does not
 - VERIFIED: content validation (all label, spacing and schema checks), type check, lint, 305 unit tests (the new course runs through the existing per-course checks: teach-first, text size, payload size), build, 76 browser tests at 375px and 1280px; all 7 drawings viewed zoomed; lesson 3's tap-to-inspect minutes viewed at 375px and lesson 6's price list phone at 1280px in the built-in browser, no console errors.
 - Fixed on sight: the checklist boxes and the 13px labels failed the build checks and were resized; the minutes rows had 4-unit gaps (now 8), the spreadsheet grid sat off-centre and the price list bubble had uneven gaps (now even).
 - UNVERIFIED: every screen read through by a first-time learner (no browser test walks this course); owner fact-check of the published text; copying the prompts on a real Android phone.
+
+## 2026-12-14: Owner feedback on Use AI at Work, part 1 (top bar, choice marks)
+
+Owner tested the course. Fixed:
+- The course page's about text no longer says pilot learners asked for the course; new course checklist rule: course text never mentions how or why a course was made (PR 126).
+- The lesson top bar was 95% white and its blur class (`backdrop-blur-xs`) does not exist in Tailwind 3.4, so question text showed through it on the owner's phone. Now solid white (PR 127). The same no-op blur classes remain in the lessons drawer, clear-data modal and offline toasts (separate task).
+- Choice questions: after Check, every option the learner picked says "Right pick" or "Not one of the answers" ("Not the answer" for single choice), with an icon and the DESIGN.md correct/incorrect colours. A wrong multi-select answer adds one line such as "You found 1 of the 3 answers. 1 of your picks is not an answer." (lib/choiceMarks.ts). Missed answers are not shown yet, so the retry is still a real try; showing them from the second miss comes with the retry change (part 2). Option buttons now report aria-pressed.
+- VERIFIED: type check, lint, 311 unit tests (6 new for the marks and wording), build, 80 browser tests at 375px and 1280px (4 new: marks and counts on a wrong multi-select answer, and an accessibility scan of the marked options); the owner's exact case viewed at 375px and 1280px in the built-in browser, no console errors; independent review found no correctness problems.
+- UNVERIFIED: the marks on a real Android phone.

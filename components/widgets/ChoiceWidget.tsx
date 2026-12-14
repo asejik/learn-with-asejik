@@ -86,9 +86,9 @@ export default function ChoiceWidget({
               onClick={() => handleToggle(opt.id)}
               className={`w-full min-h-tap p-4 rounded-2xl border-2 text-left text-sm font-semibold transition flex items-center justify-between gap-3 active:scale-99 ${
                 mark === "right-pick"
-                  ? "bg-emerald-50 border-emerald-700 text-slate-900 shadow-pop-sm"
+                  ? "bg-emerald-50 border-emerald-600 text-slate-900 shadow-pop-sm"
                   : mark === "wrong-pick"
-                  ? "bg-amber-50 border-amber-700 text-slate-900 shadow-pop-sm"
+                  ? "bg-amber-50 border-amber-600 text-slate-900 shadow-pop-sm"
                   : isSelected
                   ? "bg-brand-100 border-slate-900 text-slate-900 shadow-pop"
                   : "bg-white border-slate-900 text-slate-800 shadow-pop-sm hover:bg-brand-50"
@@ -99,7 +99,7 @@ export default function ChoiceWidget({
                 {mark && (
                   <span
                     className={`flex items-center gap-1.5 text-xs font-bold ${
-                      mark === "right-pick" ? "text-emerald-800" : "text-amber-900"
+                      mark === "right-pick" ? "text-emerald-800" : "text-amber-800"
                     }`}
                   >
                     {mark === "right-pick" ? (
