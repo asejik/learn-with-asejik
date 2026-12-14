@@ -111,6 +111,21 @@ export async function answer(page: Page, index: number, correct = true) {
   await expect(feedback(page)).toBeVisible();
 }
 
+// The one multi-select question: use-ai-at-work lesson 4, screen 3 (answers: lines 1, 3 and 5)
+export const MULTI_SELECT_URL = "/courses/use-ai-at-work/04-cv-and-interviews";
+
+/** Opens the multi-select question, picks one answer and one line that is not an answer, and checks */
+export async function answerMultiSelectPartly(page: Page) {
+  await page.goto(MULTI_SELECT_URL);
+  await page.getByRole("button", { name: "Start lesson" }).click();
+  for (let i = 0; i < 2; i++) await page.getByRole("button", { name: "Continue", exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Spot the Problems" })).toBeVisible();
+  await page.getByRole("button", { name: /managed the administrative office/ }).click();
+  await page.getByRole("button", { name: /filed records/ }).click();
+  await page.getByRole("button", { name: "Check Answer" }).click();
+  await expect(feedback(page)).toBeVisible();
+}
+
 export async function continueFromFeedback(page: Page) {
   await feedback(page).getByRole("button", { name: /Continue|Complete Lesson/ }).click();
 }

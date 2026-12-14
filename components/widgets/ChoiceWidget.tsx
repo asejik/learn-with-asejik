@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { Check, CheckCircle2, HelpCircle } from "lucide-react";
+import { AlertTriangle, Check, CheckCircle2, HelpCircle } from "lucide-react";
 import { BaseWidgetProps } from "./types";
 import { z } from "zod";
 import { ChoiceWidgetDataSchema } from "@/lib/schema";
+import { choiceMarkLabel, describeMultiSelectResult, markChoice } from "@/lib/choiceMarks";
 
 type ChoiceData = z.infer<typeof ChoiceWidgetDataSchema>;
 
@@ -44,6 +45,11 @@ export default function ChoiceWidget({
       isCorrect,
       explanation: data.explanation,
       bonusFact: data.bonusFact,
+      // Say which picks were answers, so a wrong multi-select answer is not just "wrong"
+      detail:
+        data.isMultiSelect && !isCorrect
+          ? describeMultiSelectResult(data.correctOptionIds, selectedIds)
+          : undefined,
     });
   };
 
@@ -68,20 +74,43 @@ export default function ChoiceWidget({
       <div className="space-y-2.5">
         {data.options.map((opt) => {
           const isSelected = selectedIds.includes(opt.id);
+          // After Check, each pick says whether it was an answer (icon and words, not colour alone)
+          const mark = isAnswered ? markChoice(opt.id, data.correctOptionIds, selectedIds) : null;
 
           return (
             <button
               key={opt.id}
               type="button"
               disabled={isAnswered}
+              aria-pressed={isSelected}
               onClick={() => handleToggle(opt.id)}
               className={`w-full min-h-tap p-4 rounded-2xl border-2 text-left text-sm font-semibold transition flex items-center justify-between gap-3 active:scale-99 ${
-                isSelected
+                mark === "right-pick"
+                  ? "bg-emerald-50 border-emerald-700 text-slate-900 shadow-pop-sm"
+                  : mark === "wrong-pick"
+                  ? "bg-amber-50 border-amber-700 text-slate-900 shadow-pop-sm"
+                  : isSelected
                   ? "bg-brand-100 border-slate-900 text-slate-900 shadow-pop"
                   : "bg-white border-slate-900 text-slate-800 shadow-pop-sm hover:bg-brand-50"
-              } ${isAnswered ? "opacity-60 cursor-not-allowed" : "cursor-pointer"}`}
+              } ${isAnswered ? `cursor-not-allowed ${mark ? "" : "opacity-60"}` : "cursor-pointer"}`}
             >
-              <span className="leading-relaxed flex-1">{opt.text}</span>
+              <span className="flex-1 space-y-1.5">
+                <span className="block leading-relaxed">{opt.text}</span>
+                {mark && (
+                  <span
+                    className={`flex items-center gap-1.5 text-xs font-bold ${
+                      mark === "right-pick" ? "text-emerald-800" : "text-amber-900"
+                    }`}
+                  >
+                    {mark === "right-pick" ? (
+                      <CheckCircle2 aria-hidden="true" className="w-4 h-4 shrink-0" />
+                    ) : (
+                      <AlertTriangle aria-hidden="true" className="w-4 h-4 shrink-0" />
+                    )}
+                    <span>{choiceMarkLabel(mark, data.isMultiSelect)}</span>
+                  </span>
+                )}
+              </span>
 
               {/* Indicator (Checkbox or Radio) */}
               <span

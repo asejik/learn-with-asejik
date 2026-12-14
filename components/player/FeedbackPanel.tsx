@@ -17,6 +17,8 @@ interface FeedbackPanelProps {
   continueLabel?: string;
   /** End of a screen with several steps: shown as a score, not a verdict */
   summary?: PracticeSummary;
+  /** One line on what this answer got right and wrong, e.g. which picks were answers */
+  detail?: string;
 }
 
 export function FeedbackPanel({
@@ -28,6 +30,7 @@ export function FeedbackPanel({
   isLastScreen,
   continueLabel,
   summary,
+  detail,
 }: FeedbackPanelProps) {
   // Move focus to Continue when feedback opens, so Enter moves on; the
   // explanation is still read out through the live region
@@ -114,6 +117,8 @@ export function FeedbackPanel({
                 : "A wrong answer is part of learning. The explanation below shows why."}
           </p>
         )}
+
+        {detail && <p className="text-sm font-semibold">{detail}</p>}
 
         {/* Explanation Text */}
         {explanation && (

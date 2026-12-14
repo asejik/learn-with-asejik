@@ -14,6 +14,8 @@ export interface BaseWidgetProps<T> {
     bonusFact?: string;
     /** For a screen with several steps: how many were right, shown as a summary */
     summary?: PracticeSummary;
+    /** One line on what this answer got right and wrong, shown above the explanation */
+    detail?: string;
   }) => void;
   isAnswered: boolean;
   onContinue?: () => void;

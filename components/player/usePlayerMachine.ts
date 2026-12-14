@@ -25,6 +25,8 @@ export interface FeedbackState {
   continueLabel?: string;
   /** Set when a screen with several steps finishes: how many were right */
   summary?: PracticeSummary;
+  /** One line on what this answer got right and wrong */
+  detail?: string;
 }
 
 export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLessons: number) {
@@ -148,11 +150,13 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
       explanation,
       bonusFact,
       summary,
+      detail,
     }: {
       isCorrect: boolean;
       explanation?: string;
       bonusFact?: string;
       summary?: PracticeSummary;
+      detail?: string;
     }) => {
       // Ungate continue button upon answer submission
       setIsGated(false);
@@ -166,6 +170,7 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
           bonusFact,
           retryAfterScreens: null,
           summary,
+          detail,
         });
         return;
       }
@@ -177,6 +182,7 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
           bonusFact,
           retryAfterScreens: null,
           summary,
+          detail,
         });
       } else {
         // Active recall: the question comes back once (see planRetry)
@@ -197,6 +203,7 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
           bonusFact,
           retryAfterScreens: retry ? retry.screensBefore : null,
           summary,
+          detail,
         });
       }
     },
