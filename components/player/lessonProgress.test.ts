@@ -9,6 +9,7 @@ import {
   restorePlayerPosition,
   retryLabel,
   shouldRevealAnswer,
+  shouldRevealInReview,
 } from "./lessonProgress";
 
 const SCREEN_IDS = ["s1", "s2", "s3", "s4", "s5"];
@@ -134,7 +135,7 @@ describe("planRetry", () => {
 
   it("does not queue a second copy when one is already waiting (a reload while the feedback was open)", () => {
     const queued = ["s1", "s2", "s3", "s4", "s5", "s2", "s6"];
-    expect(planRetry(queued, 1, "s2")).toEqual({ sequence: queued, screensBefore: 3 });
+    expect(planRetry(queued, 1, "s2")).toEqual({ sequence: queued, screensBefore: 3, alreadyQueued: true });
   });
 
   it("never grows an old saved sequence that already holds the most copies", () => {
@@ -174,6 +175,23 @@ describe("attemptNumber and shouldRevealAnswer", () => {
     expect(shouldRevealAnswer(SEQ, 1)).toBe(false);
     expect(shouldRevealAnswer(SEQ, 3)).toBe(true);
     expect(shouldRevealAnswer(SEQ, 5)).toBe(true);
+  });
+});
+
+describe("shouldRevealInReview", () => {
+  it("does not spoil a first retry that is still to come", () => {
+    // s2 missed once (index 1), its retry waits at index 5; the learner is at index 3
+    const seq = ["s1", "s2", "s3", "s4", "s5", "s2", "s6"];
+    expect(shouldRevealInReview(seq, 3, "s2")).toBe(false);
+  });
+
+  it("shows the answer once the waiting try would show it, or when none is waiting", () => {
+    // Missed twice: the third try (index 7) will show the answer anyway
+    const twice = ["s1", "s2", "s3", "s4", "s5", "s2", "s6", "s2"];
+    expect(shouldRevealInReview(twice, 7, "s2")).toBe(true);
+    // Answered right on its retry: nothing waiting
+    const done = ["s1", "s2", "s3", "s4", "s5", "s2", "s6"];
+    expect(shouldRevealInReview(done, 6, "s2")).toBe(true);
   });
 });
 

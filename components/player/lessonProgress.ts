@@ -77,6 +77,8 @@ export interface RetryPlan {
   sequence: string[];
   /** How many screens come before the retry (0 means it is next) */
   screensBefore: number;
+  /** A copy was already waiting, so this miss is a repeat miss (the answer can be shown) */
+  alreadyQueued?: boolean;
 }
 
 export function planRetry(
@@ -86,7 +88,7 @@ export function planRetry(
 ): RetryPlan | null {
   // Already queued ahead (a reload while the feedback was open): keep that copy
   const queued = sequence.indexOf(screenId, currentIndex + 1);
-  if (queued !== -1) return { sequence, screensBefore: queued - currentIndex - 1 };
+  if (queued !== -1) return { sequence, screensBefore: queued - currentIndex - 1, alreadyQueued: true };
 
   const timesScheduled = sequence.filter((id) => id === screenId).length;
   if (timesScheduled >= MAX_ATTEMPTS_PER_SCREEN) return null;
@@ -116,6 +118,16 @@ export function attemptNumber(sequence: string[], index: number): number {
 /** A wrong answer on the second try or later shows the right answer. */
 export function shouldRevealAnswer(sequence: string[], index: number): boolean {
   return attemptNumber(sequence, index) >= 2;
+}
+
+/**
+ * Looking back at an earlier screen: a wrong answer shows the right one only
+ * if that question's next scored try (at or after the learner's place) would
+ * show it anyway, so looking back never spoils a pending first retry.
+ */
+export function shouldRevealInReview(sequence: string[], currentIndex: number, screenId: string): boolean {
+  const pending = sequence.indexOf(screenId, currentIndex);
+  return pending === -1 || attemptNumber(sequence, pending) >= 3;
 }
 
 /**

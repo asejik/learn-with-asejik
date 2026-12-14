@@ -12,6 +12,7 @@ import {
   readWithTimeout,
   restorePlayerPosition,
   shouldRevealAnswer,
+  shouldRevealInReview,
 } from "./lessonProgress";
 
 const STORAGE_KEY_PROGRESS = "asejik_course_progress_v1";
@@ -175,8 +176,8 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
           retryAfterScreens: null,
           summary,
           detail,
-          // Looking back has no retry, so a wrong answer shows the right one
-          revealAnswer: !isCorrect,
+          // Looking back has no retry; show the answer unless a first retry is still to come
+          revealAnswer: !isCorrect && shouldRevealInReview(sequence, currentIndex, currentScreen.id),
         });
         return;
       }
@@ -193,8 +194,9 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
       } else {
         // Active recall: the question comes back until right, up to its cap (see planRetry)
         const screenToRetry = currentScreen.id;
-        const revealAnswer = shouldRevealAnswer(sequence, currentIndex);
         const retry = planRetry(sequence, currentIndex, screenToRetry);
+        // A second miss shows the answer: a retry here, or a repeat miss at the same place
+        const revealAnswer = shouldRevealAnswer(sequence, currentIndex) || retry?.alreadyQueued === true;
         if (retry) {
           setSequence(retry.sequence);
           setRetryQueue((prev) => [...prev, screenToRetry]);

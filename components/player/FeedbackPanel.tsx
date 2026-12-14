@@ -112,8 +112,7 @@ export function FeedbackPanel({
         {isIncorrect && (
           <p className="text-sm font-semibold">
             {summary ? "You have finished this practice." : "A wrong answer is part of learning."}{" "}
-            {revealAnswer &&
-              (summary ? "The right answers are now shown on the screen. " : "The right answer is now shown on the screen. ")}
+            {revealAnswer && "The screen now shows what was right. "}
             {summary
               ? retryLabel
                 ? "It will come back shortly, so you can try the ones you missed again."

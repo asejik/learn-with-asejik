@@ -98,7 +98,7 @@ test.describe("lesson player", () => {
     await expect(heading(page)).toHaveText(TITLES[3]);
     await answer(page, 3, false);
     await expect(feedback(page)).toContainText("This question will come back shortly");
-    await expect(feedback(page)).not.toContainText("The right answer is now shown");
+    await expect(feedback(page)).not.toContainText("The screen now shows what was right.");
     await expect(page.getByText("The right answer", { exact: true })).toHaveCount(0);
     await continueFromFeedback(page);
     for (let i = 4; i <= 6; i++) {
@@ -110,7 +110,7 @@ test.describe("lesson player", () => {
     await expect(heading(page)).toHaveText(TITLES[3]);
     await expect(page.getByText("Try again: you missed this earlier")).toBeVisible();
     await answer(page, 3, false);
-    await expect(feedback(page)).toContainText("The right answer is now shown on the screen.");
+    await expect(feedback(page)).toContainText("The screen now shows what was right.");
     await expect(feedback(page)).toContainText("Comes back next");
     await expect(page.getByRole("button", { name: /^The app sends/ })).toContainText("The right answer");
     // Retries never move the progress bar back or add steps to it
