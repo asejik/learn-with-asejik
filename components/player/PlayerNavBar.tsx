@@ -25,7 +25,7 @@ export function PlayerNavBar({
 }: PlayerNavBarProps) {
   return (
     <nav
-      className="sticky top-0 z-30 bg-white/95 backdrop-blur-xs border-b border-slate-200 px-4 py-2.5 flex items-center justify-between gap-3 max-w-4xl w-full mx-auto"
+      className="sticky top-0 z-30 bg-white border-b border-slate-200 px-4 py-2.5 flex items-center justify-between gap-3 max-w-4xl w-full mx-auto"
       aria-label="Lesson Progress and Tools"
     >
       {/* Back to Catalog / Exit Button */}
