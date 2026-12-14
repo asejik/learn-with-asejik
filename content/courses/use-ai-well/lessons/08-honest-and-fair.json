@@ -57,7 +57,7 @@
     },
     {
       "id": "l8-s3",
-      "title": "Honest Use or Not?",
+      "title": "Honest Use: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
         "explain": "Decide whether each statement is true or false. Ask yourself who did the thinking, and whether the people reading would feel misled."

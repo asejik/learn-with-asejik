@@ -63,7 +63,7 @@
     },
     {
       "id": "screen-2-swipe",
-      "title": "Safe to Type or Not?",
+      "title": "What to Type: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
         "explain": "Decide whether each statement is true or false. Imagine reading it aloud to a stranger. If you would not say it to them, do not type it to a chatbot.",

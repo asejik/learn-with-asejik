@@ -139,7 +139,7 @@
     },
     {
       "id": "screen-4-swipe",
-      "title": "Check or Trust?",
+      "title": "Checking Answers: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
         "explain": "Decide whether each statement is true or false. Think about who or what is a separate, reliable source, and which sources only repeat the chatbot's answer.",

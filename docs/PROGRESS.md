@@ -654,3 +654,10 @@ Owner read-through report on How APIs Work; every claim checked against the less
 - Lesson 5: the swipe screen is "Keys and Permissions: True or False?" (was "Safe or Risky?" above True/False buttons).
 - Lesson 6: the flow-order question's new wrong answer is a plausible wrong order (the webhook last), not a bank password.
 - Every screen id is unchanged. A pure reorder keeps a learner's saved place (they finish in the old order); only adding, removing or renaming a screen restarts them.
+
+## 2026-12-15: How APIs Work review, part 3 (course checklist)
+
+- docs/COURSE_CHECKLIST.md, from the owner's review: every question screen stands on its own (a missed question comes back after other screens); a screen's title matches its answer buttons (no either/or title above True/False; yes/no titles are fine); wrong options sound plausible to someone who skipped the reading (choice, chat, word banks and swipe statements); fact-checking covers free-plan limits of any tool shown and security realism in simplified stories.
+- Corrected the checklist: reordering screens or changing their text keeps a learner's place; only adding, removing or renaming a screen id restarts them (checked in lessonProgress.ts restorePlayerPosition).
+- The "three existing courses were concept tests" note moved out of the reusable checklist into docs/PROJECT_PLAN.md (Decision 6).
+- Nine swipe screens had either/or titles above True/False buttons; renamed to "<topic>: True or False?" (Spot Scams lessons 1, 3, 5 and 9; Use AI Tools Well lessons 1, 3, 4, 5 and 8). Titles only; screen ids unchanged.
