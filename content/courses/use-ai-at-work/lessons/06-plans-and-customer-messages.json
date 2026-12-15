@@ -46,7 +46,7 @@
         {
           "term": "quick reply",
           "definition": "A saved message in WhatsApp Business that you can send by typing / in a chat and picking it.",
-          "example": "Aisha saves her price list as a quick reply and sends it in two taps."
+          "example": "Aisha saves her price list as a quick reply and sends it in seconds."
         }
       ],
       "widgetData": {
@@ -90,7 +90,7 @@
         "options": [
           {
             "id": "opt-1",
-            "text": "\"Write a price list for a caterer.\""
+            "text": "\"Write a WhatsApp price list for my catering business in Kano, with typical prices for jollof rice and fried rice trays.\""
           },
           {
             "id": "opt-2",
@@ -98,13 +98,13 @@
           },
           {
             "id": "opt-3",
-            "text": "\"Make my food sound amazing and add good prices.\""
+            "text": "\"Write a warm WhatsApp message about my jollof rice and fried rice trays that makes customers want to order today, and add good prices.\""
           }
         ],
         "correctOptionIds": [
           "opt-2"
         ],
-        "explanation": "The second prompt gives her real prices, her deadline, the tone and the length. The first gives nothing to work with, and the third asks the chatbot to invent prices.",
+        "explanation": "The second prompt gives her real prices, her deadline, the tone and the length. The first asks the chatbot to guess typical prices, and the third asks it to invent them.",
         "bonusFact": "Never let a chatbot choose your prices. It does not know your costs or your market."
       }
     },
@@ -142,7 +142,7 @@
           },
           {
             "id": "opt-2",
-            "text": "Send it as it is: customers like a bargain."
+            "text": "Fix the price and remove \"the best in Kano\", but keep \"delivered free anywhere\": customers like free delivery."
           },
           {
             "id": "opt-3",

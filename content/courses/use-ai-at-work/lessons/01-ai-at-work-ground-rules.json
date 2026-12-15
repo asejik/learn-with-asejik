@@ -39,7 +39,7 @@
       "title": "Check Your Workplace Rules",
       "widgetType": "reading",
       "aiTutor": {
-        "explain": "A work version protects the company's data from being used for training, but it is still a work system that your employer can check.",
+        "explain": "A work version usually keeps the company's data out of training, but it is still a work system that your employer may be able to check.",
         "tryThis": "Look for an AI or IT section in your staff handbook or intranet."
       },
       "glossary": [
@@ -52,7 +52,7 @@
       "widgetData": {
         "paragraphs": [
           "Some workplaces ban AI tools, some allow them for certain tasks, and some give staff a **work version**: a tool such as Copilot with a work login, or a business plan of ChatGPT, set up by the employer.",
-          "A work version does not use your chats to train the AI. Your employer can still see and keep those chats, so treat a work chat like a work email. Only use a work version your employer gave you.",
+          "A work version usually does not use your chats to train the AI by default. Your employer may still be able to see and keep those chats, so treat a work chat like a work email. Only use a work version your employer gave you.",
           "If your workplace has no rule yet, ask your manager before you use AI on work tasks."
         ]
       }
@@ -94,7 +94,7 @@
           "You can still get help with a real message. Replace every name and number with a **placeholder**, a word in square brackets such as [Customer A] or [amount]. The chatbot does not need the real details to help with the wording.",
           "When you get the answer, put the real details back in yourself, outside the chatbot."
         ],
-        "svgIllustration": "<svg viewBox='0 0 380 196' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='10' width='360' height='84' rx='12' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='26' y='36' font-size='14' text-anchor='start' fill='#991b1b' font-weight='bold'>BEFORE: do not paste</text><text x='26' y='58' font-size='14' text-anchor='start' fill='#991b1b'>Mrs Adaeze Obi, 0803 555 0142:</text><text x='26' y='78' font-size='14' text-anchor='start' fill='#991b1b'>\"Order 4471 is three days late!\"</text><rect x='10' y='102' width='360' height='84' rx='12' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='26' y='128' font-size='14' text-anchor='start' fill='#15803d' font-weight='bold'>AFTER: safe to paste</text><text x='26' y='150' font-size='14' text-anchor='start' fill='#15803d'>[Customer A], [phone]:</text><text x='26' y='170' font-size='14' text-anchor='start' fill='#15803d'>\"Order [number] is three days late!\"</text></svg>",
+        "svgIllustration": "<svg viewBox='0 0 380 196' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='10' width='360' height='84' rx='12' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='26' y='36' font-size='14' text-anchor='start' fill='#991b1b' font-weight='bold'>BEFORE: do not paste</text><text x='26' y='58' font-size='14' text-anchor='start' fill='#991b1b'>Mrs Adaeze Obi, 0800 000 0000:</text><text x='26' y='78' font-size='14' text-anchor='start' fill='#991b1b'>\"Order 4471 is three days late!\"</text><rect x='10' y='102' width='360' height='84' rx='12' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='26' y='128' font-size='14' text-anchor='start' fill='#15803d' font-weight='bold'>AFTER: safe to paste</text><text x='26' y='150' font-size='14' text-anchor='start' fill='#15803d'>[Customer A], [phone]:</text><text x='26' y='170' font-size='14' text-anchor='start' fill='#15803d'>\"Order [number] is three days late!\"</text></svg>",
         "prompt": "Here is a customer complaint. I replaced the private details with placeholders: [paste the complaint]. Write a short, polite reply that says sorry and explains what we will do next. Keep the placeholders as they are."
       }
     },

@@ -61,10 +61,10 @@
       "glossary": [],
       "widgetData": {
         "paragraphs": [
-          "Chatbots often write in a stiff, foreign office style: \"I hope this email finds you well\", \"Kindly be advised\", \"Per my last email\". In a Nigerian office or a WhatsApp chat, that can sound cold or odd. Cut it, and write the way you would speak to that person.",
+          "Chatbots often fill a reply with stiff template phrases: \"I hope this email finds you well\", \"Kindly be advised\", \"Per my last email\". In a quick reply or a WhatsApp chat, they can make you sound cold or copied. Cut them, and write the way you would speak to that person.",
           "Then check for leftover [brackets]. A reply that says \"arrives on [new date]\" tells the client you used a template. Read it aloud once before you send: anything you would not say, change."
         ],
-        "svgIllustration": "<svg viewBox='0 0 380 220' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='10' width='360' height='200' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><rect x='26' y='26' width='328' height='52' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='40' y='48' font-size='14' text-anchor='start' fill='#92400e'>I hope this email finds you well.</text><text x='40' y='68' font-size='14' text-anchor='start' fill='#92400e' font-weight='bold'>Stiff: cut it</text><rect x='26' y='88' width='328' height='52' rx='8' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='40' y='110' font-size='14' text-anchor='start' fill='#991b1b'>They will arrive on [new date].</text><text x='40' y='130' font-size='14' text-anchor='start' fill='#991b1b' font-weight='bold'>Leftover bracket: fill it in</text><rect x='26' y='150' width='328' height='52' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='40' y='172' font-size='14' text-anchor='start' fill='#15803d'>We are sorry your cartons are late.</text><text x='40' y='192' font-size='14' text-anchor='start' fill='#15803d' font-weight='bold'>Clear and polite: keep it</text></svg>"
+        "svgIllustration": "<svg viewBox='0 0 380 220' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='10' width='360' height='200' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><rect x='26' y='22' width='328' height='52' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='40' y='44' font-size='14' text-anchor='start' fill='#92400e'>I hope this email finds you well.</text><text x='40' y='64' font-size='14' text-anchor='start' fill='#92400e' font-weight='bold'>Stiff: cut it</text><rect x='26' y='84' width='328' height='52' rx='8' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='40' y='106' font-size='14' text-anchor='start' fill='#991b1b'>They will arrive on [new date].</text><text x='40' y='126' font-size='14' text-anchor='start' fill='#991b1b' font-weight='bold'>Leftover bracket: fill it in</text><rect x='26' y='146' width='328' height='52' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='40' y='168' font-size='14' text-anchor='start' fill='#15803d'>We are sorry your cartons are late.</text><text x='40' y='188' font-size='14' text-anchor='start' fill='#15803d' font-weight='bold'>Clear and polite: keep it</text></svg>"
       }
     },
     {
@@ -77,7 +77,7 @@
       },
       "glossary": [],
       "widgetData": {
-        "instruction": "Chidi is improving the reply with a chatbot. Pick his best next message each time.",
+        "instruction": "Chidi is improving the reply with a chatbot. Pick Chidi's best next move each time.",
         "caller": "Chatbot",
         "channel": "chatbot",
         "turns": [
@@ -107,7 +107,7 @@
           },
           {
             "id": "t2",
-            "line": "Shorter version: \"Dear Mrs Bello, we are sorry your 40 cartons are late. They will arrive on Thursday. To make up for it, you will get free delivery for a year.\"",
+            "line": "Shorter version: \"Dear [Client], we are sorry your 40 cartons are late. They will arrive on Thursday. To make up for it, you will get free delivery for a year.\"",
             "replies": [
               {
                 "id": "r1",
@@ -131,24 +131,24 @@
           },
           {
             "id": "t3",
-            "line": "\"Dear Mrs Bello, we are sorry your 40 cartons are late. They will arrive on Thursday at [time]. Thank you for your patience. Chidi, Customer Support\"",
+            "line": "\"Dear [Client], we are sorry your 40 cartons are late. They will arrive on Thursday at [time]. Thank you for your patience. [Your name], Customer Support\"",
             "replies": [
               {
                 "id": "r1",
-                "text": "I will ask the driver for the time and put it in place of [time] before I send it.",
+                "text": "I will put in her name, my name and the time from the driver before I send it.",
                 "isBest": true,
-                "feedback": "A leftover bracket shows the client a template. Chidi fills in the real time from the driver, then sends it."
+                "feedback": "Leftover brackets show the client a template. Chidi fills in her name, his own name and the real time from the driver, outside the chatbot, then sends it."
               },
               {
                 "id": "r2",
                 "text": "Send it as it is.",
                 "isBest": false,
-                "feedback": "The reply still says [time]. Mrs Bello would see an unfinished template. Fill in the real time first."
+                "feedback": "The reply still says [Client], [time] and [Your name]. Mrs Bello would see an unfinished template. Fill in every bracket first."
               }
             ]
           }
         ],
-        "explanation": "Chidi made the draft short and plain, removed a promise he never made, and filled in the last bracket with a real fact. The final reply is his, not the chatbot's.",
+        "explanation": "Chidi made the draft short and plain, removed a promise he never made, and filled in every bracket with the real details himself. The final reply is his, not the chatbot's.",
         "bonusFact": "Keep the final version in your sent mail as a model: next time, you can paste it into the prompt as an example of your style."
       }
     },

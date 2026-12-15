@@ -710,3 +710,15 @@ Owner read-through report on How APIs Work; every claim checked against the less
 - The owner confirmed 2FA on UptimeRobot.
 - Alert test: the home page monitor's keyword was set to text not on the page, then put back. The down alert (14:43 UTC) and the up alert (14:50 UTC) were both delivered to the UptimeRobot Android app and to email (UptimeRobot shows 4 of 4 delivered; the owner saw the down alert on the phone). The keyword is back to `Learn with Asejik` and the monitor is up.
 - docs/RUNBOOK.md: monitoring section no longer says the monitors are not live; the test is recorded.
+
+## 2026-12-15: Use AI at Work review fixes (content)
+
+Owner review of Use AI at Work, checked point by point first. Screen ids unchanged, so nobody loses their place.
+- Lesson 1: work versions "usually" do not train on chats by default and the employer "may" see or keep them (OpenAI and Microsoft business-data pages; admin access confirmed for Microsoft only). The example phone number is now 0800 000 0000.
+- Lesson 2: the chatbot drafts use [Client] and [Your name], matching the lesson 1 placeholder rule; the last step fills every bracket; instruction says "best next move". "Stiff, foreign office style" is now "stiff template phrases". Picture boxes moved up 4 units (gaps 12 and 12, were 16 and 8).
+- Lesson 3: the minutes check shows Chidi's notes in its instruction, so it works when it comes back as a retry. Fill-in options are figure, tone, length, layout.
+- Lesson 4: remove referees' details too before pasting a CV; clearer "cost you the offer" line.
+- Lesson 5: C2:C200 explained in the paragraph; the hand test includes a Bala Foods row, so it proves SUMIF leaves other customers out.
+- Lesson 6: the three price-list prompts are closer in length and all plausible; a realistic wrong answer replaces "send it as it is"; "in two taps" is now "in seconds".
+- Lesson 7: the checking prompt runs before real details go back in, with "private details replaced" in both brackets and a note that your own reading still comes last; the toolkit lists the cover letter and busy-season plan prompts; fill-in options are brackets, dates, numbers, names.
+- Not changed: the "OK to Paste?" title (a yes/no title is allowed by the checklist); #ERROR! for curly quotes in Google Sheets (not confirmed from a source).

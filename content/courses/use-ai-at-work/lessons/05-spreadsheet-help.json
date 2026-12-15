@@ -46,7 +46,7 @@
       "glossary": [],
       "widgetData": {
         "paragraphs": [
-          "Three formulas cover many small-business jobs, and they work the same way in Excel and Google Sheets:\n- **SUM:** =SUM(C2:C200) adds every amount in column C.\n- **SUMIF:** =SUMIF(B2:B200, E2, C2:C200) adds the amounts only on rows where the customer in column B matches the name in E2.\n- **IF:** =IF(C2>50000, \"Big order\", \"\") writes \"Big order\" next to any order over ₦50,000.",
+          "Three formulas cover many small-business jobs, and they work the same way in Excel and Google Sheets. C2:C200 means the cells from C2 down to C200:\n- **SUM:** =SUM(C2:C200) adds every amount in column C.\n- **SUMIF:** =SUMIF(B2:B200, E2, C2:C200) adds the amounts only on rows where the customer in column B matches the name in E2.\n- **IF:** =IF(C2>50000, \"Big order\", \"\") writes \"Big order\" next to any order over ₦50,000.",
           "If you do not understand a formula someone else wrote, paste the formula itself and ask the chatbot to explain each part."
         ]
       }
@@ -63,7 +63,7 @@
       "widgetData": {
         "paragraphs": [
           "A formula can look right and still add the wrong cells. Before you trust it, test it on a few rows you can add up yourself.",
-          "Aisha copies three of Mrs Musa's orders into a new sheet and adds them by hand: ₦45,000 + ₦30,000 + ₦25,000 = ₦100,000. The formula also shows 100,000, so she trusts it on the full list."
+          "Aisha copies three of Mrs Musa's orders and one Bala Foods order of ₦120,000 into a new sheet. She adds Mrs Musa's orders by hand: ₦45,000 + ₦30,000 + ₦25,000 = ₦100,000. The formula also shows 100,000, so it left out Bala Foods, and she trusts it on the full list."
         ]
       }
     },
