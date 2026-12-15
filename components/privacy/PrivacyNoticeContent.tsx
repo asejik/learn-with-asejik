@@ -48,7 +48,7 @@ export function PrivacyNoticeContent() {
           When you complete a tutorial, you may optionally provide your <strong>Name</strong> and <strong>Email Address</strong> to join the pilot, so Asejik can email you about new lessons and ask for your feedback.
         </p>
         <ul className="list-disc pl-5 text-sm text-slate-600 space-y-1">
-          <li><strong>Lawful Basis:</strong> Explicit Consent (Section 25 of the NDPA 2023).</li>
+          <li><strong>Lawful Basis:</strong> Consent, under Section 25(1)(a) of the NDPA 2023 and on the terms in Section 26. You can withdraw it at any time (Section 35).</li>
           <li><strong>Never Pre-ticked:</strong> We always use an un-checked checkbox requiring positive action.</li>
           <li><strong>No Ads or Resale:</strong> We never sell, rent, or share your data with advertisers.</li>
         </ul>
@@ -88,7 +88,7 @@ export function PrivacyNoticeContent() {
         <p className="text-sm text-slate-600">
           {siteConfig.brandName}, an individual operating in Nigeria, decides how pilot details are used. Contact: <a href={`mailto:${siteConfig.contactEmail}`} className="text-brand-600 font-semibold underline">{siteConfig.contactEmail}</a>.
         </p>
-        <p className="text-sm text-slate-500">Notice version 2, 24 November 2026.</p>
+        <p className="text-sm text-slate-500">Notice version 3, 15 December 2026.</p>
       </section>
 
       {/* 5. Your Rights */}

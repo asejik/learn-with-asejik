@@ -732,3 +732,9 @@ From the same Use AI at Work review.
 - "on this phone" is now "on this device" on the completion screen, the storage warning and the clear-data box.
 - The header's Start learning button no longer wraps on a 320px phone.
 - Checked and not changed: the glossary button never included the colon (live button text is "work version"); the "Checking your place" text only runs together when JavaScript is off and the page is read as plain text; a retry keeps the lesson's progress bar full on purpose, and its card says "Try again: you missed this earlier"; the swipe-deck results Continue sits below five result cards that are meant to be read.
+
+## 2026-12-15: Privacy notice consent citation
+
+- The notice said "Explicit Consent (Section 25 of the NDPA 2023)". Checked against the official Act text (ndpc.gov.ng PDF): Section 25 is the lawful basis, with consent at 25(1)(a); Section 26 is "Consent" (its conditions); Section 35 is "Withdrawal of consent"; "explicit consent" appears only for sensitive personal data. The signup collects a name and email, which are not sensitive, with an unticked box.
+- The notice now reads "Consent, under Section 25(1)(a) of the NDPA 2023 and on the terms in Section 26. You can withdraw it at any time (Section 35)." docs/privacy/PRIVACY_NOTICE_DRAFT.md matches. No change to what data is collected or how. Notice version 3, 15 December 2026 (page says "Last updated: December 2026").
+- The repeated HEAD request seen in the browser is Next.js checking a link's page exists before prefetching (next/dist/client/components/segment-cache/cache.js). It is not our code and needs no change.

@@ -32,7 +32,7 @@ export default function PrivacyPage() {
           Privacy Notice & Learner Rights
         </h1>
         <p className="text-sm text-slate-500">
-          Last updated: November 2026 &bull; Data Controller: {siteConfig.brandName} ({siteConfig.contactEmail})
+          Last updated: December 2026 &bull; Data Controller: {siteConfig.brandName} ({siteConfig.contactEmail})
         </p>
       </header>
 

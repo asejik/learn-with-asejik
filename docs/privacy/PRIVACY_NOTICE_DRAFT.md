@@ -47,9 +47,9 @@ To provide offline learning and active-recall features without consuming mobile 
 ---
 
 ## 4. Our Lawful Basis for Processing
-Under Section 25 of the NDPA 2023, our lawful basis for collecting and processing your name and email address is **Consent**. 
+Under Section 25(1)(a) of the NDPA 2023, our lawful basis for collecting and processing your name and email address is **Consent**, given on the terms in Section 26. 
 
-When you choose to enter your details on the course completion screen, you are presented with an un-ticked checkbox asking for your explicit consent. You have the right to withdraw this consent at any time.
+When you choose to enter your details on the course completion screen, you are presented with an un-ticked checkbox asking for your consent. You have the right to withdraw this consent at any time (Section 35).
 
 ---
 
