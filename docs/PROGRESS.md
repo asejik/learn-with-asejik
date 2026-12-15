@@ -685,3 +685,7 @@ Owner read-through report on How APIs Work; every claim checked against the less
 
 - The completion screen of a course's last lesson always said "Course Completed • 100% Progress", and the finish card said "You finished the course", even when that was the only lesson done. Both now use the course share saved when the lesson finishes (usePlayerMachine `coursePercentage`): at 100% they say "Course Completed • 100% Progress" and "You finished the course"; below it, "Lesson Completed • N% of course done" and "You reached the end of the course".
 - Tests: the existing last-lesson browser test (only lesson 6 played) now expects "17% of course done"; a new one marks lessons 1 to 5 done first and expects "Course Completed • 100% Progress" and 100% in the catalog. The storage seeding used by the lessons-list test moved into a shared helper (e2e/lessonSteps.ts `seedFinishedLessons`) so both tests use it.
+
+## 2026-12-15: minimatch dev update merged (Dependabot PR 122)
+
+- minimatch 11.0.9 to 11.0.10, only in package-lock.json, used inside the TypeScript ESLint parser (development only, never shipped to learners). CI had passed; package.json and the lock file had not changed on main since, and the lock's checksum matches the npm registry. No open Dependabot alerts after the merge.
