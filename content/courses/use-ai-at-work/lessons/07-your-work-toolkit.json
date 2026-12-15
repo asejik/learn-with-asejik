@@ -23,7 +23,8 @@
       "widgetType": "reading",
       "aiTutor": {
         "explain": "A saved prompt is a tool you have already tested, so it gives reliable results.",
-        "tryThis": "Copy this checking prompt into your notes now: it works for any draft."
+        "tryThis": "Copy this checking prompt into your notes now: it works for any draft.",
+        "watchOut": "An AI check does not replace your own reading. Read the final message yourself after the real details go back in."
       },
       "glossary": [],
       "widgetData": {
@@ -31,7 +32,7 @@
           "When a prompt gives a good result, save it. Keep the [brackets] in, so you can fill in new details next time. A note on your phone is enough.",
           "Chidi keeps five: the late delivery reply, the minutes prompt, the day-off message, the summary prompt and the check below. Each one saves him ten minutes a week."
         ],
-        "prompt": "Before I send this, check it against my notes. List any name, number or date that does not match, any promise I did not make, any stiff or odd phrase, and any [brackets] left in. My notes: [paste your notes]. The draft: [paste the draft]."
+        "prompt": "Check this draft against my notes before I put the real names and numbers back in. List any detail that does not match, any promise I did not make, any stiff or odd phrase, and any [brackets] I still need to fill. My notes: [paste your notes, with private details replaced]. The draft: [paste the draft, with private details replaced]."
       }
     },
     {
@@ -109,7 +110,7 @@
       "glossary": [],
       "widgetData": {
         "paragraphs": [
-          "You now have a prompt for each task in this course:\n- **A reply to an angry client** (lesson 2).\n- **A message to your manager** (lesson 2).\n- **Minutes from rough notes** (lesson 3).\n- **A summary with page references** (lesson 3).\n- **A CV matched to an advert, and interview practice** (lesson 4).\n- **A formula, and a fix for a broken one** (lesson 5).\n- **A price list message and saved replies** (lesson 6).",
+          "You now have a prompt for each task in this course:\n- **A reply to an angry client** (lesson 2).\n- **A message to your manager** (lesson 2).\n- **Minutes from rough notes** (lesson 3).\n- **A summary with page references** (lesson 3).\n- **A CV matched to an advert, a cover letter and interview practice** (lesson 4).\n- **A formula, and a fix for a broken one** (lesson 5).\n- **A week-by-week plan for a busy season, a price list message and saved replies** (lesson 6).",
           "Pick the three you will use most and save them in a note today. Every one still ends the same way: you check it, and you send it."
         ]
       }
@@ -127,9 +128,9 @@
         "template": "Before you send, make sure no {blank} are left in the text.",
         "options": [
           "brackets",
-          "commas",
-          "capitals",
-          "spaces"
+          "dates",
+          "numbers",
+          "names"
         ],
         "correctAnswer": "brackets",
         "explanation": "A leftover bracket, such as [time] or [Customer A], shows the reader an unfinished template. Fill in every one with the real detail.",

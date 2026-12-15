@@ -71,7 +71,7 @@
       },
       "glossary": [],
       "widgetData": {
-        "instruction": "Tap each line of the AI-written minutes and compare it with Chidi's notes:",
+        "instruction": "Chidi's notes say: \"Ngozi to call the transporter. Fuel costs up, review routes next week, no date fixed. Chidi to send minutes today.\" Tap each line of the AI-written minutes and compare it with the notes:",
         "diagramSvg": "<svg viewBox='0 0 380 256' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='10' width='360' height='236' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><text x='190' y='38' font-size='15' text-anchor='middle' fill='#1b1612' font-weight='bold'>Minutes (AI draft)</text><g data-node='node-who'><rect x='26' y='54' width='328' height='40' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='40' y='79' font-size='14' text-anchor='start' fill='#334155'>Tunde will call the transporter.</text></g><g data-node='node-date'><rect x='26' y='102' width='328' height='40' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='40' y='127' font-size='14' text-anchor='start' fill='#334155'>Route review: Friday 12 December.</text></g><g data-node='node-figure'><rect x='26' y='150' width='328' height='40' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='40' y='175' font-size='14' text-anchor='start' fill='#334155'>Fuel costs are up 18%.</text></g><g data-node='node-send'><rect x='26' y='198' width='328' height='40' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='40' y='223' font-size='14' text-anchor='start' fill='#334155'>Chidi sends the minutes today.</text></g></svg>",
         "nodes": [
           {
@@ -137,9 +137,9 @@
         "template": "Every name, date and {blank} in AI-written minutes must be checked against your notes.",
         "options": [
           "figure",
-          "font",
-          "colour",
-          "heading"
+          "tone",
+          "length",
+          "layout"
         ],
         "correctAnswer": "figure",
         "explanation": "Names, dates and figures are the details a chatbot most often gets wrong or invents, and they are the details people act on.",
