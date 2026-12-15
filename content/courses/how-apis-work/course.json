@@ -4,7 +4,7 @@
   "summary": "Learn what APIs are, how to read a request and a reply, how to keep keys safe, and how to connect apps. Plain words, no code.",
   "mode": "course",
   "estimatedMinutes": 35,
-  "approxKbSize": 80,
+  "approxKbSize": 81,
   "canonicalTags": [
     "web development",
     "web applications",

@@ -722,3 +722,13 @@ Owner review of Use AI at Work, checked point by point first. Screen ids unchang
 - Lesson 6: the three price-list prompts are closer in length and all plausible; a realistic wrong answer replaces "send it as it is"; "in two taps" is now "in seconds".
 - Lesson 7: the checking prompt runs before real details go back in, with "private details replaced" in both brackets and a note that your own reading still comes last; the toolkit lists the cover letter and busy-season plan prompts; fill-in options are brackets, dates, numbers, names.
 - Not changed: the "OK to Paste?" title (a yes/no title is allowed by the checklist); #ERROR! for curly quotes in Google Sheets (not confirmed from a source).
+
+## 2026-12-15: Completion screen, picture labels and small UI fixes
+
+From the same Use AI at Work review.
+- Completion screen: Next lesson and Return to Course Catalog now sit right after the key terms, above the feedback and signup cards, so they show without scrolling at 375px and 1280px (components/player/LessonCompletionView.tsx). The e2e completion test checks this.
+- Screen readers: all 48 lesson drawings that had no description now have role='img' and an aria-label (all four courses). New test lib/svgLabel.test.ts fails any drawing without both. Course sizes updated (+1 to 2 KB each).
+- "Check Answer" is now "Check answer", matching the fill-in screens.
+- "on this phone" is now "on this device" on the completion screen, the storage warning and the clear-data box.
+- The header's Start learning button no longer wraps on a 320px phone.
+- Checked and not changed: the glossary button never included the colon (live button text is "work version"); the "Checking your place" text only runs together when JavaScript is off and the page is read as plain text; a retry keeps the lesson's progress bar full on purpose, and its card says "Try again: you missed this earlier"; the swipe-deck results Continue sits below five result cards that are meant to be read.

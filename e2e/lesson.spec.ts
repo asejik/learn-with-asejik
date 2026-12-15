@@ -53,12 +53,15 @@ test.describe("lesson player", () => {
     await expect(page.getByRole("button", { name: /Great lesson|Needs work/ })).toHaveCount(0);
     // Lesson 1 of 6: the next lesson follows, and the catalog shows one sixth done
     await expect(page.getByText("Lesson Completed")).toBeVisible();
-    await expect(page.getByRole("link", { name: "Next lesson: APIs Hiding in Your Day" })).toHaveAttribute(
-      "href",
-      "/courses/how-apis-work/02-apis-in-your-day"
-    );
+    const next = page.getByRole("link", { name: "Next lesson: APIs Hiding in Your Day" });
+    await expect(next).toHaveAttribute("href", "/courses/how-apis-work/02-apis-in-your-day");
+    // The next step comes before the feedback and signup cards, so it shows without scrolling
+    await page.evaluate(() => window.scrollTo(0, 0));
+    const nextBox = await next.boundingBox();
+    expect(nextBox!.y + nextBox!.height).toBeLessThanOrEqual(page.viewportSize()!.height);
+    expect(nextBox!.y).toBeLessThan((await form.boundingBox())!.y);
     // Storage works here, so no warning
-    await expect(page.getByText(/could not be saved on this phone/)).toHaveCount(0);
+    await expect(page.getByText(/could not be saved on this device/)).toHaveCount(0);
     await page.goto("/");
     await expect(page.locator("li", { hasText: "How APIs Work" })).toContainText("17%");
   });
@@ -217,7 +220,7 @@ test.describe("lesson player", () => {
     await page.goto("/courses/how-apis-work/02-apis-in-your-day");
     const start = page.getByRole("button", { name: "Start lesson" });
     await expect(start).toBeEnabled({ timeout: 10_000 });
-    await expect(page.getByRole("alert").filter({ hasText: /could not be saved on this phone/ })).toBeVisible();
+    await expect(page.getByRole("alert").filter({ hasText: /could not be saved on this device/ })).toBeVisible();
     await start.click();
     await expect(heading(page)).not.toHaveText(TITLES_LESSON_2);
   });
@@ -322,7 +325,7 @@ test.describe("lesson player", () => {
     await page.addInitScript(() => {
       delete (window as { indexedDB?: unknown }).indexedDB;
     });
-    const warning = page.getByRole("alert").filter({ hasText: "could not be saved on this phone" });
+    const warning = page.getByRole("alert").filter({ hasText: "could not be saved on this device" });
     await openLesson(page);
     await answer(page, 0);
     await expect(heading(page)).toHaveText(TITLES[1]);
@@ -396,7 +399,7 @@ async function openCardSwap(page: Page) {
   await continueFromFeedback(page);
   await next(); // reading
   await page.getByRole("button", { name: /^Keep the slip/ }).click();
-  await page.getByRole("button", { name: "Check Answer" }).click();
+  await page.getByRole("button", { name: "Check answer" }).click();
   await continueFromFeedback(page);
   await next(); // reading
   await expect(heading(page)).toHaveText("The Card Swap");

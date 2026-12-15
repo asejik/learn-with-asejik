@@ -53,7 +53,7 @@ export function ClearDataModal({ isOpen, onClose, onConfirm }: ClearDataModalPro
         </div>
 
         <p className="text-sm text-slate-600 leading-relaxed">
-          This will wipe all locally stored lesson progress, completed checkmarks, and queued active-recall retry states from your device. This only removes data on this phone. If you joined the pilot, your name and email stay on the pilot list until you ask for them to be deleted.
+          This will wipe all locally stored lesson progress, completed checkmarks, and queued active-recall retry states from your device. This only removes data on this device. If you joined the pilot, your name and email stay on the pilot list until you ask for them to be deleted.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center gap-2 pt-2">
