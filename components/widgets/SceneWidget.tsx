@@ -63,7 +63,7 @@ export default function SceneWidget({
         {data.scenes.map((scene, i) => (
           <div
             key={scene.id}
-            className={`col-start-1 row-start-1 transition-opacity duration-500 ${i === index ? "opacity-100" : "opacity-0"}`}
+            className={`col-start-1 row-start-1 w-full max-w-md justify-self-center transition-opacity duration-500 ${i === index ? "opacity-100" : "opacity-0"}`}
             dangerouslySetInnerHTML={{ __html: scene.svg }}
           />
         ))}

@@ -698,3 +698,9 @@ Owner read-through report on How APIs Work; every claim checked against the less
 - Course name and "Lesson x of y" ran together ("USE AI TOOLS WELL LESSON 1 OF 8"): a dot now ends the course name, so a wrapped label never starts with it.
 - Diagram unlock hint said "other 3 steps" on warning signs and habits: now "Tap the other 3 above to unlock Continue."
 - Tests: e2e "a picked diagram box fades the other shapes but not their words; phones show one progress bar" (both widths).
+
+## 2026-12-15: Animation and scene drawings capped on wide screens
+
+- On a laptop the animation and scene drawings stretched to the full column (about 624px wide), so the Play row sat below an 800px window. They now stop at 448px, centred in their frame, the same cap as diagrams (components/widgets/AnimationWidget.tsx, SceneWidget.tsx). Phones are unchanged (327px).
+- Measured all 8 animation and scene screens in every course: at 1280px the drawing is 448px and the controls end at 703px (inside 800px); at 375px the drawing is 327px. No sideways scroll, no console errors.
+- Test: the animation browser test now checks Play is in view without scrolling at 1280px.
