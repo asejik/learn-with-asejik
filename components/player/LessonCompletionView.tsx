@@ -144,7 +144,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
             {lesson.title}
           </h1>
           <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
-            {storageFailed ? "Lesson done." : "Lesson done. Your progress is saved on this phone."}
+            {storageFailed ? "Lesson done." : "Lesson done. Your progress is saved on this device."}
           </p>
         </div>
 
@@ -166,6 +166,26 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
             </div>
           </div>
         )}
+
+        {/* Next step first, so it shows without scrolling past the feedback and signup cards */}
+        <div className="space-y-3">
+          {nextLesson && (
+            <Link
+              href={`/courses/${course.slug}/${nextLesson.slug}`}
+              className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-brand-400 hover:bg-brand-300 text-slate-900 font-bold text-sm transition flex items-center justify-center gap-2 border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
+            >
+              <span>Next lesson: {nextLesson.title}</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          )}
+          <Link
+            href="/"
+            className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 active:scale-98 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm"
+          >
+            <span>Return to Course Catalog</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
 
         {/* Feedback form (owner's Google form). Opens in this tab, never a new one;
             the lesson is finished and saved, and Back returns here. */}
@@ -335,25 +355,6 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
           )}
         </div>
 
-        {/* Return to Catalog Action */}
-        <div className="pt-2 space-y-3">
-          {nextLesson && (
-            <Link
-              href={`/courses/${course.slug}/${nextLesson.slug}`}
-              className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-brand-400 hover:bg-brand-300 text-slate-900 font-bold text-sm transition flex items-center justify-center gap-2 border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"
-            >
-              <span>Next lesson: {nextLesson.title}</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          )}
-          <Link
-            href="/"
-            className="w-full min-h-tap px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 active:scale-98 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm"
-          >
-            <span>Return to Course Catalog</span>
-            <ArrowRight className="w-4 h-4" />
-          </Link>
-        </div>
       </main>
 
       {/* Privacy notice opens beside the form, never in a new tab */}

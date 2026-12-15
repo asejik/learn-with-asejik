@@ -155,7 +155,7 @@ export default function ChoiceWidget({
             }`}
           >
             <CheckCircle2 className="w-4 h-4" />
-            <span>Check Answer</span>
+            <span>Check answer</span>
           </button>
         </div>
       )}

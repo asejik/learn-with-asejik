@@ -94,7 +94,7 @@ export async function playLastLesson(page: Page, onScreen: (label: string) => Pr
       exact: true,
     })
     .click();
-  await page.getByRole("button", { name: "Check Answer" }).click();
+  await page.getByRole("button", { name: "Check answer" }).click();
   await continueFromFeedback(page);
   await expect(page.getByRole("heading", { name: "What you learned" })).toBeVisible();
 }
@@ -112,7 +112,7 @@ export async function answer(page: Page, index: number, correct = true) {
       break;
     case 3:
       await page.getByRole("button", { name: correct ? /^The app sends/ : /^Your smartphone/ }).click();
-      await page.getByRole("button", { name: "Check Answer" }).click();
+      await page.getByRole("button", { name: "Check answer" }).click();
       break;
     case 5:
       // Each card gets its own feedback; the button moves to the next card
@@ -159,7 +159,7 @@ export async function answerMultiSelectPartly(page: Page) {
   await expect(page.getByRole("heading", { level: 1, name: "Spot the Problems" })).toBeVisible();
   await page.getByRole("button", { name: /managed the administrative office/ }).click();
   await page.getByRole("button", { name: /filed records/ }).click();
-  await page.getByRole("button", { name: "Check Answer" }).click();
+  await page.getByRole("button", { name: "Check answer" }).click();
   await expect(feedback(page)).toBeVisible();
 }
 
