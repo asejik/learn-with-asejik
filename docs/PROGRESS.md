@@ -676,3 +676,7 @@ Owner read-through report on How APIs Work; every claim checked against the less
 - The lesson page now opens on its opening card straight away (it is in the page's HTML, so it shows before any script arrives) instead of a blank "Restoring your place..." screen. Start shows "Checking your place..." and waits until the saved place has been read, so a tap cannot race the restore. A mid-lesson reload still lands on the saved screen; focus is not moved when it does.
 - If storage fails, is blocked or stays locked: after 3 seconds Start unlocks and the "progress could not be saved" warning shows on the opening card (lib/db.ts openWithTimeout gives up on an open that never answers after 5 seconds, so later saves fail with the warning instead of waiting forever). The 8-second "Taking longer than usual" hint and Reload link stay for pages whose scripts never arrive.
 - Tests: lib/db.test.ts (open timeout, late connection closed); e2e: the page before scripts run shows the card with Start waiting; storage that never answers unlocks Start with the warning. Checked in the built-in browser at 375px and 1280px, where the pane's own storage is stuck, so it showed the real fallback.
+
+## 2026-12-15: Unused blur classes removed
+
+- Removed `backdrop-blur-xs` (clear-data box, both offline messages) and `backdrop-blur-2xs` (the side drawer). Neither class exists in Tailwind 3.4, so the build never made a rule for them: they did nothing. No change on screen. This closes the follow-up from PR 127.
