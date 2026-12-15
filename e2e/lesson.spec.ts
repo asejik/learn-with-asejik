@@ -97,6 +97,29 @@ test.describe("lesson player", () => {
     await expect(page.locator("li", { hasText: "How APIs Work" })).toContainText("100%");
   });
 
+  test("a picked diagram box fades the other shapes but not their words; phones show one progress bar", async ({ page }) => {
+    await openLesson(page);
+    for (let i = 0; i < 4; i++) {
+      await answer(page, i);
+      if (i > 1) await continueFromFeedback(page);
+    }
+    await expect(heading(page)).toHaveText(TITLES[4]);
+    await page.getByRole("button", { name: "1. Request" }).click();
+    const other = page.locator(".diagram-canvas [data-node='node-server']");
+    await expect(other.locator("circle")).toHaveCSS("opacity", "0.55");
+    await expect(other.locator("text").first()).toHaveCSS("opacity", "1");
+    // Steps 1-4 done, step 5 of 7 showing: the phone bar is 5/7 full, the steps show on wider screens
+    const rail = page.getByRole("progressbar", { name: "Lesson progress" });
+    const phone = (page.viewportSize()?.width ?? 0) < 640;
+    const bar = rail.locator("> div").first();
+    await expect(bar).toBeVisible({ visible: phone });
+    await expect(rail.locator("> div:visible")).toHaveCount(phone ? 1 : 7);
+    if (phone) {
+      const [track, fill] = await Promise.all([bar.boundingBox(), bar.locator("div").boundingBox()]);
+      expect(fill!.width / track!.width).toBeCloseTo(5 / 7, 1);
+    }
+  });
+
   test("Continue is hidden until the learner answers, and a wrong answer shows amber feedback", async ({ page }) => {
     await openLesson(page);
     await answer(page, 0);
