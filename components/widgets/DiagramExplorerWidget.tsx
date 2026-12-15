@@ -164,7 +164,7 @@ export default function DiagramExplorerWidget({
           ) : (
             <div className="w-full min-h-tap p-3 rounded-full bg-slate-100 border border-slate-200 text-center flex items-center justify-center gap-2 text-sm font-semibold text-slate-700">
               <span>
-                Tap the {remaining === 1 ? "last step" : `other ${remaining} steps`} above to
+                Tap the {remaining === 1 ? "last one" : `other ${remaining}`} above to
                 unlock Continue.
               </span>
             </div>

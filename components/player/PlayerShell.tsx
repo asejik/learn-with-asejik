@@ -235,6 +235,8 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
             <div className="flex flex-wrap items-center gap-2">
               <span className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-brand-700">
                 {course.title}
+                {/* Ends the course name, so a wrapped line never starts with it */}
+                {lessonCount && <span aria-hidden="true">{" ·"}</span>}
               </span>
               {lessonCount && (
                 <span className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-slate-600">

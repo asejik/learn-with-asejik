@@ -60,10 +60,11 @@ button, a, input, select {
 
 /* Diagrams: tapping a step highlights its shape (data-node in the lesson SVG)
    and fades the others, so the learner sees which part the text is about. */
-.diagram-canvas [data-node] {
+.diagram-canvas [data-node] > * {
   transition: opacity 200ms ease-out;
 }
-.diagram-canvas.has-active [data-node]:not(.is-active) {
+/* Only the shapes fade, so the words in every box stay readable (4.5:1) */
+.diagram-canvas.has-active [data-node]:not(.is-active) > :not(text) {
   opacity: 0.55;
 }
 .diagram-canvas [data-node].is-active {

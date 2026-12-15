@@ -689,3 +689,12 @@ Owner read-through report on How APIs Work; every claim checked against the less
 ## 2026-12-15: minimatch dev update merged (Dependabot PR 122)
 
 - minimatch 11.0.9 to 11.0.10, only in package-lock.json, used inside the TypeScript ESLint parser (development only, never shipped to learners). CI had passed; package.json and the lock file had not changed on main since, and the lock's checksum matches the npm registry. No open Dependabot alerts after the merge.
+
+## 2026-12-15: Screen sweep fixes (diagram words, phone progress bar, course label, hint)
+
+- Viewed every screen of Spot Scams lessons 2 to 4 and all 8 Use AI Tools Well lessons at 375px and 1280px (196 screens): no sideways scroll, no text near an edge, no console errors. Four small problems found and fixed:
+- Diagram words: when one box was picked the others faded whole, leaving their words at 2.2 to 2.8:1 contrast. Now only the shapes fade (app/globals.css), and the 17 green diagram words that were 4.57:1 even unfaded use green-800 `#166534` (14 lesson files, text colour only). Lowest measured now 5.09:1. New content test lib/diagramContrast.test.ts checks every diagram, full and faded; checklist rule added.
+- Phone progress bar: lessons with 9 or 10 screens squeezed the steps into slivers beside the back arrow. Below 640px the bar is now one continuous fill (components/player/PlayerNavBar.tsx); wider screens keep the steps.
+- Course name and "Lesson x of y" ran together ("USE AI TOOLS WELL LESSON 1 OF 8"): a dot now ends the course name, so a wrapped label never starts with it.
+- Diagram unlock hint said "other 3 steps" on warning signs and habits: now "Tap the other 3 above to unlock Continue."
+- Tests: e2e "a picked diagram box fades the other shapes but not their words; phones show one progress bar" (both widths).

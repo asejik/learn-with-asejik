@@ -50,6 +50,13 @@ export function PlayerNavBar({
 
       {/* Segmented Progress Rail */}
       <div className="flex-1 flex items-center gap-1.5 px-1" role="progressbar" aria-label="Lesson progress" aria-valuenow={currentIndex + 1} aria-valuemin={1} aria-valuemax={totalScreens}>
+        {/* Phones: one bar, as separate steps get too thin to read beside the buttons */}
+        <div className="sm:hidden flex-1 h-1.5 rounded-full bg-slate-200">
+          <div
+            className="h-full rounded-full bg-brand-400 ring-1 ring-slate-900 transition-all duration-300"
+            style={{ width: `${((currentIndex + 1) / Math.max(totalScreens, 1)) * 100}%` }}
+          />
+        </div>
         {Array.from({ length: totalScreens }).map((_, idx) => {
           const isCompleted = idx < currentIndex;
           const isCurrent = idx === currentIndex;
@@ -57,7 +64,7 @@ export function PlayerNavBar({
           return (
             <div
               key={idx}
-              className={`flex-1 h-1.5 rounded-full transition-all duration-300 ${
+              className={`hidden sm:block flex-1 h-1.5 rounded-full transition-all duration-300 ${
                 isCompleted
                   ? "bg-brand-400 ring-1 ring-slate-900"
                   : isCurrent
