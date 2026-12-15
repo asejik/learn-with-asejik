@@ -28,11 +28,22 @@ interface LessonCompletionViewProps {
   nextLesson: LessonRef | null;
   /** The phone's storage refused the save, so this progress may be lost */
   storageFailed: boolean;
+  /** Share of the course done, once saved; null until then */
+  coursePercentage: number | null;
   /** The privacy notice, rendered on the server and shown in a drawer */
   privacyNotice: ReactNode;
 }
 
-export function LessonCompletionView({ course, lesson, nextLesson, storageFailed, privacyNotice }: LessonCompletionViewProps) {
+export function LessonCompletionView({ course, lesson, nextLesson, storageFailed, coursePercentage, privacyNotice }: LessonCompletionViewProps) {
+  // The last lesson finishes the course only when every lesson is done
+  const noun = course.mode === "course" ? "Course" : "Tutorial";
+  const status =
+    nextLesson || coursePercentage === null
+      ? "Lesson Completed"
+      : coursePercentage >= 100
+        ? <>{noun} Completed &bull; 100% Progress</>
+        : <>Lesson Completed &bull; {coursePercentage}% of {noun.toLowerCase()} done</>;
+
   // Delayed Signup Form State
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
@@ -127,7 +138,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
 
         <div className="space-y-2">
           <span className="text-xs font-bold uppercase tracking-wider text-emerald-700">
-            {nextLesson ? "Lesson Completed" : <>{course.mode === "course" ? "Course" : "Tutorial"} Completed &bull; 100% Progress</>}
+            {status}
           </span>
           <h1 tabIndex={-1} className="outline-none font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
             {lesson.title}
