@@ -14,7 +14,7 @@ Items marked **UNTESTED** have not been tried on the live site yet; try each onc
 | Domain | `asejik.com`, subdomain `learn.asejik.com` | owner registrar and Cloudflare DNS (2FA on) | renews 18 September 2027 (set a reminder for 18 August 2027) |
 | Mail to privacy@asejik.com | ImprovMX forwards to the owner's inbox | ImprovMX account | |
 | Logs | Cloudflare Workers Logs (on) | same Cloudflare | holds request metadata, not names or emails |
-| Uptime monitor | UptimeRobot (to be set up, see section 5) | owner UptimeRobot | |
+| Uptime monitor | UptimeRobot, 3 keyword monitors (see section 5) | owner UptimeRobot (2FA on) | alerts go to the UptimeRobot Android app and email |
 
 Learner progress lives only on each learner's phone. There is no database to restore.
 
@@ -63,7 +63,7 @@ Personal data here is the roster: full name, email, consent time, 18+ flag. A br
 6. Notify the NDPC; also ngCERT for a cyber incident. Draft every message and read it before sending; send nothing you have not approved.
 Template for learners: "On [date] we found that [what]. The data involved is [name and email]. It does not include [passwords, payment details, lesson progress]. We have [action]. What you can do: [watch for suspicious email, do not click unexpected links]. Contact privacy@asejik.com."
 
-## 5. Monitoring (set up by you; nothing below is live yet)
+## 5. Monitoring (the three UptimeRobot monitors are live; the rest is yours to set up)
 
 | Check | Tool | How |
 |---|---|---|
@@ -74,7 +74,7 @@ Template for learners: "On [date] we found that [what]. The data involved is [na
 | Domain renewal | registrar | turn on auto-renew and an expiry email; note the date here: ______ |
 | Certificates | Cloudflare | managed automatically; no action |
 
-Alerts must reach a place you see: add your phone number or the UptimeRobot app as an alert contact, not only email. The free UptimeRobot plan checks every 5 minutes (50 monitors); whether app push is free is unconfirmed, so check in the account.
+Alerts must reach a place you see: add your phone number or the UptimeRobot app as an alert contact, not only email. The free UptimeRobot plan checks every 5 minutes (50 monitors). Alert test on 2026-12-15: the home page monitor was made to fail on purpose; the down alert (14:43 UTC) and the up alert (14:50 UTC) both reached the Android app and email.
 
 ## 6. Maintenance calendar
 

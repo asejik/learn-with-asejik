@@ -704,3 +704,9 @@ Owner read-through report on How APIs Work; every claim checked against the less
 - On a laptop the animation and scene drawings stretched to the full column (about 624px wide), so the Play row sat below an 800px window. They now stop at 448px, centred in their frame, the same cap as diagrams (components/widgets/AnimationWidget.tsx, SceneWidget.tsx). Phones are unchanged (327px).
 - Measured all 8 animation and scene screens in every course: at 1280px the drawing is 448px and the controls end at 703px (inside 800px); at 375px the drawing is 327px. No sideways scroll, no console errors.
 - Test: the animation browser test now checks Play is in view without scrolling at 1280px.
+
+## 2026-12-15: UptimeRobot alert test passed
+
+- The owner confirmed 2FA on UptimeRobot.
+- Alert test: the home page monitor's keyword was set to text not on the page, then put back. The down alert (14:43 UTC) and the up alert (14:50 UTC) were both delivered to the UptimeRobot Android app and to email (UptimeRobot shows 4 of 4 delivered; the owner saw the down alert on the phone). The keyword is back to `Learn with Asejik` and the monitor is up.
+- docs/RUNBOOK.md: monitoring section no longer says the monitors are not live; the test is recorded.
