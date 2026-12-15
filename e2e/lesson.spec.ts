@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
-import { TITLES, answer, answerMultiSelectPartly, continueFromFeedback, feedback, openLesson, passClosingCards, playLastLesson, waitUntilSavedForOffline } from "./lessonSteps";
+import { TITLES, answer, answerMultiSelectPartly, continueFromFeedback, feedback, openLesson, passClosingCards, playLastLesson, seedFinishedLessons, waitUntilSavedForOffline } from "./lessonSteps";
 
 const heading = (page: Page) => page.getByRole("heading", { level: 1 });
 const TITLES_LESSON_2 = "APIs Hiding in Your Day";
@@ -68,10 +68,33 @@ test.describe("lesson player", () => {
     await playLastLesson(page);
     await page.getByRole("button", { name: "Continue" }).click();
     await expect(page.getByText("The big picture")).toBeVisible();
+    // Only the last lesson is done, so the course is not finished
+    await expect(page.getByText("You reached the end of the course")).toBeVisible();
     await page.getByRole("button", { name: "Continue" }).click();
     await expect(page.getByRole("heading", { name: /Join the pilot/ })).toBeVisible();
-    await expect(page.getByText(/Course Completed/)).toBeVisible();
+    await expect(page.getByText("Lesson Completed • 17% of course done")).toBeVisible();
+    await expect(page.getByText(/Course Completed|100% Progress/)).toHaveCount(0);
     await expect(page.getByRole("link", { name: /Next lesson/ })).toHaveCount(0);
+  });
+
+  test("with every earlier lesson done, the last lesson finishes the course at 100%", async ({ page }) => {
+    test.setTimeout(60_000);
+    await page.goto("/");
+    await expect(page.locator("li", { hasText: "How APIs Work" })).toBeVisible(); // the app has opened its storage
+    await seedFinishedLessons(page, "how-apis-work", [
+      "01-what-is-an-api",
+      "02-apis-in-your-day",
+      "03-reading-a-request",
+      "04-reading-a-reply",
+      "05-keys-and-permissions",
+    ]);
+    await playLastLesson(page);
+    await page.getByRole("button", { name: "Continue" }).click();
+    await expect(page.getByText("You finished the course")).toBeVisible();
+    await page.getByRole("button", { name: "Continue" }).click();
+    await expect(page.getByText("Course Completed • 100% Progress")).toBeVisible();
+    await page.goto("/");
+    await expect(page.locator("li", { hasText: "How APIs Work" })).toContainText("100%");
   });
 
   test("Continue is hidden until the learner answers, and a wrong answer shows amber feedback", async ({ page }) => {
@@ -180,33 +203,7 @@ test.describe("lesson player", () => {
     // Lesson 1 finished, so lessons 1 and 2 can be opened and the other seven stay locked
     await page.goto("/courses/spot-scams/02-fake-alerts-and-otps");
     await expect(page.getByRole("button", { name: "Start lesson" })).toBeVisible(); // the app has opened its storage
-    await page.evaluate(
-      () =>
-        new Promise<void>((resolve, reject) => {
-          const open = indexedDB.open("asejik_learning_db", 1);
-          open.onerror = () => reject(open.error);
-          // Same stores as lib/db.ts, in case the app has not created them yet
-          open.onupgradeneeded = () => {
-            const d = open.result;
-            if (!d.objectStoreNames.contains("user_profile")) d.createObjectStore("user_profile");
-            if (!d.objectStoreNames.contains("course_progress")) d.createObjectStore("course_progress", { keyPath: "courseSlug" });
-            if (!d.objectStoreNames.contains("lesson_state")) d.createObjectStore("lesson_state", { keyPath: "key" });
-          };
-          open.onsuccess = () => {
-            const db = open.result;
-            const tx = db.transaction("course_progress", "readwrite");
-            tx.objectStore("course_progress").put({
-              courseSlug: "spot-scams",
-              completedLessonSlugs: ["01-the-scammers-playbook"],
-              activeLessonSlug: "01-the-scammers-playbook",
-              lastActiveAt: Date.now(),
-              percentage: 25,
-            });
-            tx.oncomplete = () => resolve();
-            tx.onerror = () => reject(tx.error);
-          };
-        })
-    );
+    await seedFinishedLessons(page, "spot-scams", ["01-the-scammers-playbook"]);
     await page.getByRole("button", { name: "Open the list of lessons" }).click();
     const list = page.getByRole("dialog", { name: "Lessons" });
     await expect(page.getByText("Lesson 2 of 9")).toBeVisible();

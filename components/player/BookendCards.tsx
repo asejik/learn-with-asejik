@@ -222,16 +222,18 @@ export function LessonRecapCard({
 interface CourseFinishCardProps {
   course: Course;
   related: RelatedCourse | null;
+  /** Every lesson is done, not only the last one */
+  finished: boolean;
   onContinue: () => void;
   onOpenLessons: () => void;
 }
 
-export function CourseFinishCard({ course, related, onContinue, onOpenLessons }: CourseFinishCardProps) {
+export function CourseFinishCard({ course, related, finished, onContinue, onOpenLessons }: CourseFinishCardProps) {
   const noun = course.mode === "course" ? "course" : "tutorial";
   return (
     <Frame onOpenLessons={onOpenLessons}>
       <section className="space-y-5" aria-labelledby="course-finish-heading">
-        <p className={EYEBROW}>You finished the {noun}</p>
+        <p className={EYEBROW}>{finished ? `You finished the ${noun}` : `You reached the end of the ${noun}`}</p>
         <h1 tabIndex={-1} id="course-finish-heading" className="outline-none font-display text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
           {course.title}
         </h1>

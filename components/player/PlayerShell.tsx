@@ -131,6 +131,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
         <CourseFinishCard
           course={course}
           related={relatedCourse}
+          finished={machine.coursePercentage !== null && machine.coursePercentage >= 100}
           onContinue={() => setFinishSeen(true)}
           onOpenLessons={openLessons}
         />
@@ -147,6 +148,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
         lesson={lesson}
         nextLesson={nextLesson(course, lesson.slug)}
         storageFailed={machine.storageFailed}
+        coursePercentage={machine.coursePercentage}
         privacyNotice={privacyNotice}
       />
     );

@@ -29,6 +29,38 @@ export async function passClosingCards(page: Page) {
   await page.getByRole("button", { name: "Continue" }).click();
 }
 
+/** Saves finished lessons for a course straight into the app's storage, as if played earlier */
+export async function seedFinishedLessons(page: Page, courseSlug: string, lessonSlugs: string[]) {
+  await page.evaluate(
+    ({ courseSlug, lessonSlugs }) =>
+      new Promise<void>((resolve, reject) => {
+        const open = indexedDB.open("asejik_learning_db", 1);
+        open.onerror = () => reject(open.error);
+        // Same stores as lib/db.ts, in case the app has not created them yet
+        open.onupgradeneeded = () => {
+          const d = open.result;
+          if (!d.objectStoreNames.contains("user_profile")) d.createObjectStore("user_profile");
+          if (!d.objectStoreNames.contains("course_progress")) d.createObjectStore("course_progress", { keyPath: "courseSlug" });
+          if (!d.objectStoreNames.contains("lesson_state")) d.createObjectStore("lesson_state", { keyPath: "key" });
+        };
+        open.onsuccess = () => {
+          const db = open.result;
+          const tx = db.transaction("course_progress", "readwrite");
+          tx.objectStore("course_progress").put({
+            courseSlug,
+            completedLessonSlugs: lessonSlugs,
+            activeLessonSlug: lessonSlugs[lessonSlugs.length - 1],
+            lastActiveAt: Date.now(),
+            percentage: 0,
+          });
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        };
+      }),
+    { courseSlug, lessonSlugs }
+  );
+}
+
 // The course's last lesson, how-apis-work/06-connect-without-code: its end shows the course finish card
 export const LAST_LESSON_URL = "/courses/how-apis-work/06-connect-without-code";
 

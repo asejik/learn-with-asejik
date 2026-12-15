@@ -680,3 +680,8 @@ Owner read-through report on How APIs Work; every claim checked against the less
 ## 2026-12-15: Unused blur classes removed
 
 - Removed `backdrop-blur-xs` (clear-data box, both offline messages) and `backdrop-blur-2xs` (the side drawer). Neither class exists in Tailwind 3.4, so the build never made a rule for them: they did nothing. No change on screen. This closes the follow-up from PR 127.
+
+## 2026-12-15: The last lesson no longer claims 100% when earlier lessons were skipped
+
+- The completion screen of a course's last lesson always said "Course Completed • 100% Progress", and the finish card said "You finished the course", even when that was the only lesson done. Both now use the course share saved when the lesson finishes (usePlayerMachine `coursePercentage`): at 100% they say "Course Completed • 100% Progress" and "You finished the course"; below it, "Lesson Completed • N% of course done" and "You reached the end of the course".
+- Tests: the existing last-lesson browser test (only lesson 6 played) now expects "17% of course done"; a new one marks lessons 1 to 5 done first and expects "Course Completed • 100% Progress" and 100% in the catalog. The storage seeding used by the lessons-list test moved into a shared helper (e2e/lessonSteps.ts `seedFinishedLessons`) so both tests use it.

@@ -61,6 +61,8 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
   // Set when a save did not reach the phone's storage (full, blocked, private
   // browsing), so the learner is told progress may be lost
   const [storageFailed, setStorageFailed] = useState(false);
+  // Share of the course done once this lesson's finish is saved; null until then
+  const [coursePercentage, setCoursePercentage] = useState<number | null>(null);
 
   // Map of screen ID to Screen object for fast lookup
   const screenMap = useMemo(() => {
@@ -323,6 +325,7 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
       courseSaved
         .then(({ percentage, persisted }) => {
           if (!persisted) setStorageFailed(true);
+          setCoursePercentage(percentage);
           if (typeof window !== "undefined" && window.localStorage) {
             const raw = window.localStorage.getItem(STORAGE_KEY_PROGRESS);
             const existing = raw ? JSON.parse(raw) : {};
@@ -363,6 +366,7 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
     isRetry: isRetryAttempt(sequence, viewIndex),
     isLessonComplete,
     storageFailed,
+    coursePercentage,
     isRestoring,
     ungate,
     submitAnswer,
