@@ -153,7 +153,8 @@ export default function AnimationWidget({
 
       <div className="rounded-2xl bg-surface-read p-2">
         {/* The opening picture keeps the box its size; the player draws over it. The caption carries the meaning. */}
-        <div className="relative" aria-hidden="true">
+        {/* Same cap as diagrams, so on wide screens the controls stay in view */}
+        <div className="relative max-w-md mx-auto" aria-hidden="true">
           <div className={status === "ready" ? "invisible" : ""} dangerouslySetInnerHTML={{ __html: data.poster }} />
           <div ref={stage} className="absolute inset-0" />
         </div>

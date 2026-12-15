@@ -412,6 +412,12 @@ test("an animation shows its opening picture, downloads the player only on tap, 
   });
   const play = page.getByRole("button", { name: /^Play animation \(\d+ KB\)$/ });
   await expect(play).toBeVisible();
+  // On a laptop the drawing is capped, so Play shows without scrolling
+  const view = page.viewportSize()!;
+  if (view.width >= 1024) {
+    const box = (await play.boundingBox())!;
+    expect(box.y + box.height).toBeLessThanOrEqual(view.height);
+  }
   await expect(momentCaption(page)).toContainText("1 of 5.");
   // Nothing to answer, but Continue waits until the end
   await expect(page.getByRole("button", { name: "Continue", exact: true })).toHaveCount(0);
