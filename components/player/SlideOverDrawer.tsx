@@ -49,7 +49,7 @@ export function SlideOverDrawer({
   return (
     <div
       ref={dialogRef}
-      className="fixed inset-0 z-50 flex justify-end bg-slate-900/40 backdrop-blur-2xs animate-fadeIn"
+      className="fixed inset-0 z-50 flex justify-end bg-slate-900/40 animate-fadeIn"
       role="dialog"
       aria-modal="true"
       aria-labelledby={titleId}

@@ -86,7 +86,7 @@ export function PWARegister() {
     <>
       {/* Offline subtle banner: information only, so taps pass through to what is underneath */}
       {isOffline && (
-        <div className="pointer-events-none fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-slate-900/90 text-white text-sm font-semibold shadow-lg backdrop-blur-xs border border-slate-700 animate-fadeIn">
+        <div className="pointer-events-none fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-slate-900/90 text-white text-sm font-semibold shadow-lg border border-slate-700 animate-fadeIn">
           <WifiOff className="w-3.5 h-3.5 text-amber-400 shrink-0" />
           <span>Offline Mode &bull; Progress saved locally</span>
         </div>
@@ -94,7 +94,7 @@ export function PWARegister() {
 
       {/* Reconnected indicator */}
       {showReconnected && (
-        <div className="pointer-events-none fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-emerald-900/90 text-white text-sm font-semibold shadow-lg backdrop-blur-xs border border-emerald-700 animate-fadeIn">
+        <div className="pointer-events-none fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-emerald-900/90 text-white text-sm font-semibold shadow-lg border border-emerald-700 animate-fadeIn">
           <Wifi className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
           <span>Back Online</span>
         </div>
