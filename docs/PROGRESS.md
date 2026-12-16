@@ -799,3 +799,8 @@ From the same Use AI Tools Well review (shared player, all courses).
 - The 7 one-line "recap" hints on Spot Scams teaching screens are now "explain" (text unchanged), so the Tutor button says Explain on every teaching screen.
 - The generic note (components/player/AITutorDrawer.tsx) said "answering the recall check" and "will return in 3 screens"; it now says "There is no extra hint for this screen. Read the screen again slowly. If you answer a question wrong, it comes back later so you can try it again."
 - Course size 146 to 152 KB.
+
+## 2026-12-16: Spot Scams Tutor hints, part 2 (lessons 4 to 6)
+
+- Lessons 4 to 6 (Imposters and Account Takeover; Buying, Selling and Paying; Easy Money and Fake Investments): 27 screens get a hint, in the same style as part 1. Hints only restate what the screen teaches; question hints do not give the answer. Screen ids unchanged.
+- Course size 152 to 159 KB.

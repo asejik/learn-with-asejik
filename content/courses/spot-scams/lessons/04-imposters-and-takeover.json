@@ -22,6 +22,10 @@
       "id": "l4-s1",
       "title": "\"It's Me, I Need Help\"",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A familiar name, photo or voice proves less than it used to. What matters is how you confirm who is really asking.",
+        "watchOut": "\"Don't call\" should worry you most: it blocks the one check that would expose the trick."
+      },
       "glossary": [
         {
           "term": "Imposter",
@@ -64,6 +68,10 @@
       "id": "l4-s3",
       "title": "A Message From \"Your Sister\"",
       "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "At each message, pick the reply that checks through a route the sender cannot control.",
+        "watchOut": "A voice note can be copied from recordings, so it does not prove who sent the message."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "These messages are made up. Tap what you would do.",
@@ -115,6 +123,10 @@
       "id": "l4-s4",
       "title": "Fake Customer Support",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A fake support account copies the real name with one small change and replies fast, before the real support team does.",
+        "tryThis": "Find your bank's official support contacts in its own app now, so you never need to rely on a reply on social media."
+      },
       "glossary": [],
       "widgetData": {
         "paragraphs": [
@@ -127,6 +139,10 @@
       "id": "l4-s5",
       "title": "How Chat Accounts Get Taken",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The six-digit code is the key to your own chat account. Whoever has it can register your number on their phone.",
+        "tryThis": "Open your chat app's Linked devices list today and check that you recognise everything in it."
+      },
       "glossary": [
         {
           "term": "Verification code",
@@ -153,6 +169,9 @@
       "id": "l4-s6",
       "title": "The Code \"Sent by Mistake\"",
       "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Think about whose number the code was sent to, and so whose account it opens."
+      },
       "glossary": [],
       "widgetData": {
         "question": "A contact writes: \"I sent a six-digit code to your number by mistake. Please send it to me.\" What do you do?",
@@ -182,6 +201,10 @@
       "id": "l4-s7",
       "title": "Threats Over Private Pictures",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Paying or sending more does not end the threat. Keeping the evidence and getting help does more to protect you.",
+        "watchOut": "It is not your fault, and you do not have to deal with it alone. Tell an adult or a friend you trust."
+      },
       "glossary": [
         {
           "term": "Sextortion",
@@ -200,6 +223,9 @@
       "id": "l4-s8",
       "title": "What Protects You?",
       "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. Ask yourself whether each one checks who is really asking, or only how real it feels."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Is each statement true or false?",
@@ -232,6 +258,9 @@
       "id": "l4-s9",
       "title": "Keep Your Account Yours",
       "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Finish the rule about who should see a verification code sent to your phone."
+      },
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the rule:",
