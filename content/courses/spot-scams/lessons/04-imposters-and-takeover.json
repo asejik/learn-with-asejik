@@ -41,7 +41,7 @@
       "title": "Confirm Another Way",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "Confirm through a route that existed before the message arrived.",
+        "explain": "Confirm through a route that existed before the message arrived.",
         "walkThrough": {
           "title": "Checking an urgent request",
           "steps": [

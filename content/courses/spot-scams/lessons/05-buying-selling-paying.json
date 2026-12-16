@@ -41,7 +41,7 @@
       "title": "Confirm Before You Hand Over",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "Only your own account shows whether money arrived.",
+        "explain": "Only your own account shows whether money arrived.",
         "walkThrough": {
           "title": "A safe sale",
           "steps": [

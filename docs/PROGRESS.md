@@ -791,3 +791,11 @@ From the same Use AI Tools Well review (shared player, all courses).
 - Screens with no hint text (80 of Spot Scams' 88 screens, including the first screen of lessons 2 to 9) show a generic note; the Tutor button there said "Recap" on reading screens. It now says "Explain" on every screen without hint text (components/player/usePlayerMachine.ts). Only a screen whose own hint is a recap (such as the last screen of Use AI Tools Well) says "Recap".
 - Test: lib/pacingContent.test.ts fails if a lesson's first screen has a recap hint (failed on the old How APIs lesson 1).
 - Follow-up, not done here: real hint text for Spot Scams' 80 screens without any; the generic note mentions a "recall check" even on reading screens.
+
+## 2026-12-16: Spot Scams Tutor hints, part 1 (lessons 1 to 3)
+
+80 of Spot Scams' 88 screens had no Tutor hint, so the Tutor showed a generic note. This is the first of three parts.
+- Lessons 1 to 3: 25 screens get a hint: "explain" (or "review" on fill-in and matching screens) plus one "watch out", "try this" or "example" where it helps. Hints only restate what the screen teaches, and question hints say what to think about without giving the answer. Screen ids unchanged.
+- The 7 one-line "recap" hints on Spot Scams teaching screens are now "explain" (text unchanged), so the Tutor button says Explain on every teaching screen.
+- The generic note (components/player/AITutorDrawer.tsx) said "answering the recall check" and "will return in 3 screens"; it now says "There is no extra hint for this screen. Read the screen again slowly. If you answer a question wrong, it comes back later so you can try it again."
+- Course size 146 to 152 KB.

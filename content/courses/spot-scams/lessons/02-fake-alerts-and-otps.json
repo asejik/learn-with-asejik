@@ -22,6 +22,10 @@
       "id": "l2-s1",
       "title": "The Call From \"Your Bank\"",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Notice how calm and helpful the caller sounds. A friendly voice and a correct name are easy for a scammer to fake.",
+        "watchOut": "The code arrives at the same moment the caller asks for it. That timing is the trick."
+      },
       "glossary": [],
       "widgetData": {
         "paragraphs": [
@@ -35,7 +39,7 @@
       "title": "The Secrets That Move Your Money",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "A PIN, password or OTP proves it is you. Give it to someone and they become you.",
+        "explain": "A PIN, password or OTP proves it is you. Give it to someone and they become you.",
         "walkThrough": {
           "title": "How one code empties an account",
           "steps": [
@@ -68,6 +72,10 @@
       "id": "l2-s3",
       "title": "Answer the Call",
       "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "At each turn, pick the reply that ends the call or moves you to a number you already trust.",
+        "watchOut": "A call that seems to come back from your bank is still the same caller. Call the number on your card yourself."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "This is a made-up call. Tap the reply you would give.",
@@ -149,6 +157,10 @@
       "id": "l2-s4",
       "title": "When Your Phone Line Is the Target",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Your phone number is what receives your codes. If someone moves it to their SIM, your codes go to them.",
+        "tryThis": "Write down your network provider's customer care number somewhere other than your phone."
+      },
       "glossary": [
         {
           "term": "SIM swap",
@@ -171,6 +183,9 @@
       "id": "l2-s5",
       "title": "The Silent Phone",
       "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Think about what a sudden loss of network, while others on the same network still have it, could mean for your codes."
+      },
       "glossary": [],
       "widgetData": {
         "question": "Your phone has shown no network all afternoon. Your friend on the same network is making calls. What should you do?",
@@ -200,6 +215,10 @@
       "id": "l2-s6",
       "title": "A Stranger Inside Your Screen",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A screen sharing app lets a stranger see what you type, including codes and passwords.",
+        "watchOut": "Do the steps in order: turning off the internet first cuts the stranger off before you do anything else."
+      },
       "glossary": [
         {
           "term": "Screen sharing",
@@ -218,6 +237,10 @@
       "id": "l2-s7",
       "title": "Warning Signs on a Call",
       "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Tap each warning sign. Any one of them on its own is enough reason to hang up.",
+        "tryThis": "Practise one short line to end such a call, such as \"I will call my bank myself.\""
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Tap each warning sign:",
@@ -255,6 +278,9 @@
       "id": "l2-s8",
       "title": "Trust the Caller?",
       "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. Ask yourself whether your real bank would ever need you to do it."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Is each statement true or false?",
@@ -287,6 +313,10 @@
       "id": "l2-s9",
       "title": "If Money Has Already Moved",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Speed matters: the sooner your bank knows, the better the chance of stopping the money.",
+        "watchOut": "Keep proof of your complaint to the bank, such as the date, the time and any reference number. The next step needs it."
+      },
       "glossary": [],
       "widgetData": {
         "paragraphs": [
@@ -299,6 +329,9 @@
       "id": "l2-s10",
       "title": "Call Back Safely",
       "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Finish the rule about which number to use when you call back."
+      },
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the rule:",

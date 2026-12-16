@@ -146,10 +146,10 @@ export function AITutorDrawer({
       {!hasRecap && !hasExplain && !hasReview && !aiTutor?.example && !aiTutor?.walkThrough && !aiTutor?.watchOut && !aiTutor?.tryThis && (
         <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200 text-sm text-slate-600 leading-relaxed space-y-2">
           <p className="font-semibold text-slate-800">
-            You&apos;re doing great!
+            There is no extra hint for this screen.
           </p>
           <p>
-            Take your time to understand the core concept on this screen before answering the recall check. If you answer incorrectly, don&apos;t worry—the question will return in 3 screens to lock it into long-term memory!
+            Read the screen again slowly. If you answer a question wrong, it comes back later so you can try it again.
           </p>
         </div>
       )}
