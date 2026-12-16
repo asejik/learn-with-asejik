@@ -22,6 +22,10 @@
       "id": "l5-s1",
       "title": "\"I Have Sent It, Check Your Phone\"",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A text that says money arrived is only a message, and anyone can send one. Your own account is the only proof.",
+        "watchOut": "A buyer in a hurry is a warning sign in itself. The rush is there to stop you checking."
+      },
       "glossary": [
         {
           "term": "Credit alert",
@@ -64,6 +68,10 @@
       "id": "l5-s3",
       "title": "Be the Seller",
       "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "At each step, pick the move that checks your own account before anything leaves your hands.",
+        "watchOut": "Being honest about a refund still starts with checking. Check your account before you send anything back."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "This is a made-up sale. Tap what you would do.",
@@ -115,6 +123,9 @@
       "id": "l5-s4",
       "title": "The Extra Money Trick",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The trick works because the first payment is fake or can be taken back, while the refund you send is real money."
+      },
       "glossary": [
         {
           "term": "Overpayment scam",
@@ -136,6 +147,9 @@
       "id": "l5-s5",
       "title": "The Slip at the Counter",
       "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Think about the difference between a slip that describes the money and the money itself in your account."
+      },
       "glossary": [],
       "widgetData": {
         "question": "At a shop, your card payment fails but you are debited. The attendant hands you a slip and says the reversal is done. What should you do?",
@@ -165,6 +179,10 @@
       "id": "l5-s6",
       "title": "Buying From Strangers Online",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Each safer way to buy lets you see the item, or keeps your money safe, before the seller gets paid.",
+        "watchOut": "A small fee feels harmless, but the real aim of the link may be your card details."
+      },
       "glossary": [
         {
           "term": "Escrow",
@@ -183,6 +201,10 @@
       "id": "l5-s6b",
       "title": "The Card Swap",
       "widgetType": "animation",
+      "aiTutor": {
+        "explain": "Watch what the stranger needs: your PIN and a moment alone with your card. Notice when he gets each one.",
+        "tryThis": "Next time you use a cash machine, cover the keypad with your other hand, even when nobody seems to be near."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Tap Play to watch. Use the arrows to go through it one moment at a time.",
@@ -203,6 +225,9 @@
       "id": "l5-s7",
       "title": "At the POS or Cash Machine",
       "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Tap each habit. Together they protect the two things a card thief needs: your PIN and your real card."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Tap each habit:",
@@ -240,6 +265,9 @@
       "id": "l5-s8",
       "title": "Paying Safely: True or False?",
       "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. Ask yourself what really shows that the money is in your account."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Is each statement true or false?",
@@ -272,6 +300,10 @@
       "id": "l5-s9",
       "title": "If You Have Been Tricked",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Calling your bank comes first because every minute counts. The messages, slips and account numbers you keep help your bank and the police.",
+        "tryThis": "Save your bank's official phone number in your contacts now, so you can call quickly if it ever happens."
+      },
       "glossary": [],
       "widgetData": {
         "paragraphs": [
@@ -284,6 +316,9 @@
       "id": "l5-s10",
       "title": "Match the Situation",
       "widgetType": "matchPairs",
+      "aiTutor": {
+        "review": "Match each situation to the safest move. Each one checks for yourself instead of trusting what you are shown."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Match each situation to the safe move:",
@@ -317,6 +352,9 @@
       "id": "l5-s11",
       "title": "Confirm the Money",
       "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Finish the rule about what must show the money before you release goods."
+      },
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the rule:",

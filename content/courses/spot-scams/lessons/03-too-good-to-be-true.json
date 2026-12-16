@@ -21,6 +21,10 @@
       "id": "l6-s1",
       "title": "Paid to Like Videos",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The first payment was real so that the bigger deposits would feel safe. That small payment is the bait.",
+        "watchOut": "\"One more deposit first\" is the pattern to notice. It never ends."
+      },
       "glossary": [
         {
           "term": "Task scam",
@@ -39,6 +43,9 @@
       "id": "l6-s2",
       "title": "The Task Chat",
       "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "At each message, pick the reply that stops the money going out. Real work pays you; it does not ask you to pay."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "These messages are made up. Tap your reply.",
@@ -123,6 +130,10 @@
       "id": "l6-s4",
       "title": "How the Money Moves",
       "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Tap each step. Notice where the money for early members really comes from.",
+        "tryThis": "Next time someone shows you a screenshot of their earnings, ask yourself where that money came from."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Tap each step:",
@@ -160,6 +171,9 @@
       "id": "l6-s5",
       "title": "Spot the Red Flag",
       "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Look for the promise that no honest investment could keep."
+      },
       "glossary": [],
       "widgetData": {
         "question": "An advert says: \"Invest 50,000 and earn 30% every week, guaranteed, zero risk.\" What is the biggest warning sign?",
@@ -189,6 +203,10 @@
       "id": "l6-s6",
       "title": "Profit on a Screen",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A dashboard is only a page, and whoever built it controls every number on it. The real test is trying to take money out.",
+        "watchOut": "A fee, tax or minimum deposit that appears only when you try to withdraw is a warning sign."
+      },
       "glossary": [
         {
           "term": "Trading dashboard",
@@ -206,6 +224,10 @@
       "id": "l6-s7",
       "title": "Check Before You Invest",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Registration tells you a company is allowed to collect money for investment. It does not promise that you will make a profit.",
+        "tryThis": "Practise finding the regulator's website by typing its address yourself, not by tapping a link someone sent."
+      },
       "glossary": [],
       "widgetData": {
         "paragraphs": [
@@ -218,6 +240,9 @@
       "id": "l6-s8",
       "title": "True or False?",
       "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. Ask yourself what each payment or proof really shows."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Is each statement true or false?",
@@ -250,6 +275,9 @@
       "id": "l6-s9",
       "title": "The One Habit",
       "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Finish the habit that protects you from task scams and fake investments."
+      },
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the habit:",
