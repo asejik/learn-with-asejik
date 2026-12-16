@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
-import { TITLES, answer, answerMultiSelectPartly, continueFromFeedback, feedback, openLesson, passClosingCards, playLastLesson, seedFinishedLessons, waitUntilSavedForOffline } from "./lessonSteps";
+import { LAST_LESSON_URL, TITLES, answer, answerMultiSelectPartly, continueFromFeedback, feedback, openLesson, passClosingCards, playLastLesson, seedFinishedLessons, waitUntilSavedForOffline } from "./lessonSteps";
 
 const heading = (page: Page) => page.getByRole("heading", { level: 1 });
 const TITLES_LESSON_2 = "APIs Hiding in Your Day";
@@ -117,6 +117,8 @@ test.describe("lesson player", () => {
     const bar = rail.locator("> div").first();
     await expect(bar).toBeVisible({ visible: phone });
     await expect(rail.locator("> div:visible")).toHaveCount(phone ? 1 : 7);
+    // The screen count shows at both sizes (from 360px), so phones see how many screens remain
+    await expect(page.getByRole("navigation", { name: "Lesson Progress and Tools" }).getByText("5/7", { exact: true })).toBeVisible();
     if (phone) {
       const [track, fill] = await Promise.all([bar.boundingBox(), bar.locator("div").boundingBox()]);
       expect(fill!.width / track!.width).toBeCloseTo(5 / 7, 1);
@@ -360,6 +362,21 @@ test.describe("lesson player", () => {
       }
     }
   });
+});
+
+test("after a wrong pair, the next pick starts a fresh pair instead of being cleared", async ({ page }) => {
+  await page.goto(LAST_LESSON_URL);
+  await page.getByRole("button", { name: "Start lesson" }).click();
+  for (let i = 0; i < 3; i++) await page.getByRole("button", { name: "Continue", exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Match the When and the Do" })).toBeVisible();
+  await page.getByRole("button", { name: "A customer pays", exact: true }).click();
+  await page.getByRole("button", { name: "Email the order to Kemi", exact: true }).click();
+  await expect(page.getByText("Not quite a match.")).toBeVisible();
+  // Pick a new left item during the warning, then finish the pair after the warning has gone
+  await page.getByRole("button", { name: "Someone fills in the order form", exact: true }).click();
+  await expect(page.getByText("Not quite a match.")).toBeHidden();
+  await page.getByRole("button", { name: "Email the order to Kemi", exact: true }).click();
+  await expect(page.getByText("1 of 3 Paired")).toBeVisible();
 });
 
 test("a conversation gives feedback on every reply, then a result", async ({ page }) => {
