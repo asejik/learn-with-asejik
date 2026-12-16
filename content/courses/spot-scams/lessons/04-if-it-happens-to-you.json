@@ -130,7 +130,7 @@
       "title": "Secure Your Accounts",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "Close every door the scammer may have opened.",
+        "explain": "Close every door the scammer may have opened.",
         "walkThrough": {
           "title": "After a shared code",
           "steps": [

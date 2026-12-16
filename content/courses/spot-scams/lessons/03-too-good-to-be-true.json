@@ -91,7 +91,7 @@
       "title": "Double Your Money",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "Early payouts do not prove a scheme is real. They are how it grows.",
+        "explain": "Early payouts do not prove a scheme is real. They are how it grows.",
         "walkThrough": {
           "title": "Why screenshots mislead",
           "steps": [

@@ -22,6 +22,10 @@
       "id": "l3-s1",
       "title": "The Free Data Message",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The page looked real and came from someone Bola trusts. Phishing works because the bait often arrives through people we know.",
+        "watchOut": "\"Share with ten groups\" is part of the trick: it spreads the bait for the scammer."
+      },
       "glossary": [
         {
           "term": "Phishing",
@@ -41,7 +45,7 @@
       "title": "Read the Address, Not the Logo",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "The main name before the first single slash tells you who owns the page.",
+        "explain": "The main name before the first single slash tells you who owns the page.",
         "walkThrough": {
           "title": "Reading a suspicious link",
           "steps": [
@@ -70,6 +74,9 @@
       "id": "l3-s3",
       "title": "Who Owns This Page?",
       "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Find the first single slash, then read the name just before it. Ignore everything in front of that name."
+      },
       "glossary": [],
       "widgetData": {
         "question": "A text says your parcel is held. The link is postoffice.com.pay-release.net/fee. Who owns this page?",
@@ -99,6 +106,10 @@
       "id": "l3-s4",
       "title": "Faked Senders",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The sender's name is the easiest part of a message to fake. What the message asks you to do is harder to hide.",
+        "watchOut": "A fake text can sit in the same thread as your bank's real messages, so the thread is not proof."
+      },
       "glossary": [
         {
           "term": "Spoofing",
@@ -116,6 +127,10 @@
       "id": "l3-s5",
       "title": "Inside a Fake Message",
       "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Tap each part. These are the four things to check in any message before you act on it.",
+        "tryThis": "Open one message you were unsure about and check it for these four parts."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Tap each part of this fake message:",
@@ -153,6 +168,9 @@
       "id": "l3-s6",
       "title": "Details That Must Not Go on Such Pages",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "These numbers prove who you are or move your money. Type them only into an app or website you opened yourself."
+      },
       "glossary": [
         {
           "term": "BVN",
@@ -175,6 +193,9 @@
       "id": "l3-s7",
       "title": "Links and Pages: True or False?",
       "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. Think about what a logo, a padlock and a forwarding request really prove."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Is each statement true or false?",
@@ -207,6 +228,10 @@
       "id": "l3-s7b",
       "title": "Leave the Message, Choose Your Own Route",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "When you choose your own route, the link in the message never gets a chance to work.",
+        "tryThis": "Keep your bank's official app on your home screen, so you never need a link from a message."
+      },
       "glossary": [],
       "widgetData": {
         "paragraphs": [
@@ -219,6 +244,9 @@
       "id": "l3-s8",
       "title": "Match the Sign",
       "widgetType": "matchPairs",
+      "aiTutor": {
+        "review": "Match each sign to the safest move. In every case, the safe move avoids the link or request in the message."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Match each thing you see to what to do:",
@@ -252,6 +280,9 @@
       "id": "l3-s9",
       "title": "Check Before You Tap",
       "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Finish the rule about how to tell who really owns a page."
+      },
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the sentence:",

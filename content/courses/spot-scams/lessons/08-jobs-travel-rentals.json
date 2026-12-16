@@ -39,7 +39,7 @@
       "title": "How to Verify",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "Who sent it, where do they really work, and how can you reach that place yourself?",
+        "explain": "Who sent it, where do they really work, and how can you reach that place yourself?",
         "walkThrough": {
           "title": "Checking an offer",
           "steps": [

@@ -53,6 +53,10 @@
       "id": "l1-s2",
       "title": "The Four Feelings",
       "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Tap each feeling. Most scam messages push at least one of them, and often two at once, such as fear and urgency together.",
+        "tryThis": "Think of the last pushy message you got. Which feeling was it working on?"
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Tap each feeling to see how scammers use it:",
@@ -90,6 +94,10 @@
       "id": "l1-s3",
       "title": "Not Every Scam Is in a Hurry",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A slow scam builds trust first, so the request for money feels like helping a friend.",
+        "watchOut": "Weeks of kind messages are not a check. Only checking another way tells you who someone really is."
+      },
       "glossary": [
         {
           "term": "Slow-burn scam",
@@ -108,6 +116,10 @@
       "id": "l1-s4",
       "title": "The Same Four Steps",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A scam needs all four steps to work. Stopping at any one of them breaks it.",
+        "example": "A text from \"your bank\" (contact) about a blocked account (story), with a 30-minute deadline (feeling), asking for a code (request)."
+      },
       "glossary": [],
       "widgetData": {
         "paragraphs": [
@@ -120,6 +132,10 @@
       "id": "l1-s5",
       "title": "Find the Moment to Stop",
       "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "At each message, pick the move that takes the decision out of the scammer's hands: check another way, or stop.",
+        "watchOut": "A link or number inside the message leads back to the sender. Use a route you already had."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "These messages are made up. Tap what Ada should do.",
@@ -189,6 +205,10 @@
       "id": "l1-s6",
       "title": "Your First Defence",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A strong feeling is the signal to slow down. A real message will still be real in ten minutes.",
+        "tryThis": "Save your bank's official number in your phone today, so you have it ready when you need to check."
+      },
       "glossary": [],
       "widgetData": {
         "paragraphs": [
@@ -201,6 +221,10 @@
       "id": "l1-s7",
       "title": "Pressure Tricks: True or False?",
       "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. Ask yourself whether the message gives you time to check another way.",
+        "tryThis": "For each card, picture a real message you have seen that fits it."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Is each statement true or false?",
@@ -233,6 +257,9 @@
       "id": "l1-s8",
       "title": "Your Best Defence",
       "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Finish the sentence about the first thing to do when a message rushes or scares you."
+      },
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the sentence:",
