@@ -21,6 +21,9 @@
       "id": "l9-s1",
       "title": "It Can Happen to Anyone",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Being caught is about the scammer's skill, not your intelligence. Speaking up early is what limits the loss."
+      },
       "glossary": [],
       "widgetData": {
         "paragraphs": [
@@ -33,6 +36,10 @@
       "id": "l9-s2",
       "title": "The First Hour",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The order matters: stop the loss first, then call your bank, then keep the proof and lock your accounts.",
+        "tryThis": "Save your bank's official number in your phone now, so you have it ready in the first hour."
+      },
       "glossary": [],
       "widgetData": {
         "paragraphs": [
@@ -45,6 +52,9 @@
       "id": "l9-s3",
       "title": "Four Steps in Order",
       "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Tap the steps from left to right. Notice why each one comes before the next."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Tap the steps from left to right:",
@@ -82,6 +92,9 @@
       "id": "l9-s4",
       "title": "What Comes First?",
       "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Think about what can still be stopped if your bank knows quickly, and what is lost by waiting."
+      },
       "glossary": [],
       "widgetData": {
         "question": "You just sent money to a scammer. What should you do first?",
@@ -111,6 +124,10 @@
       "id": "l9-s5",
       "title": "Keep the Evidence and Report",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The chat, numbers and receipts are your proof. Your bank and the police need them to act.",
+        "watchOut": "Do not delete the chat, even when you want to forget it."
+      },
       "glossary": [
         {
           "term": "Evidence",
@@ -157,6 +174,10 @@
       "id": "l9-s7",
       "title": "The Second Scam",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A recovery scam targets people who have just lost money, because they badly want it back.",
+        "watchOut": "Anyone who asks for a fee to recover your money is a warning sign, whoever they say they are."
+      },
       "glossary": [
         {
           "term": "Recovery scam",
@@ -174,6 +195,9 @@
       "id": "l9-s8",
       "title": "The Helpful Stranger",
       "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "At each message, pick the reply that pays nothing and contacts official bodies through routes you choose yourself."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "These messages are made up. Tap your reply.",
@@ -225,6 +249,9 @@
       "id": "l9-s9",
       "title": "Your Next Moves: True or False?",
       "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. Ask yourself what helps you or your friend act quickly."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Is each statement true or false?",
@@ -257,6 +284,10 @@
       "id": "l9-s10",
       "title": "Be the Person Who Helps",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A calm, kind reply helps the person act quickly. Mockery makes people hide what happened.",
+        "tryThis": "Think of one person you would warn about a scam you learned about in this course."
+      },
       "glossary": [],
       "widgetData": {
         "paragraphs": [
@@ -269,6 +300,9 @@
       "id": "l9-s11",
       "title": "Match the Action to Its Reason",
       "widgetType": "matchPairs",
+      "aiTutor": {
+        "review": "Match each action to its reason. Each reason shows what the action protects."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Match each action to why you do it:",
@@ -302,6 +336,9 @@
       "id": "l9-s12",
       "title": "The First Move",
       "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Finish the rule about who to call first when money has moved."
+      },
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the rule:",

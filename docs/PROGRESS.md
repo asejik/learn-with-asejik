@@ -804,3 +804,9 @@ From the same Use AI Tools Well review (shared player, all courses).
 
 - Lessons 4 to 6 (Imposters and Account Takeover; Buying, Selling and Paying; Easy Money and Fake Investments): 27 screens get a hint, in the same style as part 1. Hints only restate what the screen teaches; question hints do not give the answer. Screen ids unchanged.
 - Course size 152 to 159 KB.
+
+## 2026-12-16: Spot Scams Tutor hints, part 3 (lessons 7 to 9)
+
+- Lessons 7 to 9 (Loan Traps; Jobs, Travel and Rentals; If It Happens to You): 28 screens get a hint, in the same style as parts 1 and 2. Every Spot Scams screen now has its own hint. Screen ids unchanged.
+- New test in lib/pacingContent.test.ts: every screen in every course needs an explain, review or recap hint, so a new lesson cannot ship with the generic note. It failed on lessons 7 to 9 before their hints were added.
+- Course size 159 to 165 KB.
