@@ -2,6 +2,18 @@
 
 Checked 2026-12-02. Re-check contacts just before publishing.
 
+## Recheck 2026-12-16
+
+Every official fact the lessons state was rechecked against the live pages. No lesson text needed to change.
+
+- VERIFIED: CBN Complaints Management page: complain to your bank first, allow 2 weeks, then escalate to the Consumer Protection Department with "evidence to show that you have first lodged the complaint at your bank". It lists "E-mail: cpd@cbn.gov.ng" (read in a browser; the address is hidden from plain fetches).
+- VERIFIED: SEC public notice (8 May 2026, Investments and Securities Act 2025): only entities registered by the Commission may promote investment services and solicit funds from the public. The register is at https://www.sec.gov.ng/cmos ("Find a Registered Operator").
+- VERIFIED: FCCPC complaints portal https://complaints.fccpc.gov.ng is live (sign-in and sign-up page).
+- VERIFIED: Take It Down covers images "taken of you when you were under 18 years old" and is free.
+- VERIFIED: StopNCII criteria include "18 or older at the time the image was taken" and currently over 18.
+- VERIFIED: WhatsApp help: Linked devices > tap a device > Log out; re-registering with the 6-digit code logs out all devices; "never share your registration code with others". Two-step verification's PIN is being upgraded to a password, so the lessons say "adds your own secret", which fits both.
+- UNVERIFIED today: https://nccc.npf.gov.ng (police cybercrime reporting) and the main FCCPC site (lending rules, approved lenders list) timed out from outside Nigeria, by fetch and in a browser. Both were read on 2026-12-02. The owner checks them on a phone in Nigeria during the read-through.
+
 **Levels:** OFFICIAL = read on the organisation's own site. PRESS = news or vendor reports only (or an official statement seen only through them). UNVERIFIED = do not state in the course.
 
 ## Bank problems and fraud
