@@ -133,7 +133,7 @@ FRAMES["B"] = ("The chat remembers", "Lottie, lesson 4", [
 def letter(covered=False, framed=False):
     out = box(70, 14, 220, 230, "#ffffff", EDGE, rx=6)
     out += text(180, 40, "COUNCIL NOTICE", INK, bold=True)
-    rows = ["Name: Ngozi Okeke", "NIN: 12345 67890", "Phone: 0801 234 5678"]
+    rows = ["Name: Ngozi Okeke", "NIN: 00000000000", "Phone: 0800 000 0000"]
     for i, r in enumerate(rows):
         out += text(88, 66 + i * 20, r, INK, anchor="start")
     if covered:
