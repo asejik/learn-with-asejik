@@ -5,7 +5,7 @@
   "keyTerms": [
     "Verify",
     "Source",
-    "Hallucination"
+    "Cross-check"
   ],
   "intro": "Learn a four-step habit for checking an AI answer: spot, ask, cross-check and decide, and when to ask a qualified person.",
   "recap": [
@@ -21,7 +21,7 @@
       "title": "Trust, Then Verify",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "Chatbots can sound sure while being wrong, so anything that matters needs a second check. The checking is not about distrusting the tool; it is about not passing on a mistake.",
+        "explain": "Chatbots can sound sure while being wrong, so anything that matters needs a second check. The checking is not about distrusting the tool; it is about not passing on a mistake.",
         "example": "Kemi puts the chatbot's statistic and the report's name on her slide. A classmate searches for the report and cannot find it. She has to correct the slide in front of everyone.",
         "watchOut": "A source with a real-sounding title, a year and an author can still be invented. Looking real is not the same as being real.",
         "tryThis": "The next time a chatbot gives you a number or a name, spend one minute searching for it somewhere else."
@@ -69,7 +69,7 @@
       "glossary": [],
       "widgetData": {
         "instruction": "Tap each step of the check:",
-        "diagramSvg": "<svg role='img' aria-label='A four-step check: 1, spot the risky parts; 2, ask it to show its basis; 3, cross-check elsewhere; 4, decide what to use.' viewBox='0 0 380 120' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><g data-node='node-spot'><rect x='5' y='30' width='85' height='60' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='47' y='65' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>1. Spot</text></g><g data-node='node-ask'><rect x='100' y='30' width='85' height='60' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='142' y='65' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>2. Ask</text></g><g data-node='node-cross'><rect x='195' y='30' width='85' height='60' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='237' y='65' font-size='14' text-anchor='middle' fill='#166534' font-weight='bold'>3. Cross</text></g><g data-node='node-decide'><rect x='290' y='30' width='85' height='60' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='332' y='65' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>4. Decide</text></g></svg>",
+        "diagramSvg": "<svg role='img' aria-label='A four-step check: 1, spot the risky parts; 2, ask it to show its basis; 3, cross-check elsewhere; 4, decide what to use.' viewBox='0 0 380 120' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><g data-node='node-spot'><rect x='5' y='30' width='85' height='60' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='47' y='65' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>1. Spot</text></g><g data-node='node-ask'><rect x='100' y='30' width='85' height='60' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='142' y='65' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>2. Ask</text></g><g data-node='node-cross'><rect x='195' y='30' width='85' height='60' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='237' y='56' font-size='14' text-anchor='middle' fill='#166534' font-weight='bold'>3. Cross-</text><text x='237' y='74' font-size='14' text-anchor='middle' fill='#166534' font-weight='bold'>check</text></g><g data-node='node-decide'><rect x='290' y='30' width='85' height='60' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='332' y='65' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>4. Decide</text></g></svg>",
         "nodes": [
           {
             "id": "node-spot",
@@ -127,7 +127,7 @@
           },
           {
             "id": "opt-3",
-            "text": "The number of paragraphs."
+            "text": "The general explanation of why it happened."
           }
         ],
         "correctOptionIds": [

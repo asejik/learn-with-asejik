@@ -158,7 +158,7 @@
       "widgetType": "choice",
       "aiTutor": {
         "explain": "Think about what the chatbot did not know when it wrote the first plan.",
-        "watchOut": "Giving up on a tool after one poor answer means losing a helper that often improves with one clear follow-up."
+        "watchOut": "Asking the same question again, without adding anything new, usually gets a similar answer."
       },
       "glossary": [],
       "widgetData": {
@@ -175,7 +175,7 @@
           },
           {
             "id": "opt-3",
-            "text": "Stop using AI, because it does not work in Nigeria."
+            "text": "Open a new chat and send the same question again."
           }
         ],
         "correctOptionIds": [

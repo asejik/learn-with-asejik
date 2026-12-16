@@ -33,7 +33,8 @@
       "widgetData": {
         "paragraphs": [
           "Made-up story: Tolu is revising for exams, and Mama Ngozi is planning her week. They use the same chatbot for very different jobs.",
-          "Six everyday jobs a chatbot can help with:\n- **Learn:** \"Explain how the heart pumps blood in simple words, then quiz me with three questions.\"\n- **Summarise:** \"Give me a summary of this notice in three main points.\"\n- **Draft:** \"Help me write a short, kind birthday message to my aunt.\"\n- **Plan:** \"Make a week of simple family meals. My budget is [amount].\"\n- **Translate:** \"Translate this message into Hausa.\"\n- **Explain a picture:** take a photo of a printed letter or form and ask what it means."
+          "Six everyday jobs a chatbot can help with:\n- **Learn:** \"Explain how the heart pumps blood in simple words, then quiz me with three questions.\"\n- **Summarise:** \"Give me a summary of this notice in three main points.\"\n- **Draft:** \"Help me write a short, kind birthday message to my aunt.\"\n- **Plan:** \"Make a week of simple family meals. My budget is [amount].\"\n- **Translate:** \"Translate this message into Hausa.\"\n- **Explain a picture:** take a photo of a printed letter or form, with names and numbers covered first, and ask what it means.",
+          "Words in [square brackets], such as [amount], are for you to fill in, for example with your real budget."
         ]
       }
     },
@@ -75,7 +76,7 @@
         "options": [
           {
             "id": "opt-1",
-            "text": "\"Tell me about biology.\""
+            "text": "\"Tell me everything about biology for my exam.\""
           },
           {
             "id": "opt-2",
@@ -89,7 +90,7 @@
         "correctOptionIds": [
           "opt-2"
         ],
-        "explanation": "The second prompt names the topic, asks for simple words and ends with a quiz, so Tolu practises remembering the answers herself. \"Tell me about biology\" is too wide, and having the chatbot write her assignment teaches her nothing.",
+        "explanation": "The second prompt names the topic, asks for simple words and ends with a quiz, so Tolu practises remembering the answers herself. \"Tell me everything about biology\" is too wide, and having the chatbot write her assignment teaches her nothing.",
         "bonusFact": "If you get a quiz question wrong, ask the chatbot to explain that one part again, then ask for a new question on it."
       }
     },
@@ -149,7 +150,7 @@
     },
     {
       "id": "l5-s5",
-      "title": "Good Job for AI?",
+      "title": "Everyday Jobs: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
         "explain": "Decide whether each statement is true or false. Think about what could go wrong, and what you would still need to check."

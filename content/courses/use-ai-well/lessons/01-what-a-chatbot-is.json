@@ -21,7 +21,7 @@
       "title": "A Very Fast Guesser",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "An AI chatbot writes the most likely next words. It is useful, but it is not a person and not a search of facts. Keep that picture in mind and the rest of the course makes sense.",
+        "explain": "An AI chatbot writes the most likely next words. It is useful, but it is not a person and not a search of facts. Keep that picture in mind and the rest of the course makes sense.",
         "example": "Ask a chatbot for the capital of a country and it will usually be right, because that fact appears in text everywhere. Ask it for a small town's population last year and it may give a precise number that is simply made up.",
         "watchOut": "Smooth writing feels like intelligence, so it is easy to trust. A chatbot writes a wrong answer in the same polished voice as a right one.",
         "tryThis": "Next time you use your phone's word suggestions, notice how it guesses the next word. A chatbot does the same, only far better.",
@@ -55,7 +55,7 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "Think of the way your phone suggests the next word while you type. An AI chatbot does something like that, but on a much larger scale. It looks at your question and writes the words that are most likely to come next.",
+          "Think of the way your phone suggests the next word while you type. An AI chatbot does something like that, but on a much larger scale. It looks at your question and predicts, or guesses, the words most likely to come next.",
           "That makes it very good at drafting, explaining, summarising and brainstorming. It also means it does not \"know\" things the way a person does, and it does not check facts as it writes.",
           "Many chatbots learned from older information, so they can miss recent news or prices unless the tool says it can search. A chatbot also does not know you or your situation unless you tell it.",
           "So it can sound completely sure while being wrong, even inventing names, numbers or sources. People call this a hallucination. The skill in this course is to use the tool for what it does well, and to check the rest.",
@@ -190,13 +190,13 @@
           },
           {
             "id": "opt-3",
-            "text": "It is correct if the answer is long enough."
+            "text": "It shows the chatbot checked the facts before writing."
           }
         ],
         "correctOptionIds": [
           "opt-1"
         ],
-        "explanation": "A chatbot is built to write fluent, believable text. Fluent text can still contain wrong facts, so a confident tone and a long answer are not proof that the answer is correct.",
+        "explanation": "A chatbot is built to write fluent, believable text, and it does not check facts as it writes. Fluent text can still contain wrong facts, so a confident tone is not proof that the answer is correct.",
         "bonusFact": "A wrong answer and a right answer can look equally polished. That is why the habit of checking matters more than the feeling of being convinced."
       }
     },

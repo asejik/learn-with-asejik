@@ -761,3 +761,17 @@ From the same Use AI at Work review.
 - UNVERIFIED:
   - ChatGPT's data-controls page: read by a helper only, because my own visit hit a bot check.
   - Whether Meta AI and its Incognito chat are available in Nigeria. Meta says "limited countries". The owner can check on a phone.
+
+## 2026-12-16: Use AI Tools Well review fixes (content)
+
+Outside review of Use AI Tools Well, checked point by point first. Screen ids unchanged, so nobody loses their place. Course size stays 202 KB.
+- Every lesson: screen 1's Tutor button now says "Explain" (lessons 1, 3, 6 and 7 said "Recap" before anything was taught).
+- Lesson 1: screen 1 says the chatbot "predicts, or guesses" the next words, so the key term Prediction is taught; a plausible wrong option ("checked the facts before writing") replaces "correct if long enough".
+- Lesson 2: Gemini's setting is under Gemini History on the website, or History in the app (Google help, both versions read). Switching training off covers chats from then on, and rating an answer can still share that chat (OpenAI Data controls page, now read directly).
+- Lesson 3: points to the "Using AI Safely" lesson by name, not "Lesson 4"; fuller wrong prompts; follow-ups taught on screen 1 before the swipe tests them; the passwords card (not taught yet) became a "write me a message" card; title "Prompt Habits: True or False?"; the format example is now "Write a description of my tailoring shop".
+- Lesson 4: "best next move" instruction; reply lengths closer in turns 1 and 3; title "Follow-Up Habits: True or False?"; 'Try again' in single quotes (the card adds its own quotes); "just as reliable" instead of "always as good".
+- Lesson 5: the photo bullet says to cover names and numbers first; [square brackets] explained; fuller wrong prompt; title "Everyday Jobs: True or False?".
+- Lesson 6: key term Cross-check replaces Hallucination (not in this lesson); the diagram box shows "3. Cross-check" on two lines; a plausible wrong option replaces "the number of paragraphs".
+- Lesson 7: photos and screenshots are sent like typed text; an OTP-in-a-bank-message card replaces the obvious password card; the unsafe prompt uses clearly fake details instead of [brackets]; the call asks for ₦50,000 (caption and picture label say naira, bubble widened to fit).
+- Lesson 8: "send the same question again" replaces "stop using AI".
+- Not changed: a note on Nigeria's data law for under-18s (it places the duty on the company, and the lesson already says some tools need a parent's permission; the Act's text could not be read, only a scanned copy); the "missing closing quote" on lesson 5 screen 1 (present on the live page).
