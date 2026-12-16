@@ -22,7 +22,7 @@
       "title": "One Tap, Several Services",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "This lesson shows that most apps are built from several services working together, each reached through an API.",
+        "explain": "This lesson shows that most apps are built from several services working together, each reached through an API.",
         "example": "Kemi's shop page shows the shoes, the payment service handles the card, and the bank holds the money. Each does one job well."
       },
       "glossary": [

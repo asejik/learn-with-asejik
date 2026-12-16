@@ -21,7 +21,7 @@
       "title": "The First Digit Tells You",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "This lesson builds on the codes from lesson 1. The first digit tells you which side should act.",
+        "explain": "This lesson builds on the codes from lesson 1. The first digit tells you which side should act.",
         "example": "404 starts with 4, so the request asked for something that is not there. 500 starts with 5, so the server failed."
       },
       "glossary": [

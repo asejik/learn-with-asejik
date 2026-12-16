@@ -144,7 +144,7 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
     if (currentScreen.aiTutor?.recap) return "Recap";
     if (currentScreen.aiTutor?.explain) return "Explain";
     if (currentScreen.aiTutor?.review) return "Review";
-    if (currentScreen.widgetType === "reading") return "Recap";
+    // No hint text: the generic note explains the screen, so it is never a recap
     return "Explain";
   }, [currentScreen]);
 
