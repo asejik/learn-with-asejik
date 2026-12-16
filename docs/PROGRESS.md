@@ -738,3 +738,8 @@ From the same Use AI at Work review.
 - The notice said "Explicit Consent (Section 25 of the NDPA 2023)". Checked against the official Act text (ndpc.gov.ng PDF): Section 25 is the lawful basis, with consent at 25(1)(a); Section 26 is "Consent" (its conditions); Section 35 is "Withdrawal of consent"; "explicit consent" appears only for sensitive personal data. The signup collects a name and email, which are not sensitive, with an unticked box.
 - The notice now reads "Consent, under Section 25(1)(a) of the NDPA 2023 and on the terms in Section 26. You can withdraw it at any time (Section 35)." docs/privacy/PRIVACY_NOTICE_DRAFT.md matches. No change to what data is collected or how. Notice version 3, 15 December 2026 (page says "Last updated: December 2026").
 - The repeated HEAD request seen in the browser is Next.js checking a link's page exists before prefetching (next/dist/client/components/segment-cache/cache.js). It is not our code and needs no change.
+
+## 2026-12-16: Use AI Tools Well scene uses clearly fake numbers
+
+- The "Cover It First" scene (lesson 7, screen l5-s4b-scene) drew a realistic phone number (0801 234 5678) and a 10-digit NIN (12345 67890) on Mama Ngozi's letter. Now "0800 000 0000", matching the work course, and "00000000000" (11 digits, as a real NIN has). All three scene pictures changed; screen ids unchanged.
+- Checked: content validation, type-check, lint, 411 unit tests, build. Browser at 375px and 1280px: text inside the card and under the paper strip, no sideways scroll, no console errors.
