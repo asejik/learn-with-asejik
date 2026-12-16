@@ -814,3 +814,7 @@ From the same Use AI Tools Well review (shared player, all courses).
 ## 2026-12-16: Meta AI phone check (notes only)
 
 The owner checked Meta AI in WhatsApp on a phone in Nigeria. Meta AI is there; its chat info page and menu show no training setting and no incognito or temporary chat. Use AI Tools Well lesson 5 already says "use a temporary chat if the tool offers one", so no lesson text changes. The course outline's tool table claimed "Incognito mode in Nigeria since May 2026"; it now records the owner's check instead.
+
+## 2026-12-16: Spot Scams official facts rechecked (notes only)
+
+Before the owner's read-through, every official fact in Spot Scams was rechecked against the live pages (CBN complaint route and cpd@cbn.gov.ng, SEC registration and register, FCCPC complaints portal, Take It Down, StopNCII, WhatsApp linked devices, re-registering and two-step verification). All still match the lesson text, so no lesson changed. The police cybercrime site and the main FCCPC site did not load from outside Nigeria; the owner checks those two on a phone. Details in docs/course-drafts/spot-scams-facts.md.
