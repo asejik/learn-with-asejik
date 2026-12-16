@@ -45,6 +45,18 @@ describe("lesson size limit", () => {
 });
 
 // A first screen has nothing to recap yet, so its Tutor button must say Explain
+describe("every screen has its own Tutor hint", () => {
+  // Without one the Tutor falls back to a generic note.
+  for (const { courseSlug, lessonSlug } of getAllLessonParams()) {
+    it(`${courseSlug}/${lessonSlug}`, () => {
+      const missing = getLesson(courseSlug, lessonSlug)
+        .screens.filter((s) => !(s.aiTutor?.explain || s.aiTutor?.review || s.aiTutor?.recap))
+        .map((s) => s.id);
+      expect(missing).toEqual([]);
+    });
+  }
+});
+
 describe("a lesson's first screen has no recap hint", () => {
   for (const { courseSlug, lessonSlug } of getAllLessonParams()) {
     it(`${courseSlug}/${lessonSlug}`, () => {

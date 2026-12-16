@@ -21,6 +21,10 @@
       "id": "l8-s1",
       "title": "\"You Are Hired!\"",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Good news with no interview, followed by a fee, is the pattern. A real employer pays you; it does not charge you to start.",
+        "watchOut": "\"Or your place goes to someone else\" is pressure to stop you checking."
+      },
       "glossary": [
         {
           "term": "Fake job offer",
@@ -67,6 +71,10 @@
       "id": "l8-s3",
       "title": "The Recruiter",
       "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "At each message, pick the reply that checks with the company directly, through contacts you find yourself.",
+        "watchOut": "Being told not to contact the company is the clearest warning sign of all."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "These messages are made up. Tap your reply.",
@@ -118,6 +126,10 @@
       "id": "l8-s4",
       "title": "Visas and Travel",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Only the country's authorities decide on a visa, so a promise that it is guaranteed cannot be honest.",
+        "tryThis": "Practise finding an embassy's visa page by typing the address yourself, then note the fees it lists."
+      },
       "glossary": [
         {
           "term": "Visa scam",
@@ -135,6 +147,9 @@
       "id": "l8-s5",
       "title": "Guaranteed Visa",
       "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Think about who really decides on a visa, and where you can see the real requirements and fees."
+      },
       "glossary": [],
       "widgetData": {
         "question": "An agent says: \"Pay today and your visa is guaranteed.\" What should you do?",
@@ -164,6 +179,10 @@
       "id": "l8-s6",
       "title": "Homes That Are Not There",
       "widgetType": "reading",
+      "aiTutor": {
+        "explain": "A home you cannot see may not exist, or may not belong to the person taking your money.",
+        "watchOut": "\"Someone else is about to pay\" is pressure to make you pay before you see the place."
+      },
       "glossary": [
         {
           "term": "Inspection fee",
@@ -181,6 +200,9 @@
       "id": "l8-s7",
       "title": "Genuine or Fake?",
       "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Tap each one to compare. A genuine offer is happy for you to check; a fake one tries to stop you."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Tap each thing to compare:",
@@ -218,6 +240,9 @@
       "id": "l8-s8",
       "title": "Real Opportunity?",
       "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "Decide whether each statement is true or false. Ask yourself whether you are being asked to pay before you can check."
+      },
       "glossary": [],
       "widgetData": {
         "instruction": "Is each statement true or false?",
@@ -250,6 +275,9 @@
       "id": "l8-s9",
       "title": "Before Any Fee",
       "widgetType": "cloze",
+      "aiTutor": {
+        "review": "Finish the rule about what to do before you pay any fee."
+      },
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the rule:",
