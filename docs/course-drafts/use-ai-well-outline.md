@@ -30,10 +30,10 @@ Status: v2 approved by the owner (2026-12-04) and written into content/courses/u
 - **Habit:** set it up before you start typing.
 - **Teaches:**
   - Free tools: ChatGPT, Google Gemini, Meta AI inside WhatsApp, Microsoft Copilot, named as examples, not ranked. App or website.
-  - Free plans have limits: a cap on messages to the best model, or on file and picture uploads, after which you wait or get a simpler model.
+  - Free plans have limits, often on pictures, files and heavier tasks, sometimes on use in a few hours; the tool says when you can try again.
   - Age: all four need you to be 13 or older; under 18 may need a parent's permission (ChatGPT) or get fewer features.
   - Two privacy habits:
-    - Where the tool has a setting that lets the company train its AI on your chats, turn it off. Names to look for: "Improve the model for everyone" (ChatGPT), "Keep Activity" (Gemini), "Model training" for text and voice (Copilot). Names can change with updates.
+    - Where the tool has a setting that lets the company train its AI on your chats, turn it off. Names to look for: "Improve the model for everyone" (ChatGPT), "Chat content including text & uploads" under Gemini History (Gemini). Copilot is not named: its new app (August 2026) shows no training switch. Names can change with updates.
     - Where there is no such setting (Meta AI in WhatsApp), use a private mode if offered, such as a temporary or incognito chat, and keep private topics out completely.
   - Text uses less data than voice or pictures.
 - **Main activity:** swipe cards: safe set-up choice or risky one (a "free AI" app from outside the app store, sharing your login, leaving training on for private chats, a private topic in a tool with no off setting).
@@ -105,11 +105,12 @@ Status: v2 approved by the owner (2026-12-04) and written into content/courses/u
 
 | Tool | Free in Nigeria | Minimum age | Training setting |
 |---|---|---|---|
-| ChatGPT | Free plan, message caps on the best models | 13+; 13 to 17 need parent permission | "Improve the model for everyone" (thumbs up/down ratings can still allow training) |
-| Google Gemini | Free with a Google account | 13+ personal account | "Keep Activity" off; chats still kept up to 72 hours, human-reviewed chats up to 3 years |
+| ChatGPT | Free plan, unlimited everyday text messages; uploads, images and other tools have their own limits | 13+; 13 to 17 need parent permission | "Improve the model for everyone" (thumbs up/down ratings can still allow training) |
+| Google Gemini | Free with a Google account | 13+ personal account | Settings > Gemini History: untick "Chat content including text & uploads" (needs History on), or turn History off; chats still kept about 2 months, human-reviewed chats up to 3 years |
 | Meta AI (WhatsApp) | Free in WhatsApp in Nigeria since April 2024 | 13+ or local minimum | No training setting; Incognito mode in Nigeria since May 2026 |
-| Microsoft Copilot | Free, no Microsoft 365 needed | 13+; under 18 not used for training | "Model training on text" and "on voice" |
+| Microsoft Copilot | Free, no Microsoft 365 needed | 13+; under 18 not used for training | New app (18 August 2026): no training switch on its privacy page. Old app: "Training on conversation activity" and "Training on voice conversations" |
 
+- Rechecked 2026-12-16 against the official help pages: Gemini's setting renamed, Copilot's switch gone from the new app, ChatGPT free text messages now unlimited. Not confirmed: Meta AI and its Incognito chat availability in Nigeria (Meta says "limited countries").
 - Nigerian languages: say only "can be weaker than in English"; no figures.
 - School rules: no national rule; framed as "ask your school, and say when AI helped". The University of Ibadan survey the owner found is not quoted in the lesson.
 - Lesson text avoids details likely to change soon (exact retention periods, launch months); it names settings and habits.

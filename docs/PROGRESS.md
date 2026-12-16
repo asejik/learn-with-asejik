@@ -748,3 +748,16 @@ From the same Use AI at Work review.
 
 - Deleted docs/course-drafts/use-ai-well-stills.html, the approval page for the Use AI Tools Well drawings. It was never shipped and still showed the old realistic phone number and NIN.
 - docs/course-drafts/use-ai-well-stills.py, which writes that page, now uses 0800 000 0000 and 00000000000, so a rerun matches the lesson. The note in use-ai-well-animations.md now points to the script.
+
+## 2026-12-16: Use AI Tools Well tool facts rechecked
+
+- Rechecked lesson "Choosing and Setting Up a Tool" against the official help pages. Three claims were out of date:
+  - Gemini's training setting is no longer "Keep Activity". It is now "Chat content including text & uploads", under Gemini History (Google help: Manage & delete your history in Gemini Apps).
+  - Copilot's new app (from 18 August 2026) shows no training switch on its privacy page, so the lesson no longer names one for Copilot. Copilot is still listed as a chatbot to try.
+  - Free plans: ChatGPT Free now allows unlimited everyday text messages, with separate limits on uploads, images and other tools, and shows when you can try again. Gemini uses limits that reset every 5 hours, up to a weekly cap. Neither documents a switch to a simpler model for free users. The paragraph now says limits are "often on pictures, files and heavier tasks, and sometimes on how much you can use in a few hours", and that the tool "usually tells you when you can try again".
+- Still correct: ChatGPT's "Improve the model for everyone"; temporary chats (ChatGPT, Gemini) and Meta AI "Incognito chats"; the 13+ minimum age for all four tools; parent permission under 18 (ChatGPT); fewer features under 18 (Copilot).
+- Lesson 2 screens l2-s2 and l2-s4 changed; screen ids unchanged. docs/course-drafts/use-ai-well-outline.md updated to match.
+- VERIFIED: content validation, type-check, lint, 411 unit tests, build; both screens viewed at 375px and 1280px with no sideways scroll and no console errors; Google's and OpenAI's free-tier pages reread directly.
+- UNVERIFIED:
+  - ChatGPT's data-controls page: read by a helper only, because my own visit hit a bot check.
+  - Whether Meta AI and its Incognito chat are available in Nigeria. Meta says "limited countries". The owner can check on a phone.
