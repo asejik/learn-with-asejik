@@ -743,3 +743,8 @@ From the same Use AI at Work review.
 
 - The "Cover It First" scene (lesson 7, screen l5-s4b-scene) drew a realistic phone number (0801 234 5678) and a 10-digit NIN (12345 67890) on Mama Ngozi's letter. Now "0800 000 0000", matching the work course, and "00000000000" (11 digits, as a real NIN has). All three scene pictures changed; screen ids unchanged.
 - Checked: content validation, type-check, lint, 411 unit tests, build. Browser at 375px and 1280px: text inside the card and under the paper strip, no sideways scroll, no console errors.
+
+## 2026-12-16: Removed the old AI course stills page
+
+- Deleted docs/course-drafts/use-ai-well-stills.html, the approval page for the Use AI Tools Well drawings. It was never shipped and still showed the old realistic phone number and NIN.
+- docs/course-drafts/use-ai-well-stills.py, which writes that page, now uses 0800 000 0000 and 00000000000, so a rerun matches the lesson. The note in use-ai-well-animations.md now points to the script.
