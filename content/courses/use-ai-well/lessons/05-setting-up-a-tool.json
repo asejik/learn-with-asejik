@@ -88,7 +88,7 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "A free plan is the version you can use without paying. Free plans usually have limits, such as a set number of messages to the best model every few hours, or a cap on sending pictures and files. When you reach a limit, you wait, or the tool switches to a simpler model that gives shorter or weaker answers.",
+          "A free plan is the version you can use without paying. Free plans have limits, often on pictures, files and heavier tasks, and sometimes on how much you can use in a few hours. When you reach a limit, the tool usually tells you when you can try again.",
           "Most of these chatbots ask you to be at least 13 years old. For learners under 18, some need a parent's or guardian's permission, and some give fewer features. The rules are on each tool's own website.",
           "Mobile data matters too. Typed messages use very little data. Voice chats, pictures and video use much more, so stick to typing when your data is low."
         ]
@@ -133,7 +133,7 @@
       "widgetType": "reading",
       "aiTutor": {
         "explain": "Training means a company uses many people's chats to make its AI better. Your chat could be read by a person or used in that process, so it is safer to switch this off for anything personal.",
-        "watchOut": "Setting names change after app updates. If you cannot find the exact name, look for words such as training, improve, activity or data in the privacy settings."
+        "watchOut": "Setting names change after app updates. If you cannot find the exact name, look for words such as training, improve, activity, history or data in the privacy settings."
       },
       "glossary": [
         {
@@ -150,7 +150,7 @@
       "widgetData": {
         "paragraphs": [
           "Many chatbot companies use people's chats to train, or improve, their AI. The training setting is the switch that decides whether your chats can be used this way. Turning it off is one of the first things to do.",
-          "The setting has a different name in each tool, and names can change after updates:\n- **ChatGPT:** \"Improve the model for everyone\".\n- **Google Gemini:** \"Keep Activity\".\n- **Microsoft Copilot:** \"Model training\", one switch for text and one for voice.\nLook for it in the tool's settings, under privacy or data.",
+          "The setting has a different name in each tool, and names can change after updates:\n- **ChatGPT:** \"Improve the model for everyone\".\n- **Google Gemini:** \"Chat content including text & uploads\", under Gemini History.\nIn other tools, look in the settings under privacy, data or history.",
           "Some tools have no training setting. Meta AI in WhatsApp, for example, does not offer one inside the app. There, use a temporary chat if the tool offers one (some tools call it incognito), and keep personal topics out completely."
         ]
       }
