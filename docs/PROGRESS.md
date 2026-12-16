@@ -775,3 +775,12 @@ Outside review of Use AI Tools Well, checked point by point first. Screen ids un
 - Lesson 7: photos and screenshots are sent like typed text; an OTP-in-a-bank-message card replaces the obvious password card; the unsafe prompt uses clearly fake details instead of [brackets]; the call asks for ₦50,000 (caption and picture label say naira, bubble widened to fit).
 - Lesson 8: "send the same question again" replaces "stop using AI".
 - Not changed: a note on Nigeria's data law for under-18s (it places the duty on the company, and the lesson already says some tools need a parent's permission; the Act's text could not be read, only a scanned copy); the "missing closing quote" on lesson 5 screen 1 (present on the live page).
+
+## 2026-12-16: Phone screen count, match taps, scene button names
+
+From the same Use AI Tools Well review (shared player, all courses).
+- Phone screen count: the "5/7" count beside the progress bar now shows on phones from 360px wide, so learners see how many screens remain (components/player/PlayerNavBar.tsx). Below 360px only the bar shows: at 320px the bar has 29px, and the count would push the row past the screen edge.
+- Match the pairs: after a wrong pair, the two picks were cleared 0.7 seconds later, wiping a tap made in that time, and a new left pick was checked against the old wrong right one at once. The picks now clear straight away; only the "Not quite a match" note stays for 0.7 seconds (components/widgets/MatchPairsWidget.tsx).
+- Scene arrows are named "Previous moment" and "Next moment" for screen readers, matching the animation arrows and the scene instruction (components/widgets/SceneWidget.tsx).
+- Tests: e2e "after a wrong pair, the next pick starts a fresh pair instead of being cleared" (failed on the old code); the phone progress-bar test also checks the "5/7" count.
+- Not changed, checked: the scroll to Continue after a scene's last moment (focus moves to Continue on every question type; at 1280px the panel is fixed and nothing scrolls); the half-second fade between scene pictures (the designed transition, off with reduced motion); the swipe results and opening card (settled in PR 142).

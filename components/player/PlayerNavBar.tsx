@@ -78,7 +78,8 @@ export function PlayerNavBar({
 
       {/* Screen Readout & AI Tutor Trigger */}
       <div className="flex items-center gap-2">
-        <span className="text-xs font-mono font-bold text-slate-600 hidden sm:inline">
+        {/* Shown from 360px: on narrower phones it would push the bar off the row */}
+        <span className="text-xs font-mono font-bold text-slate-600 hidden min-[360px]:inline">
           {currentIndex + 1}/{totalScreens}
         </span>
 

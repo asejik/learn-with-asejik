@@ -67,13 +67,11 @@ export default function MatchPairsWidget({
         });
       }
     } else {
-      // Mismatch!
+      // Mismatch: clear the picks now so a tap during the warning starts a fresh pair
       setIsMismatch(true);
-      setTimeout(() => {
-        setSelectedLeftId(null);
-        setSelectedRightId(null);
-        setIsMismatch(false);
-      }, 700);
+      setSelectedLeftId(null);
+      setSelectedRightId(null);
+      setTimeout(() => setIsMismatch(false), 700);
     }
   };
 

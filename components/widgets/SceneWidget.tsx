@@ -77,7 +77,7 @@ export default function SceneWidget({
       </p>
 
       <div className="flex items-center gap-2">
-        <button type="button" className={button} onClick={() => step(-1)} disabled={index === 0} aria-label="Previous picture">
+        <button type="button" className={button} onClick={() => step(-1)} disabled={index === 0} aria-label="Previous moment">
           <ChevronLeft className="w-4 h-4" aria-hidden="true" />
         </button>
         <button
@@ -97,7 +97,7 @@ export default function SceneWidget({
             </>
           )}
         </button>
-        <button type="button" className={button} onClick={() => step(1)} disabled={index === last} aria-label="Next picture">
+        <button type="button" className={button} onClick={() => step(1)} disabled={index === last} aria-label="Next moment">
           <ChevronRight className="w-4 h-4" aria-hidden="true" />
         </button>
       </div>
