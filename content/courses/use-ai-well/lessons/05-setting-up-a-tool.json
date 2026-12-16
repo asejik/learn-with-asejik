@@ -150,7 +150,7 @@
       "widgetData": {
         "paragraphs": [
           "Many chatbot companies use people's chats to train, or improve, their AI. The training setting is the switch that decides whether your chats can be used this way. Turning it off is one of the first things to do.",
-          "The setting has a different name in each tool, and names can change after updates:\n- **ChatGPT:** \"Improve the model for everyone\".\n- **Google Gemini:** \"Chat content including text & uploads\", under Gemini History.\nIn other tools, look in the settings under privacy, data or history.",
+          "The setting has a different name in each tool, and names can change after updates:\n- **ChatGPT:** \"Improve the model for everyone\".\n- **Google Gemini:** \"Chat content including text & uploads\", under Gemini History on the website, or History in the app.\nIn other tools, look in the settings under privacy, data or history.",
           "Some tools have no training setting. Meta AI in WhatsApp, for example, does not offer one inside the app. There, use a temporary chat if the tool offers one (some tools call it incognito), and keep personal topics out completely."
         ]
       }
@@ -178,7 +178,7 @@
             "id": "node-off",
             "label": "Switch off",
             "title": "Switch the training setting off",
-            "definition": "If the training setting exists, turn it off. Your chats are then not used to improve the company's AI."
+            "definition": "If the training setting exists, turn it off. From then on, your chats are not used to train the company's AI. Rating an answer, such as a thumbs up, can still share that chat."
           },
           {
             "id": "node-keep",
@@ -221,7 +221,7 @@
             "id": "c3",
             "statement": "Turning off the training setting before you ask anything personal is a good habit.",
             "isTrue": true,
-            "explanation": "With the training setting off, the company does not use your chats to improve its AI. That lowers the chance of a person reading your chat.",
+            "explanation": "With the training setting off, the company does not use your new chats to improve its AI, unless you rate an answer. That lowers the chance of a person reading your chat.",
             "bonusFact": "Check the setting again after a big app update, because settings sometimes move or change name."
           },
           {

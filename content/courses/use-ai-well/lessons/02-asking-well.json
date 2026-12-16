@@ -22,7 +22,7 @@
       "title": "The Question Is the Steering Wheel",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "The words you type are called a prompt. A clear prompt gets a more useful answer than a vague one, because the chatbot cannot read your mind and must otherwise guess.",
+        "explain": "The words you type are called a prompt. A clear prompt gets a more useful answer than a vague one, because the chatbot cannot read your mind and must otherwise guess.",
         "example": "\"Write me a message\" gets a generic reply. \"Write a polite message to a customer whose order is two days late, offering a new delivery date\" gets something you can nearly send.",
         "watchOut": "A longer prompt is not automatically a better one. What helps is the right information: who it is for, what you want, and how it should look.",
         "tryThis": "Think of a request you made to a person this week. Would a stranger have had enough information to do it?"
@@ -53,7 +53,7 @@
         "paragraphs": [
           "A chatbot cannot read your mind. If you type \"write me a message\", it must guess who it is for, what it should say and how long it should be. A guess is rarely what you needed.",
           "Imagine asking a taxi driver \"take me somewhere\". You would get somewhere, but not where you wanted. Telling the driver the place, the route you prefer and your time limit gets you there.",
-          "The same is true here. Three things make most prompts better: context, goal and format."
+          "The same is true here. Three things make most prompts better: context, goal and format. And if the first answer is not right, you can reply and ask the chatbot to change something."
         ]
       }
     },
@@ -72,7 +72,7 @@
         "options": [
           {
             "id": "opt-1",
-            "text": "\"Write something about my business.\""
+            "text": "\"Write something about my business for WhatsApp. Make it good and catchy.\""
           },
           {
             "id": "opt-2",
@@ -80,7 +80,7 @@
           },
           {
             "id": "opt-3",
-            "text": "\"Business ideas please, thanks.\""
+            "text": "\"Give me some ideas to get more customers this weekend, please. Thank you!\""
           }
         ],
         "correctOptionIds": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "screen-4-swipe",
-      "title": "Prompt Habits",
+      "title": "Prompt Habits: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
         "explain": "Decide whether each statement is true or false. Remember that talking to a chatbot is a conversation: you can ask again, change something, or give it more detail.",
@@ -125,10 +125,10 @@
           },
           {
             "id": "c4",
-            "statement": "You should share your passwords and ID numbers so it can personalise the answer.",
+            "statement": "Typing 'write me a message' gives the chatbot enough to write what you need.",
             "isTrue": false,
-            "explanation": "A chatbot can personalise an answer without knowing your secrets. Keep passwords, private codes and ID numbers out of every prompt.",
-            "bonusFact": "Use placeholders like [Name], then fill in the real details yourself afterwards."
+            "explanation": "With only \"write me a message\", the chatbot must guess who the message is for, what it should say and how long it should be. Add the context, the goal and the format.",
+            "bonusFact": "Ask yourself: would a stranger know what to write from my prompt alone?"
           }
         ]
       }
@@ -163,7 +163,7 @@
             "label": "Context",
             "title": "Context: who and why",
             "definition": "Say who you are, who the answer is for, and what the situation is. Example: \"I run a small tailoring shop and want to reply to a customer whose order is late.\"",
-            "bonusFact": "Never put private details in your context that you would not want stored. Lesson 4 of this course explains why."
+            "bonusFact": "Never put private details in your context that you would not want stored. The lesson \"Using AI Safely\" explains why."
           },
           {
             "id": "node-goal",
@@ -209,7 +209,7 @@
           },
           {
             "id": "p3",
-            "left": "\"Give me a business plan\"",
+            "left": "\"Write a description of my tailoring shop\"",
             "right": "Format: length and shape"
           },
           {
