@@ -810,3 +810,7 @@ From the same Use AI Tools Well review (shared player, all courses).
 - Lessons 7 to 9 (Loan Traps; Jobs, Travel and Rentals; If It Happens to You): 28 screens get a hint, in the same style as parts 1 and 2. Every Spot Scams screen now has its own hint. Screen ids unchanged.
 - New test in lib/pacingContent.test.ts: every screen in every course needs an explain, review or recap hint, so a new lesson cannot ship with the generic note. It failed on lessons 7 to 9 before their hints were added.
 - Course size 159 to 165 KB.
+
+## 2026-12-16: Meta AI phone check (notes only)
+
+The owner checked Meta AI in WhatsApp on a phone in Nigeria. Meta AI is there; its chat info page and menu show no training setting and no incognito or temporary chat. Use AI Tools Well lesson 5 already says "use a temporary chat if the tool offers one", so no lesson text changes. The course outline's tool table claimed "Incognito mode in Nigeria since May 2026"; it now records the owner's check instead.
