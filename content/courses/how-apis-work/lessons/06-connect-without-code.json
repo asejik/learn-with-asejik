@@ -22,7 +22,7 @@
       "title": "When This Happens, Do That",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "This last lesson puts APIs to work for you: connecting services so a repeated job runs by itself.",
+        "explain": "This last lesson puts APIs to work for you: connecting services so a repeated job runs by itself.",
         "example": "When a new message arrives on the shop's order form, send it to Kemi's email. The form is the trigger; the email is the action."
       },
       "glossary": [

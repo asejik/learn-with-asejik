@@ -23,7 +23,7 @@
       "title": "The Digital Waiter",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "This first lesson explores how apps talk to each other across the internet without sharing their private inner workings. The waiter in the story is the idea to keep: a go-between who carries your request and brings back only what you asked for.",
+        "explain": "This first lesson explores how apps talk to each other across the internet without sharing their private inner workings. The waiter in the story is the idea to keep: a go-between who carries your request and brings back only what you asked for.",
         "watchOut": "An API is not the app, and it is not the database. It is the agreed doorway between them, which is why the kitchen in the story stays private."
       },
       "glossary": [

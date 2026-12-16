@@ -21,7 +21,7 @@
       "title": "Four Parts of a Request",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "This lesson opens up one request so you can read each part. You will never need to write one.",
+        "explain": "This lesson opens up one request so you can read each part. You will never need to write one.",
         "example": "When Dayo's app places an order, the address says \"orders\", the method says \"create\", the headers say which customer is asking, and the body says which shoes."
       },
       "glossary": [],

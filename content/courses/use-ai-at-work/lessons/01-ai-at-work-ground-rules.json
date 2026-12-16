@@ -22,7 +22,7 @@
       "title": "Three Workers, One Tool",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "This course is about real work tasks. Each lesson gives you a task, a prompt to copy, and the checks that matter.",
+        "explain": "This course is about real work tasks. Each lesson gives you a task, a prompt to copy, and the checks that matter.",
         "watchOut": "If you have not taken Use AI Tools Well, you can still follow this course. Each idea you need is explained where it first appears."
       },
       "glossary": [],

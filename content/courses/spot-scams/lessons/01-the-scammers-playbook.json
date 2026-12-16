@@ -24,7 +24,7 @@
       "title": "They Don't Hack Your Phone",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "Most scammers do not break into anything. They get you to hand over the key yourself.",
+        "explain": "Most scammers do not break into anything. They get you to hand over the key yourself.",
         "walkThrough": {
           "title": "How Ada's money left",
           "steps": [

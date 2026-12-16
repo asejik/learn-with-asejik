@@ -22,7 +22,7 @@
       "title": "An API Key Is a Password",
       "widgetType": "reading",
       "aiTutor": {
-        "recap": "This lesson is about keeping access safe: keys for apps, and permissions for the apps on your own phone.",
+        "explain": "This lesson is about keeping access safe: keys for apps, and permissions for the apps on your own phone.",
         "watchOut": "Scammers sometimes pose as support staff and ask for a key \"to fix your account\". Real support teams do not need your secret key."
       },
       "glossary": [

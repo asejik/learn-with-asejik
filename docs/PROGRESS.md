@@ -784,3 +784,10 @@ From the same Use AI Tools Well review (shared player, all courses).
 - Scene arrows are named "Previous moment" and "Next moment" for screen readers, matching the animation arrows and the scene instruction (components/widgets/SceneWidget.tsx).
 - Tests: e2e "after a wrong pair, the next pick starts a fresh pair instead of being cleared" (failed on the old code); the phone progress-bar test also checks the "5/7" count.
 - Not changed, checked: the scroll to Continue after a scene's last moment (focus moves to Continue on every question type; at 1280px the panel is fixed and nothing scrolls); the half-second fade between scene pictures (the designed transition, off with reduced motion); the swipe results and opening card (settled in PR 142).
+
+## 2026-12-16: Tutor button says Explain on every first screen
+
+- The first screen of How APIs Work lessons 1 to 6, Spot Scams lesson 1 and Use AI at Work lesson 1 now label their hint "explain" instead of "recap" (text unchanged), matching Use AI Tools Well.
+- Screens with no hint text (80 of Spot Scams' 88 screens, including the first screen of lessons 2 to 9) show a generic note; the Tutor button there said "Recap" on reading screens. It now says "Explain" on every screen without hint text (components/player/usePlayerMachine.ts). Only a screen whose own hint is a recap (such as the last screen of Use AI Tools Well) says "Recap".
+- Test: lib/pacingContent.test.ts fails if a lesson's first screen has a recap hint (failed on the old How APIs lesson 1).
+- Follow-up, not done here: real hint text for Spot Scams' 80 screens without any; the generic note mentions a "recall check" even on reading screens.

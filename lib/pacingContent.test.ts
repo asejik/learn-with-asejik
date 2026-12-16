@@ -43,3 +43,12 @@ describe("lesson size limit", () => {
     expect(() => checkLessonSize(LESSON_SIZE_LIMIT_BYTES + 1, "c/l")).toThrow(/limit is 200 KB/);
   });
 });
+
+// A first screen has nothing to recap yet, so its Tutor button must say Explain
+describe("a lesson's first screen has no recap hint", () => {
+  for (const { courseSlug, lessonSlug } of getAllLessonParams()) {
+    it(`${courseSlug}/${lessonSlug}`, () => {
+      expect(getLesson(courseSlug, lessonSlug).screens[0].aiTutor?.recap).toBeUndefined();
+    });
+  }
+});
