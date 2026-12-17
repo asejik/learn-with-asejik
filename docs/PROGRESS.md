@@ -870,3 +870,9 @@ The owner noticed answers sat in the same places: every fill-in had its answer f
 - Found: a dashboard rollback also rolls back the lesson files; the signup link must be put back as a Secret, because a plain Variable is deleted by the next deploy from GitHub. Both steps are no longer marked UNTESTED.
 - The runbook no longer asks for phone numbers in the file: the repository is public, so contacts stay in the owner's password manager.
 - PR 161 reverted PR 160 to time a revert (81 seconds from merge to live); this PR puts PR 160's notes back.
+
+## 2026-12-18: Template audit (notes only)
+
+- Read-only audit of the shared lesson screens and how the four courses use them, before the Fashion Design course. The report is in docs/audits/2026-12-18_template_audit.md, which stays on the owner's machine (docs/audits is not committed). Nothing changed in code or content.
+- Found a bug from the answer shuffle (PR 159): two choice explanations name options by place ("The second prompt…"), which is now often wrong. Also: animations can't be finished without the player download, pinch-zoom is off, and several checklist rules (hints, bonus facts, reading length, option length) are not checked.
+- First lesson visit measured at about 311 KB compressed on the live site (about 180 KB app code and 78 KB fonts).
