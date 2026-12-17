@@ -844,3 +844,7 @@ Before the owner's read-through, every official fact in Spot Scams was rechecked
 - The 8 chat screens: the Explain hint is now a question to think with ("For each reply, ask: who chose this route, me or the stranger?") instead of describing the right reply. Four watch-outs that as good as named a reply now state a general fact instead (for example "A caller can make almost any number appear on your screen"); the two that teach a fact (voice notes can be copied; a five-minute deadline stops you reading the charges) stay.
 - The 9 fill-in screens: the review hint recalls the lesson's idea without giving the word (for example "Anyone can copy a logo and colours. Which line on a page can they not fake?"), instead of only repeating the question.
 - Course size unchanged at 166 KB. Screen ids unchanged.
+
+## 2026-12-17: Police cybercrime and FCCPC sites checked on a phone (notes only)
+
+The owner opened nccc.npf.gov.ng and fccpc.gov.ng on a phone in Nigeria on mobile data: both load. They only time out from outside Nigeria. The owner also read Spot Scams as a learner with no problems found. Recorded in docs/course-drafts/spot-scams-facts.md; no lesson changed.
