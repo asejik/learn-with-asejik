@@ -263,7 +263,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder="e.g. Jane Doe"
-                    className="w-full min-h-tap pl-10 pr-3 rounded-xl border border-slate-300 text-sm font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white"
+                    className="w-full min-h-tap pl-10 pr-3 rounded-xl border border-slate-300 text-base font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white"
                   />
                 </div>
               </div>
@@ -285,7 +285,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@example.com"
-                    className="w-full min-h-tap pl-10 pr-3 rounded-xl border border-slate-300 text-sm font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white"
+                    className="w-full min-h-tap pl-10 pr-3 rounded-xl border border-slate-300 text-base font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white"
                   />
                 </div>
               </div>

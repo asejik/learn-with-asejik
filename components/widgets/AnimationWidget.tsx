@@ -30,7 +30,8 @@ function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
 
 // A short Lottie animation with captions. The opening picture shows first; the
 // player downloads only when the learner taps (its size is on the button) and
-// is then kept for offline use. Arrows jump between the captioned moments.
+// is then kept for offline use. Arrows jump between the captioned moments,
+// with or without the player.
 // Reaching the end finishes the screen with an Info outcome: nothing to get wrong.
 export default function AnimationWidget({
   data,
@@ -169,14 +170,20 @@ export default function AnimationWidget({
         {data.captions[caption]}
       </p>
 
-      {status !== "ready" && (
-        <div className="space-y-2">
-          {status === "error" && (
-            <p className="text-sm font-semibold text-amber-900" role="alert">
-              The animation could not download. Check your connection and try again.
-            </p>
-          )}
-          <button type="button" className={`${button} w-full`} onClick={load} disabled={status === "loading"}>
+      {status === "error" && (
+        <p className="text-sm font-semibold text-amber-900" role="alert">
+          The animation could not download. Check your connection and try again.
+        </p>
+      )}
+
+      {/* The arrows work before the player downloads too: they step through the captions,
+          so a learner who is offline or saving data can still read every moment and finish */}
+      <div className="flex items-center gap-2">
+        <button type="button" className={button} onClick={() => step(-1)} disabled={caption === 0} aria-label="Previous moment">
+          <ChevronLeft className="w-4 h-4" aria-hidden="true" />
+        </button>
+        {status !== "ready" ? (
+          <button type="button" className={`${button} flex-1`} onClick={load} disabled={status === "loading"}>
             <Download className="w-4 h-4" aria-hidden="true" />
             {status === "loading"
               ? "Downloading…"
@@ -184,14 +191,7 @@ export default function AnimationWidget({
                 ? "Try again"
                 : `Play animation (${LOTTIE_PLAYER_KB} KB)`}
           </button>
-        </div>
-      )}
-
-      {status === "ready" && (
-        <div className="flex items-center gap-2">
-          <button type="button" className={button} onClick={() => step(-1)} disabled={caption === 0} aria-label="Previous moment">
-            <ChevronLeft className="w-4 h-4" aria-hidden="true" />
-          </button>
+        ) : (
           <button type="button" className={`${button} flex-1`} onClick={toggle}>
             {playing ? (
               <>
@@ -207,11 +207,11 @@ export default function AnimationWidget({
               </>
             )}
           </button>
-          <button type="button" className={button} onClick={() => step(1)} disabled={caption === last} aria-label="Next moment">
-            <ChevronRight className="w-4 h-4" aria-hidden="true" />
-          </button>
-        </div>
-      )}
+        )}
+        <button type="button" className={button} onClick={() => step(1)} disabled={caption === last} aria-label="Next moment">
+          <ChevronRight className="w-4 h-4" aria-hidden="true" />
+        </button>
+      </div>
     </div>
   );
 }

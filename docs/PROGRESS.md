@@ -876,3 +876,11 @@ The owner noticed answers sat in the same places: every fill-in had its answer f
 - Read-only audit of the shared lesson screens and how the four courses use them, before the Fashion Design course. The report is in docs/audits/2026-12-18_template_audit.md, which stays on the owner's machine (docs/audits is not committed). Nothing changed in code or content.
 - Found a bug from the answer shuffle (PR 159): two choice explanations name options by place ("The second prompt…"), which is now often wrong. Also: animations can't be finished without the player download, pinch-zoom is off, and several checklist rules (hints, bonus facts, reading length, option length) are not checked.
 - First lesson visit measured at about 311 KB compressed on the live site (about 180 KB app code and 78 KB fonts).
+
+## 2026-12-18: Zoom on, animations readable without the download, diagram labels wrap
+
+From the template audit:
+- Pinch-zoom was switched off for the whole site (app/layout.tsx). It is on again, so learners can zoom into drawings and small text. The two signup fields are now 16px, so phones that zoom into small fields on focus do not.
+- An animation could not be finished without downloading the player: only the first caption showed. The Previous and Next arrows now work before the download too, stepping through every caption over the opening picture, and the last one finishes the screen (components/widgets/AnimationWidget.tsx). The download button stays between the arrows.
+- Diagram part names were cut off with "…"; they now wrap (DiagramExplorerWidget.tsx).
+- Tests: e2e "an animation can be read to the end without downloading the player" (fails on the old widget: no arrows before the download); the diagram test checks labels are not cut and the page allows zoom.
