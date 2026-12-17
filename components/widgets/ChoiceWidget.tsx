@@ -6,6 +6,7 @@ import { BaseWidgetProps } from "./types";
 import { z } from "zod";
 import { ChoiceWidgetDataSchema } from "@/lib/schema";
 import { choiceMarkLabel, describeMultiSelectResult, markChoice } from "@/lib/choiceMarks";
+import { shuffled } from "@/lib/shuffle";
 
 type ChoiceData = z.infer<typeof ChoiceWidgetDataSchema>;
 
@@ -16,6 +17,8 @@ export default function ChoiceWidget({
   revealAnswer = false,
 }: BaseWidgetProps<ChoiceData>) {
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
+  // A new order each time the question is shown, so the answer is not always in the same place
+  const [options] = useState(() => shuffled(data.options));
 
   const handleToggle = (id: string) => {
     if (isAnswered) return;
@@ -73,7 +76,7 @@ export default function ChoiceWidget({
 
       {/* Choice Options List */}
       <div className="space-y-2.5">
-        {data.options.map((opt) => {
+        {options.map((opt) => {
           const isSelected = selectedIds.includes(opt.id);
           // After Check, each pick says whether it was an answer (icon and words, not colour alone)
           const mark = isAnswered ? markChoice(opt.id, data.correctOptionIds, selectedIds, revealAnswer) : null;

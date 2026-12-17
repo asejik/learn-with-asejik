@@ -848,3 +848,13 @@ Before the owner's read-through, every official fact in Spot Scams was rechecked
 ## 2026-12-17: Police cybercrime and FCCPC sites checked on a phone (notes only)
 
 The owner opened nccc.npf.gov.ng and fccpc.gov.ng on a phone in Nigeria on mobile data: both load. They only time out from outside Nigeria. The owner also read Spot Scams as a learner with no problems found. Recorded in docs/course-drafts/spot-scams-facts.md; no lesson changed.
+
+## 2026-12-17: Answers shuffled on every question
+
+The owner noticed answers sat in the same places: every fill-in had its answer first (25 of 25), most choice questions had it in the middle (17 of 24), and the right column of every match was the left column reversed, so the pairs always ran first to last, second to third.
+
+- New lib/shuffle.ts: `shuffled` (Fisher-Yates) and `shuffledApart` (a matching order with no item straight across from its pair).
+- Choice options, fill-in words, chat replies (each message on its own) and the right column of a match now get a new random order each time a question is shown, including when a missed question comes back. Two learners see different orders. Answers are still checked by id or word, so the right answer, the marks on each pick and the answer shown from the second miss are unchanged. Lesson files keep their authoring order.
+- Not shuffled: true-or-false cards (the buttons are always True and False) and diagram parts (nothing to answer).
+- Tests: unit tests for both helpers; a content test that no answer points at another by place ("all of the above", "both of these", "option B"); a browser test that the same fill-in shows a new order after a reload and the right word still counts as right (it failed before the change).
+- docs/COURSE_CHECKLIST.md: rules for answer order and for numbered steps.

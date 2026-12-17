@@ -5,6 +5,7 @@ import { CheckCircle2, HelpCircle } from "lucide-react";
 import { BaseWidgetProps } from "./types";
 import { z } from "zod";
 import { ClozeWidgetDataSchema } from "@/lib/schema";
+import { shuffled } from "@/lib/shuffle";
 
 type ClozeData = z.infer<typeof ClozeWidgetDataSchema>;
 
@@ -15,6 +16,8 @@ export default function ClozeWidget({
   revealAnswer = false,
 }: BaseWidgetProps<ClozeData>) {
   const [selectedWord, setSelectedWord] = useState<string | null>(null);
+  // A new order each time the question is shown, so the answer is not always first
+  const [options] = useState(() => shuffled(data.options));
 
   const handleSubmit = () => {
     if (!selectedWord || isAnswered) return;
@@ -75,7 +78,7 @@ export default function ClozeWidget({
           Select the missing term:
         </span>
         <div className="grid grid-cols-2 gap-2.5">
-          {data.options.map((opt) => {
+          {options.map((opt) => {
             const isSelected = selectedWord === opt;
             return (
               <button
