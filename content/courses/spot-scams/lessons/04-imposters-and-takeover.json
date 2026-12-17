@@ -69,7 +69,7 @@
       "title": "A Message From \"Your Sister\"",
       "widgetType": "conversation",
       "aiTutor": {
-        "explain": "At each message, pick the reply that checks through a route the sender cannot control.",
+        "explain": "For each reply, ask: could the person sending these messages control this check?",
         "watchOut": "A voice note can be copied from recordings, so it does not prove who sent the message."
       },
       "glossary": [],
@@ -259,7 +259,7 @@
       "title": "Keep Your Account Yours",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the rule about who should see a verification code sent to your phone."
+        "review": "The code was sent to your number, so it belongs to you. Who else needs it?"
       },
       "glossary": [],
       "widgetData": {

@@ -133,8 +133,8 @@
       "title": "Find the Moment to Stop",
       "widgetType": "conversation",
       "aiTutor": {
-        "explain": "At each message, pick the move that takes the decision out of the scammer's hands: check another way, or stop.",
-        "watchOut": "A link or number inside the message leads back to the sender. Use a route you already had."
+        "explain": "Before each reply, ask: does this let Ada check on her own, or does it keep her talking to the sender?",
+        "watchOut": "Anything inside a message, a link or a number, was put there by whoever sent it."
       },
       "glossary": [],
       "widgetData": {
@@ -258,7 +258,7 @@
       "title": "Your Best Defence",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the sentence about the first thing to do when a message rushes or scares you."
+        "review": "Think back to Ada's text. What would ten quiet minutes have given her?"
       },
       "glossary": [],
       "widgetData": {

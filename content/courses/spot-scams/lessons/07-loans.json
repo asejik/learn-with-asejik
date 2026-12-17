@@ -143,7 +143,7 @@
       "title": "Before You Accept",
       "widgetType": "conversation",
       "aiTutor": {
-        "explain": "At each step, pick the move that keeps your phone private and shows you the full cost before you agree.",
+        "explain": "For each reply, ask: what would I give away, and what would I still not know?",
         "watchOut": "A five-minute deadline is there to stop you reading the charges."
       },
       "glossary": [],
@@ -270,7 +270,7 @@
       "title": "Check the Lender",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the rule about what to read before you accept a loan."
+        "review": "Before you borrow, you write down four things: what you get, what you repay, when, and what happens if you are late. What are these called together?"
       },
       "glossary": [],
       "widgetData": {

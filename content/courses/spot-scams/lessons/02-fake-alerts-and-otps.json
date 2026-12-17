@@ -73,8 +73,8 @@
       "title": "Answer the Call",
       "widgetType": "conversation",
       "aiTutor": {
-        "explain": "At each turn, pick the reply that ends the call or moves you to a number you already trust.",
-        "watchOut": "A call that seems to come back from your bank is still the same caller. Call the number on your card yourself."
+        "explain": "For each reply, ask: after this, who would I be talking to, this caller or my real bank?",
+        "watchOut": "A caller can make almost any number appear on your screen."
       },
       "glossary": [],
       "widgetData": {
@@ -330,7 +330,7 @@
       "title": "Call Back Safely",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the rule about which number to use when you call back."
+        "review": "A caller can give you a number, and a text can show one. Which number could the caller not have chosen?"
       },
       "glossary": [],
       "widgetData": {
