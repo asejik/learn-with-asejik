@@ -13,6 +13,7 @@ Every official fact the lessons state was rechecked against the live pages. No l
 - VERIFIED: StopNCII criteria include "18 or older at the time the image was taken" and currently over 18.
 - VERIFIED: WhatsApp help: Linked devices > tap a device > Log out; re-registering with the 6-digit code logs out all devices; "never share your registration code with others". Two-step verification's PIN is being upgraded to a password, so the lessons say "adds your own secret", which fits both.
 - UNVERIFIED today: https://nccc.npf.gov.ng (police cybercrime reporting) and the main FCCPC site (lending rules, approved lenders list) timed out from outside Nigeria, by fetch and in a browser. Both were read on 2026-12-02. The owner checks them on a phone in Nigeria during the read-through.
+- VERIFIED 2026-12-17 (owner, phone in Nigeria, mobile data): https://nccc.npf.gov.ng (Nigeria Police Force National Cybercrime Center) and https://fccpc.gov.ng ("An official website of the Nigerian Government") both load. They time out only from outside Nigeria, so checks of these two sites need a phone in Nigeria. The approved lenders page itself was not opened.
 
 ## Learner review additions 2026-12-17
 
