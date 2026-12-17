@@ -72,8 +72,8 @@
       "title": "The Recruiter",
       "widgetType": "conversation",
       "aiTutor": {
-        "explain": "At each message, pick the reply that checks with the company directly, through contacts you find yourself.",
-        "watchOut": "Being told not to contact the company is the clearest warning sign of all."
+        "explain": "For each reply, ask: who told me how to reach this company, and could they be lying?",
+        "watchOut": "A real employer is happy for you to check with them."
       },
       "glossary": [],
       "widgetData": {
@@ -276,7 +276,7 @@
       "title": "Before Any Fee",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the rule about what to do before you pay any fee."
+        "review": "What is the word for checking that something is true, through a route you chose?"
       },
       "glossary": [],
       "widgetData": {

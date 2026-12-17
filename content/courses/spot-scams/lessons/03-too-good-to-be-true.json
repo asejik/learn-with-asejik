@@ -44,7 +44,7 @@
       "title": "The Task Chat",
       "widgetType": "conversation",
       "aiTutor": {
-        "explain": "At each message, pick the reply that stops the money going out. Real work pays you; it does not ask you to pay."
+        "explain": "Think about any job you know: who pays whom? Then read each reply again."
       },
       "glossary": [],
       "widgetData": {
@@ -276,7 +276,7 @@
       "title": "The One Habit",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the habit that protects you from task scams and fake investments."
+        "review": "Think of Tunde and the VIP task. What was he asked to do before every next step?"
       },
       "glossary": [],
       "widgetData": {

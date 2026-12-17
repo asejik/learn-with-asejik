@@ -69,8 +69,8 @@
       "title": "Be the Seller",
       "widgetType": "conversation",
       "aiTutor": {
-        "explain": "At each step, pick the move that checks your own account before anything leaves your hands.",
-        "watchOut": "Being honest about a refund still starts with checking. Check your account before you send anything back."
+        "explain": "For each reply, ask: what does my own account show right now?",
+        "watchOut": "A screenshot or an alert can be made on any phone in a minute."
       },
       "glossary": [],
       "widgetData": {
@@ -353,7 +353,7 @@
       "title": "Confirm the Money",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the rule about what must show the money before you release goods."
+        "review": "A text, a screenshot and a buyer's word can all be faked. Where do you look instead?"
       },
       "glossary": [],
       "widgetData": {

@@ -205,7 +205,7 @@
       "title": "The Helpful Stranger",
       "widgetType": "conversation",
       "aiTutor": {
-        "explain": "At each message, pick the reply that pays nothing and contacts official bodies through routes you choose yourself."
+        "explain": "For each reply, ask: who chose this route, me or the stranger?"
       },
       "glossary": [],
       "widgetData": {
@@ -346,7 +346,7 @@
       "title": "The First Move",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the rule about who to call first when money has moved."
+        "review": "Only one of these can block a card or an account. Which one?"
       },
       "glossary": [],
       "widgetData": {
