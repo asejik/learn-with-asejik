@@ -882,6 +882,14 @@ The owner noticed answers sat in the same places: every fill-in had its answer f
 - Since answers are shuffled (PR 159), two choice explanations that said "The second prompt…" were often pointing at the wrong option: use-ai-at-work lesson 6 (w6-s4) and use-ai-well lesson 7 (l5-s3). Both now name the prompt by what it says.
 - lib/shuffle.test.ts now also checks explanations, feedback, bonus facts and Tutor hints on shuffled screens for "the first/second/third/last prompt, option, answer…". It failed on the old text. COURSE_CHECKLIST rule extended.
 
+## 2026-12-18: Zoom on, animations readable without the download, diagram labels wrap
+
+From the template audit:
+- Pinch-zoom was switched off for the whole site (app/layout.tsx). It is on again, so learners can zoom into drawings and small text. The two signup fields are now 16px, so phones that zoom into small fields on focus do not.
+- An animation could not be finished without downloading the player: only the first caption showed. The Previous and Next arrows now work before the download too, stepping through every caption over the opening picture, and the last one finishes the screen (components/widgets/AnimationWidget.tsx). The download button stays between the arrows.
+- Diagram part names were cut off with "…"; they now wrap (DiagramExplorerWidget.tsx).
+- Tests: e2e "an animation can be read to the end without downloading the player" (fails on the old widget: no arrows before the download); the diagram test checks labels are not cut and the page allows zoom.
+
 ## 2026-12-18: Content guards and shared course rules
 
 From the template audit, so new courses (Fashion Design next) are built right first time:

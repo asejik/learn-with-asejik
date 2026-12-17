@@ -113,7 +113,7 @@ export default function DiagramExplorerWidget({
                     : "bg-white text-slate-700 border-slate-900 shadow-pop-sm hover:bg-brand-50"
                 }`}
               >
-                <span className="truncate">{node.label}</span>
+                <span className="min-w-0 break-words">{node.label}</span>
                 {isVisited ? (
                   <Check
                     className={`w-3.5 h-3.5 shrink-0 stroke-[3] ${

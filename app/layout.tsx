@@ -22,8 +22,7 @@ export const viewport: Viewport = {
   themeColor: "#fbf8f2",
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
+  // No maximumScale or userScalable: learners must be able to pinch-zoom into drawings and text
 };
 
 export const metadata: Metadata = {

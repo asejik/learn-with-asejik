@@ -111,6 +111,11 @@ test.describe("lesson player", () => {
     const other = page.locator(".diagram-canvas [data-node='node-server']");
     await expect(other.locator("circle")).toHaveCSS("opacity", "0.55");
     await expect(other.locator("text").first()).toHaveCSS("opacity", "1");
+    // Part names wrap instead of being cut off with "...", and learners can pinch-zoom into the drawing
+    for (const label of await page.locator("button span.break-words").all()) {
+      expect(await label.evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(true);
+    }
+    await expect(page.locator("meta[name=viewport]")).not.toHaveAttribute("content", /user-scalable=no|maximum-scale/);
     // Steps 1-4 done, step 5 of 7 showing: the phone bar is 5/7 full, the steps show on wider screens
     const rail = page.getByRole("progressbar", { name: "Lesson progress" });
     const phone = (page.viewportSize()?.width ?? 0) < 640;
@@ -488,6 +493,21 @@ test("an animation shows its opening picture, downloads the player only on tap, 
     expect(box?.height).toBeGreaterThanOrEqual(44);
     expect(box?.width).toBeGreaterThanOrEqual(44);
   }
+});
+
+test("an animation can be read to the end without downloading the player", async ({ page }) => {
+  await openCardSwap(page);
+  const scripts: string[] = [];
+  page.on("request", (request) => {
+    if (request.resourceType() === "script") scripts.push(request.url());
+  });
+  await expect(page.getByRole("button", { name: "Previous moment" })).toBeDisabled();
+  for (let i = 0; i < 4; i++) await page.getByRole("button", { name: "Next moment" }).click();
+  await expect(momentCaption(page)).toContainText("5 of 5.");
+  await expect(feedback(page)).toContainText("refusing help from strangers");
+  // The download stays on offer, and nothing was downloaded
+  await expect(page.getByRole("button", { name: /^Play animation \(\d+ KB\)$/ })).toBeVisible();
+  expect(scripts).toHaveLength(0);
 });
 
 test("with reduced motion, an animation steps through still moments", async ({ page }) => {
