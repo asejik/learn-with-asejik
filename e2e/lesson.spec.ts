@@ -473,7 +473,8 @@ test("with reduced motion, an animation steps through still moments", async ({ p
   await openCardSwap(page);
   await page.getByRole("button", { name: /^Play animation/ }).click();
   await expect(momentCaption(page)).toContainText("1 of 5.");
-  await expect(momentCaption(page)).toContainText("2 of 5.", { timeout: 5_000 });
+  // A moment stays up for its caption's reading time (lib/animation.ts readingSeconds)
+  await expect(momentCaption(page)).toContainText("2 of 5.", { timeout: 8_000 });
   await page.getByRole("button", { name: "Pause" }).click();
   await expect(page.getByRole("button", { name: "Play", exact: true })).toBeVisible();
 });

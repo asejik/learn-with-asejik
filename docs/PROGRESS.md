@@ -821,7 +821,7 @@ Before the owner's read-through, every official fact in Spot Scams was rechecked
 
 ## 2026-12-17: Shared screen fixes from the Spot Scams learner review
 
-- Continue after a chat or practice result: focus (and with it the scroll) now moves to Continue when the result appears, not only when the first feedback opens. Before, on a 375px phone the button sat below the screen. New check in e2e/lesson.spec.ts (Continue is in view after the chat result); it failed on the phone before the fix.
+- Continue after a chat or practice result: Continue now gets focus and scrolls into view when the result appears, not only when the first feedback opens (it often had focus already from the last step, and focusing it again did not scroll). Before, on a 375px phone the button sat below the screen. New check in e2e/lesson.spec.ts (Continue is in view after the chat result); it failed on the phone before the fix.
 - Diagram buttons: four parts sit 2 by 2 on wide screens instead of 3 + 1 (12 of the 16 diagrams). Three parts stay in one row; phones keep one column.
-- Animations and scenes give each moment time to read its caption: about 2 seconds plus 0.3 a word, never under 3 (lib/animation.ts readingSeconds, unit test). Scenes and reduced-motion stills wait that long; a playing animation slows a moment that is shorter than its caption needs.
+- Animations and scenes give each moment time to read its caption: about 2 seconds plus 0.3 a word, never under 3 (lib/animation.ts readingSeconds, unit test). Scenes and reduced-motion stills wait that long; a playing animation slows a moment that is shorter than its caption needs. The reduced-motion browser test now waits up to 8 seconds for the second moment, since the first caption needs about 4.7.
 - Reading screens can show numbered lists: lines starting "1. ", "2. " become a numbered list, for steps in order (lib/inlineFormat.ts, unit test). No lesson uses one yet.
