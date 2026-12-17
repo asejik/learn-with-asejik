@@ -32,9 +32,9 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "Made-up story: Tolu is revising for exams, and Mama Ngozi is planning her week. They use the same chatbot for very different jobs.",
-          "Six everyday jobs a chatbot can help with:\n- **Learn:** \"Explain how the heart pumps blood in simple words, then quiz me with three questions.\"\n- **Summarise:** \"Give me a summary of this notice in three main points.\"\n- **Draft:** \"Help me write a short, kind birthday message to my aunt.\"\n- **Plan:** \"Make a week of simple family meals. My budget is [amount].\"\n- **Translate:** \"Translate this message into Hausa.\"\n- **Explain a picture:** take a photo of a printed letter or form, with names and numbers covered first, and ask what it means.",
-          "Words in [square brackets], such as [amount], are for you to fill in, for example with your real budget."
+          "Made-up story: Tolu is revising for exams, and Mama Ngozi is planning her week. They use one chatbot for different jobs.",
+          "Six jobs a chatbot can help with:\n- **Learn:** \"Explain how the heart pumps blood in simple words, then quiz me with three questions.\"\n- **Summarise:** \"Write a summary of this notice in three main points.\"\n- **Draft:** \"Write a short, kind birthday message to my aunt.\"\n- **Plan:** \"Make a week of simple family meals. My budget is [amount].\"\n- **Translate:** \"Translate this message into Hausa.\"\n- **Explain a picture:** photograph a printed letter or form, with names and numbers covered, and ask what it means.",
+          "Fill in words in [square brackets], such as [amount], with your details."
         ]
       }
     },
@@ -248,7 +248,7 @@
       "widgetType": "cloze",
       "aiTutor": {
         "review": "Finish the sentence about using a chatbot to learn.",
-        "tryThis": "Ask a chatbot for a three-question quiz on something you learned this week."
+        "tryThis": "Ask a chatbot to test you with three questions on something you learned this week."
       },
       "glossary": [],
       "widgetData": {

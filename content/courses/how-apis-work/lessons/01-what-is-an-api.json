@@ -35,9 +35,9 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "Imagine walking into a restaurant. You are the customer sitting at a table, and the kitchen is the system preparing your food. You cannot simply walk into the kitchen and cook the meal yourself: the kitchen is kept private and safe.",
-          "Instead, a waiter comes to your table, takes your order to the kitchen, and brings back your meal. In the digital world, an API is that waiter.",
-          "The waiter works from a menu: it says what you can order and what you will get. An API has the same kind of agreement, called a contract. It is a set of rules for what an app may ask for, what it must send, and what it will get back. Because of the contract, the kitchen stays private, just as a company keeps its database (where it stores its records) private."
+          "Imagine a restaurant. You are the customer at a table, and the kitchen is the system preparing your food. You cannot walk in and cook the meal yourself: the kitchen is kept private and safe.",
+          "Instead, a waiter takes your order to the kitchen and brings back your meal. In the digital world, an API is that waiter.",
+          "The waiter works from a menu of what you can order and what you will get. An API has the same kind of agreement, called a contract: rules for what an app may ask for, what it must send and what it gets back. So the kitchen stays private, just as a company keeps its database (where it stores its records) private."
         ],
         "svgIllustration": "<svg role='img' aria-label='Diagram: the client sends a request to the API, the waiter, which passes it to the server and brings the answer back.' viewBox='0 0 400 120' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-sm mx-auto my-2'><rect x='10' y='30' width='80' height='60' rx='8' fill='#e2e8f0' stroke='#64748b' stroke-width='2'/><text x='50' y='66' font-size='16' text-anchor='middle' fill='#334155' font-weight='bold'>Client</text><path class='flow' d='M95 48 H 175' stroke='#0284c7' stroke-width='3' stroke-dasharray='4'/><polygon points='175,43 185,48 175,53' fill='#0284c7'/><path class='flow' d='M185 72 H 105' stroke='#0284c7' stroke-width='3' stroke-dasharray='4'/><polygon points='105,67 95,72 105,77' fill='#0284c7'/><rect x='190' y='25' width='90' height='70' rx='8' fill='#0284c7' stroke='#0369a1' stroke-width='2'/><text x='235' y='58' font-size='16' text-anchor='middle' fill='#ffffff' font-weight='bold'>API</text><text x='235' y='78' font-size='14' text-anchor='middle' fill='#e0f2fe'>(Waiter)</text><path class='flow' d='M285 48 H 305' stroke='#0284c7' stroke-width='3' stroke-dasharray='4'/><polygon points='305,43 315,48 305,53' fill='#0284c7'/><path class='flow' d='M315 72 H 295' stroke='#0284c7' stroke-width='3' stroke-dasharray='4'/><polygon points='295,67 285,72 295,77' fill='#0284c7'/><rect x='320' y='30' width='70' height='60' rx='8' fill='#e2e8f0' stroke='#64748b' stroke-width='2'/><text x='355' y='66' font-size='16' text-anchor='middle' fill='#334155' font-weight='bold'>Server</text></svg>"
       }
@@ -81,8 +81,8 @@
       "title": "The Contract Between Systems",
       "widgetType": "cloze",
       "aiTutor": {
-        "explain": "Think about what an API actually delivers. It does not hand over internal database passwords or raw source code. It provides an agreed contract: what you may ask for, what you must send, and what you will get back.",
-        "watchOut": "A contract can be changed by the service that owns it. Apps that rely on an API sometimes need to update when the rules change."
+        "explain": "Think about what an API actually delivers. It does not hand over internal database passwords or raw source code. It provides agreed rules: what you may ask for, what you must send, and what you will get back.",
+        "watchOut": "The rules can be changed by the service that owns them. Apps that rely on an API sometimes need to update when the rules change."
       },
       "glossary": [],
       "widgetData": {

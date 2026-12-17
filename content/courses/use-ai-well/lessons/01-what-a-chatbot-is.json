@@ -55,10 +55,23 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "Think of the way your phone suggests the next word while you type. An AI chatbot does something like that, but on a much larger scale. It looks at your question and predicts, or guesses, the words most likely to come next.",
-          "That makes it very good at drafting, explaining, summarising and brainstorming. It also means it does not \"know\" things the way a person does, and it does not check facts as it writes.",
-          "Many chatbots learned from older information, so they can miss recent news or prices unless the tool says it can search. A chatbot also does not know you or your situation unless you tell it.",
-          "So it can sound completely sure while being wrong, even inventing names, numbers or sources. People call this a hallucination. The skill in this course is to use the tool for what it does well, and to check the rest.",
+          "Think of how your phone suggests the next word as you type. An AI chatbot does something similar, on a much larger scale: it looks at your question and predicts, or guesses, the words most likely to come next.",
+          "That makes it good at drafting, explaining, summarising and brainstorming. But it does not \"know\" things the way a person does, and it does not check facts as it writes.",
+          "Many chatbots learned from older information, so they can miss recent news or prices unless the tool can search. It also does not know you or your situation unless you tell it.",
+          "So it can sound sure while being wrong, even inventing names, numbers or sources. People call this a hallucination."
+        ]
+      }
+    },
+    {
+      "id": "screen-1b-reading",
+      "title": "How Much to Check",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Match your checking to the cost of a mistake: the more a wrong answer could hurt you, the more carefully you check."
+      },
+      "widgetData": {
+        "paragraphs": [
+          "The skill in this course is to use the tool for what it does well, and to check the rest.",
           "How much you check depends on what a mistake would cost:\n- **Light check:** shop name ideas, because your own taste decides.\n- **Medium check:** a simple explanation, compared with a trusted source.\n- **Strong check:** a date, a number or a quote.\nFor health, law or money, also ask a qualified person."
         ]
       }
@@ -205,8 +218,8 @@
       "title": "Your Role",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the sentence about your role when you use a chatbot. The tool drafts quickly, but you are the one who answers for the result.",
-        "tryThis": "Before the next lesson, think of one thing you could ask a chatbot to draft this week, and what you would check before using it."
+        "review": "Finish the sentence about your role when you use a chatbot. The tool drafts quickly, but you answer for the result.",
+        "tryThis": "Before the next lesson, think of one thing you could ask a chatbot to draft this week, and what you would look at closely before using it."
       },
       "glossary": [],
       "widgetData": {

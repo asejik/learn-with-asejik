@@ -85,6 +85,10 @@ export const LessonSvgSchema = z
   });
 
 // 1. Reading Widget
+// Longest answer a phone shows comfortably (about five lines at 375px); keep most far shorter
+const LONG_ANSWER = 160;
+const CAPTION = 160;
+
 export const ReadingWidgetDataSchema = z.strictObject({
   // Paragraphs may use "- " list lines and **bold** (lib/inlineFormat.ts), nothing else
   paragraphs: z.array(
@@ -133,7 +137,8 @@ export const AnswerExplanationSchema = z
 export const ClozeWidgetDataSchema = z.strictObject({
   prompt: z.string().min(1),
   template: z.string().min(1), // e.g. "An API acts as a {blank} between two applications."
-  options: z.array(z.string().min(1)).min(2),
+  // Words sit two to a row on a phone
+  options: z.array(z.string().min(1).max(24, "A fill-in word must be 24 characters or fewer")).min(2).max(6),
   correctAnswer: z.string().min(1),
   explanation: AnswerExplanationSchema,
   bonusFact: z.string().optional(),
@@ -165,10 +170,11 @@ export const ChoiceWidgetDataSchema = z.strictObject({
     .array(
       z.strictObject({
         id: z.string().min(1),
-        text: z.string().min(1),
+        text: z.string().min(1).max(LONG_ANSWER, `An option must be ${LONG_ANSWER} characters or fewer`),
       })
     )
-    .min(2),
+    .min(2)
+    .max(6),
   correctOptionIds: z.array(z.string().min(1)).min(1),
   explanation: AnswerExplanationSchema,
   bonusFact: z.string().optional(),
@@ -197,7 +203,7 @@ export const ChoiceWidgetDataSchema = z.strictObject({
 // 4. Swipe Deck Widget (True/False cards)
 export const SwipeCardSchema = z.strictObject({
   id: z.string().min(1),
-  statement: z.string().min(1),
+  statement: z.string().min(1).max(LONG_ANSWER, `A statement must be ${LONG_ANSWER} characters or fewer`),
   isTrue: z.boolean(),
   explanation: AnswerExplanationSchema,
   // Shown with "Spot on" when the learner gets this card right
@@ -206,7 +212,7 @@ export const SwipeCardSchema = z.strictObject({
 
 export const SwipeDeckWidgetDataSchema = z.strictObject({
   instruction: z.string().min(1),
-  cards: z.array(SwipeCardSchema).min(1),
+  cards: z.array(SwipeCardSchema).min(1).max(8),
 }).superRefine((d, ctx) =>
   noDuplicates(d.cards.map((c) => c.id), "card id", ctx, ["cards"])
 );
@@ -214,7 +220,8 @@ export const SwipeDeckWidgetDataSchema = z.strictObject({
 // 5. Diagram Explorer Widget
 export const DiagramNodeSchema = z.strictObject({
   id: z.string().min(1),
-  label: z.string().min(1),
+  // A button under the drawing, two or three to a row
+  label: z.string().min(1).max(28, "A diagram label must be 28 characters or fewer"),
   title: z.string().min(1),
   definition: z.string().min(1),
   bonusFact: z.string().optional(),
@@ -223,7 +230,7 @@ export const DiagramNodeSchema = z.strictObject({
 export const DiagramExplorerWidgetDataSchema = z.strictObject({
   instruction: z.string().min(1),
   diagramSvg: LessonSvgSchema,
-  nodes: z.array(DiagramNodeSchema).min(1),
+  nodes: z.array(DiagramNodeSchema).min(1).max(6),
   /** Shown in the blue Info panel once every step has been explored */
   completionMessage: z.string().min(1),
   completionBonusFact: z.string().optional(),
@@ -240,13 +247,13 @@ export const DiagramExplorerWidgetDataSchema = z.strictObject({
 // 6. Match Pairs Widget
 export const MatchPairSchema = z.strictObject({
   id: z.string().min(1),
-  left: z.string().min(1),
-  right: z.string().min(1),
+  left: z.string().min(1).max(60, "A match item must be 60 characters or fewer"),
+  right: z.string().min(1).max(60, "A match item must be 60 characters or fewer"),
 });
 
 export const MatchPairsWidgetDataSchema = z.strictObject({
   instruction: z.string().min(1),
-  pairs: z.array(MatchPairSchema).min(2),
+  pairs: z.array(MatchPairSchema).min(2).max(6),
   explanation: AnswerExplanationSchema,
   // Shown once every pair is matched
   bonusFact: z.string().min(1),
@@ -265,7 +272,7 @@ export const ConversationTurnSchema = z.strictObject({
     .array(
       z.strictObject({
         id: z.string().min(1),
-        text: z.string().min(1),
+        text: z.string().min(1).max(LONG_ANSWER, `A reply must be ${LONG_ANSWER} characters or fewer`),
         isBest: z.boolean(),
         feedback: AnswerExplanationSchema,
       })
@@ -297,7 +304,7 @@ export const ConversationWidgetDataSchema = z.strictObject({
 export const SceneFrameSchema = z.strictObject({
   id: z.string().min(1),
   svg: LessonSvgSchema,
-  caption: z.string().min(1),
+  caption: z.string().min(1).max(CAPTION, `A caption must be ${CAPTION} characters or fewer`),
 });
 
 // Animation: a Lottie file (content/courses/<course>/animations/), attached by
@@ -344,7 +351,7 @@ export const AnimationWidgetDataSchema = z
     poster: LessonSvgSchema,
     animationFile: z.string().regex(/^[a-z0-9-]+\.json$/, "Animation file must be a plain name such as card-swap.json"),
     animation: LottieAnimationSchema,
-    captions: z.array(z.string().min(1)).min(2).max(8),
+    captions: z.array(z.string().min(1).max(CAPTION, `A caption must be ${CAPTION} characters or fewer`)).min(2).max(8),
     explanation: z.string().min(1),
     bonusFact: z.string().optional(),
   })
@@ -420,7 +427,23 @@ export const LessonSchema = z.strictObject({
       },
       { message: "All screen IDs within a lesson must be unique" }
     ),
-});
+}).superRefine((lesson, ctx) => rawMarkProblems(lesson, [], ctx));
+
+// Only reading paragraphs turn **bold** into bold; everywhere else the marks would show as typed
+const RAW_MARKS = /\*\*|`/;
+function rawMarkProblems(value: unknown, path: (string | number)[], ctx: z.RefinementCtx): void {
+  if (typeof value === "string") {
+    if (RAW_MARKS.test(value) && !value.trimStart().startsWith("<svg")) {
+      ctx.addIssue({ code: "custom", path, message: "Only reading paragraphs support **bold**; here the ** or ` would show as typed" });
+    }
+  } else if (Array.isArray(value)) {
+    value.forEach((v, i) => rawMarkProblems(v, [...path, i], ctx));
+  } else if (value && typeof value === "object") {
+    for (const [key, v] of Object.entries(value)) {
+      if (key !== "paragraphs" && key !== "animation") rawMarkProblems(v, [...path, key], ctx);
+    }
+  }
+}
 
 // Chapter Schema
 export const ChapterSchema = z.strictObject({
@@ -468,6 +491,7 @@ export const CourseSchema = z.strictObject({
   }),
   chapters: z.array(ChapterSchema).min(1),
 }).superRefine((course, ctx) => {
+  rawMarkProblems(course, [], ctx);
   noDuplicates(course.chapters.map((c) => c.id), "chapter id", ctx, ["chapters"]);
   // Lesson addresses are /courses/<course>/<lesson>, so a repeat would hide a lesson
   noDuplicates(

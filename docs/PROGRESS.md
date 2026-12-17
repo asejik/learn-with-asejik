@@ -889,3 +889,10 @@ From the template audit:
 - An animation could not be finished without downloading the player: only the first caption showed. The Previous and Next arrows now work before the download too, stepping through every caption over the opening picture, and the last one finishes the screen (components/widgets/AnimationWidget.tsx). The download button stays between the arrows.
 - Diagram part names were cut off with "…"; they now wrap (DiagramExplorerWidget.tsx).
 - Tests: e2e "an animation can be read to the end without downloading the player" (fails on the old widget: no arrows before the download); the diagram test checks labels are not cut and the page allows zoom.
+
+## 2026-12-18: Content guards and shared course rules
+
+From the template audit, so new courses (Fashion Design next) are built right first time:
+- lib/schema.ts: `**` and backticks are rejected in every lesson and course field except reading paragraphs (elsewhere they would show as typed). Length and count limits on what must fit a phone: options, replies and swipe statements 160 characters, fill-in words 24, diagram labels 28, match items 60, captions 160; at most 6 options, fill-in words, pairs or diagram parts, 8 swipe cards. One option was over (use-ai-at-work w6-s4, 205 characters) and is shortened, keeping its prices, deadline, tone and length.
+- New tests: a fill-in hint never contains the answer (lib/hintsContent.test.ts; 5 hints rewritten in How APIs Work and Use AI Tools Well), and a reading screen has 120 words or fewer (lib/pacingContent.test.ts; 11 screens trimmed). Use AI Tools Well lesson 1's first screen (203 words) is split: "How Much to Check" is a new reading screen after it, so anyone part-way through that lesson starts it again.
+- docs/COURSE_CHECKLIST.md: new sections for Tutor hints and lesson shape (standard instructions, key terms, glossary, closing rule, recap line), plus rules for explanations, bonus facts, option length, chat replies, slugs, screen ids and time estimates.

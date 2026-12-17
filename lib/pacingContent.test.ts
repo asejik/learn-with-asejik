@@ -64,3 +64,18 @@ describe("a lesson's first screen has no recap hint", () => {
     });
   }
 });
+
+// Course checklist: no screen long enough to feel like a wall of text
+export const MAX_READING_WORDS = 120;
+const readingWords = (paragraphs: string[]) => paragraphs.join(" ").split(/\s+/).filter(Boolean).length;
+
+describe(`reading screens have ${MAX_READING_WORDS} words or fewer`, () => {
+  for (const { courseSlug, lessonSlug } of getAllLessonParams()) {
+    it(`${courseSlug}/${lessonSlug}`, () => {
+      const long = getLesson(courseSlug, lessonSlug)
+        .screens.filter((s) => s.widgetType === "reading" && readingWords(s.widgetData.paragraphs) > MAX_READING_WORDS)
+        .map((s) => s.id);
+      expect(long).toEqual([]);
+    });
+  }
+});
