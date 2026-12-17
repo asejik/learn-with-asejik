@@ -65,7 +65,7 @@
       "widgetData": {
         "paragraphs": [
           "The web address is the line that says where a page really is. Anyone can copy a logo and colours. They cannot use the real company's address.",
-          "Read the main name just before the first single slash. In mybank.com.claim-gift.net/login the real owner is claim-gift.net, not mybank.com.",
+          "Read the main name just before the first single slash. In mybank.com.claim-gift.net/login the real owner is claim-gift.net, not mybank.com. Nigerian addresses often end in .com.ng or .gov.ng, and you read them the same way: in mybank.com.ng.refund-desk.com the owner is refund-desk.com.",
           "Look out for extra words, swapped letters and unusual endings. A padlock only means the connection is private. It does not mean the page is honest."
         ]
       }
@@ -133,30 +133,30 @@
       },
       "glossary": [],
       "widgetData": {
-        "instruction": "Tap each part of this fake message:",
-        "diagramSvg": "<svg role='img' aria-label='The parts of a fake message: the sender, the story, the link and the ask.' viewBox='0 0 380 100' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><g data-node='node-1'><rect x='5' y='15' width='85' height='70' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='47' y='55' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>Sender</text></g><g data-node='node-2'><rect x='100' y='15' width='85' height='70' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='142' y='55' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>Story</text></g><g data-node='node-3'><rect x='195' y='15' width='85' height='70' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='237' y='55' font-size='14' text-anchor='middle' fill='#166534' font-weight='bold'>Link</text></g><g data-node='node-4'><rect x='290' y='15' width='85' height='70' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='332' y='55' font-size='14' text-anchor='middle' fill='#0369a1' font-weight='bold'>Ask</text></g></svg>",
+        "instruction": "This fake text message has four parts. Tap each one:",
+        "diagramSvg": "<svg role='img' aria-label='A fake text message in four numbered parts: 1, the sender MyBank; 2, the story, your account is limited; 3, the link mybank.com.verify-now.net; 4, the ask, send your card number and PIN.' viewBox='0 0 360 238' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='4' y='60' width='352' height='174' rx='18' fill='#fbf7ef' stroke='#c4b6a1' stroke-width='2'/><g data-node='node-1'><rect x='4' y='6' width='352' height='44' rx='12' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='16' y='33' font-size='15' fill='#92400e' font-weight='bold'>1.</text><text x='36' y='33' font-size='15' fill='#92400e' font-weight='bold'>MyBank</text><text x='344' y='33' font-size='14' text-anchor='end' fill='#92400e'>Text message</text></g><g data-node='node-2'><rect x='16' y='72' width='328' height='42' rx='10' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='28' y='98' font-size='14' fill='#991b1b' font-weight='bold'>2.</text><text x='48' y='98' font-size='14' fill='#991b1b'>Your account is limited!</text></g><g data-node='node-3'><rect x='16' y='124' width='328' height='42' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='28' y='150' font-size='14' fill='#166534' font-weight='bold'>3.</text><text x='48' y='150' font-size='14' fill='#166534'>mybank.com.verify-now.net</text></g><g data-node='node-4'><rect x='16' y='176' width='328' height='42' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='28' y='202' font-size='14' fill='#0369a1' font-weight='bold'>4.</text><text x='48' y='202' font-size='14' fill='#0369a1'>Send your card number and PIN.</text></g></svg>",
         "nodes": [
           {
             "id": "node-1",
-            "label": "Sender",
+            "label": "1. Sender",
             "title": "The name looks right",
             "definition": "The shown name may match your bank while the number behind it is an ordinary one. Names can be faked."
           },
           {
             "id": "node-2",
-            "label": "Story",
+            "label": "2. Story",
             "title": "A prize or a problem",
             "definition": "\"Your account is limited\" or \"you have been selected\": something to make you act."
           },
           {
             "id": "node-3",
-            "label": "Link",
+            "label": "3. Link",
             "title": "The address is wrong",
             "definition": "The main name is not the organisation's own. Extra words or swapped letters are signs."
           },
           {
             "id": "node-4",
-            "label": "Ask",
+            "label": "4. Ask",
             "title": "Details or forwarding",
             "definition": "Card numbers, PINs, sign-in details, or \"send this to ten groups\"."
           }

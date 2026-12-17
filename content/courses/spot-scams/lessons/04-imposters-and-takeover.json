@@ -34,7 +34,7 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "Here is a made-up story. Chidi gets a chat from his sister's account: \"Please send 40,000 now, I'm stuck. Don't call, my speaker is broken.\" A voice note follows, and it sounds like her.",
+          "Here is a made-up story. Chidi gets a chat from his sister's account: \"Please send ₦40,000 now, I'm stuck. Don't call, my speaker is broken.\" A voice note follows, and it sounds like her.",
           "An imposter is someone pretending to be another person. A real account can be taken over, and a voice can be copied from recordings.",
           "So a name, a photo or a voice is no longer enough when money or secrets are asked for."
         ]
@@ -80,7 +80,7 @@
         "turns": [
           {
             "id": "turn-1",
-            "line": "It's me. I'm stuck and need 40,000 right now. Send it to this account, it's my friend's.",
+            "line": "It's me. I'm stuck and need ₦40,000 right now. Send it to this account, it's my friend's.",
             "replies": [
               {
                 "id": "a",
@@ -214,7 +214,7 @@
       "widgetData": {
         "paragraphs": [
           "Sextortion is when someone threatens to share private or sexual pictures unless you pay or send more. The pictures may be real or faked. If this happens, it is not your fault.",
-          "Do not pay and do not send more. Keep the messages as evidence, block and report the account, and tell an adult or friend you trust. In Nigeria you can report to the Police cybercrime centre at nccc.npf.gov.ng, or use the equivalent in your country.",
+          "Do not pay and do not send more. Keep the messages as evidence, block and report the account, and tell an adult or friend you trust. In Nigeria you can report to the Police cybercrime centre at nccc.npf.gov.ng, or at the nearest police station if the site does not load. Elsewhere, use the equivalent in your country.",
           "If you were under 18 in the picture, the free Take It Down service (takeitdown.ncmec.org) can help limit sharing. If you were 18 or over, see StopNCII.org."
         ]
       }

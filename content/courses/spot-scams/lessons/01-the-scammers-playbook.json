@@ -166,7 +166,7 @@
             "replies": [
               {
                 "id": "a",
-                "text": "Call the number printed on her bank card",
+                "text": "Call the number on her card or in her bank's app",
                 "isBest": true,
                 "feedback": "The number printed on Ada's card always reaches her real bank, so she can find out the truth whatever the message claims."
               },

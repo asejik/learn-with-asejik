@@ -14,6 +14,17 @@ Every official fact the lessons state was rechecked against the live pages. No l
 - VERIFIED: WhatsApp help: Linked devices > tap a device > Log out; re-registering with the 6-digit code logs out all devices; "never share your registration code with others". Two-step verification's PIN is being upgraded to a password, so the lessons say "adds your own secret", which fits both.
 - UNVERIFIED today: https://nccc.npf.gov.ng (police cybercrime reporting) and the main FCCPC site (lending rules, approved lenders list) timed out from outside Nigeria, by fetch and in a browser. Both were read on 2026-12-02. The owner checks them on a phone in Nigeria during the read-through.
 
+## Learner review additions 2026-12-17
+
+New statements added to the lessons after the learner review, and how sure each is:
+
+- VERIFIED (OFFICIAL): the EFCC takes petitions online: efcc.gov.ng/SubmitPetition offers "Submit Petition Online". Its cybercrime reporting centre page says "Coming Soon", so the lessons name only the petition. Read in a browser on 2026-12-16.
+- OFFICIAL (follows from the SEC notice above): only SEC-registered entities may collect money for investment, so a CAC certificate, which only shows a company exists, is not that permission.
+- STANDARD: *21* starts unconditional call forwarding on GSM networks (3GPP TS 22.030). The lesson uses it as an example of a code that changes a phone setting.
+- COMMON PRACTICE, worded with "many": bank apps that let you freeze a card yourself; transfer receipts that show a reference or session ID. The lessons say "many apps" and "the reference or session ID", so they hold whichever a bank uses.
+- Fallback: "the nearest police station if the site does not load" is general advice, not a claim about the NCCC site.
+- Not added (UNVERIFIED, found only by web search): report@nccc.npf.gov.ng, contact@fccpc.gov.ng and hotline numbers.
+
 **Levels:** OFFICIAL = read on the organisation's own site. PRESS = news or vendor reports only (or an official statement seen only through them). UNVERIFIED = do not state in the course.
 
 ## Bank problems and fraud

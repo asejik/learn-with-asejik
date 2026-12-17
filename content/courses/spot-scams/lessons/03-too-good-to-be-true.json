@@ -33,8 +33,8 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "Here is a made-up story. A stranger offers Tunde money for liking videos. Tunde likes five and receives 1,000 naira. It is real money, so the offer feels real.",
-          "Next comes a \"VIP task\": deposit 10,000 and get 15,000 back. Then a bigger one. When Tunde asks to withdraw, there is always one more deposit first.",
+          "Here is a made-up story. A stranger offers Tunde money for liking videos. Tunde likes five and receives ₦1,000. It is real money, so the offer feels real.",
+          "Next comes a \"VIP task\": deposit ₦10,000 and get ₦15,000 back. Then a bigger one. When Tunde asks to withdraw, there is always one more deposit first.",
           "This is a task scam. The small payment was bait."
         ]
       }
@@ -54,7 +54,7 @@
         "turns": [
           {
             "id": "turn-1",
-            "line": "Congratulations! You earned 1,000. Ready for the VIP task? Deposit 10,000 and receive 15,000 today.",
+            "line": "Congratulations! You earned ₦1,000. Ready for the VIP task? Deposit ₦10,000 and receive ₦15,000 today.",
             "replies": [
               {
                 "id": "a",
@@ -72,19 +72,19 @@
           },
           {
             "id": "turn-2",
-            "line": "Your money is locked! Deposit 25,000 more to unlock your 40,000.",
+            "line": "Last chance! Others in the group earned ₦40,000 today. Deposit ₦25,000 now or lose your place.",
             "replies": [
               {
                 "id": "a",
                 "text": "Block them and keep the messages",
                 "isBest": true,
-                "feedback": "Every extra payment only adds to what you lose. Keep the messages as evidence and report the account."
+                "feedback": "Pressure to pay now is the sign to leave. Keep the messages as evidence and report the account."
               },
               {
                 "id": "b",
-                "text": "Pay one last time to get it all back",
+                "text": "Pay now, so I do not miss out",
                 "isBest": false,
-                "feedback": "Scammers usually ask for another fee after this one, so the money is very unlikely to come back."
+                "feedback": "The rush and the other people's earnings are there to make you pay. Money sent now is very unlikely to come back."
               }
             ]
           }
@@ -121,7 +121,7 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "\"Put in 20,000 and get 40,000 in two weeks.\" The first people really are paid, and they show screenshots.",
+          "\"Put in ₦20,000 and get ₦40,000 in two weeks.\" The first people really are paid, and they show screenshots.",
           "In a Ponzi scheme, early payments come from the money of people who joined later. When new joiners run out, payments stop and the organiser disappears. Promises of guaranteed returns, high and with no risk, are a warning sign. Real investments can lose money."
         ]
       }
@@ -176,7 +176,7 @@
       },
       "glossary": [],
       "widgetData": {
-        "question": "An advert says: \"Invest 50,000 and earn 30% every week, guaranteed, zero risk.\" What is the biggest warning sign?",
+        "question": "An advert says: \"Invest ₦50,000 and earn 30% every week, guaranteed, zero risk.\" What is the biggest warning sign?",
         "isMultiSelect": false,
         "options": [
           {
@@ -185,7 +185,7 @@
           },
           {
             "id": "opt-2",
-            "text": "The minimum is 50,000."
+            "text": "The minimum is ₦50,000."
           },
           {
             "id": "opt-3",
@@ -232,7 +232,7 @@
       "widgetData": {
         "paragraphs": [
           "In Nigeria, only companies registered with the Securities and Exchange Commission (SEC) may collect money for investment. Check on the SEC's own website, sec.gov.ng, which you type yourself. Elsewhere, use your country's equivalent regulator.",
-          "A certificate picture sent to you proves nothing. Registration also does not guarantee profit."
+          "A certificate picture sent to you proves nothing. A CAC certificate only shows that a company exists: it does not allow the company to collect money for investment. Registration also does not guarantee profit."
         ]
       }
     },
@@ -281,7 +281,7 @@
       "glossary": [],
       "widgetData": {
         "prompt": "Complete the habit:",
-        "template": "Never {blank} to earn.",
+        "template": "Never {blank} to get a job or to withdraw your own money.",
         "options": [
           "pay",
           "work",

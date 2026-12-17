@@ -40,10 +40,15 @@
         "explain": "The order matters: stop the loss first, then call your bank, then keep the proof and lock your accounts.",
         "tryThis": "Save your bank's official number in your phone now, so you have it ready in the first hour."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "report",
+          "definition": "To tell an official body, such as your bank, the police or the app, what happened, so it can act and warn others."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
-          "In the first hour, do these in order:\n- **Stop:** pay nothing more and stop replying.\n- **Call your bank:** ask them to block the card or account. Use the number on your card or in the official app.\n- **Keep the proof:** save the messages, numbers and receipts.\n- **Secure your accounts:** change passwords and remove devices you do not know.",
+          "In the first hour, do these in order:\n- **Stop:** pay nothing more and stop replying.\n- **Call your bank:** ask them to block the card or account. Use the number on your card or in the official app. Many apps also let you freeze the card yourself.\n- **Keep the proof:** save the messages, numbers and receipts, with each transfer's reference or session ID.\n- **Secure your accounts:** change passwords and remove devices you do not know.",
           "Then report. If you shared a code or password, call the bank and secure your accounts before anything else."
         ]
       }
@@ -137,7 +142,7 @@
       "widgetData": {
         "paragraphs": [
           "Evidence is anything that shows what happened: messages, numbers, account details, links, receipts and screenshots. Do not delete the chat.",
-          "In Nigeria, report to your bank first. If it does not resolve your complaint within two weeks, escalate to the Central Bank of Nigeria at cpd@cbn.gov.ng with proof of your first complaint. Report cybercrime to the Police centre at nccc.npf.gov.ng. Never include PINs or passwords.",
+          "In Nigeria, report to your bank first. If it does not resolve your complaint within two weeks, escalate to the Central Bank of Nigeria at cpd@cbn.gov.ng with proof of your first complaint. Report cybercrime to the Police centre at nccc.npf.gov.ng, or at the nearest police station if the site does not load. You can also send a petition online to the EFCC (Economic and Financial Crimes Commission) at efcc.gov.ng. Never include PINs or passwords.",
           "Outside Nigeria, use the equivalent bank regulator and police unit in your country. Also report the account on the app or platform where it happened."
         ]
       }
@@ -162,6 +167,10 @@
         {
           "term": "Linked devices",
           "definition": "The list of other computers and phones that can use your chat account."
+        },
+        {
+          "term": "two-step verification",
+          "definition": "An extra secret, such as a PIN you choose, that an app asks for before your account can be opened on a new phone."
         }
       ],
       "widgetData": {
@@ -206,7 +215,7 @@
         "turns": [
           {
             "id": "turn-1",
-            "line": "I saw your post. I can recover your money. Just pay a 10,000 fee.",
+            "line": "I saw your post. I can recover your money. Just pay a ₦10,000 fee.",
             "replies": [
               {
                 "id": "a",
