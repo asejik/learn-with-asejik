@@ -10,24 +10,24 @@ Items marked **UNTESTED** have not been tried on the live site yet; try each onc
 | Code and content | GitHub repo `asejik/learn-with-asejik` | owner GitHub (2FA on) | `main` deploys to production |
 | Build and hosting | Cloudflare Workers Builds, Worker `learn-with-asejik` | owner Cloudflare (2FA on) | builds `out/` and serves it as static files |
 | Signup endpoint | the same Worker, `/api/*` only | same | secret `PILOT_SIGNUP_WEBHOOK_URL` lives in the Cloudflare dashboard only |
-| Pilot roster | Google Sheet + Apps Script web app | owner Google account | the only store of learner personal data |
+| Pilot roster | Google Sheet + Apps Script web app | owner Google account (2FA on) | the only store of learner personal data |
 | Domain | `asejik.com`, subdomain `learn.asejik.com` | owner registrar and Cloudflare DNS (2FA on) | renews 18 September 2027 (set a reminder for 18 August 2027) |
-| Mail to privacy@asejik.com | ImprovMX forwards to the owner's inbox | ImprovMX account | |
+| Mail to privacy@asejik.com | ImprovMX forwards to the owner's inbox | owner ImprovMX account (2FA on) | |
 | Logs | Cloudflare Workers Logs (on) | same Cloudflare | holds request metadata, not names or emails |
 | Uptime monitor | UptimeRobot, 3 keyword monitors (see section 5) | owner UptimeRobot (2FA on) | alerts go to the UptimeRobot Android app and email |
 
 Learner progress lives only on each learner's phone. There is no database to restore.
 
-Support: Cloudflare (dash.cloudflare.com, Help), GitHub (support.github.com), Google Workspace or Google Account help, ImprovMX (improvmx.com). Privacy regulator: NDPC (ndpc.gov.ng). Cyber incidents: ngCERT. Fill in your own phone and a backup contact here: ______
+Support: Cloudflare (dash.cloudflare.com, Help), GitHub (support.github.com), Google Workspace or Google Account help, ImprovMX (improvmx.com). Privacy regulator: NDPC (ndpc.gov.ng). Cyber incidents: ngCERT. Your phone and a backup contact: do not write them here, because this repository is public. Keep them in your password manager or phone notes, and make sure the backup person knows where this runbook is.
 
 ## 2. How do I...
 
 **Roll back a bad release (site broken or wrong content)**
-1. Fastest and safest: in GitHub, open the merged pull request and press Revert, merge the revert pull request. Cloudflare rebuilds and deploys `main` (about 2 to 4 minutes). Check https://learn.asejik.com afterwards.
-2. Quicker still, UNTESTED: Cloudflare dashboard, Workers & Pages, `learn-with-asejik`, Deployments, pick the last good version and roll back. Cloudflare says a rollback keeps your current secret values. It is not confirmed whether the static files roll back with it, so after a dashboard rollback check the page content, and follow it with step 1 anyway so git matches production.
+1. Safest: in GitHub, open the merged pull request and press Revert (or `gh pr revert <number>`), wait for CI (about 3 minutes), merge the revert pull request. Cloudflare then rebuilds and deploys `main`: live 81 seconds after the merge in the 2026-12-17 drill. Check https://learn.asejik.com afterwards.
+2. Fastest (tested 2026-12-17): Cloudflare dashboard, Workers & Pages, `learn-with-asejik`, Deployments, pick the last good version and roll back; or `npx wrangler deployments list`, then `npx wrangler rollback <version-id>`. Live in about 15 seconds. The lesson files roll back with it (the drill saw the old page code served), and the signup secret is kept. Follow it with step 1 anyway so git matches production; to undo a rollback, roll back to the newer version id.
 3. Learners' phones keep the old copy until the service worker updates; the worker is `no-cache` so this takes one or two visits.
 
-**Switch signup off (kill switch)**: in Cloudflare, Worker `learn-with-asejik`, Settings, Variables and Secrets, delete `PILOT_SIGNUP_WEBHOOK_URL`. Signup then answers 503 and lessons keep working. Put it back to switch signup on. UNTESTED on live.
+**Switch signup off (kill switch)** (tested 2026-12-17): in Cloudflare, Worker `learn-with-asejik`, Settings, Variables and Secrets, delete `PILOT_SIGNUP_WEBHOOK_URL` (or `npx wrangler secret delete PILOT_SIGNUP_WEBHOOK_URL`). Signup then answers 503 ("Pilot signup isn't available right now") and lessons keep working. Before deleting it, make sure you can get the Apps Script `/exec` link again (Deploy, Manage deployments): Cloudflare never shows a secret's value. To switch signup on, Add variable with type **Secret**, never Variable: a plain Variable is deleted by the next deploy from GitHub, which breaks signup without warning. Ignore the dashboard banner that offers to put the link in `wrangler.jsonc`; the repository is public. Check with `npx wrangler secret list`.
 
 **Rotate the webhook URL** (if it leaked or you changed the script)
 1. Apps Script: Deploy, Manage deployments, create a new deployment, copy the new `/exec` URL. Archive the old deployment (the old URL stops working).
@@ -36,7 +36,7 @@ Support: Cloudflare (dash.cloudflare.com, Help), GitHub (support.github.com), Go
 
 **Show a maintenance message**: not available. There is no switch for it. To warn learners, change the text of the catalog heading in a pull request. GAP (P16-O03).
 
-**Find logs for a time window**: Cloudflare dashboard, Workers & Pages, `learn-with-asejik`, Logs; filter by time. Success and failure lines of signup are logged without names or emails. For live viewing from your computer: `npx wrangler tail` (needs `wrangler login`).
+**Find logs for a time window**: Cloudflare dashboard, Workers & Pages, `learn-with-asejik`, Logs; filter by time. Success and failure lines of signup are logged without names or emails. For live viewing from your computer: `npx wrangler tail` (needs `wrangler login`); `--format json` gives one record per request with its time, status and log lines. The UptimeRobot signup monitor shows as a GET with 405 every 5 minutes.
 
 **Check a signup worked**: open the Google Sheet; a new row has `receivedAt` within seconds.
 
@@ -93,4 +93,9 @@ Alerts must reach a place you see: add your phone number or the UptimeRobot app 
 Record the results at the end of this file and update any wrong step above.
 
 ## Drill results
-(none yet)
+
+**2026-12-17** (owner and Claude, no learners signed up yet)
+1. Kill switch: secret deleted at 15:39 UTC; lessons kept loading. The owner's signups at 21:48, 21:55 and 21:58 were refused with 503 and logged as "not configured". The link was put back at about 22:03 and the next signup was recorded (row deleted afterwards). Found: the link was first saved as a plain Variable, which the next deploy would have deleted; it was changed to a Secret and survived the 22:32 deploy. Step text updated.
+2. Rollback: rolled back to the version before the answer shuffle (PR 159) at 15:37, live in about 15 seconds; the lesson page served the old code, so static files roll back with the Worker. Rolled forward at 15:38; the page matched the latest build again. Signup stayed configured throughout.
+3. Logs: all four signups found by time with `wrangler tail --format json`; no names or emails in the log lines.
+4. Revert pull request (PR 161, docs only, re-applied in PR 162): CI about 3 minutes, merged 22:31:38, live 22:32:59 (81 seconds).
