@@ -33,7 +33,7 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "Here is a made-up story. Femi receives: \"Congratulations, you are hired. Pay 15,000 for training and uniform today, or your place goes to someone else.\" Femi never had an interview.",
+          "Here is a made-up story. Femi receives: \"Congratulations, you are hired. Pay ₦15,000 for training and uniform today, or your place goes to someone else.\" Femi never had an interview.",
           "A fake job offer gives you good news first, then asks for money or documents. Employers pay you, not the other way round."
         ]
       }
@@ -83,7 +83,7 @@
         "turns": [
           {
             "id": "turn-1",
-            "line": "You have been selected for an overseas job. Send 80,000 for documentation today. Only two places left.",
+            "line": "You have been selected for an overseas job. Send ₦80,000 for documentation today. Only two places left.",
             "replies": [
               {
                 "id": "a",
@@ -192,7 +192,7 @@
       "widgetData": {
         "paragraphs": [
           "A listing shows a lovely, cheap flat. The \"owner\" is away and asks for an inspection fee or a deposit before you can see it, because someone else is about to pay.",
-          "See the home in person with someone you trust. Ask who may let it and for proof. Do not pay for a place you cannot see. Where inspection fees are normal, agree them in person with an agent you have checked."
+          "See the home in person with someone you trust. Seeing it does not prove that the person showing it may let it, so ask who may let it and for proof. Do not pay for a place you cannot see. Where inspection fees are normal, agree them in person with an agent you have checked."
         ]
       }
     },

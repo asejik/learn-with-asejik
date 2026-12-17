@@ -33,7 +33,7 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "Here is a made-up story. Kemi needs money quickly. A page offers 200,000 with no checks: just pay a 5,000 \"processing fee\". Then an \"insurance fee\". Then a \"release fee\". No loan ever arrives.",
+          "Here is a made-up story. Kemi needs money quickly. A page offers ₦200,000 with no checks: just pay a ₦5,000 \"processing fee\". Then an \"insurance fee\". Then a \"release fee\". No loan ever arrives.",
           "This is an advance fee loan scam: you pay first for money that does not exist."
         ]
       }
@@ -60,7 +60,8 @@
         "paragraphs": [
           "The second trap does lend. Before it does, the loan app asks to see your contacts, photos and messages.",
           "Then the problems start:\n- Charges appear that you did not understand.\n- The date to repay is very short.\n- If you are late, your contacts may receive shaming messages.",
-          "A permission is your approval for an app to reach something on your phone. You can refuse it."
+          "A permission is your approval for an app to reach something on your phone. You can refuse it.",
+          "Install a loan app only from your phone's app store, never from a link or file sent in a chat."
         ]
       }
     },
@@ -73,7 +74,7 @@
       },
       "glossary": [],
       "widgetData": {
-        "question": "A \"lender\" says your 300,000 loan is approved and asks for a 6,000 fee before sending it. What is this?",
+        "question": "A \"lender\" says your ₦300,000 loan is approved and asks for a ₦6,000 fee before sending it. What is this?",
         "isMultiSelect": false,
         "options": [
           {
@@ -171,7 +172,7 @@
           },
           {
             "id": "turn-2",
-            "line": "Special offer: accept in 5 minutes. Full charges will be shown after you accept.",
+            "line": "Another loan app: Special offer! Accept in 5 minutes. Full charges will be shown after you accept.",
             "replies": [
               {
                 "id": "a",
@@ -200,7 +201,12 @@
         "explain": "Writing down the four terms shows you the real cost before you agree. If any one is missing, that is your answer.",
         "watchOut": "Being on the approved list does not make a loan cheap. Still compare the total you repay with what you receive."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "loan terms",
+          "definition": "The written conditions of a loan: how much you get, the total you repay, the date to repay and the charges if you are late."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "In Nigeria, the Federal Competition and Consumer Protection Commission (FCCPC) regulates consumer lending apps and publishes approved lenders on its website, fccpc.gov.ng. Elsewhere, use your country's equivalent. Being listed does not make a loan cheap.",

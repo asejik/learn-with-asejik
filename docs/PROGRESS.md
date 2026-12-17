@@ -825,3 +825,16 @@ Before the owner's read-through, every official fact in Spot Scams was rechecked
 - Diagram buttons: four parts sit 2 by 2 on wide screens instead of 3 + 1 (12 of the 16 diagrams). Three parts stay in one row; phones keep one column.
 - Animations and scenes give each moment time to read its caption: about 2 seconds plus 0.3 a word, never under 3 (lib/animation.ts readingSeconds, unit test). Scenes and reduced-motion stills wait that long; a playing animation slows a moment that is shorter than its caption needs. The reduced-motion browser test now waits up to 8 seconds for the second moment, since the first caption needs about 4.7.
 - Reading screens can show numbered lists: lines starting "1. ", "2. " become a numbered list, for steps in order (lib/inlineFormat.ts, unit test). No lesson uses one yet.
+
+## 2026-12-17: Spot Scams text fixes from the learner review
+
+- Two chats now make sense whatever the learner picked first: lesson 6's second message is "Last chance! ... Deposit ₦25,000 now or lose your place", not "Your money is locked" (which only fits after paying); lesson 7's second message comes from another loan app, since the best first reply removes the app.
+- Lesson 6 fill-in: "Never pay to get a job or to withdraw your own money", instead of "Never pay to earn", which clashed with real investing.
+- Lesson 3 "Inside a Fake Message" is now drawn as a fake text message with its four parts numbered 1 to 4 (the buttons are numbered to match), not four labelled boxes.
+- Lesson 2's "do these in order" steps are a numbered list.
+- New pop-up definitions: USSD code (replaces "Dial code", whose words left the screen), loan terms, report, two-step verification. "Card swapping" is already defined on the screen that uses it, and pop-ups only work on reading screens, so it has none.
+- Every amount carries ₦ (22 places in lessons 4 to 9; "1,000 naira" is now ₦1,000), as in the other courses.
+- Nigerian words: ATM for "cash machine", cashier for "attendant", and the failed payment is on the POS.
+- Added: .com.ng and .gov.ng addresses read the same way (lesson 3); the number "on her card or in her bank's app" (lesson 1); USSD codes, with *21* call forwarding as the example (lesson 2); freezing the card in the bank app and giving the transfer's reference or session ID so the bank can contact the receiving bank (lessons 2 and 9); a CAC certificate is not SEC permission (lesson 6); install loan apps only from the app store (lesson 7); seeing a home does not prove the person may let it (lesson 8); the EFCC online petition, and the nearest police station if the police site does not load (lessons 4, 5 and 9).
+- Not changed, as recommended in the review check: lesson web addresses (renaming loses saved progress and shared links), the course-complete page, real courier names, and emails and hotlines found only by web search.
+- Facts and their levels are in docs/course-drafts/spot-scams-facts.md. Course size 165 to 166 KB. Screen ids unchanged.

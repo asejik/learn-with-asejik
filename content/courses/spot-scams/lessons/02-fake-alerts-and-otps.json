@@ -167,15 +167,15 @@
           "definition": "Moving your phone number to another SIM card. Criminals who do this receive your calls and codes."
         },
         {
-          "term": "Dial code",
-          "definition": "A short code you dial, starting with * and ending with #, that makes your phone or bank do something."
+          "term": "USSD code",
+          "definition": "A short code you dial, starting with * and ending with #, to use a service such as a bank transfer without the internet."
         }
       ],
       "widgetData": {
         "paragraphs": [
           "Your phone number receives your codes. In a SIM swap, a criminal gets your number moved to a SIM card they hold, so your calls and codes go to them.",
           "A warning sign: your phone suddenly loses network while others on the same network still have it. Contact your network provider and your bank from another phone.",
-          "Be careful with a dial code, such as the ones that start with * and end with #. Do not dial one because a caller told you to. It can move money or change a setting on your phone."
+          "Be careful with USSD codes: the codes you dial that start with * and end with #. Do not dial one because a caller told you to. It can move money or change a setting on your phone. A code that starts with *21*, for example, sends all your calls, including your bank's, to another number."
         ]
       }
     },
@@ -229,7 +229,7 @@
         "paragraphs": [
           "A caller says a transfer failed and offers to fix it. They ask you to install an app.",
           "A screen sharing or remote access app lets another person see your screen, and sometimes control your phone. These apps have honest uses, but not for a stranger who rang you. An app file sent by link or chat, often ending in .apk, also skips the checks of your app store.",
-          "Never install anything because a caller asked. If you already did, do these in order:\n- Turn off your internet.\n- Remove the app.\n- Call your bank from another phone.\n- Change your passwords."
+          "Never install anything because a caller asked. If you already did, do these in order:\n1. Turn off your internet.\n2. Remove the app.\n3. Call your bank from another phone.\n4. Change your passwords."
         ]
       }
     },
@@ -320,7 +320,7 @@
       "glossary": [],
       "widgetData": {
         "paragraphs": [
-          "Call your bank immediately. Ask them to block the account or card, and note the time of your call.",
+          "Call your bank immediately. Ask them to block the account or card, and note the time of your call. Many bank apps also let you freeze your card yourself at once. If you sent a transfer, give the bank its receipt with the reference or session ID, and ask it to contact the bank that received the money.",
           "In Nigeria, if your bank does not resolve your complaint within two weeks, you can take it to the Central Bank of Nigeria at cpd@cbn.gov.ng, with proof that you complained to the bank first. Elsewhere, use the equivalent body in your country. Never include your PIN or passwords."
         ]
       }
