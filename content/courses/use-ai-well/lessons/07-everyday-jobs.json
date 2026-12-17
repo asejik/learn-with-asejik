@@ -90,7 +90,7 @@
         "correctOptionIds": [
           "opt-2"
         ],
-        "explanation": "The second prompt names the topic, asks for simple words and ends with a quiz, so Tolu practises remembering the answers herself. \"Tell me everything about biology\" is too wide, and having the chatbot write her assignment teaches her nothing.",
+        "explanation": "The heart prompt names the topic, asks for simple words and ends with a quiz, so Tolu practises remembering the answers herself. \"Tell me everything about biology\" is too wide, and having the chatbot write her assignment teaches her nothing.",
         "bonusFact": "If you get a quiz question wrong, ask the chatbot to explain that one part again, then ask for a new question on it."
       }
     },

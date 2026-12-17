@@ -44,6 +44,19 @@ describe("answer shuffling", () => {
 // Answers are shown in a random order, so none may point at another by place
 const POSITIONAL = /\b(as|see) (above|below)\b|\b(ones?|options?|answers?|choices?|replies) (above|below)\b|\b(all|none|both) of (these|them|the above)\b|\boption [a-e]\b|\b(first|last|previous|next) (one|option|answer)\b/i;
 
+// Explanations, feedback and hints on these screens must not say "the second prompt":
+// the answers they refer to move every time
+const SHUFFLED = ["choice", "cloze", "conversation", "matchPairs"];
+const PLACE_NAMED = /\bthe (first|second|third|fourth|last) (prompt|option|answer|reply|choice|message|version|statement|pair|word)s?\b/i;
+
+/** Every string inside a screen's data, except drawings */
+function allText(value: unknown): string[] {
+  if (typeof value === "string") return value.trimStart().startsWith("<svg") ? [] : [value];
+  if (Array.isArray(value)) return value.flatMap(allText);
+  if (value && typeof value === "object") return Object.values(value).flatMap(allText);
+  return [];
+}
+
 describe("answer text works in any order", () => {
   for (const { courseSlug, lessonSlug } of getAllLessonParams()) {
     it(`${courseSlug}/${lessonSlug}`, () => {
@@ -56,6 +69,14 @@ describe("answer text works in any order", () => {
       }
       expect(texts.filter((t) => POSITIONAL.test(t))).toEqual([]);
     });
+
+    it(`${courseSlug}/${lessonSlug}: feedback and hints name answers by what they say`, () => {
+      const texts: string[] = [];
+      for (const s of getLesson(courseSlug, lessonSlug).screens) {
+        if (SHUFFLED.includes(s.widgetType)) texts.push(...allText(s.widgetData), ...allText(s.aiTutor));
+      }
+      expect(texts.filter((t) => PLACE_NAMED.test(t))).toEqual([]);
+    });
   }
 
   it("catches answers that point at another by place", () => {
@@ -65,5 +86,8 @@ describe("answer text works in any order", () => {
     expect(POSITIONAL.test("The options above are wrong")).toBe(true);
     expect(POSITIONAL.test("Call the number on your card")).toBe(false);
     expect(POSITIONAL.test("A price far below every other seller")).toBe(false);
+    expect(PLACE_NAMED.test("The second prompt gives her real prices")).toBe(true);
+    expect(PLACE_NAMED.test("A second loss on top of the first one")).toBe(false);
+    expect(PLACE_NAMED.test("The prompt with her real prices")).toBe(false);
   });
 });
