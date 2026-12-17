@@ -398,6 +398,8 @@ test("a conversation gives feedback on every reply, then a result", async ({ pag
   await expect(panel).toContainText("You got 2 of 3 right");
   await expect(panel).toContainText("It will come back shortly");
   await expect(panel).not.toContainText("Not quite right");
+  // The result moves the learner to Continue, so on a phone it is on screen, not below it
+  await expect(panel.getByRole("button", { name: "Continue", exact: true })).toBeInViewport();
   const sideways = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
   expect(sideways).toBe(false);
 });
@@ -471,7 +473,8 @@ test("with reduced motion, an animation steps through still moments", async ({ p
   await openCardSwap(page);
   await page.getByRole("button", { name: /^Play animation/ }).click();
   await expect(momentCaption(page)).toContainText("1 of 5.");
-  await expect(momentCaption(page)).toContainText("2 of 5.", { timeout: 5_000 });
+  // A moment stays up for its caption's reading time (lib/animation.ts readingSeconds)
+  await expect(momentCaption(page)).toContainText("2 of 5.", { timeout: 8_000 });
   await page.getByRole("button", { name: "Pause" }).click();
   await expect(page.getByRole("button", { name: "Play", exact: true })).toBeVisible();
 });

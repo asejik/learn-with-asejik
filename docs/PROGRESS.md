@@ -818,3 +818,10 @@ The owner checked Meta AI in WhatsApp on a phone in Nigeria. Meta AI is there; i
 ## 2026-12-16: Spot Scams official facts rechecked (notes only)
 
 Before the owner's read-through, every official fact in Spot Scams was rechecked against the live pages (CBN complaint route and cpd@cbn.gov.ng, SEC registration and register, FCCPC complaints portal, Take It Down, StopNCII, WhatsApp linked devices, re-registering and two-step verification). All still match the lesson text, so no lesson changed. The police cybercrime site and the main FCCPC site did not load from outside Nigeria; the owner checks those two on a phone. Details in docs/course-drafts/spot-scams-facts.md.
+
+## 2026-12-17: Shared screen fixes from the Spot Scams learner review
+
+- Continue after a chat or practice result: Continue now gets focus and scrolls into view when the result appears, not only when the first feedback opens (it often had focus already from the last step, and focusing it again did not scroll). Before, on a 375px phone the button sat below the screen. New check in e2e/lesson.spec.ts (Continue is in view after the chat result); it failed on the phone before the fix.
+- Diagram buttons: four parts sit 2 by 2 on wide screens instead of 3 + 1 (12 of the 16 diagrams). Three parts stay in one row; phones keep one column.
+- Animations and scenes give each moment time to read its caption: about 2 seconds plus 0.3 a word, never under 3 (lib/animation.ts readingSeconds, unit test). Scenes and reduced-motion stills wait that long; a playing animation slows a moment that is shorter than its caption needs. The reduced-motion browser test now waits up to 8 seconds for the second moment, since the first caption needs about 4.7.
+- Reading screens can show numbered lists: lines starting "1. ", "2. " become a numbered list, for steps in order (lib/inlineFormat.ts, unit test). No lesson uses one yet.

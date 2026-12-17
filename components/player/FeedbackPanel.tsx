@@ -36,11 +36,16 @@ export function FeedbackPanel({
   revealAnswer = false,
 }: FeedbackPanelProps) {
   // Move focus to Continue when feedback opens, so Enter moves on; the
-  // explanation is still read out through the live region
+  // explanation is still read out through the live region. A score at the end
+  // of a multi-step screen counts as opening again. The button may already have
+  // focus from the last step, and focusing it again does not scroll, so scroll too.
   const continueRef = useRef<HTMLButtonElement>(null);
+  const hasSummary = Boolean(summary);
   useEffect(() => {
-    if (status) continueRef.current?.focus();
-  }, [status]);
+    if (!status) return;
+    continueRef.current?.focus();
+    continueRef.current?.scrollIntoView({ block: "nearest" });
+  }, [status, hasSummary]);
 
   if (!status) return null;
 

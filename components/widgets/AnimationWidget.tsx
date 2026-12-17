@@ -4,13 +4,11 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Clapperboard, Download, Pause, Play, RotateCcw } from "lucide-react";
 import type { AnimationItem } from "lottie-web";
 import type { AnimationWidgetData } from "@/lib/schema";
-import { LOTTIE_PLAYER_KB, loadLottiePlayer } from "@/lib/animation";
+import { LOTTIE_PLAYER_KB, loadLottiePlayer, readingSeconds } from "@/lib/animation";
 import { saveThisPageForOffline } from "@/components/pwa/saveForOffline";
 import type { BaseWidgetProps, ExploredHandler } from "./types";
 
 const LOAD_TIMEOUT_MS = 15_000;
-// With reduced motion, Play shows each moment as a still picture for this long
-const SECONDS_PER_MOMENT = 3;
 
 type Status = "idle" | "loading" | "ready" | "error";
 
@@ -68,13 +66,13 @@ export default function AnimationWidget({
     [markers, last, finish]
   );
 
-  // Reduced motion: Play steps through the moments as still pictures
+  // Reduced motion: Play steps through the moments as still pictures, each long enough to read its caption
   const stepping = status === "ready" && reducedMotion && playing && caption < last;
   useEffect(() => {
     if (!stepping) return;
-    const timer = setTimeout(() => show(caption + 1), SECONDS_PER_MOMENT * 1000);
+    const timer = setTimeout(() => show(caption + 1), readingSeconds(data.captions[caption]) * 1000);
     return () => clearTimeout(timer);
-  }, [stepping, caption, show]);
+  }, [stepping, caption, show, data.captions]);
 
   const load = async () => {
     if (!stage.current || status === "loading") return;
@@ -90,9 +88,13 @@ export default function AnimationWidget({
         // The player changes the data it is given, so it gets its own copy
         animationData: structuredClone(data.animation),
       });
+      // A moment shorter than its caption's reading time plays slower, so the caption can be read
+      const speeds = markers.map((m, i) => Math.min(1, m.dr / data.animation.fr / readingSeconds(data.captions[i])));
       anim.addEventListener("enterFrame", () => {
         const frame = anim.currentFrame;
-        setCaption(markers.reduce((found, m, i) => (frame >= m.tm ? i : found), 0));
+        const moment = markers.reduce((found, m, i) => (frame >= m.tm ? i : found), 0);
+        if (anim.playSpeed !== speeds[moment]) anim.setSpeed(speeds[moment]);
+        setCaption(moment);
       });
       anim.addEventListener("complete", () => {
         setPlaying(false);

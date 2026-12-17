@@ -1,6 +1,7 @@
 /**
  * The small amount of formatting lesson paragraphs may use:
  * - a line starting with "- " is a list item (consecutive items form one list);
+ * - a line starting with "1. ", "2. " and so on is a numbered list item, for steps in order;
  * - **text** is bold.
  * Everything else is plain text. The result is data, never HTML, so lesson
  * text cannot inject markup.
@@ -10,7 +11,10 @@ export interface Span {
   bold: boolean;
 }
 
-export type Block = { kind: "text"; spans: Span[] } | { kind: "list"; items: Span[][] };
+export type Block =
+  | { kind: "text"; spans: Span[] }
+  | { kind: "list"; items: Span[][] }
+  | { kind: "numbered"; items: Span[][] };
 
 export function parseSpans(line: string): Span[] {
   return line
@@ -25,10 +29,12 @@ export function parseParagraph(paragraph: string): Block[] {
     const line = raw.trim();
     if (!line) continue;
     const last = blocks[blocks.length - 1];
-    if (line.startsWith("- ")) {
-      const spans = parseSpans(line.slice(2).trim());
-      if (last?.kind === "list") last.items.push(spans);
-      else blocks.push({ kind: "list", items: [spans] });
+    const numbered = line.match(/^\d+\. /);
+    if (line.startsWith("- ") || numbered) {
+      const kind = numbered ? "numbered" : "list";
+      const spans = parseSpans(line.slice(numbered ? numbered[0].length : 2).trim());
+      if (last?.kind === kind) last.items.push(spans);
+      else blocks.push({ kind, items: [spans] });
     } else {
       blocks.push({ kind: "text", spans: parseSpans(line) });
     }
