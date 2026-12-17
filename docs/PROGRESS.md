@@ -863,3 +863,10 @@ The owner noticed answers sat in the same places: every fill-in had its answer f
 
 - The owner confirmed 2FA is on for the Google account (pilot roster sheet and Apps Script) and the ImprovMX account (privacy@asejik.com forwarding). Every account in the runbook table now shows 2FA on.
 - docs/RUNBOOK.md: account table updated.
+
+## 2026-12-17: Runbook drill (notes only)
+
+- First drill of docs/RUNBOOK.md section 7, with the owner. Kill switch, dashboard rollback, finding signups in the logs and a revert pull request were all tried on the live site; results are in the runbook's Drill results.
+- Found: a dashboard rollback also rolls back the lesson files; the signup link must be put back as a Secret, because a plain Variable is deleted by the next deploy from GitHub. Both steps are no longer marked UNTESTED.
+- The runbook no longer asks for phone numbers in the file: the repository is public, so contacts stay in the owner's password manager.
+- PR 161 reverted PR 160 to time a revert (81 seconds from merge to live); this PR puts PR 160's notes back.
