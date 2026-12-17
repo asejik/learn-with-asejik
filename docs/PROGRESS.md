@@ -858,3 +858,8 @@ The owner noticed answers sat in the same places: every fill-in had its answer f
 - Not shuffled: true-or-false cards (the buttons are always True and False) and diagram parts (nothing to answer).
 - Tests: unit tests for both helpers; a content test that no answer points at another by place ("all of the above", "both of these", "option B"); a browser test that the same fill-in shows a new order after a reload and the right word still counts as right (it failed before the change).
 - docs/COURSE_CHECKLIST.md: rules for answer order and for numbered steps.
+
+## 2026-12-17: 2FA on Google and ImprovMX (notes only)
+
+- The owner confirmed 2FA is on for the Google account (pilot roster sheet and Apps Script) and the ImprovMX account (privacy@asejik.com forwarding). Every account in the runbook table now shows 2FA on.
+- docs/RUNBOOK.md: account table updated.
