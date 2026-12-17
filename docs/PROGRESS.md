@@ -838,3 +838,9 @@ Before the owner's read-through, every official fact in Spot Scams was rechecked
 - Added: .com.ng and .gov.ng addresses read the same way (lesson 3); the number "on her card or in her bank's app" (lesson 1); USSD codes, with *21* call forwarding as the example (lesson 2); freezing the card in the bank app and giving the transfer's reference or session ID so the bank can contact the receiving bank (lessons 2 and 9); a CAC certificate is not SEC permission (lesson 6); install loan apps only from the app store (lesson 7); seeing a home does not prove the person may let it (lesson 8); the EFCC online petition, and the nearest police station if the police site does not load (lessons 4, 5 and 9).
 - Not changed, as recommended in the review check: lesson web addresses (renaming loses saved progress and shared links), the course-complete page, real courier names, and emails and hotlines found only by web search.
 - Facts and their levels are in docs/course-drafts/spot-scams-facts.md. Course size 165 to 166 KB. Screen ids unchanged.
+
+## 2026-12-17: Spot Scams Tutor hints that make the learner think
+
+- The 8 chat screens: the Explain hint is now a question to think with ("For each reply, ask: who chose this route, me or the stranger?") instead of describing the right reply. Four watch-outs that as good as named a reply now state a general fact instead (for example "A caller can make almost any number appear on your screen"); the two that teach a fact (voice notes can be copied; a five-minute deadline stops you reading the charges) stay.
+- The 9 fill-in screens: the review hint recalls the lesson's idea without giving the word (for example "Anyone can copy a logo and colours. Which line on a page can they not fake?"), instead of only repeating the question.
+- Course size unchanged at 166 KB. Screen ids unchanged.
