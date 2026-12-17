@@ -104,7 +104,7 @@
         "correctOptionIds": [
           "opt-2"
         ],
-        "explanation": "The second prompt gives her real prices, her deadline, the tone and the length. The first asks the chatbot to guess typical prices, and the third asks it to invent them.",
+        "explanation": "The prompt with her real prices also gives her deadline, the tone and the length. The \"typical prices\" prompt asks the chatbot to guess her prices, and the \"add good prices\" prompt asks it to invent them.",
         "bonusFact": "Never let a chatbot choose your prices. It does not know your costs or your market."
       }
     },

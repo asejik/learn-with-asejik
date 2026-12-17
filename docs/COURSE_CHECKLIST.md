@@ -30,7 +30,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] Every question screen stands on its own. It never says "from the last screen" or relies on text or data the learner can no longer see, because a missed question comes back later, after other screens.
 - [ ] A screen's title matches its answer buttons. No either/or title ("Safe or Risky?") above True/False buttons; use a topic title such as "Keys and Permissions: True or False?". A yes/no title is fine.
 - [ ] Wrong options sound plausible to someone who skipped the reading: on choice and chat screens, in fill-in-the-blank word banks and in swipe statements. No option is wrong just because it is silly.
-- [ ] Answers are shown in a new random order each time (choice options, fill-in words, chat replies, the right column of a match), so write them in any order. No answer may point at another by place ("all of the above", "both of these", "option B"); lib/shuffle.test.ts checks this.
+- [ ] Answers are shown in a new random order each time (choice options, fill-in words, chat replies, the right column of a match), so write them in any order. No answer may point at another by place ("all of the above", "both of these", "option B"), and explanations, feedback and hints name an answer by what it says ("the prompt with her real prices"), never by place ("the second prompt"); lib/shuffle.test.ts checks both.
 - [ ] No course-specific wording is written into the app's code. Headings, labels and tips either come from the lesson file or make sense for every course.
 
 ## Course details

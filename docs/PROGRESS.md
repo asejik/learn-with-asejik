@@ -877,6 +877,11 @@ The owner noticed answers sat in the same places: every fill-in had its answer f
 - Found a bug from the answer shuffle (PR 159): two choice explanations name options by place ("The second prompt…"), which is now often wrong. Also: animations can't be finished without the player download, pinch-zoom is off, and several checklist rules (hints, bonus facts, reading length, option length) are not checked.
 - First lesson visit measured at about 311 KB compressed on the live site (about 180 KB app code and 78 KB fonts).
 
+## 2026-12-18: Explanations no longer name shuffled answers by place
+
+- Since answers are shuffled (PR 159), two choice explanations that said "The second prompt…" were often pointing at the wrong option: use-ai-at-work lesson 6 (w6-s4) and use-ai-well lesson 7 (l5-s3). Both now name the prompt by what it says.
+- lib/shuffle.test.ts now also checks explanations, feedback, bonus facts and Tutor hints on shuffled screens for "the first/second/third/last prompt, option, answer…". It failed on the old text. COURSE_CHECKLIST rule extended.
+
 ## 2026-12-18: Zoom on, animations readable without the download, diagram labels wrap
 
 From the template audit:
