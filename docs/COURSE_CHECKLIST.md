@@ -25,11 +25,12 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 
 - [ ] Every answer has a clear explanation, and its bonus tip belongs to that lesson's topic.
 - [ ] Feedback is written in full sentences that make sense on their own. No shorthand such as "You can still stop": say what can be stopped and how. Name the thing instead of writing "it" or "this" when the reader could be unsure.
-- [ ] When a reading paragraph lists three or more things (steps, signs, options), put each on its own line starting with "- ". Give labelled items a bold label: `- **Contact:** a call, text or friend request.` Only reading paragraphs support this; other fields stay plain text.
+- [ ] When a reading paragraph lists three or more things (steps, signs, options), put each on its own line starting with "- ". For steps that must be done in order, use "1. ", "2. " instead, which shows a numbered list. Give labelled items a bold label: `- **Contact:** a call, text or friend request.` Only reading paragraphs support this; other fields stay plain text.
 - [ ] Explanations do not start with "True!" or "False!" where the screen already shows the verdict.
 - [ ] Every question screen stands on its own. It never says "from the last screen" or relies on text or data the learner can no longer see, because a missed question comes back later, after other screens.
 - [ ] A screen's title matches its answer buttons. No either/or title ("Safe or Risky?") above True/False buttons; use a topic title such as "Keys and Permissions: True or False?". A yes/no title is fine.
 - [ ] Wrong options sound plausible to someone who skipped the reading: on choice and chat screens, in fill-in-the-blank word banks and in swipe statements. No option is wrong just because it is silly.
+- [ ] Answers are shown in a new random order each time (choice options, fill-in words, chat replies, the right column of a match), so write them in any order. No answer may point at another by place ("all of the above", "both of these", "option B"); lib/shuffle.test.ts checks this.
 - [ ] No course-specific wording is written into the app's code. Headings, labels and tips either come from the lesson file or make sense for every course.
 
 ## Course details

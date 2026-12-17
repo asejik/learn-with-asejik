@@ -1,10 +1,11 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState } from "react";
 import { Check, Link2, AlertCircle } from "lucide-react";
 import { BaseWidgetProps } from "./types";
 import { z } from "zod";
 import { MatchPairsWidgetDataSchema } from "@/lib/schema";
+import { shuffledApart } from "@/lib/shuffle";
 
 type MatchPairsData = z.infer<typeof MatchPairsWidgetDataSchema>;
 
@@ -18,15 +19,8 @@ export default function MatchPairsWidget({
   const [matchedPairIds, setMatchedPairIds] = useState<string[]>([]);
   const [isMismatch, setIsMismatch] = useState<boolean>(false);
 
-  // Deterministically shuffle the right column so the items aren't directly opposite each other
-  const shuffledRightItems = useMemo(() => {
-    const items = [...data.pairs];
-    // Reverse and rotate items deterministically
-    return items.reverse().map((p, i) => ({
-      ...p,
-      displayIndex: (i + 2) % items.length,
-    }));
-  }, [data.pairs]);
+  // A new right-column order each time the screen is shown, with no item straight across from its pair
+  const [shuffledRightItems] = useState(() => shuffledApart(data.pairs));
 
   const handleSelectLeft = (id: string) => {
     if (isAnswered || matchedPairIds.includes(id)) return;

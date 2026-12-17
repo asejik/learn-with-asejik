@@ -404,6 +404,28 @@ test("a conversation gives feedback on every reply, then a result", async ({ pag
   expect(sideways).toBe(false);
 });
 
+test("answers come in a new order each time the question is shown, and the right one stays right", async ({ page }) => {
+  // Two fixed draws: the first load always draws high (the order stays as written),
+  // the reload always draws low (every item moves), whatever else calls Math.random
+  await page.addInitScript(() => {
+    const loads = Number(sessionStorage.getItem("loads") ?? 0) + 1;
+    sessionStorage.setItem("loads", String(loads));
+    Math.random = () => (loads === 1 ? 0.999 : 0);
+  });
+  const words = () => page.getByRole("button").filter({ hasText: /^(contract|cable|database|firewall)$/ }).allTextContents();
+  await openLesson(page);
+  await answer(page, 0);
+  await answer(page, 1); // now on the fill-in screen
+  const first = await words();
+  await page.reload(); // resumes on the same question, drawn again
+  await expect(page.getByRole("button", { name: "contract", exact: true })).toBeVisible();
+  const second = await words();
+  expect([...first].sort()).toEqual([...second].sort());
+  expect(second).not.toEqual(first);
+  await answer(page, 2);
+  await expect(feedback(page)).toContainText("Spot on");
+});
+
 /** Opens Spot Scams lesson 5 and goes to The Card Swap (screen 7) */
 async function openCardSwap(page: Page) {
   await page.goto("/courses/spot-scams/05-buying-selling-paying");

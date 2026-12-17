@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { AlertTriangle, Bot, CheckCircle2, MessageCircle, Phone, Smartphone } from "lucide-react";
 import type { ConversationWidgetData } from "@/lib/schema";
 import { BaseWidgetProps, CardFeedbackHandler } from "./types";
+import { shuffled } from "@/lib/shuffle";
 
 const CHANNEL_ICONS = { call: Phone, message: MessageCircle, app: Smartphone, chatbot: Bot } as const;
 
@@ -22,6 +23,8 @@ export default function ConversationWidget({
   // Chosen reply ids, one per turn
   const [picks, setPicks] = useState<string[]>([]);
   const [turn, setTurn] = useState(0);
+  // Each message's replies in a new order each time the chat is shown, so the best one moves around
+  const [replyOrder] = useState(() => data.turns.map((t) => shuffled(t.replies)));
   const latest = useRef<HTMLLIElement>(null);
   const total = data.turns.length;
   const ChannelIcon = CHANNEL_ICONS[data.channel];
@@ -111,7 +114,7 @@ export default function ConversationWidget({
                     <p id={`reply-${t.id}`} className="pt-1 text-xs font-bold uppercase tracking-wider text-slate-600">
                       Choose a reply
                     </p>
-                    {t.replies.map((r) => (
+                    {replyOrder[i].map((r) => (
                       <button
                         key={r.id}
                         type="button"
