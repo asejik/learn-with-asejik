@@ -398,6 +398,8 @@ test("a conversation gives feedback on every reply, then a result", async ({ pag
   await expect(panel).toContainText("You got 2 of 3 right");
   await expect(panel).toContainText("It will come back shortly");
   await expect(panel).not.toContainText("Not quite right");
+  // The result moves the learner to Continue, so on a phone it is on screen, not below it
+  await expect(panel.getByRole("button", { name: "Continue", exact: true })).toBeInViewport();
   const sideways = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
   expect(sideways).toBe(false);
 });

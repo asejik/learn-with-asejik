@@ -3,9 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { Clapperboard, ChevronLeft, ChevronRight, Play, RotateCcw } from "lucide-react";
 import type { SceneWidgetData } from "@/lib/schema";
+import { readingSeconds } from "@/lib/animation";
 import type { BaseWidgetProps, ExploredHandler } from "./types";
-
-const SECONDS_PER_SCENE = 3;
 
 // A short story in still pictures. Each picture fades into the next (the fade
 // switches off under reduced motion). Play moves on by itself; Back and Next
@@ -32,9 +31,10 @@ export default function SceneWidget({
 
   useEffect(() => {
     if (!isPlaying) return;
-    const timer = setTimeout(() => setIndex((i) => Math.min(i + 1, last)), SECONDS_PER_SCENE * 1000);
+    // Each picture stays long enough to read its caption
+    const timer = setTimeout(() => setIndex((i) => Math.min(i + 1, last)), readingSeconds(data.scenes[index].caption) * 1000);
     return () => clearTimeout(timer);
-  }, [isPlaying, index, last]);
+  }, [isPlaying, index, last, data.scenes]);
 
   const play = () => {
     if (index === last) setIndex(0);

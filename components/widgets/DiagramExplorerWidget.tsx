@@ -94,7 +94,8 @@ export default function DiagramExplorerWidget({
         <p className="text-sm font-semibold text-slate-700">
           {data.instruction}
         </p>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+        {/* Four parts sit 2 by 2 so none is left alone on a row */}
+        <div className={`grid grid-cols-1 gap-2 ${data.nodes.length % 3 === 0 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
           {data.nodes.map((node) => {
             const isActive = activeNodeId === node.id;
             const isVisited = visitedNodeIds.includes(node.id);

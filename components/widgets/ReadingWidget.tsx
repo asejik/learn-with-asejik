@@ -76,6 +76,14 @@ export default function ReadingWidget({
                   </li>
                 ))}
               </ul>
+            ) : block.kind === "numbered" ? (
+              <ol key={`${idx}-${blockIdx}`} className="list-decimal pl-6 space-y-2 marker:font-bold marker:text-brand-600">
+                {block.items.map((item, itemIdx) => (
+                  <li key={itemIdx} className="pl-1">
+                    {renderSpans(item)}
+                  </li>
+                ))}
+              </ol>
             ) : (
               <p key={`${idx}-${blockIdx}`}>{renderSpans(block.spans)}</p>
             )

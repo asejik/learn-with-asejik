@@ -17,6 +17,24 @@ describe("paragraph formatting", () => {
     ]);
   });
 
+  it("turns '1. ' lines into one numbered list, apart from '- ' lists", () => {
+    expect(parseParagraph("Do these in order:\n1. **Call** your bank\n2. Change your PIN\n- a tip")).toEqual([
+      { kind: "text", spans: [{ text: "Do these in order:", bold: false }] },
+      {
+        kind: "numbered",
+        items: [
+          [{ text: "Call", bold: true }, { text: " your bank", bold: false }],
+          [{ text: "Change your PIN", bold: false }],
+        ],
+      },
+      { kind: "list", items: [[{ text: "a tip", bold: false }]] },
+    ]);
+    // A number inside a sentence stays text
+    expect(parseParagraph("Send 2. Then wait.")).toEqual([
+      { kind: "text", spans: [{ text: "Send 2. Then wait.", bold: false }] },
+    ]);
+  });
+
   it("leaves a plain paragraph as one block of text", () => {
     expect(parseParagraph("Plain text - with a dash.")).toEqual([
       { kind: "text", spans: [{ text: "Plain text - with a dash.", bold: false }] },
