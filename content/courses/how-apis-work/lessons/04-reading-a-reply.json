@@ -50,8 +50,8 @@
       "glossary": [],
       "widgetData": {
         "paragraphs": [
-          "You met 200, 401, 404 and 500 in lesson 1. Here are five more you will often see:\n- **201 Created:** the new thing was made, such as a new order after a POST.\n- **400 Bad Request:** the request was badly formed, for example a size written as words instead of a number.\n- **403 Forbidden:** the service knows who is asking, but that app or person is not allowed to do this.\n- **429 Too Many Requests:** too many requests in a short time, so wait before trying again.\n- **503 Service Unavailable:** the server is busy or down for now, so try again later.",
-          "The difference between 401 and 403: 401 means the service does not know who you are, and 403 means it knows who you are but will not let you do this."
+          "You have met 200, 401, 404 and 500. Here are five more you will often see:\n- **201 Created:** something new was made, such as an order after a POST.\n- **400 Bad Request:** the request was badly formed, such as a size written as words, not a number.\n- **403 Forbidden:** the service knows who is asking, but that app or person is not allowed to do this.\n- **429 Too Many Requests:** too many requests too quickly, so wait before trying again.\n- **503 Service Unavailable:** the server is busy or down, so try again later.",
+          "401 means the service does not know who you are; 403 means it knows you but will not let you do this."
         ]
       }
     },

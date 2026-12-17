@@ -881,3 +881,10 @@ The owner noticed answers sat in the same places: every fill-in had its answer f
 
 - Since answers are shuffled (PR 159), two choice explanations that said "The second prompt…" were often pointing at the wrong option: use-ai-at-work lesson 6 (w6-s4) and use-ai-well lesson 7 (l5-s3). Both now name the prompt by what it says.
 - lib/shuffle.test.ts now also checks explanations, feedback, bonus facts and Tutor hints on shuffled screens for "the first/second/third/last prompt, option, answer…". It failed on the old text. COURSE_CHECKLIST rule extended.
+
+## 2026-12-18: Content guards and shared course rules
+
+From the template audit, so new courses (Fashion Design next) are built right first time:
+- lib/schema.ts: `**` and backticks are rejected in every lesson and course field except reading paragraphs (elsewhere they would show as typed). Length and count limits on what must fit a phone: options, replies and swipe statements 160 characters, fill-in words 24, diagram labels 28, match items 60, captions 160; at most 6 options, fill-in words, pairs or diagram parts, 8 swipe cards. One option was over (use-ai-at-work w6-s4, 205 characters) and is shortened, keeping its prices, deadline, tone and length.
+- New tests: a fill-in hint never contains the answer (lib/hintsContent.test.ts; 5 hints rewritten in How APIs Work and Use AI Tools Well), and a reading screen has 120 words or fewer (lib/pacingContent.test.ts; 11 screens trimmed). Use AI Tools Well lesson 1's first screen (203 words) is split: "How Much to Check" is a new reading screen after it, so anyone part-way through that lesson starts it again.
+- docs/COURSE_CHECKLIST.md: new sections for Tutor hints and lesson shape (standard instructions, key terms, glossary, closing rule, recap line), plus rules for explanations, bonus facts, option length, chat replies, slugs, screen ids and time estimates.

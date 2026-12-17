@@ -62,6 +62,29 @@ describe("content schema", () => {
     expect(LessonSchema.safeParse(without(lesson, "title")).success).toBe(false);
   });
 
+  it("rejects **bold** or backticks outside reading paragraphs, where they would show as typed", () => {
+    const copy = structuredClone(lesson);
+    const cloze = copy.screens.find((s: { widgetType: string }) => s.widgetType === "cloze");
+    cloze.widgetData.explanation = "An API is an agreed **contract** between two apps.";
+    expect(issueMessages(LessonSchema.safeParse(copy))).toContain(
+      "Only reading paragraphs support **bold**; here the ** or ` would show as typed"
+    );
+  });
+
+  it("limits the text and number of answers that must fit on a phone", () => {
+    const copy = structuredClone(lesson);
+    const choice = copy.screens.find((s: { widgetType: string }) => s.widgetType === "choice");
+    choice.widgetData.options[0].text = "x".repeat(161);
+    expect(issueMessages(LessonSchema.safeParse(copy))).toContain("An option must be 160 characters or fewer");
+    const many = structuredClone(lesson);
+    const cloze = many.screens.find((s: { widgetType: string }) => s.widgetType === "cloze");
+    cloze.widgetData.options = ["contract", "cable", "database", "firewall", "router", "server", "cookie"];
+    expect(LessonSchema.safeParse(many).success).toBe(false);
+    const diagram = structuredClone(lesson);
+    diagram.screens.find((s: { widgetType: string }) => s.widgetType === "diagramExplorer").widgetData.nodes[0].label = "x".repeat(29);
+    expect(issueMessages(LessonSchema.safeParse(diagram))).toContain("A diagram label must be 28 characters or fewer");
+  });
+
   it("rejects a lesson with no screens", () => {
     expect(LessonSchema.safeParse({ ...lesson, screens: [] }).success).toBe(false);
   });

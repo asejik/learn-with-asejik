@@ -33,9 +33,9 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "Made-up story: Tolu, a student in Ibadan, wants help revising for her exams. A friend says, \"Just download any AI app.\" Tolu finds one called \"AI Chat Pro Free\" on a website, as a file to install. Before she installs it, she stops to check.",
-          "Several well-known chatbots are free to start with:\n- **ChatGPT:** an app and a website.\n- **Google Gemini:** an app and a website, used with a Google account.\n- **Meta AI:** built into WhatsApp.\n- **Microsoft Copilot:** an app and a website.\nThese are examples, not a ranking. They all work in a similar way: you type, and the chatbot answers.",
-          "Get a chatbot only from your phone's official app store or the company's own website. A \"free AI\" app sent to you as a file or a link can be a fake that steals your details."
+          "Made-up story: Tolu, a student in Ibadan, wants help revising. A friend says, \"Just download any AI app.\" Tolu finds \"AI Chat Pro Free\" on a website, as a file to install. Before installing it, she stops to check.",
+          "Several well-known chatbots are free to start with:\n- **ChatGPT:** an app and a website.\n- **Google Gemini:** an app and a website, used with a Google account.\n- **Meta AI:** built into WhatsApp.\n- **Microsoft Copilot:** an app and a website.\nThese are examples, not a ranking.",
+          "Get a chatbot only from your phone's app store or the company's own website. A \"free AI\" app sent as a file or link can be a fake that steals your details."
         ]
       }
     },
@@ -149,9 +149,9 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "Many chatbot companies use people's chats to train, or improve, their AI. The training setting is the switch that decides whether your chats can be used this way. Turning it off is one of the first things to do.",
+          "Many chatbot companies use people's chats to train, or improve, their AI. The training setting decides whether your chats can be used this way. Turn it off first.",
           "The setting has a different name in each tool, and names can change after updates:\n- **ChatGPT:** \"Improve the model for everyone\".\n- **Google Gemini:** \"Chat content including text & uploads\", under Gemini History on the website, or History in the app.\nIn other tools, look in the settings under privacy, data or history.",
-          "Some tools have no training setting. Meta AI in WhatsApp, for example, does not offer one inside the app. There, use a temporary chat if the tool offers one (some tools call it incognito), and keep personal topics out completely."
+          "Some tools, such as Meta AI in WhatsApp, have no training setting in the app. There, use a temporary chat if the tool has one (some call it incognito), and keep personal topics out."
         ]
       }
     },

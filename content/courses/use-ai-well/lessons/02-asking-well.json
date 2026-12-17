@@ -228,7 +228,7 @@
       "widgetType": "cloze",
       "aiTutor": {
         "review": "Finish the rule about what to do when an answer is not right. Specific feedback gives the tool something to work with.",
-        "tryThis": "Next time an answer is not right, tell the chatbot exactly what to change, in one short sentence."
+        "tryThis": "Next time an answer is not right, tell the chatbot exactly what you want done differently, in one short sentence."
       },
       "glossary": [],
       "widgetData": {

@@ -88,8 +88,8 @@
       "glossary": [],
       "widgetData": {
         "paragraphs": [
-          "You use APIs many times a day without seeing them:\n- **Sign in with Google:** the app asks Google to confirm who you are, so you do not need a new password. The app never sees your Google password.\n- **Live maps:** a ride or delivery app asks a map service for the map, the route and the time it will take.\n- **One-time codes:** when an app texts you a code, it often asks a text-message company's API to send it.\n- **Airtime in your bank app:** the bank's app asks another system, often through a company in between, to add airtime to your line.",
-          "Each of these apps does its own main job and asks other services for the rest."
+          "You use APIs every day without seeing them:\n- **Sign in with Google:** the app asks Google to confirm who you are, so you do not need a new password. The app never sees your Google password.\n- **Live maps:** a ride or delivery app asks a map service for the map, the route and the time it will take.\n- **One-time codes:** when an app texts you a code, it often asks a text-message company's API to send it.\n- **Airtime in your bank app:** the bank's app asks another system, often through a company in between, to add airtime to your line.",
+          "Each of these apps does its own job and asks other services for the rest."
         ]
       }
     },
