@@ -108,13 +108,6 @@ export const ReadingWidgetDataSchema = z.strictObject({
       message: "A prompt is copied as plain text, so it cannot use ** or backticks",
     })
     .optional(),
-  audioClip: z
-    .strictObject({
-      url: z.string().min(1),
-      durationSeconds: z.number().optional(),
-      label: z.string().optional(),
-    })
-    .optional(),
   // Learner enters measurements and sees results (lib/measurementCalc.ts).
   // Each result is numbers only: measurements times a number, plus fixed cm.
   // Nothing from a lesson file is ever run as code.
