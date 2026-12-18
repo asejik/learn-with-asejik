@@ -51,7 +51,11 @@ export const AITutorSchema = z.strictObject({
   watchOut: z.string().optional(),
   /** One small thing to try straight away */
   tryThis: z.string().optional(),
-});
+}).refine(
+  // The drawer shows only one of these, so a second would silently disappear
+  (t) => [t.recap, t.explain, t.review].filter((x) => x !== undefined).length <= 1,
+  { message: "An aiTutor can have only one of recap, explain or review: the Tutor shows just one" }
+);
 
 export const GlossaryTermSchema = z.strictObject({
   term: z.string().min(1),

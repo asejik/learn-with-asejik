@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { describe, it, expect } from "vitest";
-import { CourseSchema, LessonSchema, ChoiceWidgetDataSchema, ConversationWidgetDataSchema, AnimationWidgetDataSchema, ReadingWidgetDataSchema } from "./schema";
+import { AITutorSchema, CourseSchema, LessonSchema, ChoiceWidgetDataSchema, ConversationWidgetDataSchema, AnimationWidgetDataSchema, ReadingWidgetDataSchema } from "./schema";
 import { getLesson } from "./content";
 
 // Guards the content rules so a library upgrade cannot quietly loosen them.
@@ -413,5 +413,17 @@ describe("measurement calculator on a reading screen", () => {
     const fields = Array.from({ length: 13 }, (_, i) => field(`m${i}`));
     expect(reading({ ...calculator, fields, results: [{ label: "R", add: [{ field: "m0", times: 1 }], plusCm: 0 }] }).success).toBe(false);
     expect(reading({ ...calculator, results: Array(9).fill(calculator.results[0]) }).success).toBe(false);
+  });
+});
+
+describe("AITutorSchema", () => {
+  it("accepts one main note with the extras", () => {
+    expect(AITutorSchema.safeParse({ explain: "Why it works", watchOut: "A trap" }).success).toBe(true);
+  });
+
+  it("rejects two main notes: the Tutor shows only one, so the other would disappear", () => {
+    const result = AITutorSchema.safeParse({ explain: "Why it works", review: "What you learned" });
+    expect(result.success).toBe(false);
+    expect(result.error?.issues[0].message).toMatch(/only one of recap, explain or review/);
   });
 });

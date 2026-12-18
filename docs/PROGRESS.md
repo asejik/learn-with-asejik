@@ -966,3 +966,7 @@ From the template audit (D). New components/widgets/WidgetHeader.tsx draws the r
 ## 2026-12-19: No looping animations, readable diagram tick, one text size, shadows only on things to tap
 
 From the template audit (D), with DESIGN.md sections 3, 5 and 6. The swipe progress bar no longer pulses and the dot on unexplored diagram parts no longer pings (zero looping animations; only the allowed diagram flow arrow still moves). The tick on the selected (gold) diagram part is ink, not white (was about 2:1 contrast). text-[15px], not on the type scale, is text-base (16px) on catalog cards and the opening and finish cards; summaries still fit in three lines at 375px. Shadows are gone from things you cannot tap: the filled fill-in blank, the reading-screen picture, the cards peeking behind the swipe card and the lesson-complete cards and badge.
+
+## 2026-12-19: Tutor drawer uses the explain colour, and one main note per screen
+
+From the template audit (D). The Tutor drawer's main note was amber for Explain (the wrong-answer colour), green for Review (the right-answer colour) and an off-token blue for Recap. All three are now the blue explain card from DESIGN.md 5.1 (sky-50, sky-200), each keeping its icon and title. The drawer shows only one of recap, explain or review, so the schema now rejects an aiTutor with more than one (a second note would have disappeared without warning); every current screen has exactly one, so no content changed. Checked at 375px and 1280px.
