@@ -900,3 +900,7 @@ From the template audit, so new courses (Fashion Design next) are built right fi
 ## 2026-12-18: Basic Bodice Block outline (v1)
 
 docs/course-drafts/basic-bodice-block-outline.md: the owner's eight-lesson plan for `basic-bodice-block`, screen by screen, with Amina's invented measurements, a drafting-numbers table for the tailor to fill in (every TAILOR mark), the drawing legend, and a delivery plan for every item (pictures in answer options, measurement calculator, enlarge-drawing view, shoulder dart animation, quarter-scale print sheet, course branch with preview links). Waits for the owner's review and the tailor's check; nothing in content/ yet.
+
+## 2026-12-18: Basic Bodice Block, tailor's copy
+
+docs/course-drafts/basic-bodice-block-tailor-review.md: the same outline in plain words for the tailor, with no software terms. It has PLEASE FILL IN boxes for every drafting number, each lesson's steps and answers to check, the drawing line styles, what happens after the check, and four questions. The owner's outline stays the working copy; both get the tailor's answers when outline v2 is written.
