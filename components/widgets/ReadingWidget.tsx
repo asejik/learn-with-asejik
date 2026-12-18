@@ -8,6 +8,7 @@ import { ReadingWidgetDataSchema } from "@/lib/schema";
 import { splitByGlossary } from "@/lib/glossaryMatch";
 import { parseParagraph, Span } from "@/lib/inlineFormat";
 import PromptCard from "./PromptCard";
+import MeasurementCalculator from "./MeasurementCalculator";
 
 type ReadingData = z.infer<typeof ReadingWidgetDataSchema>;
 
@@ -93,6 +94,9 @@ export default function ReadingWidget({
 
       {/* Optional prompt to try in a chatbot, with a Copy button */}
       {data.prompt && <PromptCard text={data.prompt} />}
+
+      {/* Optional measurement calculator: numbers stay on the page */}
+      {data.calculator && <MeasurementCalculator calculator={data.calculator} />}
 
       {/* Click-to-Play Optional Audio (Never autoplayed or preloaded) */}
       {data.audioClip && (
