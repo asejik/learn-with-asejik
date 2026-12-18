@@ -143,7 +143,7 @@ export default function MatchPairsWidget({
                   disabled={isMatched || isAnswered}
                   aria-pressed={isMatched ? undefined : isSelected}
                   onClick={() => handleSelectLeft(pair.id)}
-                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-full border-2 text-left text-sm font-bold transition flex items-center justify-between gap-2 active:scale-98 ${
+                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-xl border-2 text-left text-sm font-bold transition flex items-center justify-between gap-2 active:scale-98 ${
                     isMatched
                       ? "bg-emerald-50 text-emerald-900 border-emerald-300 opacity-90 cursor-default"
                       : isSelected
@@ -183,14 +183,14 @@ export default function MatchPairsWidget({
                   disabled={isMatched || isAnswered}
                   aria-pressed={isMatched ? undefined : isSelected}
                   onClick={() => handleSelectRight(pair.id)}
-                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-xl border-2 border-dashed text-left text-sm font-semibold transition flex items-center justify-between gap-2 active:scale-98 ${
+                  className={`w-full min-h-tap p-3 sm:p-3.5 rounded-xl border-2 text-left text-sm font-semibold transition flex items-center justify-between gap-2 active:scale-98 ${
                     isMatched
                       ? "bg-emerald-50 text-emerald-900 border-emerald-300 opacity-90 cursor-default"
                       : isSelected
                       ? isMismatch
                         ? "bg-amber-50 text-amber-900 border-amber-500 ring-2 ring-amber-300"
                         : "bg-brand-400 text-slate-900 border-slate-900 shadow-pop-sm"
-                      : "bg-slate-100 text-slate-800 border-slate-400 hover:bg-slate-50 hover:border-slate-300"
+                      : "bg-white text-slate-800 border-slate-900 shadow-pop-sm hover:bg-brand-50"
                   }`}
                 >
                   <span className="leading-snug flex-1">

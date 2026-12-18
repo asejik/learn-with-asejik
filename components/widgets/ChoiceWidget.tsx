@@ -88,7 +88,7 @@ export default function ChoiceWidget({
               disabled={isAnswered}
               aria-pressed={isSelected}
               onClick={() => handleToggle(opt.id)}
-              className={`w-full min-h-tap p-4 rounded-2xl border-2 text-left text-sm font-semibold transition flex items-center justify-between gap-3 active:scale-99 ${
+              className={`w-full min-h-tap p-4 rounded-xl border-2 text-left text-sm font-semibold transition flex items-center justify-between gap-3 active:scale-99 ${
                 mark === "right-pick"
                   ? "bg-emerald-50 border-emerald-600 text-slate-900 shadow-pop-sm"
                   : mark === "wrong-pick"

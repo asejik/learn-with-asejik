@@ -119,7 +119,7 @@ export default function ConversationWidget({
                         key={r.id}
                         type="button"
                         onClick={() => choose(r.id)}
-                        className="w-full min-h-tap rounded-2xl border-2 border-slate-900 bg-white p-4 text-left text-sm font-semibold text-slate-800 shadow-pop-sm transition hover:bg-brand-50"
+                        className="w-full min-h-tap rounded-xl border-2 border-slate-900 bg-white p-4 text-left text-sm font-semibold text-slate-800 shadow-pop-sm transition hover:bg-brand-50"
                       >
                         {r.text}
                       </button>
