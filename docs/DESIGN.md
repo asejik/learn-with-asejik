@@ -147,6 +147,9 @@ A short uppercase label names a group of tap cards when it follows something to 
 ### 5.2 Prompt card
 A prompt for the learner to try in a chatbot (reading screens, `prompt` field; components/widgets/PromptCard.tsx). The uppercase label "Prompt to try", then the prompt on a read surface (`bg-surface-read rounded-2xl`, line breaks kept, always selectable), then a secondary "Copy prompt" button (white, `border-2 border-slate-900 shadow-pop-sm rounded-xl`, at least 44px). The result shows below it in a status line, colour always paired with an icon: green `CheckCircle2` "Copied. Paste it into your chatbot.", or amber `AlertTriangle` when the browser blocks copying, which also selects the prompt so the learner can copy it by hand.
 
+### 5.3 Measurement calculator
+Measurements in, drafting numbers out (reading screens, `calculator` field; components/widgets/MeasurementCalculator.tsx, sums in lib/measurementCalc.ts). A white box (`border border-slate-200 rounded-2xl`) with the uppercase label "Your numbers". Under it, a two-button unit switch (cm / inches; `border-2 border-slate-900 rounded-xl`, the chosen one ink-filled with `aria-pressed`) and the secondary "Use [sample]'s measurements" button. Each measurement is a labelled text box (`rounded-xl`, 16px text so phones do not zoom, at least 44px) with its sensible range in the label; one column on phones, two from `sm`. A problem shows under its box in `amber-800` with an `AlertTriangle` icon, and the box border turns `amber-600`; an empty box only asks for a number once the learner leaves it. Results sit on a read surface (`bg-surface-read rounded-2xl`), label left and value right in bold, rounded to 0.5 cm or ¼ inch; "Enter the numbers above" until every measurement a result uses is in. A `Lock` line closes the box: "Your numbers stay on this page. They are not saved or sent."
+
 ---
 
 ## 6. Motion Philosophy & Durations

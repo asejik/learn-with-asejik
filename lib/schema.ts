@@ -115,6 +115,59 @@ export const ReadingWidgetDataSchema = z.strictObject({
       label: z.string().optional(),
     })
     .optional(),
+  // Learner enters measurements and sees results (lib/measurementCalc.ts).
+  // Each result is numbers only: measurements times a number, plus fixed cm.
+  // Nothing from a lesson file is ever run as code.
+  calculator: z
+    .strictObject({
+      sampleName: z.string().trim().min(1).max(30),
+      fields: z
+        .array(
+          z.strictObject({
+            id: z.string().regex(/^[a-z][a-z0-9-]*$/, "A measurement id is lower-case letters, numbers and dashes"),
+            label: z.string().trim().min(1).max(40),
+            minCm: z.number().positive(),
+            maxCm: z.number().max(300),
+            sampleCm: z.number(),
+          })
+        )
+        .min(1)
+        .max(12, "At most 12 measurements fit a phone screen comfortably"),
+      results: z
+        .array(
+          z.strictObject({
+            label: z.string().trim().min(1).max(60),
+            add: z.array(z.strictObject({ field: z.string(), times: z.number().min(-2).max(2) })).min(1).max(6),
+            plusCm: z.number().min(-100).max(200),
+          })
+        )
+        .min(1)
+        .max(8, "At most 8 results fit a phone screen comfortably"),
+    })
+    .superRefine((calc, ctx) => {
+      const ids = new Set<string>();
+      calc.fields.forEach((f, i) => {
+        if (ids.has(f.id)) ctx.addIssue({ code: "custom", path: ["fields", i, "id"], message: `Two measurements use the id "${f.id}"` });
+        ids.add(f.id);
+        if (f.minCm >= f.maxCm) {
+          ctx.addIssue({ code: "custom", path: ["fields", i], message: "The smallest value must be below the largest" });
+        } else if (f.sampleCm < f.minCm || f.sampleCm > f.maxCm) {
+          ctx.addIssue({ code: "custom", path: ["fields", i, "sampleCm"], message: "The sample value must be inside the range" });
+        }
+      });
+      calc.results.forEach((r, i) => {
+        for (const { field } of r.add) {
+          if (!ids.has(field)) {
+            ctx.addIssue({
+              code: "custom",
+              path: ["results", i],
+              message: `"${r.label}" uses "${field}", which is not one of the measurements`,
+            });
+          }
+        }
+      });
+    })
+    .optional(),
 });
 
 // Answer explanations are shown whether the learner was right or wrong; the

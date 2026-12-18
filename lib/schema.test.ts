@@ -359,3 +359,58 @@ describe("pictures in answer options", () => {
     );
   });
 });
+
+describe("measurement calculator on a reading screen", () => {
+  const field = (id: string, minCm = 70, maxCm = 150, sampleCm = 92) => ({ id, label: id, minCm, maxCm, sampleCm });
+  const calculator = {
+    sampleName: "Amina",
+    fields: [field("bust"), field("waist", 50, 140, 74)],
+    results: [{ label: "Waist reduction", add: [{ field: "bust", times: 0.5 }, { field: "waist", times: -0.5 }], plusCm: 3 }],
+  };
+  const reading = (calc: unknown) => ReadingWidgetDataSchema.safeParse({ paragraphs: ["Enter your numbers."], calculator: calc });
+
+  it("accepts a calculator whose results use only its own measurements", () => {
+    expect(reading(calculator).success).toBe(true);
+  });
+
+  it("rejects two measurements with the same id", () => {
+    expect(issueMessages(reading({ ...calculator, fields: [field("bust"), field("bust")] })).join(" ")).toContain(
+      'Two measurements use the id "bust"'
+    );
+  });
+
+  it("rejects a result that uses a measurement the calculator does not ask for", () => {
+    const results = [{ label: "Hip line", add: [{ field: "hips", times: 0.5 }], plusCm: 0 }];
+    expect(issueMessages(reading({ ...calculator, results })).join(" ")).toContain(
+      'uses "hips", which is not one of the measurements'
+    );
+  });
+
+  it("rejects a range that is back to front, and a sample outside its range", () => {
+    expect(issueMessages(reading({ ...calculator, fields: [field("bust", 150, 70, 92), field("waist", 50, 140, 74)] })).join(" ")).toContain(
+      "The smallest value must be below the largest"
+    );
+    expect(issueMessages(reading({ ...calculator, fields: [field("bust", 70, 150, 200), field("waist", 50, 140, 74)] })).join(" ")).toContain(
+      "The sample value must be inside the range"
+    );
+  });
+
+  it("rejects multipliers and added numbers far outside what a draft needs", () => {
+    const results = [{ label: "Odd", add: [{ field: "bust", times: 5 }], plusCm: 0 }];
+    expect(reading({ ...calculator, results }).success).toBe(false);
+    const big = [{ label: "Odd", add: [{ field: "bust", times: 0.5 }], plusCm: 500 }];
+    expect(reading({ ...calculator, results: big }).success).toBe(false);
+  });
+
+  it("rejects formulas written as text: only numbers are allowed", () => {
+    const results = [{ label: "Odd", add: [{ field: "bust", times: "0.5" }], plusCm: 0 }];
+    expect(reading({ ...calculator, results }).success).toBe(false);
+    expect(reading({ ...calculator, formula: "bust / 2" }).success).toBe(false);
+  });
+
+  it("rejects a calculator with too many measurements or results for a phone", () => {
+    const fields = Array.from({ length: 13 }, (_, i) => field(`m${i}`));
+    expect(reading({ ...calculator, fields, results: [{ label: "R", add: [{ field: "m0", times: 1 }], plusCm: 0 }] }).success).toBe(false);
+    expect(reading({ ...calculator, results: Array(9).fill(calculator.results[0]) }).success).toBe(false);
+  });
+});

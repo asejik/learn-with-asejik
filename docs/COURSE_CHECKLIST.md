@@ -20,6 +20,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] Written for Nigerian learners first, readable anywhere: when naming a Nigerian body, code or number, add "or the equivalent in your country".
 - [ ] Phone menus differ by model and version: name the setting (for example "Linked devices", "two-step verification"), not the taps to reach it.
 - [ ] A prompt the learner should try in a chatbot goes in the reading screen's `prompt` field (shown on a card with a Copy button), not in a paragraph, so nobody has to retype it on a phone. Use [brackets] for the parts the learner fills in.
+- [ ] A step that works out numbers from the learner's own measurements uses the reading screen's `calculator` field: each measurement (`id`, `label`, the smallest and largest sensible value in cm, and the sample person's value) and each result (a `label`, the measurements it adds, each times a number, plus a fixed number of cm). Up to 12 measurements and 8 results. Name the sample person in `sampleName`, and give results the same names the lesson text uses. The schema checks every result uses only listed measurements and every sample value is inside its range. The learner can switch to inches; results round to 0.5 cm or ¼ inch.
 
 ## Questions and feedback
 

@@ -21,6 +21,7 @@ Initial Draft: 2026-11-21 | Governed by: Nigeria Data Protection Act (NDPA 2023)
 These data points are stored on the learner's device inside browser IndexedDB (`asejik_learning_db`) and are **not** linked to identity in the cloud:
 * **Course & Lesson Progress**: Active lesson slug, completed screen IDs, timestamp of last activity, and the current screen position and screen order within a lesson (so a reload resumes on the same screen).
 * **Active Recall Queue**: Queued question IDs for the 3-screen retry loop.
+* **Body measurements typed into a calculator** (not collected, 2026-12-18): the measurement calculator on some reading screens keeps what the learner types in the page's memory only. It is never written to IndexedDB, never sent, and is gone when the learner leaves the screen.
 * **Content Feedback Rating** (no longer collected, 2026-12-03): the thumbs-up or thumbs-down buttons were replaced by a link to the pilot feedback form. Ratings given before then stay on the learner's device only.
 
 ---
