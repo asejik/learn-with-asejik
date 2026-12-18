@@ -29,7 +29,9 @@ export default function SwipeDeckWidget({
   const [lastResult, setLastResult] = useState<CardResult | null>(null);
   const [dragOffset, setDragOffset] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
-  const touchStartX = useRef<number | null>(null);
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
+  // Set once a drag has moved 10px: a mostly-vertical drag is the page scrolling, never an answer
+  const dragAxis = useRef<"x" | "y" | null>(null);
 
   const totalCards = data.cards.length;
   const currentCard = data.cards[currentCardIndex];
@@ -81,15 +83,20 @@ export default function SwipeDeckWidget({
   // Touch Swipe Handlers (for mobile phone ergonomics)
   const onTouchStart = (e: React.TouchEvent) => {
     if (isAnswered) return;
-    touchStartX.current = e.touches[0].clientX;
+    touchStart.current = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+    dragAxis.current = null;
     setIsDragging(true);
   };
 
   const onTouchMove = (e: React.TouchEvent) => {
-    if (!isDragging || touchStartX.current === null) return;
-    const currentX = e.touches[0].clientX;
-    const diff = currentX - touchStartX.current;
-    setDragOffset(diff);
+    if (!isDragging || touchStart.current === null) return;
+    const dx = e.touches[0].clientX - touchStart.current.x;
+    const dy = e.touches[0].clientY - touchStart.current.y;
+    if (dragAxis.current === null) {
+      if (Math.max(Math.abs(dx), Math.abs(dy)) < 10) return;
+      dragAxis.current = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+    }
+    if (dragAxis.current === "x") setDragOffset(dx);
   };
 
   const onTouchEnd = () => {
@@ -106,7 +113,8 @@ export default function SwipeDeckWidget({
     } else {
       setDragOffset(0);
     }
-    touchStartX.current = null;
+    touchStart.current = null;
+    dragAxis.current = null;
   };
 
   return (
@@ -177,7 +185,7 @@ export default function SwipeDeckWidget({
               transition: isDragging ? "none" : "transform 0.25s ease-out",
               zIndex: 20,
             }}
-            className={`relative p-6 sm:p-8 bg-surface-read rounded-2xl border-2 transition-shadow shadow-md flex flex-col justify-between min-h-[190px] sm:min-h-[210px] ${
+            className={`relative touch-pan-y p-6 sm:p-8 bg-surface-read rounded-2xl border-2 transition-shadow shadow-md flex flex-col justify-between min-h-[190px] sm:min-h-[210px] ${
               lastResult
                 ? lastResult.isCorrect
                   ? "border-emerald-500 ring-2 ring-emerald-200"
