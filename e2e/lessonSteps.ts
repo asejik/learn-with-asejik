@@ -167,6 +167,37 @@ export async function continueFromFeedback(page: Page) {
   await feedback(page).getByRole("button", { name: /Continue|Complete Lesson/ }).click();
 }
 
+/** Waits until this lesson's place, at screen `screenIndex`, is in the phone's storage.
+ *  The app saves just after each screen shows, so a reload any sooner can lose the last step. */
+export async function waitUntilPlaceSaved(page: Page, screenIndex: number) {
+  await expect
+    .poll(
+      () =>
+        page.evaluate(
+          () =>
+            new Promise<unknown>((resolve) => {
+              const [, , courseSlug, lessonSlug] = location.pathname.replace(/\.html$/, "").split("/");
+              const open = indexedDB.open("asejik_learning_db", 1);
+              open.onerror = () => resolve(`storage did not open: ${open.error?.name}`);
+              open.onsuccess = () => {
+                const db = open.result;
+                if (!db.objectStoreNames.contains("lesson_state")) {
+                  db.close();
+                  return resolve("no lesson store yet");
+                }
+                const tx = db.transaction("lesson_state");
+                tx.oncomplete = tx.onabort = () => db.close();
+                const get = tx.objectStore("lesson_state").get(`${courseSlug}_${lessonSlug}`);
+                get.onsuccess = () => resolve(get.result?.currentScreenIndex ?? "nothing saved yet");
+                get.onerror = () => resolve(`read failed: ${get.error?.name}`);
+              };
+            })
+        ),
+      { timeout: 10_000 }
+    )
+    .toBe(screenIndex);
+}
+
 /** Waits until the service worker has saved this page and every build file it loaded */
 export async function waitUntilSavedForOffline(page: Page) {
   await expect

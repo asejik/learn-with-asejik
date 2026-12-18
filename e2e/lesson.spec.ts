@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
-import { LAST_LESSON_URL, TITLES, answer, answerMultiSelectPartly, continueFromFeedback, feedback, openLesson, passClosingCards, playLastLesson, seedFinishedLessons, waitUntilSavedForOffline } from "./lessonSteps";
+import { LAST_LESSON_URL, TITLES, answer, answerMultiSelectPartly, continueFromFeedback, feedback, openLesson, passClosingCards, playLastLesson, seedFinishedLessons, waitUntilPlaceSaved, waitUntilSavedForOffline } from "./lessonSteps";
 
 const heading = (page: Page) => page.getByRole("heading", { level: 1 });
 const TITLES_LESSON_2 = "APIs Hiding in Your Day";
@@ -194,6 +194,7 @@ test.describe("lesson player", () => {
     await start.click();
     await answer(page, 0);
     await expect(heading(page)).toHaveText(TITLES[1]);
+    await waitUntilPlaceSaved(page, 1);
     await page.reload();
     await expect(heading(page)).toHaveText(TITLES[1]);
     await expect(page.getByRole("button", { name: "Start lesson" })).toHaveCount(0);
@@ -258,6 +259,7 @@ test.describe("lesson player", () => {
     await answer(page, 2);
     await continueFromFeedback(page);
     await expect(heading(page)).toHaveText(TITLES[3]);
+    await waitUntilPlaceSaved(page, 3);
     await page.reload();
     await expect(heading(page)).toHaveText(TITLES[3]);
   });
@@ -422,6 +424,7 @@ test("answers come in a new order each time the question is shown, and the right
   await answer(page, 0);
   await answer(page, 1); // now on the fill-in screen
   const first = await words();
+  await waitUntilPlaceSaved(page, 2);
   await page.reload(); // resumes on the same question, drawn again
   await expect(page.getByRole("button", { name: "contract", exact: true })).toBeVisible();
   const second = await words();
