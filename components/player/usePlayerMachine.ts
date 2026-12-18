@@ -177,7 +177,8 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
           status: isCorrect ? "correct" : "incorrect",
           explanation:
             explanation || (isCorrect ? undefined : "Take a moment to review this concept, then continue."),
-          bonusFact,
+          // The bonus fact goes with right answers only
+          bonusFact: isCorrect ? bonusFact : undefined,
           retryAfterScreens: null,
           summary,
           detail,
@@ -214,7 +215,6 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
             (retry
               ? "This question will come back shortly."
               : "Take a moment to review this concept, then continue."),
-          bonusFact,
           retryAfterScreens: retry ? retry.screensBefore : null,
           summary,
           detail,

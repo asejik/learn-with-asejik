@@ -42,6 +42,17 @@ test("a wrong answer's verdict and retry note are read with the focused button",
   const next = feedback(page).getByRole("button", { name: "Continue" });
   await expect(next).toBeFocused();
   await expect(next).toHaveAccessibleDescription(/^Not quite right .*come back shortly.*An API is an agreed contract/);
+  // The bonus fact goes with right answers only
+  await expect(feedback(page)).not.toContainText("Bonus Insight");
+  await expect(next).not.toHaveAccessibleDescription(/Bonus Insight/);
+});
+
+test("a right answer shows its bonus fact", async ({ page }) => {
+  await openLesson(page);
+  await answer(page, 0);
+  await answer(page, 1);
+  await answer(page, 2);
+  await expect(feedback(page)).toContainText("Bonus Insight: Because the contract stays the same");
 });
 
 test("each swipe card's verdict is read with the focused Next card button", async ({ page }) => {
