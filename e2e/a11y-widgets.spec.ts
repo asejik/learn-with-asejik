@@ -22,7 +22,7 @@ test("match pairs: picks are pressed, results are announced, focus moves on afte
   await page.getByRole("button", { name: "A customer pays" }).click();
   await page.getByRole("button", { name: "Add the sale to the sales sheet" }).click();
   await expect(page.getByRole("status")).toHaveText(
-    "Matched: A customer pays with Add the sale to the sales sheet. 1 of 3 paired."
+    "Matched: A customer pays with Add the sale to the sales sheet. 1 of 3 matched."
   );
   // The matched buttons are disabled, so focus goes to the next item still to pair
   await expect(page.getByRole("button", { name: "Someone fills in the order form" })).toBeFocused();

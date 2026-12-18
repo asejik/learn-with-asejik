@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { AlertTriangle, Check, CheckCircle2, CircleDashed, HelpCircle } from "lucide-react";
+import WidgetHeader from "./WidgetHeader";
 import { BaseWidgetProps } from "./types";
 import { z } from "zod";
 import { ChoiceWidgetDataSchema } from "@/lib/schema";
@@ -61,14 +62,12 @@ export default function ChoiceWidget({
     <div className="space-y-5">
       {/* Question Header */}
       <div className="space-y-1">
-        <div className="flex items-start gap-2">
-          <HelpCircle className="w-4 h-4 text-brand-600 mt-0.5 shrink-0" />
-          <h2 className="text-base sm:text-lg font-bold text-slate-900 leading-snug">
-            {data.question}
-          </h2>
-        </div>
+        <WidgetHeader icon={HelpCircle} label="Question" />
+        <h2 className="text-base sm:text-lg font-bold text-slate-900 leading-snug">
+          {data.question}
+        </h2>
         {data.isMultiSelect && (
-          <p className="text-sm text-brand-700 font-semibold pl-6">
+          <p className="text-sm text-brand-700 font-semibold">
             Select all options that apply:
           </p>
         )}

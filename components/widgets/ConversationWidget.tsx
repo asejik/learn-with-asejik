@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { AlertTriangle, Bot, CheckCircle2, MessageCircle, Phone, Smartphone } from "lucide-react";
+import WidgetHeader, { WIDGET_LABEL } from "./WidgetHeader";
 import type { ConversationWidgetData } from "@/lib/schema";
 import { BaseWidgetProps, CardFeedbackHandler } from "./types";
 import { shuffled } from "@/lib/shuffle";
@@ -64,10 +65,7 @@ export default function ConversationWidget({
   return (
     <div className="space-y-5">
       <div className="space-y-1">
-        <div className="flex items-center gap-2">
-          <ChannelIcon className="w-4 h-4 text-brand-600" aria-hidden="true" />
-          <span className="text-xs font-bold uppercase tracking-wider text-slate-600">{data.caller}</span>
-        </div>
+        <WidgetHeader icon={ChannelIcon} label={data.caller} />
         <p className="text-sm font-semibold text-slate-700">{data.instruction}</p>
       </div>
 
@@ -111,7 +109,7 @@ export default function ConversationWidget({
               ) : (
                 !isAnswered && (
                   <div className="space-y-2.5" role="group" aria-labelledby={`reply-${t.id}`}>
-                    <p id={`reply-${t.id}`} className="pt-1 text-xs font-bold uppercase tracking-wider text-slate-600">
+                    <p id={`reply-${t.id}`} className={`pt-1 ${WIDGET_LABEL}`}>
                       Choose a reply
                     </p>
                     {replyOrder[i].map((r) => (

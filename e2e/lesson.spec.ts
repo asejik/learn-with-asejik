@@ -383,7 +383,7 @@ test("after a wrong pair, the next pick starts a fresh pair instead of being cle
   await page.getByRole("button", { name: "Someone fills in the order form", exact: true }).click();
   await expect(page.getByText("Not quite a match.")).toBeHidden();
   await page.getByRole("button", { name: "Email the order to Kemi", exact: true }).click();
-  await expect(page.getByText("1 of 3 Paired", { exact: true })).toBeVisible();
+  await expect(page.getByText("1 of 3 matched", { exact: true })).toBeVisible();
 });
 
 test("a conversation gives feedback on every reply, then a result", async ({ page }) => {

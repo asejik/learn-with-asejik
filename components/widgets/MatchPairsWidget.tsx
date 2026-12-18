@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import { Check, Link2, AlertCircle } from "lucide-react";
+import WidgetHeader, { WIDGET_LABEL } from "./WidgetHeader";
 import { BaseWidgetProps } from "./types";
 import { z } from "zod";
 import { MatchPairsWidgetDataSchema } from "@/lib/schema";
@@ -57,7 +58,7 @@ export default function MatchPairsWidget({
       setSelectedLeftId(null);
       setSelectedRightId(null);
       const pair = data.pairs.find((p) => p.id === leftId);
-      setAnnouncement(`Matched: ${pair?.left} with ${pair?.right}. ${updated.length} of ${data.pairs.length} paired.`);
+      setAnnouncement(`Matched: ${pair?.left} with ${pair?.right}. ${updated.length} of ${data.pairs.length} matched.`);
       // The matched buttons are now disabled, so focus would be lost: move it to the next item to pair
       leftButtons.current.get(data.pairs.find((p) => !updated.includes(p.id))?.id ?? "")?.focus();
 
@@ -86,23 +87,12 @@ export default function MatchPairsWidget({
     <div className="space-y-5">
       {/* Header & Instruction */}
       <div className="space-y-1">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <Link2 className="w-4 h-4 text-brand-600" />
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-              Match the pairs
-            </span>
-          </div>
-          <span
-            className={`text-xs font-extrabold px-2.5 py-1 rounded-full transition-colors ${
-              isComplete
-                ? "bg-emerald-100 text-emerald-800"
-                : "bg-slate-100 text-slate-700"
-            }`}
-          >
-            {matchedPairIds.length} of {totalPairs} Paired
-          </span>
-        </div>
+        <WidgetHeader
+          icon={Link2}
+          label="Match the pairs"
+          counter={`${matchedPairIds.length} of ${totalPairs} matched`}
+          counterDone={isComplete}
+        />
         <p className="text-sm font-semibold text-slate-700">
           {data.instruction}
         </p>
@@ -124,7 +114,7 @@ export default function MatchPairsWidget({
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
         {/* Left Column */}
         <div className="space-y-2">
-          <span className="text-xs font-bold uppercase tracking-wider text-slate-600 block px-1">
+          <span className={`${WIDGET_LABEL} block px-1`}>
             1. Pick an item
           </span>
           <div className="space-y-2">
@@ -168,7 +158,7 @@ export default function MatchPairsWidget({
 
         {/* Right Column */}
         <div className="space-y-2">
-          <span className="text-xs font-bold uppercase tracking-wider text-slate-600 block px-1">
+          <span className={`${WIDGET_LABEL} block px-1`}>
             2. Pick its match
           </span>
           <div className="space-y-2">

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Check, Info, Compass, CheckCircle2 } from "lucide-react";
+import WidgetHeader from "./WidgetHeader";
 import { BaseWidgetProps, ExploredHandler } from "./types";
 import { z } from "zod";
 import { DiagramExplorerWidgetDataSchema } from "@/lib/schema";
@@ -59,23 +60,12 @@ export default function DiagramExplorerWidget({
     <div className="space-y-5">
       {/* Header & Instruction */}
       <div className="space-y-1">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <Compass className="w-4 h-4 text-brand-600" />
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-              Interactive Diagram Explorer
-            </span>
-          </div>
-          <span
-            className={`text-xs font-extrabold px-2.5 py-1 rounded-full transition-colors ${
-              allNodesVisited
-                ? "bg-emerald-100 text-emerald-800"
-                : "bg-slate-100 text-slate-700"
-            }`}
-          >
-            {visitedNodeIds.length} of {data.nodes.length} Inspected
-          </span>
-        </div>
+        <WidgetHeader
+          icon={Compass}
+          label="Explore the diagram"
+          counter={`${visitedNodeIds.length} of ${data.nodes.length} seen`}
+          counterDone={allNodesVisited}
+        />
       </div>
 
       {/* SVG Diagram Canvas */}

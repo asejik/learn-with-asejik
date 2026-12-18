@@ -2,6 +2,7 @@
 
 import { useId, useState } from "react";
 import { AlertTriangle, Lock } from "lucide-react";
+import { WIDGET_LABEL } from "./WidgetHeader";
 import { z } from "zod";
 import { ReadingWidgetDataSchema } from "@/lib/schema";
 import { checkEntry, computeResult, convertEntry, formatLength, rangeOf, sampleEntry, type Unit } from "@/lib/measurementCalc";
@@ -39,7 +40,7 @@ export default function MeasurementCalculator({ calculator }: { calculator: Calc
 
   return (
     <section aria-labelledby={`${id}-heading`} className="space-y-4 rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
-      <h2 id={`${id}-heading`} className="text-xs font-bold uppercase tracking-wider text-slate-600">
+      <h2 id={`${id}-heading`} className={WIDGET_LABEL}>
         Your numbers
       </h2>
 
