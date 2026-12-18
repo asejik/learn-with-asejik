@@ -946,3 +946,7 @@ From the template audit (B7 to B11):
 - Diagram: the chosen part says it is selected (aria-pressed); its definition card is a live region, so a new definition is read out.
 - Fill-in: after Check the chosen word is marked like a choice option, green with a tick and "Right pick" or amber with a warning and "Not the answer" (shared labels, lib/choiceMarks.ts).
 Tests: new e2e/a11y-widgets.spec.ts (all failed before), plus the animation heading in e2e/lesson.spec.ts. Not yet tried with a real screen reader.
+
+## 2026-12-18: Placeholder audio field removed
+
+From the template audit (C3): reading screens accepted an `audioClip`, but its Play button only swapped an icon (nothing played) and always said "48 KB". No lesson used it. Removed the card and its fake playing state (components/widgets/ReadingWidget.tsx) and the field (lib/schema.ts), so a lesson that adds one now fails the build. lib/schema.test.ts: the old settings test is replaced by one that rejects an audio clip (failed before). The media rules in AGENTS.md and DESIGN.md stay for the real player, which is still parked ("real audio player before any lesson uses audio").

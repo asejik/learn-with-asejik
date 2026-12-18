@@ -307,11 +307,12 @@ describe("prompt cards on reading screens", () => {
     expect(reading().success).toBe(true);
   });
 
-  it("rejects an audio clip with an unknown setting", () => {
-    const withAudio = (audioClip: Record<string, unknown>) =>
-      ReadingWidgetDataSchema.safeParse({ paragraphs: ["Listen."], audioClip });
-    expect(withAudio({ url: "/audio/a.opus", label: "Hear it" }).success).toBe(true);
-    expect(withAudio({ url: "/audio/a.opus", autoplay: true }).success).toBe(false);
+  it("rejects an audio clip: there is no audio player yet, so a Play button would do nothing", () => {
+    const withAudio = ReadingWidgetDataSchema.safeParse({
+      paragraphs: ["Listen."],
+      audioClip: { url: "/audio/a.opus", label: "Hear it" },
+    });
+    expect(withAudio.success).toBe(false);
   });
 
   it("rejects an empty, overlong or formatted prompt", () => {
