@@ -286,7 +286,7 @@ export function CatalogView({ initialCourses }: CatalogViewProps) {
               <li key={title} className="border-t-[1.5px] border-slate-900 pt-4">
                 <span className={`${LABEL} text-brand-700`}>{String(i + 1).padStart(2, "0")}</span>
                 <h3 className="font-display text-[22px] sm:text-2xl text-slate-900 mt-2 mb-2">{title}</h3>
-                <p className="text-[15px] sm:text-base leading-relaxed text-slate-700">{text}</p>
+                <p className="text-base leading-relaxed text-slate-700">{text}</p>
               </li>
             ))}
           </ol>

@@ -126,7 +126,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
     <div className="min-h-screen bg-slate-50 flex flex-col justify-between py-8 px-4 sm:px-6">
       <main id="main-content" tabIndex={-1} className="outline-none max-w-xl w-full mx-auto space-y-6 text-center">
         {/* Celebration Header */}
-        <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto shadow-sm">
+        <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
           <CheckCircle2 className="w-8 h-8" />
         </div>
 
@@ -150,7 +150,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
 
         {/* Key terms from this lesson */}
         {lesson.keyTerms.length > 0 && (
-          <div className="p-4 bg-white rounded-2xl border border-slate-200 text-left space-y-2.5 shadow-2xs">
+          <div className="p-4 bg-white rounded-2xl border border-slate-200 text-left space-y-2.5">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-600">
               Key terms
             </span>
@@ -189,7 +189,7 @@ export function LessonCompletionView({ course, lesson, nextLesson, storageFailed
 
         {/* Feedback form (owner's Google form). Opens in this tab, never a new one;
             the lesson is finished and saved, and Back returns here. */}
-        <div className="p-4 bg-white rounded-2xl border border-slate-200 text-center space-y-3 shadow-2xs">
+        <div className="p-4 bg-white rounded-2xl border border-slate-200 text-center space-y-3">
           <h2 className="text-base font-bold text-slate-900">How was this lesson?</h2>
           <p className="text-sm text-slate-600 leading-relaxed max-w-md mx-auto">
             Tell Asejik what worked and what did not, in about 3 minutes. The form is anonymous and is for learners aged

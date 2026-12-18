@@ -50,7 +50,7 @@ function Bullets({ items, icon }: { items: string[]; icon: ReactNode }) {
   return (
     <ul className="space-y-2.5">
       {items.map((item) => (
-        <li key={item} className="flex gap-3 text-[15px] sm:text-base leading-relaxed text-slate-700">
+        <li key={item} className="flex gap-3 text-base leading-relaxed text-slate-700">
           <span className="mt-1 shrink-0 text-brand-600" aria-hidden="true">
             {icon}
           </span>
@@ -87,14 +87,14 @@ function PrimaryButton({
 export function CourseOverview({ course }: { course: Course }) {
   return (
     <>
-      <p className="text-[15px] sm:text-base leading-relaxed text-slate-700">{course.overview.about}</p>
+      <p className="text-base leading-relaxed text-slate-700">{course.overview.about}</p>
       <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5 space-y-3">
         <h2 className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-slate-600">
           What you will learn
         </h2>
         <Bullets items={course.overview.youWillLearn} icon={<Target className="w-4 h-4" />} />
       </div>
-      <p className="flex gap-3 rounded-2xl bg-brand-50 border border-brand-100 p-4 text-[15px] sm:text-base leading-relaxed text-slate-700">
+      <p className="flex gap-3 rounded-2xl bg-brand-50 border border-brand-100 p-4 text-base leading-relaxed text-slate-700">
         <Compass className="w-4 h-4 mt-1 shrink-0 text-brand-600" aria-hidden="true" />
         <span>
           You learn by doing here. Read a little, then try it. A wrong answer is fine: it shows you something new,
@@ -153,7 +153,7 @@ export function LessonIntroCard({
             {lesson.title}
           </h1>
         )}
-        <p className="text-[15px] sm:text-base leading-relaxed text-slate-700">{lesson.intro}</p>
+        <p className="text-base leading-relaxed text-slate-700">{lesson.intro}</p>
       </section>
 
       {notice}
@@ -260,7 +260,7 @@ export function CourseFinishCard({ course, related, finished, onContinue, onOpen
           <h2 className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-slate-600">
             Next steps
           </h2>
-          <p className="flex gap-3 text-[15px] sm:text-base leading-relaxed text-slate-700">
+          <p className="flex gap-3 text-base leading-relaxed text-slate-700">
             <Compass className="w-4 h-4 mt-1 shrink-0 text-brand-600" aria-hidden="true" />
             <span>{course.finish.nextSteps}</span>
           </p>
