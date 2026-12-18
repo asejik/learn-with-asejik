@@ -19,6 +19,8 @@ const STORAGE_KEY_PROGRESS = "asejik_course_progress_v1";
 
 export interface FeedbackState {
   status: "correct" | "incorrect" | "info" | null;
+  /** The blue panel's title, set by the screen that was explored */
+  infoHeading?: string;
   explanation?: string;
   bonusFact?: string;
   /** Screens before the queued retry (0 = next); null when none is queued */
@@ -257,9 +259,9 @@ export function usePlayerMachine(courseSlug: string, lesson: Lesson, totalLesson
 
   // Exploration finished (no right or wrong): blue Info feedback
   const showInfo = useCallback(
-    ({ explanation, bonusFact }: { explanation: string; bonusFact?: string }) => {
+    ({ heading, explanation, bonusFact }: { heading: string; explanation: string; bonusFact?: string }) => {
       setIsGated(false);
-      setFeedbackState({ status: "info", explanation, bonusFact, retryAfterScreens: null });
+      setFeedbackState({ status: "info", infoHeading: heading, explanation, bonusFact, retryAfterScreens: null });
     },
     []
   );

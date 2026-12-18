@@ -24,7 +24,8 @@ export interface BaseWidgetProps<T> {
 }
 
 /** For widgets with nothing to get right or wrong (e.g. exploring a diagram) */
-export type ExploredHandler = (result: { explanation: string; bonusFact?: string }) => void;
+/** heading: the blue panel's title for this kind of screen, e.g. "All parts explored" */
+export type ExploredHandler = (result: { heading: string; explanation: string; bonusFact?: string }) => void;
 
 /**
  * For widgets with several steps on one screen (a card deck): shows feedback

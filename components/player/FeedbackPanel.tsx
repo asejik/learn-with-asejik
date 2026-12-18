@@ -7,6 +7,8 @@ import type { PracticeSummary } from "../widgets/types";
 
 interface FeedbackPanelProps {
   status: "correct" | "incorrect" | "info" | null;
+  /** Title of the blue panel, from the screen that was explored */
+  infoHeading?: string;
   explanation?: string;
   bonusFact?: string;
   /** Screens before the queued retry (0 = next); null or absent when none */
@@ -25,6 +27,7 @@ interface FeedbackPanelProps {
 
 export function FeedbackPanel({
   status,
+  infoHeading,
   explanation,
   bonusFact,
   retryAfterScreens = null,
@@ -101,7 +104,7 @@ export function FeedbackPanel({
                   <Info className="w-4 h-4" />
                 </div>
                 <h3 className="text-sm font-extrabold text-sky-900">
-                  All parts explored
+                  {infoHeading}
                 </h3>
               </>
             )}
