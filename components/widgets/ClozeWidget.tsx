@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { AlertTriangle, CheckCircle2, HelpCircle } from "lucide-react";
+import WidgetHeader, { WIDGET_LABEL } from "./WidgetHeader";
 import { choiceMarkLabel } from "@/lib/choiceMarks";
 import { BaseWidgetProps } from "./types";
 import { z } from "zod";
@@ -36,8 +37,8 @@ export default function ClozeWidget({
   return (
     <div className="space-y-5">
       {/* Prompt Instruction */}
-      <div className="flex items-start gap-2">
-        <HelpCircle className="w-4 h-4 text-brand-600 mt-0.5 shrink-0" />
+      <div className="space-y-1">
+        <WidgetHeader icon={HelpCircle} label="Fill the gap" />
         <p className="text-sm font-semibold text-slate-700">
           {data.prompt}
         </p>
@@ -75,7 +76,7 @@ export default function ClozeWidget({
 
       {/* Tapable Word Option Bank (min-h-tap >= 44px) */}
       <div className="space-y-2 pt-1">
-        <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
+        <span className={WIDGET_LABEL}>
           Select the missing term:
         </span>
         <div className="grid grid-cols-2 gap-2.5">

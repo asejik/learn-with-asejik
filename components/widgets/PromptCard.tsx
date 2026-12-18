@@ -2,6 +2,7 @@
 
 import { useId, useRef, useState } from "react";
 import { AlertTriangle, CheckCircle2, Copy } from "lucide-react";
+import { WIDGET_LABEL } from "./WidgetHeader";
 import { copyText } from "@/lib/copyText";
 
 type Status = "idle" | "copied" | "blocked";
@@ -28,7 +29,7 @@ export default function PromptCard({ text }: { text: string }) {
 
   return (
     <section aria-labelledby={headingId} className="space-y-3">
-      <h2 id={headingId} className="text-xs font-bold uppercase tracking-wider text-slate-600">
+      <h2 id={headingId} className={WIDGET_LABEL}>
         Prompt to try
       </h2>
       <p

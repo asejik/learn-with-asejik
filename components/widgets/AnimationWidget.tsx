@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Clapperboard, Download, Pause, Play, RotateCcw } from "lucide-react";
+import WidgetHeader from "./WidgetHeader";
 import type { AnimationItem } from "lottie-web";
 import type { AnimationWidgetData } from "@/lib/schema";
 import { LOTTIE_PLAYER_KB, loadLottiePlayer, readingSeconds } from "@/lib/animation";
@@ -147,10 +148,7 @@ export default function AnimationWidget({
   return (
     <div className="space-y-4">
       <div className="space-y-1">
-        <div className="flex items-center gap-2">
-          <Clapperboard className="w-4 h-4 text-brand-600" aria-hidden="true" />
-          <span className="text-xs font-bold uppercase tracking-wider text-slate-600">Watch how it happens</span>
-        </div>
+        <WidgetHeader icon={Clapperboard} label="Watch how it happens" />
         <p className="text-sm font-semibold text-slate-700">{data.instruction}</p>
       </div>
 

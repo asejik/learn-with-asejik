@@ -2,6 +2,7 @@
 
 import React, { useState, useRef } from "react";
 import { Check, X, Layers, HelpCircle, CheckCircle2, AlertTriangle } from "lucide-react";
+import WidgetHeader, { WIDGET_LABEL } from "./WidgetHeader";
 import { BaseWidgetProps, CardFeedbackHandler } from "./types";
 import { z } from "zod";
 import { SwipeDeckWidgetDataSchema } from "@/lib/schema";
@@ -121,17 +122,11 @@ export default function SwipeDeckWidget({
     <div className="space-y-5 select-none">
       {/* Header & Instruction */}
       <div className="space-y-1">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <Layers className="w-4 h-4 text-brand-600" />
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-              Swipe through
-            </span>
-          </div>
-          <span className="text-xs font-extrabold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">
-            Card {Math.min(currentCardIndex + 1, totalCards)} of {totalCards}
-          </span>
-        </div>
+        <WidgetHeader
+          icon={Layers}
+          label="Swipe through"
+          counter={`Card ${Math.min(currentCardIndex + 1, totalCards)} of ${totalCards}`}
+        />
         <p className="text-sm font-semibold text-slate-700">
           {data.instruction}
         </p>
@@ -212,8 +207,8 @@ export default function SwipeDeckWidget({
             {/* Statement Text */}
             <div className="space-y-2 mt-2">
               <div className="flex items-center gap-1.5 text-slate-600">
-                <HelpCircle className="w-3.5 h-3.5" />
-                <span className="text-xs font-bold uppercase tracking-wider">
+                <HelpCircle className="w-3.5 h-3.5" aria-hidden="true" />
+                <span className={WIDGET_LABEL}>
                   Statement
                 </span>
               </div>
