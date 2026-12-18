@@ -904,3 +904,7 @@ docs/course-drafts/basic-bodice-block-outline.md: the owner's eight-lesson plan 
 ## 2026-12-18: Basic Bodice Block, tailor's copy
 
 docs/course-drafts/basic-bodice-block-tailor-review.md: the same outline in plain words for the tailor, with no software terms. It has PLEASE FILL IN boxes for every drafting number, each lesson's steps and answers to check, the drawing line styles, what happens after the check, and four questions. The owner's outline stays the working copy; both get the tailor's answers when outline v2 is written.
+
+## 2026-12-18: Pictures in answer options
+
+Choice options can carry a small drawing (`svg`) shown full width above the option's words, for questions where the answers are shapes (first use: the Basic Bodice Block armhole questions). lib/schema.ts: an option picture passes the same safety, label-fit and spacing checks as every lesson drawing, has no words in it (too small to read at about 275px on a phone), and a question gives every option a picture or none. components/widgets/ChoiceWidget.tsx: the picture box is at most 320px wide (full width on a phone, not a giant picture on desktop) and hidden from screen readers, so each option is still named by its words; shuffle and answer marks are unchanged. Tests: 4 schema cases, and components/widgets/ChoiceWidget.test.ts renders the screen to check where the picture goes. docs/COURSE_CHECKLIST.md has the writing rule. No live course uses it yet; the browser test comes with the bodice course's Chapter 2.
