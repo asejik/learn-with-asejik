@@ -26,9 +26,34 @@ test("feedback moves focus to its Continue button", async ({ page }) => {
   await answer(page, 0);
   await answer(page, 1);
   await answer(page, 2);
-  await expect(feedback(page).getByRole("button", { name: "Continue" })).toBeFocused();
+  const next = feedback(page).getByRole("button", { name: "Continue" });
+  await expect(next).toBeFocused();
+  // Screen readers read the focused button's description, so it carries the verdict and why
+  await expect(next).toHaveAccessibleDescription(/^Spot on! Correct answer\. .*An API is an agreed contract/);
   await page.keyboard.press("Enter");
   await expect(page.getByRole("heading", { level: 1, name: TITLES[3] })).toBeFocused();
+});
+
+test("a wrong answer's verdict and retry note are read with the focused button", async ({ page }) => {
+  await openLesson(page);
+  await answer(page, 0);
+  await answer(page, 1);
+  await answer(page, 2, false);
+  const next = feedback(page).getByRole("button", { name: "Continue" });
+  await expect(next).toBeFocused();
+  await expect(next).toHaveAccessibleDescription(/^Not quite right .*come back shortly.*An API is an agreed contract/);
+});
+
+test("each swipe card's verdict is read with the focused Next card button", async ({ page }) => {
+  await openLesson(page);
+  for (let i = 0; i < 5; i++) {
+    await answer(page, i);
+    if (i > 1) await feedback(page).getByRole("button", { name: "Continue" }).click();
+  }
+  await page.getByRole("button", { name: "True / Yes" }).click();
+  const next = feedback(page).getByRole("button", { name: "Next card" });
+  await expect(next).toBeFocused();
+  await expect(next).toHaveAccessibleDescription(/^Spot on! Correct answer\. The API acts as a guard/);
 });
 
 test("a drawer keeps focus inside and returns it on close", async ({ page }) => {

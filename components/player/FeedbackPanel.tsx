@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useId, useRef } from "react";
 import { CheckCircle2, AlertTriangle, Info, ArrowRight, RotateCcw } from "lucide-react";
 import { retryLabel as describeRetry } from "./lessonProgress";
 import type { PracticeSummary } from "../widgets/types";
@@ -35,12 +35,14 @@ export function FeedbackPanel({
   detail,
   revealAnswer = false,
 }: FeedbackPanelProps) {
-  // Move focus to Continue when feedback opens, so Enter moves on; the
-  // explanation is still read out through the live region. A score at the end
+  // Move focus to Continue when feedback opens, so Enter moves on. The button is
+  // described by the feedback text, so screen readers read the verdict and why with
+  // it (a live region added with its text, then interrupted by focus, often isn't read). A score at the end
   // of a multi-step screen counts as opening again. The button may already have
   // focus from the last step, and focusing it again does not scroll, so scroll too.
   const continueRef = useRef<HTMLButtonElement>(null);
   const hasSummary = Boolean(summary);
+  const textId = useId();
   useEffect(() => {
     if (!status) return;
     continueRef.current?.focus();
@@ -64,10 +66,10 @@ export function FeedbackPanel({
           : "bg-sky-50 border-sky-500 text-sky-950"
       }`}
       role="region"
-      aria-live="polite"
       aria-label="Answer Feedback"
     >
       <div className="max-w-4xl mx-auto space-y-3">
+        <div id={textId} className="space-y-3">
         {/* Status Header with Icon */}
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-2">
@@ -154,6 +156,7 @@ export function FeedbackPanel({
             <span>{bonusFact}</span>
           </div>
         )}
+        </div>
 
         {/* Continue Action Button */}
         <div className="pt-2">
@@ -161,6 +164,7 @@ export function FeedbackPanel({
             ref={continueRef}
             type="button"
             onClick={onContinue}
+            aria-describedby={textId}
             className={`w-full min-h-tap px-4 py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2 transition border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm ${
               isCorrect
                 ? "bg-emerald-700 hover:bg-emerald-800 text-white"
