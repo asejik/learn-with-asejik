@@ -53,7 +53,7 @@ export default function AnimationWidget({
   const finish = useCallback(() => {
     if (finished.current) return;
     finished.current = true;
-    onExplored({ explanation: data.explanation, bonusFact: data.bonusFact });
+    onExplored({ heading: "All steps seen", explanation: data.explanation, bonusFact: data.bonusFact });
   }, [onExplored, data.explanation, data.bonusFact]);
 
   // Shows moment i as a still: its last frame, when its action is complete

@@ -936,3 +936,13 @@ From the template audit (B6): the feedback panel was a live region added at the 
 ## 2026-12-18: Bonus fact only after a right answer
 
 From the template audit (B4): choice, fill-in, chat and match screens showed the bonus fact after a wrong answer too, against the rule in AGENTS.md and docs/COURSE_CHECKLIST.md (swipe cards already followed it). Wrong answers, including when looking back at an earlier screen, now show only the verdict, retry note and explanation (components/player/usePlayerMachine.ts). Right answers and the blue explored panel are unchanged. e2e/focus.spec.ts: a wrong answer shows no bonus fact (failed before), a right answer still does. A learner who misses a question twice never sees its bonus fact, so any older bonus fact that carries needed text belongs in the explanation (audit E5, on the list).
+
+## 2026-12-18: Screen-reader gaps on match, chat, diagram, fill-in and explored screens
+
+From the template audit (B7 to B11):
+- Match pairs: picks say they are selected (aria-pressed); a hidden status line, always on the page, announces "Matched: X with Y. 1 of 3 paired." or "Not a match. Try another pair."; after a match, focus moves to the next item to pair instead of being lost on the now-disabled button; matched items say "matched".
+- Chat replies: the icon labels say "Best reply" / "Not the best reply" instead of the scam-course words "Safe reply" / "Risky reply".
+- Blue panel: each explored screen sets its heading (diagram "All parts explored", scene "Scene finished", animation "All steps seen"). The heading is required in ExploredHandler, so a new screen type cannot leave it out.
+- Diagram: the chosen part says it is selected (aria-pressed); its definition card is a live region, so a new definition is read out.
+- Fill-in: after Check the chosen word is marked like a choice option, green with a tick and "Right pick" or amber with a warning and "Not the answer" (shared labels, lib/choiceMarks.ts).
+Tests: new e2e/a11y-widgets.spec.ts (all failed before), plus the animation heading in e2e/lesson.spec.ts. Not yet tried with a real screen reader.

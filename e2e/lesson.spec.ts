@@ -383,7 +383,7 @@ test("after a wrong pair, the next pick starts a fresh pair instead of being cle
   await page.getByRole("button", { name: "Someone fills in the order form", exact: true }).click();
   await expect(page.getByText("Not quite a match.")).toBeHidden();
   await page.getByRole("button", { name: "Email the order to Kemi", exact: true }).click();
-  await expect(page.getByText("1 of 3 Paired")).toBeVisible();
+  await expect(page.getByText("1 of 3 Paired", { exact: true })).toBeVisible();
 });
 
 test("a conversation gives feedback on every reply, then a result", async ({ page }) => {
@@ -508,6 +508,7 @@ test("an animation can be read to the end without downloading the player", async
   for (let i = 0; i < 4; i++) await page.getByRole("button", { name: "Next moment" }).click();
   await expect(momentCaption(page)).toContainText("5 of 5.");
   await expect(feedback(page)).toContainText("refusing help from strangers");
+  await expect(feedback(page)).toContainText("All steps seen");
   // The download stays on offer, and nothing was downloaded
   await expect(page.getByRole("button", { name: /^Play animation \(\d+ KB\)$/ })).toBeVisible();
   expect(scripts).toHaveLength(0);

@@ -22,7 +22,7 @@ export default function SceneWidget({
   useEffect(() => {
     if (index === last && !finished.current) {
       finished.current = true;
-      onExplored({ explanation: data.explanation, bonusFact: data.bonusFact });
+      onExplored({ heading: "Scene finished", explanation: data.explanation, bonusFact: data.bonusFact });
     }
   }, [index, last, onExplored, data.explanation, data.bonusFact]);
 

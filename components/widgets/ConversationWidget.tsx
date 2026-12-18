@@ -92,9 +92,9 @@ export default function ConversationWidget({
                   }`}
                 >
                   {picked.isBest ? (
-                    <CheckCircle2 className="mt-0.5 w-4 h-4 shrink-0" aria-label="Safe reply" />
+                    <CheckCircle2 className="mt-0.5 w-4 h-4 shrink-0" aria-label="Best reply" />
                   ) : (
-                    <AlertTriangle className="mt-0.5 w-4 h-4 shrink-0" aria-label="Risky reply" />
+                    <AlertTriangle className="mt-0.5 w-4 h-4 shrink-0" aria-label="Not the best reply" />
                   )}
                   <span>{picked.text}</span>
                 </div>

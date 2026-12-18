@@ -279,6 +279,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
       {/* 3. Feedback Panel (Bottom-Sheet Mobile / Right Desktop) */}
       <FeedbackPanel
         status={machine.feedbackState.status}
+        infoHeading={machine.feedbackState.infoHeading}
         explanation={machine.feedbackState.explanation}
         bonusFact={machine.feedbackState.bonusFact}
         retryAfterScreens={machine.feedbackState.retryAfterScreens}

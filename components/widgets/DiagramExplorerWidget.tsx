@@ -45,14 +45,14 @@ export default function DiagramExplorerWidget({
 
       // The final unexplored step completes the screen
       if (data.nodes.every((n) => updated.includes(n.id))) {
-        onExplored({ explanation: data.completionMessage, bonusFact: data.completionBonusFact });
+        onExplored({ heading: "All parts explored", explanation: data.completionMessage, bonusFact: data.completionBonusFact });
       }
     }
   };
 
   const handleCompleteManual = () => {
     if (!allNodesVisited || isAnswered) return;
-    onExplored({ explanation: data.completionMessage, bonusFact: data.completionBonusFact });
+    onExplored({ heading: "All parts explored", explanation: data.completionMessage, bonusFact: data.completionBonusFact });
   };
 
   return (
@@ -105,6 +105,7 @@ export default function DiagramExplorerWidget({
                 key={node.id}
                 type="button"
                 onClick={() => handleSelectNode(node.id)}
+                aria-pressed={isActive}
                 className={`min-h-tap p-3 rounded-xl border-2 text-sm font-bold transition flex items-center justify-between gap-2 active:scale-98 text-left ${
                   isActive
                     ? "bg-brand-400 text-slate-900 border-slate-900 shadow-pop-sm"
@@ -131,7 +132,7 @@ export default function DiagramExplorerWidget({
 
       {/* Node Inspector Detail Card */}
       {activeNode && (
-        <div className="p-4 sm:p-5 bg-sky-50 rounded-2xl border border-sky-200 space-y-2.5 animate-fadeIn">
+        <div aria-live="polite" className="p-4 sm:p-5 bg-sky-50 rounded-2xl border border-sky-200 space-y-2.5 animate-fadeIn">
           <div className="flex items-center gap-2">
             <Info className="w-4 h-4 text-sky-700" aria-hidden="true" />
             <h3 className="text-sm font-bold text-slate-900">

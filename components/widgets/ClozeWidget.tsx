@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
-import { CheckCircle2, HelpCircle } from "lucide-react";
+import { AlertTriangle, CheckCircle2, HelpCircle } from "lucide-react";
+import { choiceMarkLabel } from "@/lib/choiceMarks";
 import { BaseWidgetProps } from "./types";
 import { z } from "zod";
 import { ClozeWidgetDataSchema } from "@/lib/schema";
@@ -18,12 +19,12 @@ export default function ClozeWidget({
   const [selectedWord, setSelectedWord] = useState<string | null>(null);
   // A new order each time the question is shown, so the answer is not always first
   const [options] = useState(() => shuffled(data.options));
+  const isRight = (word: string) => word.trim().toLowerCase() === data.correctAnswer.trim().toLowerCase();
 
   const handleSubmit = () => {
     if (!selectedWord || isAnswered) return;
 
-    const isCorrect =
-      selectedWord.trim().toLowerCase() === data.correctAnswer.trim().toLowerCase();
+    const isCorrect = isRight(selectedWord);
 
     onSubmitAnswer({
       isCorrect,
@@ -80,19 +81,39 @@ export default function ClozeWidget({
         <div className="grid grid-cols-2 gap-2.5">
           {options.map((opt) => {
             const isSelected = selectedWord === opt;
+            // After Check, the chosen word is marked right or wrong (icon and words, as on choice screens)
+            const mark = isAnswered && isSelected ? (isRight(opt) ? "right-pick" : "wrong-pick") : null;
             return (
               <button
                 key={opt}
                 type="button"
                 disabled={isAnswered}
                 onClick={() => setSelectedWord(opt)}
-                className={`min-h-tap p-3 rounded-xl border-2 text-sm font-bold transition flex items-center justify-center text-center select-none active:scale-98 ${
-                  isSelected
+                className={`min-h-tap p-3 rounded-xl border-2 text-sm font-bold transition flex flex-col items-center justify-center gap-1 text-center select-none active:scale-98 ${
+                  mark === "right-pick"
+                    ? "bg-emerald-50 text-slate-900 border-emerald-600 shadow-pop-sm"
+                    : mark === "wrong-pick"
+                    ? "bg-amber-50 text-slate-900 border-amber-600 shadow-pop-sm"
+                    : isSelected
                     ? "bg-brand-400 text-slate-900 border-slate-900 shadow-pop-sm"
                     : "bg-white text-slate-800 border-slate-900 shadow-pop-sm hover:bg-brand-50"
-                } ${isAnswered ? "opacity-60 cursor-not-allowed" : "cursor-pointer"}`}
+                } ${isAnswered ? `cursor-not-allowed ${mark ? "" : "opacity-60"}` : "cursor-pointer"}`}
               >
-                {opt}
+                <span>{opt}</span>
+                {mark && (
+                  <span
+                    className={`flex items-center gap-1.5 text-xs font-bold ${
+                      mark === "wrong-pick" ? "text-amber-800" : "text-emerald-800"
+                    }`}
+                  >
+                    {mark === "right-pick" ? (
+                      <CheckCircle2 aria-hidden="true" className="w-4 h-4 shrink-0" />
+                    ) : (
+                      <AlertTriangle aria-hidden="true" className="w-4 h-4 shrink-0" />
+                    )}
+                    <span>{choiceMarkLabel(mark, false)}</span>
+                  </span>
+                )}
               </button>
             );
           })}
