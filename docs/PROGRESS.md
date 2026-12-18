@@ -950,3 +950,7 @@ Tests: new e2e/a11y-widgets.spec.ts (all failed before), plus the animation head
 ## 2026-12-18: Placeholder audio field removed
 
 From the template audit (C3): reading screens accepted an `audioClip`, but its Play button only swapped an icon (nothing played) and always said "48 KB". No lesson used it. Removed the card and its fake playing state (components/widgets/ReadingWidget.tsx) and the field (lib/schema.ts), so a lesson that adds one now fails the build. lib/schema.test.ts: the old settings test is replaced by one that rejects an audio clip (failed before). The media rules in AGENTS.md and DESIGN.md stay for the real player, which is still parked ("real audio player before any lesson uses audio").
+
+## 2026-12-18: One list of question and teaching screen types (refactor, no behaviour change)
+
+From the template audit (C4), owner approved: the player's "Practice" label listed the teaching types (so a new type counted as a question) while the "no more than two questions in a row" test listed the question types (so a new type counted as teaching). Both now read lib/screenKinds.ts, which gives every screen type a kind; a type missing from it is a compile error (checked by removing one entry: TS2741). Adding a screen type now also means choosing its kind there. lib/screenKinds.test.ts pins today's split (questions: fill-in, choice, swipe, match, chat). Same labels and checks as before: unit and browser tests pass unchanged, and "Practice" shows on a fill-in screen and not on a reading screen at 375px and 1280px.

@@ -1,22 +1,16 @@
 import { describe, it, expect } from "vitest";
 import { checkLessonSize, getAllLessonParams, getLesson, LESSON_SIZE_LIMIT_BYTES } from "./content";
 import type { Lesson } from "./schema";
+import { isQuestionScreen } from "./screenKinds";
 
 // Course checklist: no more than two question screens in a row without some
-// teaching. Reading, diagram, scene and animation screens count as teaching.
-const QUESTION_TYPES = new Set<Lesson["screens"][number]["widgetType"]>([
-  "cloze",
-  "choice",
-  "swipeDeck",
-  "matchPairs",
-  "conversation",
-]);
+// teaching. Which types are questions: lib/screenKinds.ts.
 
 function longestQuestionRun(screens: Lesson["screens"]): number {
   let run = 0;
   let longest = 0;
   for (const screen of screens) {
-    run = QUESTION_TYPES.has(screen.widgetType) ? run + 1 : 0;
+    run = isQuestionScreen(screen.widgetType) ? run + 1 : 0;
     longest = Math.max(longest, run);
   }
   return longest;
