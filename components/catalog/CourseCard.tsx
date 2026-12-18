@@ -45,7 +45,7 @@ export function CourseCard({ course, label, progressPercent = 0, started = false
         </h3>
 
         {/* 140-char summary */}
-        <p className="text-[15px] sm:text-base text-slate-700 leading-relaxed max-w-xl">{course.summary}</p>
+        <p className="text-base text-slate-700 leading-relaxed max-w-xl">{course.summary}</p>
 
         <ul className="flex flex-wrap gap-x-3 gap-y-1 pt-0.5" aria-label="Topics">
           {course.canonicalTags.map((tag) => (
@@ -88,7 +88,7 @@ export function CourseCard({ course, label, progressPercent = 0, started = false
 
         <Link
           href={destinationHref}
-          className={`w-full min-h-tap px-5 py-2.5 rounded-xl font-semibold text-[15px] flex items-center justify-center gap-2 transition ${
+          className={`w-full min-h-tap px-5 py-2.5 rounded-xl font-semibold text-base flex items-center justify-center gap-2 transition ${
             isCompleted
               ? "border-2 border-slate-900 bg-white text-slate-900 shadow-pop-sm hover:bg-brand-50"
               : "bg-brand-400 text-slate-900 hover:bg-brand-300 border-2 border-slate-900 shadow-pop active:translate-x-0.5 active:translate-y-0.5 active:shadow-pop-sm"

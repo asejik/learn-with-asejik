@@ -108,11 +108,11 @@ export default function DiagramExplorerWidget({
                 {isVisited ? (
                   <Check
                     className={`w-3.5 h-3.5 shrink-0 stroke-[3] ${
-                      isActive ? "text-white" : "text-brand-600"
+                      isActive ? "text-slate-900" : "text-brand-600"
                     }`}
                   />
                 ) : (
-                  <span className="w-2 h-2 rounded-full bg-amber-400 shrink-0 animate-ping" />
+                  <span className="w-2 h-2 rounded-full bg-amber-400 shrink-0" aria-hidden="true" />
                 )}
               </button>
             );

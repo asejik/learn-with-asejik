@@ -51,7 +51,7 @@ export default function ReadingWidget({
       {/* Optional Inline SVG Illustration */}
       {data.svgIllustration && (
         <div
-          className="p-3 bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-2xs"
+          className="p-3 bg-white rounded-2xl border border-slate-200 overflow-hidden"
           dangerouslySetInnerHTML={{
             __html: data.svgIllustration,
           }}

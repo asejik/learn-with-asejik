@@ -141,7 +141,7 @@ export default function SwipeDeckWidget({
               idx < currentCardIndex
                 ? "bg-brand-600"
                 : idx === currentCardIndex
-                ? "bg-brand-300 animate-pulse"
+                ? "bg-brand-300"
                 : "bg-slate-200"
             }`}
           />
@@ -164,7 +164,7 @@ export default function SwipeDeckWidget({
                 }deg)`,
                 zIndex: 10 - depth,
               }}
-              className={`absolute inset-x-0 top-0 bottom-5 rounded-2xl border-2 border-slate-300 shadow-sm origin-bottom transition-transform duration-200 motion-reduce:transition-none ${
+              className={`absolute inset-x-0 top-0 bottom-5 rounded-2xl border-2 border-slate-300 origin-bottom transition-transform duration-200 motion-reduce:transition-none ${
                 depth === 1 ? "bg-slate-50" : "bg-slate-100"
               }`}
             />
