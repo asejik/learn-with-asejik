@@ -100,7 +100,15 @@ export default function ChoiceWidget({
                   : "bg-white border-slate-900 text-slate-800 shadow-pop-sm hover:bg-brand-50"
               } ${isAnswered ? `cursor-not-allowed ${mark ? "" : "opacity-60"}` : "cursor-pointer"}`}
             >
-              <span className="flex-1 space-y-1.5">
+              <span className="flex-1 min-w-0 space-y-1.5">
+                {/* Hidden from screen readers: the option's words name it. Build-checked as safe markup (lib/svgSafety.ts) */}
+                {opt.svg && (
+                  <span
+                    aria-hidden="true"
+                    className="block max-w-xs p-2 bg-white rounded-xl border border-slate-200 [&>svg]:block [&>svg]:w-full [&>svg]:h-auto"
+                    dangerouslySetInnerHTML={{ __html: opt.svg }}
+                  />
+                )}
                 <span className="block leading-relaxed">{opt.text}</span>
                 {mark && (
                   <span

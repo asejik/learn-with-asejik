@@ -321,3 +321,41 @@ describe("prompt cards on reading screens", () => {
     expect(reading("Explain `this` simply.").success).toBe(false);
   });
 });
+
+describe("pictures in answer options", () => {
+  // A small curve drawing with no words in it, as an option picture must be
+  const curve = (d: string) =>
+    `<svg viewBox='0 0 200 120' xmlns='http://www.w3.org/2000/svg'><path d='${d}' fill='none' stroke='#1b1612' stroke-width='2.5'/></svg>`;
+  const question = (options: { id: string; text: string; svg?: string }[]) =>
+    ChoiceWidgetDataSchema.safeParse({
+      question: "Which back armhole is right?",
+      options,
+      correctOptionIds: ["a"],
+      explanation: "A gentle curve that flattens near the back line lets the arm move.",
+    });
+  const a = { id: "a", text: "A gentle curve that flattens near the back line", svg: curve("M40 10 C 60 80 120 110 180 110") };
+  const b = { id: "b", text: "A deep scoop at the underarm", svg: curve("M40 10 C 40 110 150 60 180 110") };
+
+  it("accepts a picture on every option, and on none", () => {
+    expect(question([a, b]).success).toBe(true);
+    expect(question([{ id: "a", text: a.text }, { id: "b", text: b.text }]).success).toBe(true);
+  });
+
+  it("rejects words inside an option picture, which would be too small to read", () => {
+    const withWords = { ...b, svg: b.svg.replace("</svg>", "<text x='20' y='60' font-size='14'>UP</text></svg>") };
+    expect(issueMessages(question([a, withWords])).join(" ")).toContain(
+      "An option picture must have no words in it"
+    );
+  });
+
+  it("rejects unsafe markup in an option picture", () => {
+    const unsafe = { ...b, svg: b.svg.replace("</svg>", "<script>alert(1)</script></svg>") };
+    expect(issueMessages(question([a, unsafe])).join(" ")).toContain("<script> is not allowed");
+  });
+
+  it("rejects pictures on only some options, which would give the answer away", () => {
+    expect(issueMessages(question([a, { id: "b", text: b.text }])).join(" ")).toContain(
+      "Give every option a picture, or none"
+    );
+  });
+});

@@ -171,6 +171,10 @@ export const ChoiceWidgetDataSchema = z.strictObject({
       z.strictObject({
         id: z.string().min(1),
         text: z.string().min(1).max(LONG_ANSWER, `An option must be ${LONG_ANSWER} characters or fewer`),
+        // Shown above the words, about 275px wide on a phone: too small for readable text, so none is allowed
+        svg: LessonSvgSchema.refine((svg) => !/<\s*text[\s>]/i.test(svg), {
+          message: "An option picture must have no words in it: say it in the option's text instead",
+        }).optional(),
       })
     )
     .min(2)
@@ -197,6 +201,11 @@ export const ChoiceWidgetDataSchema = z.strictObject({
       path: ["correctOptionIds"],
       message: "a single-select question needs exactly one correct option",
     });
+  }
+  // One picture alone would mark that option out and make the list uneven
+  const withPicture = d.options.filter((o) => o.svg).length;
+  if (withPicture > 0 && withPicture < d.options.length) {
+    ctx.addIssue({ code: "custom", path: ["options"], message: "Give every option a picture, or none" });
   }
 });
 
