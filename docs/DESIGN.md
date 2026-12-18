@@ -150,6 +150,21 @@ A prompt for the learner to try in a chatbot (reading screens, `prompt` field; c
 ### 5.3 Measurement calculator
 Measurements in, drafting numbers out (reading screens, `calculator` field; components/widgets/MeasurementCalculator.tsx, sums in lib/measurementCalc.ts). A white box (`border border-slate-200 rounded-2xl`) with the uppercase label "Your numbers". Under it, a two-button unit switch (cm / inches; `border-2 border-slate-900 rounded-xl`, the chosen one ink-filled with `aria-pressed`) and the secondary "Use [sample]'s measurements" button. Each measurement is a labelled text box (`rounded-xl`, 16px text so phones do not zoom, at least 44px) with its sensible range in the label; one column on phones, two from `sm`. A problem shows under its box in `amber-800` with an `AlertTriangle` icon, and the box border turns `amber-600`; an empty box only asks for a number once the learner leaves it. Results sit on a read surface (`bg-surface-read rounded-2xl`), label left and value right in bold, rounded to 0.5 cm or ¼ inch; "Enter the numbers above" until every measurement a result uses is in. A `Lock` line closes the box: "Your numbers stay on this page. They are not saved or sent."
 
+### 5.4 Pattern drawings (fashion courses)
+One legend for every drafting drawing (pattern blocks, darts, fittings), so a line always means the same thing. Drawings sit on a white card; every line a learner must read is at least 3:1 on white (WCAG 1.4.11). Colour is never the only signal: the two dashed lines differ in dash pattern and width, and the cross and the fill are always named in a label or caption.
+
+| Line or mark | SVG | Contrast on white | Meaning |
+| :--- | :--- | :--- | :--- |
+| Ink line | `stroke='#16140F' stroke-width='2.5'` (`slate-900`) | 18.4:1 | Final pattern line, or cutting line |
+| Grey short dashes | `stroke='#8A8172' stroke-width='1.5' stroke-dasharray='4 4'` (`slate-400`) | 3.84:1 | Construction line (CB, CF, bust, waist, hip) |
+| Blue line | `stroke='#0284c7' stroke-width='2.5'` (`sky-600`) | 4.10:1 | The line added in this step |
+| Red long dashes | `stroke='#e11d48' stroke-width='2' stroke-dasharray='10 5'` (`rose-600`) | 4.70:1 | Slash line, or a crease at a fitting |
+| Red cross | two crossed strokes, `stroke='#e11d48' stroke-width='3'`, about 12 units across | 4.70:1 | A common mistake, named in the caption |
+| Ink dot | `circle r='3' fill='#16140F'` | 18.4:1 | A point (NP, SP, UP), with its label |
+| Light amber fill | `fill='#fef3c7'` (`amber-100`) inside the lines that bound it | fill only; its lines carry the contrast | The part that changes (a dart wedge being closed, or ease), always labelled |
+
+Labels are ink (`#16140F`), font-size 16 or more on a drawing about 380 wide: inside a reading card on a 375px phone the drawing is about 317px wide, so 16 shows at about 13px (14 would show at 11.7px, under the 12px floor), at most 4 or 5 per drawing, using the short forms the lesson has already spelled out. Every drawing has `role='img'` and an `aria-label`. A draft with several steps is split over 3 to 5 scene pictures, one new blue line per picture. The build checks text size, edge space and label fit (lib/textSize.test.ts, lib/schema.ts).
+
 ---
 
 ## 6. Motion Philosophy & Durations
