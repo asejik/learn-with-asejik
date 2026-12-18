@@ -249,18 +249,18 @@ export default function SwipeDeckWidget({
               <button
                 type="button"
                 onClick={() => handleAnswer(false)}
-                className="min-h-tap px-4 py-3.5 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 active:scale-98 text-amber-900 font-extrabold text-sm flex items-center justify-center gap-2 transition cursor-pointer shadow-2xs"
+                className="min-h-tap px-4 py-3.5 rounded-xl border-2 border-slate-900 bg-white hover:bg-brand-50 text-slate-900 font-extrabold text-sm flex items-center justify-center gap-2 transition cursor-pointer shadow-pop-sm active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
               >
-                <X className="w-4 h-4 stroke-[3]" />
+                <X aria-hidden="true" className="w-4 h-4 stroke-[3]" />
                 <span>False / No</span>
               </button>
 
               <button
                 type="button"
                 onClick={() => handleAnswer(true)}
-                className="min-h-tap px-4 py-3.5 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-emerald-100 active:scale-98 text-emerald-900 font-extrabold text-sm flex items-center justify-center gap-2 transition cursor-pointer shadow-2xs"
+                className="min-h-tap px-4 py-3.5 rounded-xl border-2 border-slate-900 bg-white hover:bg-brand-50 text-slate-900 font-extrabold text-sm flex items-center justify-center gap-2 transition cursor-pointer shadow-pop-sm active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
               >
-                <Check className="w-4 h-4 stroke-[3]" />
+                <Check aria-hidden="true" className="w-4 h-4 stroke-[3]" />
                 <span>True / Yes</span>
               </button>
             </div>

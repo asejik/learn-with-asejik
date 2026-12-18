@@ -954,3 +954,7 @@ From the template audit (C3): reading screens accepted an `audioClip`, but its P
 ## 2026-12-18: One list of question and teaching screen types (refactor, no behaviour change)
 
 From the template audit (C4), owner approved: the player's "Practice" label listed the teaching types (so a new type counted as a question) while the "no more than two questions in a row" test listed the question types (so a new type counted as teaching). Both now read lib/screenKinds.ts, which gives every screen type a kind; a type missing from it is a compile error (checked by removing one entry: TS2741). Adding a screen type now also means choosing its kind there. lib/screenKinds.test.ts pins today's split (questions: fill-in, choice, swipe, match, chat). Same labels and checks as before: unit and browser tests pass unchanged, and "Practice" shows on a fill-in screen and not on a reading screen at 375px and 1280px.
+
+## 2026-12-18: Answer tiles and buttons look the same on every screen
+
+From the template audit (D), with DESIGN.md section 5 (tap tiles: rounded-xl, white, 2px ink border, small offset shadow): choice options and chat replies are rounded-xl (were rounded-2xl); match items on the left are rounded-xl (were pills, which stretched when text wrapped); match items on the right are tap tiles (were dashed, grey and shadowless, so they looked disabled); the swipe True and False buttons are plain tap tiles with their icons (were green and amber before anyone answered, the right and wrong colours). Checked at 375px and 1280px, before and after.
