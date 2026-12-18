@@ -21,14 +21,15 @@ describe("text size minimums", () => {
   });
 
   it("diagram text is at least 12px on a 375px phone", () => {
-    // A phone screen of 375px minus the 16px padding on each side leaves 343px for the diagram.
+    // Drawing widths measured at 375px (2026-12-18): reading card 317px, diagram 319px,
+    // scene and animation 327px. The narrowest one sets the rule for every drawing.
     for (const file of files("content/courses", ".json")) {
       const svgs = fs.readFileSync(file, "utf-8").match(/<svg[^"]*/g) ?? [];
       for (const svg of svgs) {
         const width = Number(svg.match(/viewBox='[\d.]+ [\d.]+ ([\d.]+)/)?.[1]);
         expect(width, `${file}: viewBox`).toBeGreaterThan(0);
         for (const size of svg.match(/font-size='[\d.]+'/g) ?? []) {
-          expect((Number(size.slice(11, -1)) * 343) / width, `${file}: font-size ${size}`).toBeGreaterThanOrEqual(12);
+          expect((Number(size.slice(11, -1)) * 317) / width, `${file}: font-size ${size}`).toBeGreaterThanOrEqual(12);
         }
       }
     }
