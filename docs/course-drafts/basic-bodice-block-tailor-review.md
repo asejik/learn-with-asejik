@@ -279,9 +279,10 @@ Every drawing in every fashion course uses the same kinds of line:
 | Solid black line | The final pattern line, or the cutting line |
 | Thin grey dashed line | A construction line (CB, CF, bust line, waist line) |
 | Solid blue line | The new line added in this step |
-| Red dashed line | A slash line, or a crease at a fitting |
+| Red line with long dashes | A slash line, or a crease at a fitting |
 | Red cross | A common mistake |
-| Light yellow or light green fill | A dart being closed, or ease |
+| Black dot | A point, such as the neck point (NP) or shoulder point (SP) |
+| Light yellow fill | A dart being closed, or ease |
 
 **Please check:** does anything here clash with the way tailors usually mark a pattern?
 

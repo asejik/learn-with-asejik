@@ -194,18 +194,19 @@ Every abbreviation (CB, CF, NP, SP, UP, WR) is spelled out on a teaching screen 
 
 ## Drawings
 
-One legend for every fashion course, added to docs/DESIGN.md as tokens before the first drawing:
+One legend for every fashion course; docs/DESIGN.md section 5.4 is the source of truth (exact SVG values there). The grey, the fill and the ink were changed from the first draft so every line reaches 3:1 on white and uses design tokens.
 
 | Line or fill | Meaning |
 |---|---|
-| Solid ink `#1b1612`, width 2.5 | Final pattern outline or cutting line |
-| Dashed grey `#94a3b8`, width 1.5 | Construction line (CB, CF, bust line, waist line) |
+| Solid ink `#16140F`, width 2.5 | Final pattern outline or cutting line |
+| Grey `#8A8172` short dashes, width 1.5 | Construction line (CB, CF, bust line, waist line, hip line) |
 | Solid blue `#0284c7`, width 2.5 | The line added in this step |
-| Dashed red `#b91c1c`, width 2 | Slash line or fitting crease |
-| Red cross mark `#b91c1c` | A common mistake (a different mark from the slash line, so one style never has two meanings) |
-| Light amber `#fef3c7` or green `#dcfce7` fill | Dart wedge being closed, or ease |
+| Red `#e11d48` long dashes, width 2 | Slash line or fitting crease |
+| Red cross mark `#e11d48` | A common mistake (a different mark from the slash line, so one style never has two meanings) |
+| Ink dot | A point (NP, SP, UP) |
+| Light amber `#fef3c7` fill | Dart wedge being closed, or ease (always labelled) |
 
-Every drawing: `role="img"` with an `aria-label`; text 12px or larger on a 375px phone (font-size 14 or more on a 380-wide drawing); at most 4 or 5 labels; build checks for edge space and label fit; multi-step drafts split over 3 to 5 scene pictures.
+Every drawing: `role="img"` with an `aria-label`; text 12px or larger on a 375px phone (font-size 16 or more on a 380-wide drawing, which is about 317px wide inside a reading card); at most 4 or 5 labels; build checks for edge space and label fit; multi-step drafts split over 3 to 5 scene pictures.
 
 ## Delivery: how we get every item
 
