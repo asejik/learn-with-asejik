@@ -12,6 +12,7 @@ import { CourseFinishCard, LessonIntroCard, LessonRecapCard, type RelatedCourse 
 import { StorageWarning } from "./StorageWarning";
 import { usePlayerMachine } from "./usePlayerMachine";
 import { courseLessons, nextLesson } from "@/lib/courseProgress";
+import { isQuestionScreen } from "@/lib/screenKinds";
 import { Info, RotateCcw } from "lucide-react";
 
 // Modular widgets live in components/widgets/ and are found through the registry
@@ -177,7 +178,7 @@ export function PlayerShell({ course, lesson, privacyNotice, relatedCourse }: Pl
   const isLastScreen = !machine.isReviewing && machine.currentIndex === machine.totalScreens - 1;
   const isAnswered = machine.feedbackState.status !== null;
   // Screens with nothing to get wrong are not labelled "Practice"
-  const isQuestion = !["reading", "diagramExplorer", "scene", "animation"].includes(screen.widgetType);
+  const isQuestion = isQuestionScreen(screen.widgetType);
   // The registry pairs each type with its own data; TypeScript cannot follow that pairing through a lookup
   const Widget = WIDGETS[screen.widgetType] as ComponentType<WidgetProps<Screen["widgetData"]>>;
 
