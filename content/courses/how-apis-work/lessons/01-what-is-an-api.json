@@ -4,10 +4,9 @@
   "chapterId": "ch1",
   "keyTerms": [
     "API",
-    "Client and Server",
-    "Request and Response",
-    "JSON",
-    "Status Codes"
+    "Server",
+    "Request",
+    "JSON"
   ],
   "intro": "Meet the digital waiter: see how an API carries your request to a server and brings back exactly the data you asked for, with no code needed.",
   "recap": [
@@ -154,7 +153,7 @@
       },
       "glossary": [],
       "widgetData": {
-        "instruction": "Tap every step to inspect its role before continuing:",
+        "instruction": "This drawing shows the three steps of one request. Tap each step:",
         "diagramSvg": "<svg role='img' aria-label='The request-response cycle: 1, the request; 2, the server processes it; 3, the response.' viewBox='0 0 380 120' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><g data-node='node-request'><circle cx='58' cy='60' r='50' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='58' y='52' font-size='15' text-anchor='middle' fill='#0369a1'>1.</text><text x='58' y='74' font-size='16' text-anchor='middle' fill='#0369a1' font-weight='bold'>Request</text></g><line class='flow' x1='111' y1='60' x2='128' y2='60' stroke='#64748b' stroke-width='2' stroke-dasharray='4'/><polygon points='128,55 136,60 128,65' fill='#64748b'/><g data-node='node-server'><circle cx='190' cy='60' r='50' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='52' font-size='15' text-anchor='middle' fill='#92400e'>2.</text><text x='190' y='74' font-size='16' text-anchor='middle' fill='#92400e' font-weight='bold'>Server</text></g><line class='flow' x1='243' y1='60' x2='260' y2='60' stroke='#64748b' stroke-width='2' stroke-dasharray='4'/><polygon points='260,55 268,60 260,65' fill='#64748b'/><g data-node='node-response'><circle cx='322' cy='60' r='50' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='322' y='52' font-size='15' text-anchor='middle' fill='#166534'>3.</text><text x='322' y='74' font-size='16' text-anchor='middle' fill='#166534' font-weight='bold'>Response</text></g></svg>",
         "nodes": [
           {
@@ -188,12 +187,12 @@
       "title": "API Myths vs. Realities",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false to test your intuition about how APIs behave. Think about the waiter: a go-between that checks, carries and returns, without giving away the kitchen.",
+        "explain": "Think about the waiter: a go-between that checks, carries and returns, without giving away the kitchen.",
         "tryThis": "For each card, picture the restaurant story. Which part of the story does the card describe?"
       },
       "glossary": [],
       "widgetData": {
-        "instruction": "Evaluate each card as True or False:",
+        "instruction": "Is each statement true or false?",
         "cards": [
           {
             "id": "c1",

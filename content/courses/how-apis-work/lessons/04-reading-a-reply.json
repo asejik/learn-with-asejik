@@ -3,10 +3,8 @@
   "title": "Reading a Reply",
   "chapterId": "ch2",
   "keyTerms": [
-    "Status Code Families",
-    "429 Too Many Requests",
-    "503 Service Unavailable",
-    "JSON Names and Values"
+    "Status code",
+    "JSON"
   ],
   "intro": "Learn to read a reply: what the first digit of a status code tells you, which side should act, and how to find the facts inside a JSON answer.",
   "recap": [
@@ -65,7 +63,7 @@
       },
       "glossary": [],
       "widgetData": {
-        "instruction": "Dayo sends Kemi the codes from her shop. Pick the best reply each time.",
+        "instruction": "These messages are made up. Dayo sends Kemi the codes from her shop. Tap your reply.",
         "caller": "Dayo",
         "channel": "message",
         "turns": [
@@ -156,6 +154,12 @@
                 "text": "The service is down, so try again later.",
                 "isBest": false,
                 "feedback": "A service that is down gives 503. 400 means the request itself was wrong, so trying again unchanged will fail again."
+              },
+              {
+                "id": "r3",
+                "text": "Your shop sent too many requests too quickly.",
+                "isBest": false,
+                "feedback": "Too many requests gives 429 Too Many Requests, not 400. 400 means the request itself was badly formed, so fix the size and send it again."
               }
             ]
           }

@@ -3,10 +3,11 @@
   "title": "Connect Apps Without Code",
   "chapterId": "ch3",
   "keyTerms": [
-    "Trigger and Action",
+    "Trigger",
+    "Action",
     "Webhook",
-    "No-Code Tools",
-    "Developer Page"
+    "No-code tool",
+    "Developer page"
   ],
   "intro": "Describe a job as \"when this happens, do that\", see how webhooks let a service call your app, and connect two services with a no-code tool.",
   "recap": [
@@ -77,7 +78,12 @@
         "explain": "A no-code tool does the API work for you: it receives the trigger and sends a request for each action.",
         "tryThis": "Search the list of apps a no-code tool supports for two services you already use."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "No-code tool",
+          "definition": "An app that connects services through their APIs using menus, so you do not write code."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "No-code tools such as Zapier and Make connect services through their APIs. You choose the trigger and the actions from menus, sign in to each service, and the tool sends the requests for you.",
@@ -125,7 +131,12 @@
         "explain": "A developer page is the API's contract written down: what you may ask for, what you must send, and what you will get back.",
         "tryThis": "Open the developer page of a service you use and find whether it has a test mode."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Developer page",
+          "definition": "A service's guide for people who connect to its API: what it offers, how to get keys, limits and prices. Often called the docs."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Every service with an API has a developer page, often called its docs. You do not need to read it all. Look for four things:\n- **What it offers:** the endpoints, such as payments or refunds.\n- **Keys:** how to get a key, and whether there is a test mode.\n- **Limits:** how many requests you may send, the rate limit.\n- **Prices:** what is free and what costs money.",
