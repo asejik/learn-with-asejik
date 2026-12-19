@@ -144,7 +144,8 @@ All five are plain text, under 600 characters, with straight quotes and [bracket
 | Kalyuga et al. 2003 and [Kalyuga 2007](https://www.doi.org/10.1007/S10648-007-9054-3) (expertise reversal) | Worked examples help beginners most; less as skill grows | Checked (credit here, not to Bjork) |
 | [Bjork and Bjork 2011](https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf) | Desirable difficulties: harder practice now, better memory later | Checked (2026-12-19) |
 | [Kornell, Hays and Bjork 2009](https://doi.org/10.1037/a0015729), JEP: Learning, Memory, and Cognition | A failed recall attempt followed straight away by the answer still helps memory (word pairs and trivia) | Checked (2026-12-19) |
-| [Chi et al. 1994](https://doi.org/10.1207/s15516709cog1803_3), Cognitive Science | Explaining to yourself why each step works improves understanding | Checked (2026-12-19) |
+| [Chi et al. 1994](https://doi.org/10.1207/s15516709cog1803_3), Cognitive Science | 24 US eighth graders reading a text about the heart: those prompted to explain each line understood it better than those who read it twice | Checked (2026-12-19); say "small" |
+| [Bisra et al. 2018](https://doi.org/10.1007/s10648-018-9434-x), Educational Psychology Review | A meta-analysis of many studies found self-explanation helps learning | Checked |
 | [Cepeda et al. 2006](https://pubmed.ncbi.nlm.nih.gov/16719566/) | Spacing beats cramming across many studies | Checked (2026-12-19) |
 | [Rohrer and Taylor 2007](https://doi.org/10.1007/S11251-007-9015-8) | Mixing problem types helps maths practice | Checked (2026-12-19) |
 | [Rasch and Born 2013](https://pmc.ncbi.nlm.nih.gov/articles/3768102), Physiological Reviews | Sleep after learning helps keep new memories | Checked (2026-12-19) |

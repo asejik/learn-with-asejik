@@ -27,7 +27,7 @@
       "widgetData": {
         "paragraphs": [
           "Amaka is in SS3 in Enugu. The night before a biology test, she asks a chatbot to summarise her notes on the heart. The summary is clear and tidy, so she reads it twice. Every line feels familiar.",
-          "In the exam hall, a question asks her to name the four chambers of the heart. She remembers that the summary looked easy, but the words will not come.",
+          "In the test, a question asks her to name the four chambers of the heart. She remembers that the summary looked easy, but the words will not come.",
           "Amaka is not lazy. She studied in a way that feels like learning but does not last. This course shows the difference, and how to use AI on the right side of it.",
           "The questions after each short reading are part of the method: they are practice, not a test."
         ]
@@ -149,7 +149,7 @@
       },
       "glossary": [],
       "widgetData": {
-        "question": "Amaka read a clear AI summary of the heart twice and felt ready, but blanked in the exam. What is the most likely reason?",
+        "question": "Amaka read a clear AI summary of the heart twice and felt ready, but blanked in the test. What is the most likely reason?",
         "isMultiSelect": false,
         "options": [
           {
@@ -172,7 +172,7 @@
         "correctOptionIds": [
           "o1"
         ],
-        "explanation": "Reading the summary twice made it feel familiar, but she never practised recall, which is what the exam asked of her. The learning-style idea is tempting, but the research found no good evidence for it, and a third reading would only add more familiarity.",
+        "explanation": "Reading the summary twice made it feel familiar, but she never practised recall, which is what the test asked of her. The learning-style idea is tempting, but the research found no good evidence for it, and a third reading would only add more familiarity.",
         "bonusFact": "Students who only reread often feel more confident than students who test themselves, even when they remember less."
       }
     },

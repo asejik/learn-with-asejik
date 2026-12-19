@@ -166,7 +166,7 @@
         "options": [
           {
             "id": "o1",
-            "text": "Two hours on days 1, 3 and 5: recall the last session first, then mixed questions on both topics."
+            "text": "Two hours on days 1, 3 and 5, with mixed questions on both topics and a recall check at the start of days 3 and 5."
           },
           {
             "id": "o2",
