@@ -14,7 +14,7 @@
     "A small first payout can be bait.",
     "Guaranteed high returns are a warning sign, and numbers on a screen are not money.",
     "Check that an investment company is registered, using the regulator's own website.",
-    "Do this today: tell one person how paid-task scams work."
+    "Try this today: tell one person how paid-task scams work."
   ],
   "screens": [
     {
@@ -67,6 +67,12 @@
                 "text": "Refuse and stop. Real work does not ask me to pay",
                 "isBest": true,
                 "feedback": "A real job pays you. When a job asks you to pay before you can earn, that is the sign to leave."
+              },
+              {
+                "id": "c",
+                "text": "Deposit a smaller amount to test it",
+                "isBest": false,
+                "feedback": "A small deposit is how the trap grows: they may pay it back with a little extra to win your trust, then ask for more. Real work never asks you to pay."
               }
             ]
           },
@@ -85,6 +91,12 @@
                 "text": "Pay now, so I do not miss out",
                 "isBest": false,
                 "feedback": "The rush and the other people's earnings are there to make you pay. Money sent now is very unlikely to come back."
+              },
+              {
+                "id": "c",
+                "text": "Ask the group whether they really got paid",
+                "isBest": false,
+                "feedback": "People in the group may be part of the scam, or were paid small amounts so others would trust it. Their word proves nothing. Block the account and keep the messages."
               }
             ]
           }
@@ -131,7 +143,7 @@
       "title": "How the Money Moves",
       "widgetType": "diagramExplorer",
       "aiTutor": {
-        "explain": "Tap each step. Notice where the money for early members really comes from.",
+        "explain": "Notice where the money for early members really comes from.",
         "tryThis": "Next time someone shows you a screenshot of their earnings, ask yourself where that money came from."
       },
       "glossary": [],
@@ -241,7 +253,7 @@
       "title": "True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Ask yourself what each payment or proof really shows."
+        "explain": "Ask yourself what each payment or proof really shows."
       },
       "glossary": [],
       "widgetData": {

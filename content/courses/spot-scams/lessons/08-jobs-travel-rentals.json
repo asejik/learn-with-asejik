@@ -14,7 +14,7 @@
     "A job that asks you to pay before you start is a warning sign.",
     "No agent can honestly guarantee a visa.",
     "See a home and confirm who may let it before paying.",
-    "Do this today: write down how you would verify your next offer."
+    "Try this today: write down how you would verify your next offer."
   ],
   "screens": [
     {
@@ -96,6 +96,12 @@
                 "text": "Say I will confirm with the company directly",
                 "isBest": true,
                 "feedback": "Contacting the company through details you found yourself lets you check whether the job really exists."
+              },
+              {
+                "id": "c",
+                "text": "Ask the recruiter for a photo of the company licence",
+                "isBest": false,
+                "feedback": "Documents and photos are easy to fake, and the recruiter chooses what to send. Check with the company through details you found yourself."
               }
             ]
           },
@@ -114,6 +120,12 @@
                 "text": "Send the passport but not the money",
                 "isBest": false,
                 "feedback": "Your passport details can be misused for fraud too, so do not send them to someone you have not verified."
+              },
+              {
+                "id": "c",
+                "text": "Pay half now and the rest when the visa arrives",
+                "isBest": false,
+                "feedback": "Any payment to someone you have not verified can be lost, and splitting it only delays the next demand. Being told not to check is a reason to stop."
               }
             ]
           }
@@ -201,7 +213,7 @@
       "title": "Genuine or Fake?",
       "widgetType": "diagramExplorer",
       "aiTutor": {
-        "explain": "Tap each one to compare. A genuine offer is happy for you to check; a fake one tries to stop you."
+        "explain": "A genuine offer is happy for you to check; a fake one tries to stop you."
       },
       "glossary": [],
       "widgetData": {
@@ -241,7 +253,7 @@
       "title": "Real Opportunity?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Ask yourself whether you are being asked to pay before you can check."
+        "explain": "Ask yourself whether you are being asked to pay before you can check."
       },
       "glossary": [],
       "widgetData": {

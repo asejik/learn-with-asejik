@@ -6,7 +6,6 @@
     "Credit alert",
     "Overpayment scam",
     "Escrow",
-    "Card swapping",
     "Reversal"
   ],
   "intro": "Whether you are selling, buying or paying at a counter, learn to confirm the money, the seller and the card yourself.",
@@ -15,7 +14,7 @@
     "Refuse the rush to refund money you have not confirmed.",
     "Paying first to a stranger carries the risk. Meet, inspect or use a protected payment.",
     "Keep sight of your card, cover your PIN and check the card you get back.",
-    "Do this today: check that the card in your wallet carries your own name or number."
+    "Try this today: check that the card in your wallet carries your own name or number."
   ],
   "screens": [
     {
@@ -93,6 +92,12 @@
                 "text": "Check my own bank app first",
                 "isBest": true,
                 "feedback": "Your own bank app is the one place that shows whether real money has arrived in your account."
+              },
+              {
+                "id": "c",
+                "text": "Ask the buyer for a clearer screenshot",
+                "isBest": false,
+                "feedback": "A clearer screenshot can be edited just as easily. Only your own bank app shows whether the money arrived."
               }
             ]
           },
@@ -111,6 +116,12 @@
                 "text": "Send the refund quickly to be honest",
                 "isBest": false,
                 "feedback": "If the extra payment never arrived, you would be sending your own money to the buyer."
+              },
+              {
+                "id": "c",
+                "text": "Send back half of the extra amount",
+                "isBest": false,
+                "feedback": "If the extra money never arrived, anything you send is your own money. Check your account first."
               }
             ]
           }
@@ -226,7 +237,7 @@
       "title": "At the POS or ATM",
       "widgetType": "diagramExplorer",
       "aiTutor": {
-        "explain": "Tap each habit. Together they protect the two things a card thief needs: your PIN and your real card."
+        "explain": "Together these habits protect the two things a card thief needs: your PIN and your real card."
       },
       "glossary": [],
       "widgetData": {
@@ -266,7 +277,7 @@
       "title": "Paying Safely: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Ask yourself what really shows that the money is in your account."
+        "explain": "Ask yourself what really shows that the money is in your account."
       },
       "glossary": [],
       "widgetData": {
@@ -317,7 +328,7 @@
       "title": "Match the Situation",
       "widgetType": "matchPairs",
       "aiTutor": {
-        "review": "Match each situation to the safest move. Each one checks for yourself instead of trusting what you are shown."
+        "review": "Each one checks for yourself instead of trusting what you are shown."
       },
       "glossary": [],
       "widgetData": {

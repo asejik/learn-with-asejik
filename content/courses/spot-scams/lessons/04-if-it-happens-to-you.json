@@ -14,7 +14,7 @@
     "Call your bank immediately, on a number you found yourself.",
     "Keep evidence, secure your accounts and report.",
     "Anyone asking a fee to recover your money is likely a second scammer.",
-    "Do this today: write your bank's number and these steps somewhere you can find without your phone."
+    "Try this today: write your bank's number and these steps somewhere you can find without your phone."
   ],
   "screens": [
     {
@@ -58,7 +58,7 @@
       "title": "Four Steps in Order",
       "widgetType": "diagramExplorer",
       "aiTutor": {
-        "explain": "Tap the steps from left to right. Notice why each one comes before the next."
+        "explain": "Notice why each step comes before the next."
       },
       "glossary": [],
       "widgetData": {
@@ -228,6 +228,12 @@
                 "text": "Pay, since it is less than I lost",
                 "isBest": false,
                 "feedback": "Paying the fee would add a second loss to the first one, and the money would very likely not come back."
+              },
+              {
+                "id": "c",
+                "text": "Ask them to get the money back first, then pay",
+                "isBest": false,
+                "feedback": "This person cannot get your money back, and \"pay after\" usually turns into a new fee. Do not deal with them, and report the message."
               }
             ]
           },
@@ -246,6 +252,12 @@
                 "text": "Contact the police myself through their official site",
                 "isBest": true,
                 "feedback": "When you contact the police through their official website yourself, nobody can pretend to be them."
+              },
+              {
+                "id": "c",
+                "text": "Send only the last four digits of my card",
+                "isBest": false,
+                "feedback": "Even part of your card details helps a scammer, and real police do not ask for them in a chat. Contact the police yourself."
               }
             ]
           }
@@ -259,7 +271,7 @@
       "title": "Your Next Moves: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Ask yourself what helps you or your friend act quickly."
+        "explain": "Ask yourself what helps you or your friend act quickly."
       },
       "glossary": [],
       "widgetData": {
@@ -310,7 +322,7 @@
       "title": "Match the Action to Its Reason",
       "widgetType": "matchPairs",
       "aiTutor": {
-        "review": "Match each action to its reason. Each reason shows what the action protects."
+        "review": "Each reason shows what the action protects."
       },
       "glossary": [],
       "widgetData": {
