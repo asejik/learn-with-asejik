@@ -3,6 +3,12 @@
 import { BookOpen, Lightbulb, CheckCircle2, AlertTriangle } from "lucide-react";
 import { SlideOverDrawer } from "./SlideOverDrawer";
 
+const MAIN_NOTE = {
+  recap: { Icon: BookOpen, title: "Concept Recap" },
+  explain: { Icon: Lightbulb, title: "Coach Explanation" },
+  review: { Icon: CheckCircle2, title: "Milestone Review" },
+};
+
 interface AITutorDrawerProps {
   isOpen: boolean;
   onClose: () => void;
@@ -31,6 +37,8 @@ export function AITutorDrawer({
   const hasRecap = Boolean(aiTutor?.recap);
   const hasExplain = Boolean(aiTutor?.explain);
   const hasReview = Boolean(aiTutor?.review);
+  const { Icon: MainIcon, title: mainTitle } = MAIN_NOTE[activeContext];
+  const mainText = aiTutor?.[activeContext];
 
   return (
     <SlideOverDrawer
@@ -60,40 +68,14 @@ export function AITutorDrawer({
         Lesson: {lessonTitle}
       </div>
 
-      {/* Active Mode Highlight Card */}
-      {activeContext === "recap" && hasRecap && (
-        <div className="p-4 bg-blue-50 rounded-2xl border border-blue-200/80 space-y-2">
-          <div className="flex items-center gap-1.5 text-blue-900 font-bold text-xs uppercase tracking-wide">
-            <BookOpen className="w-4 h-4 text-blue-600" />
-            <span>Concept Recap</span>
+      {/* The screen's main note: one blue "explain" card, whichever kind it is (DESIGN.md 5.1) */}
+      {mainText && (
+        <div className="p-4 bg-sky-50 rounded-2xl border border-sky-200 space-y-2">
+          <div className="flex items-center gap-1.5 text-slate-900 font-bold text-xs uppercase tracking-wide">
+            <MainIcon className="w-4 h-4 text-sky-700" aria-hidden="true" />
+            <span>{mainTitle}</span>
           </div>
-          <p className="text-sm text-blue-950 leading-relaxed">
-            {aiTutor?.recap}
-          </p>
-        </div>
-      )}
-
-      {activeContext === "explain" && hasExplain && (
-        <div className="p-4 bg-amber-50 rounded-2xl border border-amber-200/80 space-y-2">
-          <div className="flex items-center gap-1.5 text-amber-900 font-bold text-xs uppercase tracking-wide">
-            <Lightbulb className="w-4 h-4 text-amber-600" />
-            <span>Coach Explanation</span>
-          </div>
-          <p className="text-sm text-amber-950 leading-relaxed">
-            {aiTutor?.explain}
-          </p>
-        </div>
-      )}
-
-      {activeContext === "review" && hasReview && (
-        <div className="p-4 bg-emerald-50 rounded-2xl border border-emerald-200/80 space-y-2">
-          <div className="flex items-center gap-1.5 text-emerald-900 font-bold text-xs uppercase tracking-wide">
-            <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-            <span>Milestone Review</span>
-          </div>
-          <p className="text-sm text-emerald-950 leading-relaxed">
-            {aiTutor?.review}
-          </p>
+          <p className="text-sm text-slate-800 leading-relaxed">{mainText}</p>
         </div>
       )}
 
