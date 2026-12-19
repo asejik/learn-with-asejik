@@ -3,10 +3,10 @@
   "title": "Keys and Permissions",
   "chapterId": "ch3",
   "keyTerms": [
-    "API Key",
-    "Test Key and Live Key",
-    "App Permissions",
-    "Rate Limit"
+    "API key",
+    "Test mode",
+    "Permission",
+    "Rate limit"
   ],
   "intro": "Treat API keys like passwords, know what to do if one leaks, read permission screens before you tap Allow, and see why services limit requests.",
   "recap": [
@@ -70,7 +70,12 @@
         "explain": "A permission is access you lend to an app. Lend only what the app needs for its job.",
         "tryThis": "Open the list of apps connected to your Google account and look for one you have forgotten."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Permission",
+          "definition": "Access you give an app to part of your phone or account, such as your location or contacts. You can take it back."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Your phone has its own kind of permission. When you sign in with Google, or when an app asks for your location or contacts, a screen lists what the app wants. Each item is like lending the app a key to part of your account or phone.",

@@ -4,9 +4,10 @@
   "chapterId": "ch2",
   "keyTerms": [
     "Endpoint",
-    "Method (GET, POST, PATCH, DELETE)",
-    "Headers",
-    "Body"
+    "Method",
+    "Header",
+    "Body",
+    "Token"
   ],
   "intro": "Look inside a real request, part by part: where it goes, what action it asks for, who is asking and what it carries. No code to write, only to read.",
   "recap": [
@@ -67,7 +68,20 @@
         "explain": "Headers say who is asking and how the content is written. The body is the content itself.",
         "watchOut": "The login token in the header is a secret. Anyone who copies it can order as if they were that customer. A shop's own secret keys, such as its payment key, never go inside an app on customers' phones, because anything in an app can be copied out of it. They stay on the shop's server."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Header",
+          "definition": "A short note that travels with a request, such as who is asking or what format the content is in."
+        },
+        {
+          "term": "Body",
+          "definition": "The content a request carries, such as the details of a new order. A GET request usually has none."
+        },
+        {
+          "term": "Token",
+          "definition": "A secret code an app gets when you log in. It travels with each request to show who you are."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "**Headers** are short notes that travel with the request. The most important one says who is asking. In Dayo's app it carries the customer's login token: a secret code the app gets when the customer logs in, which tells Kemi's shop which customer is ordering. Other headers say what format the content is in, such as JSON.",
@@ -80,12 +94,12 @@
       "title": "Inside Dayo's Request",
       "widgetType": "diagramExplorer",
       "aiTutor": {
-        "explain": "Tap the method, the address, the header and the body. Each part answers one question: what action, where, who is asking, and what is being sent.",
+        "explain": "Each part answers one question: what action, where, who is asking, and what is being sent.",
         "tryThis": "Before you tap the body, guess what it will contain for a new order."
       },
       "glossary": [],
       "widgetData": {
-        "instruction": "Tap each part of Dayo's request before continuing:",
+        "instruction": "This is one request from Dayo's app. Tap each part:",
         "diagramSvg": "<svg role='img' aria-label='Dayo’s request: the method POST, the address kemishoes.example/orders, a hidden login token, and a body asking for black shoes in size 41.' viewBox='0 0 380 220' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='10' y='10' width='360' height='200' rx='12' fill='#ffffff' stroke='#94a3b8' stroke-width='2'/><g data-node='node-method'><rect x='26' y='26' width='76' height='40' rx='8' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='64' y='51' font-size='16' text-anchor='middle' fill='#0369a1' font-weight='bold'>POST</text></g><g data-node='node-address'><rect x='114' y='26' width='240' height='40' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='234' y='51' font-size='15' text-anchor='middle' fill='#334155'>kemishoes.example/orders</text></g><g data-node='node-header'><rect x='26' y='78' width='328' height='40' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='103' font-size='15' text-anchor='middle' fill='#92400e'>Login token: ••••••••</text></g><g data-node='node-body'><rect x='26' y='130' width='328' height='64' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='44' y='156' font-size='15' text-anchor='start' fill='#166534'>{ \"item\": \"Black shoes\",</text><text x='56' y='180' font-size='15' text-anchor='start' fill='#166534'>\"size\": 41 }</text></g></svg>",
         "nodes": [
           {
@@ -126,7 +140,7 @@
       "title": "Match the Method",
       "widgetType": "matchPairs",
       "aiTutor": {
-        "review": "Match each shop action to the method that does it. Ask yourself: does the action read, create, change or remove something?"
+        "review": "Ask yourself: does the action read, create, change or remove something?"
       },
       "glossary": [],
       "widgetData": {
