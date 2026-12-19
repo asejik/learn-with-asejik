@@ -1,0 +1,214 @@
+{
+  "slug": "03-desirable-difficulties",
+  "title": "Struggle, Spacing and Mixing Topics",
+  "chapterId": "ch1",
+  "keyTerms": [
+    "Spacing",
+    "Desirable difficulty",
+    "Worked example",
+    "Mixed practice"
+  ],
+  "intro": "Before you start: without looking back, say what brain first means. Then learn which kinds of struggle help you remember, and how to plan your study days.",
+  "recap": [
+    "Spacing means spreading the same study time over several days. It beats cramming for remembering over weeks.",
+    "A desirable difficulty is effort now, such as recall or spacing, that makes memory stronger later. Struggle with no way in is not.",
+    "Beginners learn best from a worked example first, then by solving problems themselves.",
+    "Mixed practice makes you choose the method, which helps when exam questions come in any order.",
+    "Try this today: split one 60-minute study block into three 20-minute sessions on three different days."
+  ],
+  "screens": [
+    {
+      "id": "l3-s1",
+      "title": "One Long Night or Three Short Days",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Chioma used the same three hours twice. Notice what changed between the two plans, and what happened a week later."
+      },
+      "glossary": [
+        {
+          "term": "Spacing",
+          "definition": "Spreading the same amount of study over several days, instead of doing it all at once.",
+          "example": "One hour on Monday, Wednesday and Friday instead of three hours on Sunday night."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Chioma is a nursing graduate preparing for her licensing exam. For one topic, she studies for three hours the night before a practice test. She does well the next morning. A week later, most of it is gone.",
+          "For the next topic, she uses the same three hours as one hour on three different days. Each session starts by recalling what she studied last time. This is **spacing**: spreading the same study time over several days.",
+          "A review of more than 300 experiments found that spacing beats cramming for remembering over days and weeks (Cepeda and others, 2006)."
+        ]
+      }
+    },
+    {
+      "id": "l3-s2",
+      "title": "Cram or Space It Out",
+      "widgetType": "animation",
+      "aiTutor": {
+        "explain": "Watch what happens to the bar between the spaced sessions, and what each session does to it.",
+        "watchOut": "The bars are a picture of the idea, not scores from a study."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap Play to watch. Use the arrows to go through it one moment at a time.",
+        "poster": "<svg aria-label='Cramming: three hours of study on day 1 of a week. A bar shows how much she remembers.' class='w-full h-auto block' viewBox='0 0 360 228' xmlns='http://www.w3.org/2000/svg' role='img'><text x='180.0' y='28' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>Cram: 3 hours on day 1</text><rect x='36' y='46' width='36' height='36' rx='6' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='54.0' y='69' font-size='14' text-anchor='middle' fill='#92400e' font-weight='bold'>1</text><rect x='78' y='46' width='36' height='36' rx='6' fill='#fbf7ef' stroke='#c4b6a1' stroke-width='2'/><text x='96.0' y='69' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>2</text><rect x='120' y='46' width='36' height='36' rx='6' fill='#fbf7ef' stroke='#c4b6a1' stroke-width='2'/><text x='138.0' y='69' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>3</text><rect x='162' y='46' width='36' height='36' rx='6' fill='#fbf7ef' stroke='#c4b6a1' stroke-width='2'/><text x='180.0' y='69' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>4</text><rect x='204' y='46' width='36' height='36' rx='6' fill='#fbf7ef' stroke='#c4b6a1' stroke-width='2'/><text x='222.0' y='69' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>5</text><rect x='246' y='46' width='36' height='36' rx='6' fill='#fbf7ef' stroke='#c4b6a1' stroke-width='2'/><text x='264.0' y='69' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>6</text><rect x='288' y='46' width='36' height='36' rx='6' fill='#fbf7ef' stroke='#c4b6a1' stroke-width='2'/><text x='306.0' y='69' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>7</text><text x='180.0' y='118' font-size='14' text-anchor='middle' fill='#64748b'>What she remembers</text><rect x='40' y='132' width='280' height='40' rx='8' fill='#fbf7ef' stroke='#c4b6a1' stroke-width='2'/><text x='180.0' y='204' font-size='14' text-anchor='middle' fill='#64748b'>A picture of the idea, not real scores</text></svg>",
+        "animationFile": "cram-vs-spaced.json",
+        "captions": [
+          "Cramming: three hours in one go fills the memory bar the next morning.",
+          "A week later, most of it has faded.",
+          "Spaced: one hour on three days. The bar fades between sessions, and each recall fills it higher.",
+          "A week later, much more stays, from the same three hours of study."
+        ],
+        "explanation": "Each spaced session makes you recall what had started to fade, and that effort makes the memory stronger than one long session does. The total study time is the same.",
+        "bonusFact": "The longer you need to remember something, the bigger the gaps between sessions can be: days for a test next week, weeks for an exam months away."
+      }
+    },
+    {
+      "id": "l3-s3",
+      "title": "Good Struggle and Bad Struggle",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask whether a struggle gives your brain a way in. Recalling something half-remembered does; staring at a problem you have never seen solved does not.",
+        "example": "Chioma has never calculated a drug dose. She studies one dose worked out step by step, then tries the next one herself."
+      },
+      "glossary": [
+        {
+          "term": "Desirable difficulty",
+          "definition": "Effort during study, such as recalling or spacing, that feels harder now but makes memory stronger later."
+        },
+        {
+          "term": "Worked example",
+          "definition": "A problem solved step by step, with each step explained, so a beginner can see how it is done."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Recall and spacing feel harder than rereading, and that is part of why they work. Researchers call this a **desirable difficulty**: effort now that makes memory stronger later (Bjork and Bjork, 2011).",
+          "Not all struggle helps. Staring at a problem you have no way into only wastes time and confidence.",
+          "That is why beginners learn best from a **worked example** first: a problem solved step by step, with each step explained. Research shows these help beginners most and matter less as skill grows. Once you understand the steps, switch to solving problems yourself."
+        ]
+      }
+    },
+    {
+      "id": "l3-s4",
+      "title": "Study Effort: True or False?",
+      "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "For each card, ask whether the struggle it describes gives the learner a way in."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "If practice feels hard, you must be studying the wrong way.",
+            "isTrue": false,
+            "explanation": "Recalling and spacing feel harder than rereading, and that effort is what makes memory stronger later. Hard can be a good sign.",
+            "bonusFact": "A practice session that feels slow and effortful is often doing more for next month than one that feels smooth."
+          },
+          {
+            "id": "c2",
+            "statement": "A complete beginner should start with a worked example before trying problems alone.",
+            "isTrue": true,
+            "explanation": "A worked example shows each step and why it is taken, so a beginner has a way in. Without one, a beginner can struggle without learning.",
+            "bonusFact": "As you improve, cover the steps of a worked example and try each next step yourself before you look."
+          },
+          {
+            "id": "c3",
+            "statement": "The same hours spread over several days help you remember more than one long night.",
+            "isTrue": true,
+            "explanation": "Spacing makes you recall what had started to fade, which strengthens the memory. A review of more than 300 experiments found the same pattern.",
+            "bonusFact": "Put your review days in your phone calendar, so the gaps are planned instead of left to chance."
+          },
+          {
+            "id": "c4",
+            "statement": "Any struggle is good, so a beginner should stay stuck on a problem for hours before asking.",
+            "isTrue": false,
+            "explanation": "Struggle helps only when you have a way in. Hours stuck with no way in waste time; a worked example or one hint gets you moving.",
+            "bonusFact": "If you are stuck after a fair try, ask for one hint or one worked step, not the full answer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l3-s5",
+      "title": "Mix Your Topics",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Grouped practice tells you the method before you start. Mixed practice makes you work out the method, as an exam does.",
+        "tryThis": "In your next practice set, shuffle questions from two related topics before you start."
+      },
+      "glossary": [
+        {
+          "term": "Mixed practice",
+          "definition": "Practising different but related types of question together, so each one makes you choose the right method."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Most textbooks group practice by topic: ten questions on one method, then ten on the next. It feels smooth, because you already know which method to use.",
+          "**Mixed practice** shuffles related question types together, so each question makes you choose the method first. In a maths study, students who practised mixed problems did far better on a test a week later, even though grouped practice felt easier at the time (Rohrer and Taylor, 2007).",
+          "Chioma can mix questions on two groups of medicines in one session, instead of studying one group a day."
+        ]
+      }
+    },
+    {
+      "id": "l3-s6",
+      "title": "Chioma's Study Week",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Count how many of this lesson's ideas each plan uses: spacing, recall and mixing."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Chioma has six hours this week for two topics, heart medicines and antibiotics, before a test on day 8. Which plan fits this lesson best?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "o1",
+            "text": "Two hours on days 1, 3 and 5: recall the last session first, then mixed questions on both topics."
+          },
+          {
+            "id": "o2",
+            "text": "Three hours of heart medicines on day 6, then three hours of antibiotics on day 7."
+          },
+          {
+            "id": "o3",
+            "text": "About an hour every day rereading both sets of notes until every page feels familiar."
+          },
+          {
+            "id": "o4",
+            "text": "All six hours on day 7, with practice questions grouped by topic so each set feels smooth."
+          }
+        ],
+        "correctOptionIds": [
+          "o1"
+        ],
+        "explanation": "Spreading the hours over days 1, 3 and 5, starting with recall and mixing both topics, uses spacing, recall and mixed practice together. A long day on each topic feels productive, but it is the plan most likely to fade by the test.",
+        "bonusFact": "Leave the day before a test for a short mixed review and a good night's sleep, not new material."
+      }
+    },
+    {
+      "id": "l3-s7",
+      "title": "Spread It Out",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "explain": "Think back to Chioma's two plans with the same three hours. What changed between them?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "For the same hours of study, {blank} beats cramming for remembering over weeks.",
+        "options": [
+          "spacing",
+          "rereading",
+          "highlighting",
+          "summarising"
+        ],
+        "correctAnswer": "spacing",
+        "explanation": "Spacing makes you recall what had started to fade, and that effort strengthens the memory. Rereading, highlighting and summarising keep the page in front of you, so they build familiarity more than memory.",
+        "bonusFact": "A simple pattern is to review a topic the day after you learn it, then a few days later, then a week later."
+      }
+    }
+  ]
+}

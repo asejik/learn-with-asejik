@@ -1,0 +1,56 @@
+{
+  "slug": "learning-in-the-age-of-ai",
+  "title": "Learning How to Learn in the Age of AI",
+  "summary": "Use free AI tools to build real memory and skill: test yourself, space your study, and prove what you know without AI.",
+  "mode": "course",
+  "estimatedMinutes": 50,
+  "approxKbSize": 54,
+  "canonicalTags": [
+    "artificial intelligence",
+    "learning skills",
+    "productivity"
+  ],
+  "overview": {
+    "about": "Each lesson takes one study habit with strong evidence behind it and shows how to use a free AI chatbot to practise it, not skip it.",
+    "youWillLearn": [
+      "Why rereading and smooth AI summaries feel like learning but fade",
+      "How testing yourself, spacing and mixing topics build memory that lasts",
+      "How to set up a chatbot as a strict tutor that gives hints, not answers",
+      "How to prove what you know with the chat closed"
+    ]
+  },
+  "finish": {
+    "recap": [
+      "Rereading and clean AI summaries feel like learning because the page is familiar; recall shows what you really know.",
+      "Scores while AI helps show what you can do with help, not alone. Try first, then ask.",
+      "Spacing, recall and mixed practice feel harder, and that effort makes memory last."
+    ],
+    "actionPoints": [
+      "After each study session, close your notes and write what you remember.",
+      "Before you ask a chatbot, write your own attempt for three minutes.",
+      "Plan your next topic as short sessions on three different days."
+    ],
+    "nextSteps": "Use these habits on one subject this week. If you have not taken Use AI Tools Well, it covers setting up a chatbot safely and checking its answers.",
+    "relatedCourse": "use-ai-well"
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "How Memory Works",
+      "lessons": [
+        {
+          "slug": "01-the-illusion-of-knowing",
+          "title": "Why Smooth Answers Fool Your Brain"
+        },
+        {
+          "slug": "02-the-ai-crutch",
+          "title": "The AI Crutch"
+        },
+        {
+          "slug": "03-desirable-difficulties",
+          "title": "Struggle, Spacing and Mixing Topics"
+        }
+      ]
+    }
+  ]
+}

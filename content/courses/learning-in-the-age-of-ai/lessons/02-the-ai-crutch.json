@@ -1,0 +1,171 @@
+{
+  "slug": "02-the-ai-crutch",
+  "title": "The AI Crutch",
+  "chapterId": "ch1",
+  "keyTerms": [
+    "Assisted practice",
+    "Brain first"
+  ],
+  "intro": "Before you start: without looking back, name the three study traps. Then see why scores with AI help can hide what you cannot yet do alone.",
+  "recap": [
+    "Scores while AI helps are assisted practice scores. They show what you can do with help, not alone.",
+    "In one large study, a plain chatbot raised practice scores but lowered exam scores without AI.",
+    "Brain first: try the task yourself, note where you get stuck, then ask about that one step.",
+    "Try this today: before your next AI question, write your own attempt on paper for three minutes."
+  ],
+  "screens": [
+    {
+      "id": "l2-s1",
+      "title": "A Week of Copied Formulas",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask who did the hard part of each task during Sadiq's week: Sadiq or the chatbot."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Sadiq is a junior office worker in Lagos who is learning Excel. All week, when a sheet needs a formula, he asks a chatbot, copies the answer, and the sheet works. His reports look great.",
+          "On Friday, his manager asks the new staff to work out the month's totals on a laptop with no internet. Sadiq has seen the formula many times, but he cannot write it.",
+          "His work all week was good. His skill did not grow, because the chatbot did the part of the thinking that builds it."
+        ]
+      }
+    },
+    {
+      "id": "l2-s2",
+      "title": "Practice Scores Can Fool You",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Look at the two bars together: one shows the score with help, the other the score without it. Which one tells you what the students could do alone?",
+        "watchOut": "These studies were in one school and one university, so treat the numbers as a warning sign, not a law."
+      },
+      "glossary": [
+        {
+          "term": "Assisted practice",
+          "definition": "Practice done with help, such as a chatbot or a worked answer open beside you. Its scores show what you can do with help, not alone."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A study at a secondary school in Turkey gave about 1,000 maths students AI help while they practised (Bastani and others, 2025). Scores while the AI helps are called **assisted practice** scores.",
+          "Students with a plain chatbot scored 48% higher in practice than students with no AI. On the exam, with no AI, they scored 17% lower.",
+          "Another group used a chatbot set up to give hints, not answers. They scored 127% higher in practice and about the same as the no-AI group on the exam: no loss, and no clear gain.",
+          "A study of 117 university students found that ChatGPT help made essays better, but the students did not learn more (Fan and others, 2025)."
+        ],
+        "svgIllustration": "<svg role='img' aria-label='Compared with students who had no AI, students with a plain chatbot scored 48% higher in practice and 17% lower on the exam without AI.' viewBox='0 0 380 190' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><text x='190' y='24' font-size='15' text-anchor='middle' fill='#334155' font-weight='bold'>Plain chatbot, compared with no AI</text><text x='12' y='54' font-size='15' fill='#334155'>Practice, with AI help</text><rect x='150' y='64' width='144' height='28' rx='4' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='302' y='84' font-size='15' fill='#166534' font-weight='bold'>+48%</text><text x='12' y='120' font-size='15' fill='#334155'>Exam, without AI</text><rect x='99' y='130' width='51' height='28' rx='4' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='91' y='150' font-size='15' text-anchor='end' fill='#991b1b' font-weight='bold'>−17%</text><line x1='150' y1='60' x2='150' y2='162' stroke='#64748b' stroke-width='2'/><text x='150' y='182' font-size='15' text-anchor='middle' fill='#475569'>No AI</text></svg>"
+      }
+    },
+    {
+      "id": "l2-s3",
+      "title": "What Went Wrong for Sadiq?",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "His sheets all worked. So what was missing from his week was not right answers, but what?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Sadiq copied a working formula from a chatbot every day for a week, then could not write one in a test without internet. What went wrong?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "o1",
+            "text": "The chatbot did the thinking each time, so his own skill never got any practice."
+          },
+          {
+            "id": "o2",
+            "text": "The chatbot gave him slightly wrong formulas, which taught him bad habits."
+          },
+          {
+            "id": "o3",
+            "text": "A week is too short for anyone to learn how an Excel formula works."
+          }
+        ],
+        "correctOptionIds": [
+          "o1"
+        ],
+        "explanation": "His sheets worked, so the formulas were right; the problem is that the chatbot did the part of the work that builds skill. A week can be enough to learn a formula if he writes it himself first and uses AI to check it.",
+        "bonusFact": "In Excel and Google Sheets, the small tip that appears as you type a formula lists what goes in each part, so you can build it yourself."
+      }
+    },
+    {
+      "id": "l2-s4",
+      "title": "Brain First",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "The rule changes when AI comes in, not whether it does. What do you hand the chatbot after trying first?",
+        "example": "Sadiq types =SUM( and gets stuck on which cells to include. He asks only about that, then finishes the formula himself."
+      },
+      "glossary": [
+        {
+          "term": "Brain first",
+          "definition": "Trying a task on your own before asking AI, so your brain does the hard part first."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "The fix is not to stop using AI. It is to change the order. The rule for this course is **brain first**: try the task yourself before you ask.",
+          "1. Write your own attempt on paper, even if it is rough or wrong.\n2. Note where you got stuck.\n3. Ask the chatbot about that one step, not for the whole answer.",
+          "How long should you try first? A useful rule of thumb is three to five minutes. It is not a number from research, just enough time for your brain to do some of the work.",
+          "Your attempt also gives the chatbot something to correct, which makes its help sharper."
+        ]
+      }
+    },
+    {
+      "id": "l2-s5",
+      "title": "Habits That Build Skill",
+      "widgetType": "matchPairs",
+      "aiTutor": {
+        "explain": "For each habit, ask who does the thinking first: you or the chatbot."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Match each habit with what it does:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Write an attempt, then ask about one stuck step",
+            "right": "You practise, and AI fills one gap"
+          },
+          {
+            "id": "p2",
+            "left": "Paste the whole question and copy the answer",
+            "right": "AI practises while you watch"
+          },
+          {
+            "id": "p3",
+            "left": "Ask AI to check an answer you finished",
+            "right": "AI checks work you did yourself"
+          },
+          {
+            "id": "p4",
+            "left": "Ask for a summary and read it twice",
+            "right": "The page feels familiar, but little sticks"
+          }
+        ],
+        "explanation": "Habits where you try first keep your brain doing the hard part. Habits where the chatbot answers first leave you watching, which is why scores rise in practice but not in the exam.",
+        "bonusFact": "You can ask most chatbots for a hint only, for example: give me a hint, not the answer."
+      }
+    },
+    {
+      "id": "l2-s6",
+      "title": "Brain First, Then AI",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "explain": "What did Sadiq skip every day before he opened the chatbot?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "Before you ask a chatbot, make your own {blank} first.",
+        "options": [
+          "attempt",
+          "summary",
+          "highlights",
+          "copy"
+        ],
+        "correctAnswer": "attempt",
+        "explanation": "Your own attempt makes your brain do the hard part and shows exactly where you are stuck. A summary or a copy lets the chatbot do the thinking for you.",
+        "bonusFact": "Keep your rough attempts: looking back at old mistakes before a test shows you what to check first."
+      }
+    }
+  ]
+}
