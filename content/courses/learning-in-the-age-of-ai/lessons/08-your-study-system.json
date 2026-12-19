@@ -1,0 +1,189 @@
+{
+  "slug": "08-your-study-system",
+  "title": "Your Weekly Study Loop",
+  "chapterId": "ch3",
+  "keyTerms": [
+    "Study loop",
+    "Focus session"
+  ],
+  "intro": "Before you start: without looking back, name the three proof signs. Then put the whole course into one weekly study loop.",
+  "recap": [
+    "The study loop: brain first, AI coach, then a solo check about a day later.",
+    "Keep AI closed for timed mock exams, marked work unless your school allows it, and first drafts of your own writing.",
+    "Short focus sessions with the phone out of reach, and sleep after studying, help memory last.",
+    "Plan around power and data: paper when the power is off, downloads when data is cheaper.",
+    "Try this today: save your two favourite prompts in a phone note and run one full loop this week."
+  ],
+  "screens": [
+    {
+      "id": "l8-s1",
+      "title": "One Loop for Every Topic",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask where each habit from the course fits: before help, with help, or after it."
+      },
+      "glossary": [
+        {
+          "term": "Study loop",
+          "definition": "A repeating plan for each topic: try it yourself first, use AI as a coach, then prove it with a solo check."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "The whole course fits into one **study loop** for each topic:",
+          "1. **Brain first:** try on your own before you ask.\n2. **AI coach:** use your prompts for hints, quizzes and teach-backs.\n3. **Solo check:** about a day later, prove it with the chat closed.",
+          "Amaka runs the loop on one maths topic at a time. Sadiq runs it on one Excel skill a week. Chioma runs it on one group of medicines, spread over three days."
+        ],
+        "svgIllustration": "<svg role='img' aria-label='The study loop: brain first, then AI coach, then solo check.' viewBox='0 0 380 156' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='12' y='12' width='356' height='40' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='37' font-size='16' text-anchor='middle' fill='#92400e' font-weight='bold'>1. Brain first: try alone</text><rect x='12' y='60' width='356' height='40' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='85' font-size='16' text-anchor='middle' fill='#92400e' font-weight='bold'>2. AI coach: hints, quizzes</text><rect x='12' y='108' width='356' height='40' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='133' font-size='16' text-anchor='middle' fill='#92400e' font-weight='bold'>3. Solo check: prove it alone</text></svg>"
+      }
+    },
+    {
+      "id": "l8-s2",
+      "title": "When to Keep AI Closed",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask what each situation is training you to do without help."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Some study needs no chatbot at all:",
+          "- **Timed mock exams:** practise under the same conditions as the real exam.\n- **Marked homework and assignments:** your own work, unless your school allows AI.\n- **First drafts of your own writing:** your own words first, feedback afterwards.",
+          "Use the chatbot after these, to explain a mistake or check your marking, not during them."
+        ]
+      }
+    },
+    {
+      "id": "l8-s3",
+      "title": "Which Step Fits?",
+      "widgetType": "matchPairs",
+      "aiTutor": {
+        "explain": "For each situation, ask where it sits in the loop: before help, with help, after it, or with no AI."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Match each study situation with its step:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "You start a new topic in your textbook",
+            "right": "Brain first: try it alone"
+          },
+          {
+            "id": "p2",
+            "left": "You are stuck after a real try",
+            "right": "AI coach: ask for one hint"
+          },
+          {
+            "id": "p3",
+            "left": "A day after you studied a topic",
+            "right": "Solo check: fresh problems"
+          },
+          {
+            "id": "p4",
+            "left": "A timed mock exam on Saturday",
+            "right": "No AI: exam conditions"
+          }
+        ],
+        "explanation": "Each step has its place: your own try comes first, the chatbot helps when you are stuck, the solo check comes later, and mock exams copy the real exam.",
+        "bonusFact": "Write the loop's three steps on the first page of your notebook, where you see them every time you study."
+      }
+    },
+    {
+      "id": "l8-s4",
+      "title": "Focus and Sleep",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask what a focus session protects you from, and what sleep does after studying.",
+        "watchOut": "A late night of cramming can cost some of what you studied that day."
+      },
+      "glossary": [
+        {
+          "term": "Focus session",
+          "definition": "A short block of study on one topic, with your phone out of reach, followed by a short break."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A **focus session** is a short block of study on one topic, with your phone out of reach. About 25 minutes, then a short break, is a common rule of thumb, not a law.",
+          "If you use your phone for the AI coach step, open the chatbot, use it, then close it again. An open chat or message app invites a quick look that turns into an hour.",
+          "Sleep matters too. In many studies, people who lost a night's sleep after learning remembered somewhat less than people who slept (Newbury and others, 2021)."
+        ]
+      }
+    },
+    {
+      "id": "l8-s5",
+      "title": "Study With Real Limits",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask which of these fits your own week: the power, the data, or the prompts."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Power cuts and data costs are real. Plan around them:",
+          "- **Power:** do reading and solo checks on paper when the power is off, and save the phone for short chatbot sessions.\n- **Data:** download notes and past papers when data is cheaper, such as on a night plan.\n- **Prompts:** save your tested prompts in a phone note, so each session starts with one paste.",
+          "A short text chat usually uses far less data than a video, so the AI coach step fits even a small data plan."
+        ]
+      }
+    },
+    {
+      "id": "l8-s6",
+      "title": "Fix Chioma's Week",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "For each change, ask which habits from the course it adds: spacing, recall or a solo check."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Chioma plans to read her notes on heart medicines for three hours on Sunday, then ask a chatbot to summarise them. Which change helps most?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "o1",
+            "text": "Split it into short sessions on three days, each starting with recall, and add a solo check later."
+          },
+          {
+            "id": "o2",
+            "text": "Keep the three hours, but read the chatbot's summary twice so the facts feel clear."
+          },
+          {
+            "id": "o3",
+            "text": "Swap the reading for three hours of revision videos on the same medicines."
+          },
+          {
+            "id": "o4",
+            "text": "Add a fourth hour on Sunday night, so she covers every medicine before the week starts."
+          }
+        ],
+        "correctOptionIds": [
+          "o1"
+        ],
+        "explanation": "Short sessions on different days add spacing, starting with recall adds testing, and a later solo check proves it. Reading the summary twice is tempting, but it is rereading: the facts feel clear without being recalled.",
+        "bonusFact": "Put your study sessions in your phone calendar with a reminder, so spacing still happens in a busy week."
+      }
+    },
+    {
+      "id": "l8-s7",
+      "title": "The Course Rule",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "explain": "Think of the last step of the study loop. What does a solo check do?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "Try first, use AI as a coach, then {blank} it alone.",
+        "options": [
+          "prove",
+          "copy",
+          "skip",
+          "share"
+        ],
+        "correctAnswer": "prove",
+        "explanation": "The loop ends with proof: a solo check shows you can do it without help, which is what the exam and real work ask of you.",
+        "bonusFact": "Teach the loop to a classmate or friend: explaining it is a teach-back of the whole course."
+      }
+    }
+  ]
+}

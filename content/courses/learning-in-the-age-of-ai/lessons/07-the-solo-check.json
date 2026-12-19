@@ -1,0 +1,219 @@
+{
+  "slug": "07-the-solo-check",
+  "title": "The Solo Check",
+  "chapterId": "ch3",
+  "keyTerms": [
+    "Solo check",
+    "Exam malpractice"
+  ],
+  "intro": "Before you start: without looking back, say what a teach-back is. Then learn how to prove what you know with the chat closed.",
+  "recap": [
+    "A score you get with AI helping shows what you can do with help, not alone.",
+    "A solo check means fresh problems on paper, a day later, with your phone in another room.",
+    "Check AI notes against your textbook, syllabus and past papers, because the exam marks the syllabus.",
+    "Using a phone or AI during an exam is exam malpractice.",
+    "Try this today: 24 hours after your next AI study session, solve two fresh problems on paper with your phone in another room."
+  ],
+  "screens": [
+    {
+      "id": "l7-s1",
+      "title": "Prove It With the Chat Closed",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask what a practice score really shows when a chatbot helped you get it.",
+        "watchOut": "Keep private school or personal files out of free chats, even when you are only checking notes."
+      },
+      "glossary": [
+        {
+          "term": "Solo check",
+          "definition": "Proving what you know without help: fresh problems on paper, about a day after studying, with the chat closed and your phone away."
+        },
+        {
+          "term": "Exam malpractice",
+          "definition": "Cheating in an exam, such as using a phone, notes or AI during it. Exam bodies such as WAEC cancel the results of candidates found guilty of it."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Amaka's practice scores rise when a chatbot helps her. A score you get with help shows what you can do with help. The exam shows what you can do alone.",
+          "A **solo check** proves it: 24 hours after studying, solve two fresh problems on paper, with the chat closed and your phone in another room.",
+          "Check AI notes against your textbook, syllabus and past papers too, because the exam marks the syllabus.",
+          "Follow your school's rules on AI. Using a phone or AI during an exam is **exam malpractice**, and WAEC cancels the results of candidates found guilty of it."
+        ]
+      }
+    },
+    {
+      "id": "l7-s2",
+      "title": "The Wrong Formula",
+      "widgetType": "scene",
+      "aiTutor": {
+        "explain": "Watch what Amaka checks her note against, and what she finds."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap Play to watch. Use the arrows to go through it one moment at a time.",
+        "scenes": [
+          {
+            "id": "note",
+            "svg": "<svg aria-label='Amaka's AI study note shows the quadratic formula. Her textbook is closed.' class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='14' y='14' width='332' height='110' rx='12' fill='#fbf7ef' stroke='#94a3b8' stroke-width='2'/><text x='28' y='44' font-size='14' fill='#1b1612' font-weight='bold'>AI study note</text><rect x='150' y='29' width='182' height='80' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='241.0' y='59' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>b ± √(b² − 4ac)</text><line x1='177.0' y1='69' x2='305.0' y2='69' stroke='#1b1612' stroke-width='2'/><text x='241.0' y='91' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>2a</text><rect x='14' y='138' width='332' height='110' rx='12' fill='#fbf7ef' stroke='#94a3b8' stroke-width='2'/><text x='28' y='168' font-size='14' fill='#1b1612' font-weight='bold'>Textbook</text><text x='28' y='194' font-size='14' fill='#1b1612'>Not opened yet</text></svg>",
+            "caption": "Amaka's AI study note gives the formula for solving a quadratic equation."
+          },
+          {
+            "id": "open",
+            "svg": "<svg aria-label='Amaka opens her textbook to the same formula, next to the AI note.' class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='14' y='14' width='332' height='110' rx='12' fill='#fbf7ef' stroke='#94a3b8' stroke-width='2'/><text x='28' y='44' font-size='14' fill='#1b1612' font-weight='bold'>AI study note</text><rect x='150' y='29' width='182' height='80' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='241.0' y='59' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>b ± √(b² − 4ac)</text><line x1='177.0' y1='69' x2='305.0' y2='69' stroke='#1b1612' stroke-width='2'/><text x='241.0' y='91' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>2a</text><rect x='14' y='138' width='332' height='110' rx='12' fill='#fbf7ef' stroke='#94a3b8' stroke-width='2'/><text x='28' y='168' font-size='14' fill='#1b1612' font-weight='bold'>Textbook</text><rect x='150' y='153' width='182' height='80' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='241.0' y='183' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>−b ± √(b² − 4ac)</text><line x1='177.0' y1='193' x2='305.0' y2='193' stroke='#1b1612' stroke-width='2'/><text x='241.0' y='215' font-size='14' text-anchor='middle' fill='#1b1612' font-weight='bold'>2a</text></svg>",
+            "caption": "Before she learns it, she opens her textbook to the same formula."
+          },
+          {
+            "id": "spot",
+            "svg": "<svg aria-label='The AI note is marked wrong: it is missing the minus sign before b. The textbook formula is marked right.' class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='14' y='14' width='332' height='110' rx='12' fill='#fbf7ef' stroke='#94a3b8' stroke-width='2'/><text x='28' y='44' font-size='14' fill='#1b1612' font-weight='bold'>AI study note</text><rect x='150' y='29' width='182' height='80' rx='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='241.0' y='59' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>b ± √(b² − 4ac)</text><line x1='177.0' y1='69' x2='305.0' y2='69' stroke='#991b1b' stroke-width='2'/><text x='241.0' y='91' font-size='14' text-anchor='middle' fill='#991b1b' font-weight='bold'>2a</text><text x='28' y='79' font-size='14' fill='#991b1b' font-weight='bold'>Missing: −b</text><rect x='14' y='138' width='332' height='110' rx='12' fill='#fbf7ef' stroke='#94a3b8' stroke-width='2'/><text x='28' y='168' font-size='14' fill='#1b1612' font-weight='bold'>Textbook</text><rect x='150' y='153' width='182' height='80' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='241.0' y='183' font-size='14' text-anchor='middle' fill='#166534' font-weight='bold'>−b ± √(b² − 4ac)</text><line x1='177.0' y1='193' x2='305.0' y2='193' stroke='#166534' stroke-width='2'/><text x='241.0' y='215' font-size='14' text-anchor='middle' fill='#166534' font-weight='bold'>2a</text></svg>",
+            "caption": "Side by side, she spots it: the AI note left out the minus sign before b."
+          },
+          {
+            "id": "fix",
+            "svg": "<svg aria-label='Amaka's corrected note now matches the textbook formula.' class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='14' y='14' width='332' height='110' rx='12' fill='#fbf7ef' stroke='#94a3b8' stroke-width='2'/><text x='28' y='44' font-size='14' fill='#1b1612' font-weight='bold'>AI study note</text><rect x='150' y='29' width='182' height='80' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='241.0' y='59' font-size='14' text-anchor='middle' fill='#166534' font-weight='bold'>−b ± √(b² − 4ac)</text><line x1='177.0' y1='69' x2='305.0' y2='69' stroke='#166534' stroke-width='2'/><text x='241.0' y='91' font-size='14' text-anchor='middle' fill='#166534' font-weight='bold'>2a</text><text x='28' y='79' font-size='14' fill='#166534' font-weight='bold'>Checked</text><rect x='14' y='138' width='332' height='110' rx='12' fill='#fbf7ef' stroke='#94a3b8' stroke-width='2'/><text x='28' y='168' font-size='14' fill='#1b1612' font-weight='bold'>Textbook</text><rect x='150' y='153' width='182' height='80' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='241.0' y='183' font-size='14' text-anchor='middle' fill='#166534' font-weight='bold'>−b ± √(b² − 4ac)</text><line x1='177.0' y1='193' x2='305.0' y2='193' stroke='#166534' stroke-width='2'/><text x='241.0' y='215' font-size='14' text-anchor='middle' fill='#166534' font-weight='bold'>2a</text></svg>",
+            "caption": "She corrects her note. A wrong formula learned well would cost her marks in the exam."
+          }
+        ],
+        "explanation": "A chatbot's note can look neat and still be wrong. Amaka's textbook follows the syllabus, so checking against it caught the mistake before she learned it.",
+        "bonusFact": "Mark each note you have checked against your textbook with a small tick, so you know which ones to trust."
+      }
+    },
+    {
+      "id": "l7-s3",
+      "title": "Solo Checks: True or False?",
+      "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "For each card, ask whether it shows what you can do alone, or what you can do with help."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "A high score while a chatbot helps proves you are ready for the exam.",
+            "isTrue": false,
+            "explanation": "That score shows what you can do with help. Only a check with the chat closed shows what you can do alone.",
+            "bonusFact": "Mark your solo-check answers in a different colour pen, so the parts that still need work stand out."
+          },
+          {
+            "id": "c2",
+            "statement": "An AI study note can contain a wrong formula, so it is worth checking against your textbook.",
+            "isTrue": true,
+            "explanation": "Chatbots can state wrong facts in a confident voice. Your textbook and syllabus are what the exam follows.",
+            "bonusFact": "Past papers show how the exam words its questions, which a chatbot's practice questions may not match."
+          },
+          {
+            "id": "c3",
+            "statement": "Waiting about a day before a solo check makes it a better test of memory.",
+            "isTrue": true,
+            "explanation": "After a day, what you saw recently has faded, so what you can still do is what you have truly learned.",
+            "bonusFact": "Write the date of each solo check in your notebook, so you can see your progress over the weeks."
+          },
+          {
+            "id": "c4",
+            "statement": "Looking at a chatbot on your phone during an exam is fine if it is only once.",
+            "isTrue": false,
+            "explanation": "Using a phone or AI during an exam is exam malpractice, however short the look.",
+            "bonusFact": "On exam days, leave your phone at home or with someone you trust, so there is no doubt at all."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l7-s4",
+      "title": "Three Proof Signs",
+      "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Notice that each sign asks you to do something new, not repeat what you saw."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "This drawing shows three signs that you really know a topic. Tap each one:",
+        "diagramSvg": "<svg role='img' aria-label='Three proof signs: explain it simply, solve a new twist, spot a bad answer.' viewBox='0 0 380 156' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><g data-node='proof-explain'><rect x='12' y='12' width='356' height='40' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='190' y='37' font-size='16' text-anchor='middle' fill='#166534' font-weight='bold'>1. Explain it simply</text></g><g data-node='proof-twist'><rect x='12' y='60' width='356' height='40' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='190' y='85' font-size='16' text-anchor='middle' fill='#166534' font-weight='bold'>2. Solve a new twist</text></g><g data-node='proof-spot'><rect x='12' y='108' width='356' height='40' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='190' y='133' font-size='16' text-anchor='middle' fill='#166534' font-weight='bold'>3. Spot a bad answer</text></g></svg>",
+        "nodes": [
+          {
+            "id": "proof-explain",
+            "label": "1. Explain it simply",
+            "title": "Explain it simply",
+            "definition": "You can explain the idea in plain words to a classmate, with no notes, in a few sentences.",
+            "bonusFact": "If you need the textbook's exact words to explain it, you have memorised the words, not the idea."
+          },
+          {
+            "id": "proof-twist",
+            "label": "2. Solve a new twist",
+            "title": "Solve a new twist",
+            "definition": "You can solve a question you have not seen before, where the numbers or the wording change.",
+            "bonusFact": "Change one number in a past question and solve it again: a quick way to make a new twist."
+          },
+          {
+            "id": "proof-spot",
+            "label": "3. Spot a bad answer",
+            "title": "Spot a bad answer",
+            "definition": "You can look at a wrong answer, from a chatbot or a classmate, and say exactly what is wrong with it.",
+            "bonusFact": "Ask a chatbot for a worked solution with one hidden mistake, then find it with your notes closed."
+          }
+        ],
+        "completionMessage": "Three proof signs: explain it simply, solve a new twist, and spot a bad answer, all without help."
+      }
+    },
+    {
+      "id": "l7-s5",
+      "title": "Is Sadiq Ready?",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "For each choice, ask who did the thinking: Sadiq or the chatbot."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Sadiq has an Excel test at work next week. Which sign best shows he is ready?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "o1",
+            "text": "With the chat closed, he builds a SUMIF formula for a table he has never seen before."
+          },
+          {
+            "id": "o2",
+            "text": "He got every practice formula right this week, with a chatbot checking each step."
+          },
+          {
+            "id": "o3",
+            "text": "He has read the chatbot's notes on SUMIF three times, and they all feel familiar now."
+          },
+          {
+            "id": "o4",
+            "text": "He saved every formula the chatbot wrote for him in a phone note to look at later."
+          }
+        ],
+        "correctOptionIds": [
+          "o1"
+        ],
+        "explanation": "Building a formula for a new table with the chat closed is a new twist solved alone, one of the three proof signs. Scoring well with a chatbot checking each step is tempting, but it shows what he can do with help.",
+        "bonusFact": "Ask a colleague for a small task from real work: it makes one of the best solo checks there is."
+      }
+    },
+    {
+      "id": "l7-s6",
+      "title": "Proof Comes Alone",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "explain": "Think of the solo check. Where is the chatbot while you do it?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "Real proof of learning happens with the chat {blank}.",
+        "options": [
+          "closed",
+          "open",
+          "saved",
+          "shared"
+        ],
+        "correctAnswer": "closed",
+        "explanation": "A solo check shows what you can do alone, which is what the exam tests. Practice with the chat open builds skill, but it cannot prove it.",
+        "bonusFact": "Ask a friend to set your solo check, so you cannot pick only the questions you already know."
+      }
+    }
+  ]
+}

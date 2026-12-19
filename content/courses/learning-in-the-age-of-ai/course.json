@@ -4,7 +4,7 @@
   "summary": "Use free AI tools to build real memory and skill: test yourself, space your study, and prove what you know without AI.",
   "mode": "course",
   "estimatedMinutes": 50,
-  "approxKbSize": 92,
+  "approxKbSize": 117,
   "canonicalTags": [
     "artificial intelligence",
     "learning skills",
@@ -21,16 +21,19 @@
   },
   "finish": {
     "recap": [
-      "Rereading and clean AI summaries feel like learning because the page is familiar; recall shows what you really know.",
-      "Scores while AI helps show what you can do with help, not alone. Try first, then ask.",
-      "Spacing, recall and mixed practice feel harder, and that effort makes memory last."
+      "Rereading and smooth AI summaries feel like learning because the page is familiar; recall shows what you really know.",
+      "Spacing, recall and mixed practice feel harder, and that effort makes memory last.",
+      "Set a chatbot up as a strict tutor: hints, not answers, and your own attempt first.",
+      "Wrong answers help when you find the step that went wrong, and explaining an idea shows its gaps.",
+      "Prove it with the chat closed: a solo check about a day later, on paper."
     ],
     "actionPoints": [
-      "After each study session, close your notes and write what you remember.",
       "Before you ask a chatbot, write your own attempt for three minutes.",
-      "Plan your next topic as short sessions on three different days."
+      "Paste a hints-only or quiz prompt at the start of every study chat.",
+      "Plan each topic as short sessions on different days, each starting with recall.",
+      "A day after studying, do a solo check with your phone in another room."
     ],
-    "nextSteps": "Use these habits on one subject this week. If you have not taken Use AI Tools Well, it covers setting up a chatbot safely and checking its answers.",
+    "nextSteps": "Run one full study loop on one subject this week. If you have not taken Use AI Tools Well, it covers setting up a chatbot safely and checking its answers.",
     "relatedCourse": "use-ai-well"
   },
   "chapters": [
@@ -67,6 +70,20 @@
         {
           "slug": "06-teach-back-and-mixing",
           "title": "Teach-Back and Mixed Practice"
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "Checking Your Learning Without AI",
+      "lessons": [
+        {
+          "slug": "07-the-solo-check",
+          "title": "The Solo Check"
+        },
+        {
+          "slug": "08-your-study-system",
+          "title": "Your Weekly Study Loop"
         }
       ]
     }

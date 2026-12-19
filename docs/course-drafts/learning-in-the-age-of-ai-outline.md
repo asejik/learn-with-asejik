@@ -1,6 +1,6 @@
 # Learning How to Learn in the Age of AI: course outline
 
-Status: v2 (2026-12-19), the owner's proposal combined with the first draft and checked against lib/schema.ts, the content tests and docs/COURSE_CHECKLIST.md. Approved by the owner. Nothing written into content/ yet.
+Status: v2 (2026-12-19), the owner's proposal combined with the first draft and checked against lib/schema.ts, the content tests and docs/COURSE_CHECKLIST.md. Approved by the owner. All three chapters written on the course branch (PRs 192, 193 and Chapter 3).
 
 **Goal:** the learner knows why smooth answers (rereading, highlighting, clean AI summaries) feel like learning but fade, uses the habits with the strongest evidence (testing yourself, spacing, mixing, explaining in your own words), turns any free chatbot into a strict study coach that gives hints instead of answers, and proves what they know with the chat closed.
 
@@ -13,7 +13,7 @@ Status: v2 (2026-12-19), the owner's proposal combined with the first draft and 
 
 Nigerian study realities throughout: mobile data limits, power cuts, WAEC, JAMB and university past questions, textbook cross-checks, short phone study sessions. Plain British English: "practice" is the noun, "practise" the verb.
 
-**Shape:** 3 chapters, 8 lessons, 6 or 7 screens each (53 screens, about 50 minutes; measure after writing). Type "course".
+**Shape:** 3 chapters, 8 lessons, 6 or 7 screens each (51 screens as written, 50 minutes at about one minute per screen). Type "course".
 
 ## Course file (`course.json`)
 
@@ -95,14 +95,14 @@ Title note (owner's decision, kept): "Learning How to Learn" is also the name of
 - **Story:** Amaka checks an AI study note against her textbook and finds a wrong formula.
 - **Teaches:** assisted scores hide gaps; the 24-hour solo check on paper; check AI notes against your textbook, syllabus and past papers (the exam marks the syllabus); follow your school's rules on AI, and using AI in an exam is exam malpractice; keep private school or personal files out of free chats (one sentence, from Use AI Tools Well).
 - **Screens (6):** reading (the 24-hour solo check; school rules and exam malpractice), scene (4 moments: Amaka catches the wrong formula in her textbook), swipe "Solo Checks: True or False?", diagram (three proof signs: explain it simply, solve a new twist, spot a bad answer), choice (is Sadiq ready for his test at work?), fill-in (real proof happens with the chat closed).
-- **Key terms (draft):** Solo check, Exam malpractice.
+- **Key terms:** Solo check, Exam malpractice.
 - **Try this today:** 24 hours after your next AI study session, solve two fresh problems on paper with your phone in another room.
 
 ### 8. Your weekly study loop (`08-your-study-system`)
 - **Story:** Amaka, Sadiq and Chioma each plan a week.
-- **Teaches:** the three-step loop (Brain First, AI Coach, Solo Check); when to keep AI closed (timed mock exams, core facts to memorise, first drafts of your own writing); phone out of reach in short focused sessions, and sleep, which helps keep what you learned; real limits (study when the light is on, download notes when data is cheap); saving tested prompts in a phone note.
+- **Teaches:** the three-step loop (Brain First, AI Coach, Solo Check); when to keep AI closed (timed mock exams, marked homework and assignments unless the school allows AI, first drafts of your own writing; core facts are left out because lesson 5 uses chatbot quizzes for them); phone out of reach in short focused sessions, and sleep, which helps keep what you learned; real limits (study when the light is on, download notes when data is cheap); saving tested prompts in a phone note.
 - **Screens (7):** reading with drawing of the loop, reading (when to keep AI closed), match (study situations to Brain First, AI Coach, Solo Check or No AI), reading (focus, phones and sleep), reading (saved prompts and low-data tips), choice (fix a weak week plan), fill-in (the course rule).
-- **Key terms (draft):** Study loop, Focus session.
+- **Key terms:** Study loop, Focus session.
 - **Try this today:** save your two favourite prompts in a phone note and run one full loop this week.
 
 ## Pictures
@@ -147,7 +147,9 @@ All five are plain text, under 600 characters, with straight quotes and [bracket
 | [Chi et al. 1994](https://doi.org/10.1207/s15516709cog1803_3), Cognitive Science | Explaining to yourself why each step works improves understanding | Checked (2026-12-19) |
 | [Cepeda et al. 2006](https://pubmed.ncbi.nlm.nih.gov/16719566/) | Spacing beats cramming across many studies | Checked (2026-12-19) |
 | [Rohrer and Taylor 2007](https://doi.org/10.1007/S11251-007-9015-8) | Mixing problem types helps maths practice | Checked (2026-12-19) |
-| A recent review of sleep and memory | Sleep helps keep what you learned | To check before lesson 8 |
+| [Rasch and Born 2013](https://pmc.ncbi.nlm.nih.gov/articles/3768102), Physiological Reviews | Sleep after learning helps keep new memories | Checked (2026-12-19) |
+| [Newbury et al. 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8893218/), Psychological Bulletin | Losing a night's sleep after learning makes memory somewhat worse (a small effect) | Checked (2026-12-19); say "somewhat" |
+| [WAEC Nigeria FAQ](https://waecnigeria.org/index.php/faq) | WAEC cancels the results of candidates found guilty of examination malpractice | Checked (2026-12-19); no fines or prison terms in lessons |
 | [Pashler et al. 2008](https://pubmed.ncbi.nlm.nih.gov/26162104/) | No good evidence that matching teaching to learning styles helps | Checked |
 | [Kosmyna et al. 2025](https://arxiv.org/abs/2506.08872v1), MIT preprint | Not peer reviewed; 54 people, 18 in the last session | Left out of core teaching. At most one sentence calling it "an early, small study"; "cognitive debt" is not a key term |
 
