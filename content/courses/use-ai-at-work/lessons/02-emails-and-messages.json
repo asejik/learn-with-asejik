@@ -3,10 +3,9 @@
   "title": "Emails and Messages",
   "chapterId": "ch2",
   "keyTerms": [
-    "The Work Prompt",
+    "Work prompt",
     "Tone",
-    "Invented Promises",
-    "Sound Like Yourself"
+    "Template"
   ],
   "intro": "Use a chatbot to answer an angry client: give it the facts, set the tone, keep out promises you cannot keep, and make the reply sound like you.",
   "recap": [
@@ -14,7 +13,7 @@
     "Ask for two versions, or a different tone, until it fits.",
     "Keep only facts you supplied: remove any date, amount or promise the chatbot invented.",
     "Cut stiff openings, fill every [bracket] and read it aloud before you send.",
-    "Use it today: use the same prompt with a different tone to draft a short message to your manager."
+    "Try this today: use the same prompt with a different tone to draft a short message to your manager."
   ],
   "screens": [
     {
@@ -25,7 +24,16 @@
         "explain": "The more of the five things you give, the less the chatbot has to guess.",
         "watchOut": "Replace the client's name with a placeholder, as in lesson 1, and put it back yourself before you send."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Work prompt",
+          "definition": "A request to a chatbot that says who the message is to, what you want to happen, the tone, the length and the facts."
+        },
+        {
+          "term": "Tone",
+          "definition": "How a message sounds to the reader, such as polite, firm, warm or formal."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Mrs Bello's 40 cartons were due on Monday. It is now Wednesday, and she has sent Chidi an angry email. The truck broke down, and the driver says the cartons will arrive on Thursday.",
@@ -58,7 +66,12 @@
         "explain": "The client should hear you, not a template. Short, plain and polite usually works best.",
         "tryThis": "Read your last work email aloud. Is there one phrase you would never say in person?"
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Template",
+          "definition": "A ready-made message with gaps to fill in. Leftover gaps, such as [name], show the reader you used one."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Chatbots often fill a reply with stiff template phrases: \"I hope this email finds you well\", \"Kindly be advised\", \"Per my last email\". In a quick reply or a WhatsApp chat, they can make you sound cold or copied. Cut them, and write the way you would speak to that person.",
@@ -144,6 +157,12 @@
                 "text": "Send it as it is.",
                 "isBest": false,
                 "feedback": "The reply still says [Client], [time] and [Your name]. Mrs Bello would see an unfinished template. Fill in every bracket first."
+              },
+              {
+                "id": "r3",
+                "text": "Add a line promising free delivery next time, so she stays happy.",
+                "isBest": false,
+                "feedback": "Chidi never offered free delivery, so he cannot promise it. Fill in her name, his name and the real time, and send only what he can keep."
               }
             ]
           }
@@ -157,7 +176,7 @@
       "title": "Which Opening Sounds Right?",
       "widgetType": "choice",
       "aiTutor": {
-        "explain": "Pick the opening Chidi would say if he called her."
+        "explain": "Imagine Chidi phoning her instead. How would he start?"
       },
       "glossary": [],
       "widgetData": {

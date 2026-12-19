@@ -3,10 +3,9 @@
   "title": "Spreadsheet Help",
   "chapterId": "ch3",
   "keyTerms": [
-    "Describe the Columns",
-    "SUM, SUMIF and IF",
-    "Test on a Few Rows",
-    "Formula Errors"
+    "Formula",
+    "Cell",
+    "SUMIF"
   ],
   "intro": "Get spreadsheet formulas from AI without pasting your data: describe your columns, ask for SUM, SUMIF or IF, test on a few rows, and fix a formula that breaks.",
   "recap": [
@@ -14,7 +13,7 @@
     "SUM adds a column, SUMIF adds only the rows that match, and IF marks rows that pass a test.",
     "Test a new formula on a few rows you can add up yourself before you trust it.",
     "If a formula breaks, paste the formula and the exact error back to the chatbot, and check for curly quotation marks.",
-    "Use it today: ask AI to explain one formula in a spreadsheet you use."
+    "Try this today: ask AI to explain one formula in a spreadsheet you use."
   ],
   "screens": [
     {
@@ -25,7 +24,12 @@
         "explain": "A formula only needs to know where things are, not what they are, so a description of the columns is enough.",
         "watchOut": "Say which app you use. Most simple formulas are the same in both, but some are not."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Formula",
+          "definition": "An instruction in a spreadsheet cell that works out a result, such as a total. It starts with =."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Aisha keeps her catering orders in a spreadsheet: the date in column A, the customer in column B and the amount in naira in column C. She wants the total for each customer.",
@@ -43,7 +47,16 @@
         "explain": "C2:C200 means \"from cell C2 down to C200\". The commas separate the parts the formula needs.",
         "example": "Aisha puts Mrs Musa's name in E2 and the SUMIF formula in F2. F2 shows everything Mrs Musa has ordered."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Cell",
+          "definition": "One box in a spreadsheet, named by its column letter and row number, such as C2."
+        },
+        {
+          "term": "SUMIF",
+          "definition": "A formula that adds only the amounts on rows that match a condition, such as one customer's name."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Three formulas cover many small-business jobs, and they work the same way in Excel and Google Sheets. C2:C200 means the cells from C2 down to C200:\n- **SUM:** =SUM(C2:C200) adds every amount in column C.\n- **SUMIF:** =SUMIF(B2:B200, E2, C2:C200) adds the amounts only on rows where the customer in column B matches the name in E2.\n- **IF:** =IF(C2>50000, \"Big order\", \"\") writes \"Big order\" next to any order over ₦50,000.",

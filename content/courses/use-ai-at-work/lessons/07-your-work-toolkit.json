@@ -3,10 +3,8 @@
   "title": "Your Work Toolkit",
   "chapterId": "ch3",
   "keyTerms": [
-    "Saved Prompts",
-    "The 30-Second Check",
-    "When Not to Use AI",
-    "Being Open About AI"
+    "Placeholder",
+    "Sign-off"
   ],
   "intro": "Keep the prompts that work, run a 30-second check before anything goes out, and know the work decisions that stay with you.",
   "recap": [
@@ -14,7 +12,7 @@
     "Before anything goes out, check names, numbers, dates, promises, tone and leftover [brackets].",
     "Do not use AI for decisions about people, legal or financial sign-off, or anything you could not explain.",
     "Say honestly when AI helped, if your workplace expects it.",
-    "Use it today: save your three most useful prompts from this course in a note."
+    "Try this today: save your three most useful prompts from this course in a note."
   ],
   "screens": [
     {
@@ -43,7 +41,12 @@
         "explain": "The six checks cover the details chatbots most often get wrong or leave unfinished.",
         "example": "Chidi's reply to Mrs Bello passed only after he filled in [time]."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Placeholder",
+          "definition": "A word in square brackets, such as [Customer A], that stands in for a real detail you fill in yourself."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Whatever the task, check six things before anything goes out under your name:\n- **Names:** the right people.\n- **Numbers:** amounts and figures you supplied.\n- **Dates:** deadlines and days that were agreed.\n- **Promises:** nothing you did not offer.\n- **Tone:** it sounds like you.\n- **No leftover [brackets]:** every placeholder filled in.",
@@ -60,7 +63,12 @@
         "explain": "AI can help you write, but a decision that affects someone's job or money needs your judgement and your name.",
         "watchOut": "Even a well-written AI draft of a warning letter carries your decision. Make the decision first, yourself."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Sign-off",
+          "definition": "Final approval of a document or payment, given by the person responsible for it."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Some work stays with you, even if AI could write it:\n- **Decisions about people:** hiring, discipline and performance reviews.\n- **Sign-off:** legal agreements and financial approvals.\n- **Anything you could not explain:** if your manager asks why, you must be able to answer.",
