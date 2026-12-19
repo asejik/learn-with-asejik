@@ -105,10 +105,11 @@
       "glossary": [],
       "widgetData": {
         "paragraphs": [
-          "Many chatbots can read a photo. Mama Ngozi gets a printed letter from her local council about a new market fee. She takes a photo and asks, \"Explain this letter in simple words. What do I need to do, and by when?\"",
+          "Many chatbots can read a photo. Mama Ngozi gets a printed letter from her local council about a new market fee. She takes a photo and sends it with a short prompt asking what the letter means and what she must do.",
           "**Before you take the photo:** cover names, ID numbers such as your NIN, phone numbers and account numbers with a piece of paper. The chatbot needs the words of the letter, not your details.",
           "For an important letter, use the answer to understand it, then confirm what to do with the office that sent it."
-        ]
+        ],
+        "prompt": "Explain this letter in simple words. What do I need to do, and by when?"
       }
     },
     {
@@ -153,7 +154,7 @@
       "title": "Everyday Jobs: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Think about what could go wrong, and what you would still need to check."
+        "explain": "Think about what could go wrong, and what you would still need to check."
       },
       "glossary": [],
       "widgetData": {
@@ -195,7 +196,7 @@
       "title": "Match the Job",
       "widgetType": "matchPairs",
       "aiTutor": {
-        "review": "Match each everyday job to the request that does it best. Each request names exactly what the person wants back.",
+        "review": "A good request names exactly what the person wants back. Look for that in each one.",
         "watchOut": "Two requests may look similar. Look at what each one asks the chatbot to give back."
       },
       "glossary": [],
@@ -247,7 +248,7 @@
       "title": "Learn It Your Way",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the sentence about using a chatbot to learn.",
+        "review": "Think back to Tolu revising the heart. After the explanation, what did she ask the chatbot to do to test her?",
         "tryThis": "Ask a chatbot to test you with three questions on something you learned this week."
       },
       "glossary": [],

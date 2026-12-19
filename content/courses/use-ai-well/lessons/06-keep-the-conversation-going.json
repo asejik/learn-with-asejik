@@ -176,6 +176,12 @@
                 "text": "Now help me with my son's homework on fractions.",
                 "isBest": false,
                 "feedback": "Homework is a different topic. In this chat, the earlier messages about fabric can mix into the answer, so a new chat works better."
+              },
+              {
+                "id": "c",
+                "text": "Keep this for me, and I will ask you for it next week.",
+                "isBest": false,
+                "feedback": "Do not rely on the chat to keep it. Chats can be deleted or hard to find later. Copy the message into your own notes, then start a new chat for the next topic."
               }
             ]
           }
@@ -205,7 +211,7 @@
       "title": "Follow-Up Habits: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false, using what you learned about follow-ups, new chats and languages."
+        "explain": "Think back to Mama Ngozi's chat: how she asked for changes, when she started again, and which language she used."
       },
       "glossary": [],
       "widgetData": {
@@ -247,7 +253,7 @@
       "title": "One Topic, One Chat",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the rule about when to start again.",
+        "review": "Think back to the homework question. Why would the fabric messages get in the way of the answer?",
         "tryThis": "Look at your chat list and notice whether any chat mixes very different topics."
       },
       "glossary": [],
