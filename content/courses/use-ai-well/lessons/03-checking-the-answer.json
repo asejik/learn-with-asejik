@@ -63,7 +63,7 @@
       "title": "A Four-Step Check",
       "widgetType": "diagramExplorer",
       "aiTutor": {
-        "explain": "Tap each step. You do not need all four every time, but the more it matters, the more of them you do. The steps run in a loop you can repeat for anything important.",
+        "explain": "You do not need all four every time, but the more it matters, the more of them you do. The steps run in a loop you can repeat for anything important.",
         "example": "A chatbot says a new law starts in March. You spot the date, ask where it is from, look it up on an official government site, and keep only what the official page confirms.",
         "watchOut": "Asking the chatbot \"Are you sure?\" does not count as a check. It may repeat the same error with new confidence.",
         "tryThis": "Choose one fact from a recent chatbot answer and take it through the four steps.",

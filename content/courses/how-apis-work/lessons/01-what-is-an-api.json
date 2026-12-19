@@ -136,7 +136,7 @@
       "title": "The Request-Response Lifecycle",
       "widgetType": "diagramExplorer",
       "aiTutor": {
-        "explain": "Tap each of the three steps in the lifecycle below to learn how an API transaction completes. Request goes out, the server works, and a response comes back. Almost every API call follows this shape.",
+        "explain": "Request goes out, the server works, and a response comes back. Almost every API call follows this shape.",
         "example": "You tap \"check balance\". The app sends a request, the bank's server confirms who you are and looks up the amount, and the response carries the balance and a 200 OK status.",
         "watchOut": "If any step fails, the whole call fails. A request with a missing key is stopped at the server, and a broken server cannot answer at all.",
         "tryThis": "Next time an app shows an error, ask which of the three steps it probably failed at.",
