@@ -58,6 +58,7 @@ Use this for every new course or lesson, and when editing one. Each item comes f
 - [ ] Key terms (`keyTerms`) are 2 to 5 real terms in sentence case ("Seam allowance", not "Getting Started"), each taught on a reading screen in that lesson and in the glossary.
 - [ ] The glossary holds the new technical terms of each lesson, not everyday words.
 - [ ] The last recap line starts "Try this today:".
+- [ ] lib/checklistContent.test.ts checks the swipe instruction, hints that repeat the instruction, key terms (count, sentence case, glossary), the last recap line and repeated bonus facts. Read the rest yourself.
 
 ## Course details
 
