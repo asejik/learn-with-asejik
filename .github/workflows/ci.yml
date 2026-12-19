@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
   pull_request:
-    branches: [main]
+    # course/** holds a course until it is finished; its chapter PRs need the same checks
+    branches: [main, "course/**"]
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}

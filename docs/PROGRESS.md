@@ -998,3 +998,7 @@ The audit counted 56 bonus facts as instructions or story endings, but the check
 ## 2026-12-19: Outline for Learning How to Learn in the Age of AI
 
 New docs/course-drafts/learning-in-the-age-of-ai-outline.md (v2, approved): the owner's proposal combined with a first draft and checked against the schema, content tests and checklist. 3 chapters, 8 lessons, 52 screens, about 50 minutes, three new learners (Amaka, Sadiq, Chioma), four copy-card prompts, a sources table with what each study may and may not support, and a build order on a course branch. Fixes found while combining: relatedCourse belongs in finish, lesson 5 had three questions in a row, the name Bola is already used in Spot Scams, the MIT preprint stays out of core teaching, worked examples are credited to the right research, and Roediger and Karpicke's tests had no feedback. Nothing written into content/ yet.
+
+## 2026-12-19: CI runs on course branch pull requests
+
+A course is built on its own branch (course/<slug>) so a half-finished course never goes live, one pull request per chapter. CI only ran on pull requests to main, so those chapter pull requests had no checks. The workflow now also runs on pull requests to course/** branches. Pushes to main are unchanged.
