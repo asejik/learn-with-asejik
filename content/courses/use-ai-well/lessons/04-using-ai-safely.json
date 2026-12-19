@@ -237,7 +237,7 @@
             "label": "Protect",
             "title": "Protect private data",
             "definition": "Never type passwords, OTPs, PINs, card or ID numbers. Leave out other people's private details. Use placeholders for names.",
-            "bonusFact": "Use placeholders such as [name] and [phone] in your prompt, then put the real details back yourself after you copy the answer."
+            "bonusFact": "Deleting a chat from your history does not always remove it at once: some tools keep it for a while for safety checks."
           },
           {
             "id": "node-check",

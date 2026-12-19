@@ -237,7 +237,7 @@
         ],
         "correctAnswer": "check",
         "explanation": "A chatbot can draft quickly, but it does not take responsibility for what it writes. Judging the result is your job, because only you know what is true and what is at stake.",
-        "bonusFact": "The next lessons show how to ask better questions and how to check the answers you get. Together, these two habits turn a quick guesser into a useful helper."
+        "bonusFact": "Many chatbots show a small line under the message box saying they can make mistakes: their makers know it too."
       }
     }
   ]

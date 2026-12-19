@@ -295,7 +295,7 @@
             "statement": "If someone says they overpaid you, you should confirm in your account before doing anything.",
             "isTrue": true,
             "explanation": "The buyer's claim that they overpaid may be false, so check your own account before you do anything.",
-            "bonusFact": "If extra money really did arrive, your bank can tell you how to return it safely."
+            "bonusFact": "Someone who really sent too much can ask their own bank to recover a mistaken transfer, so you never need to send money to an account they give you."
           },
           {
             "id": "c3",
