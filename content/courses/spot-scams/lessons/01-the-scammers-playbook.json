@@ -3,7 +3,6 @@
   "title": "The Scammer's Playbook",
   "chapterId": "ch1",
   "keyTerms": [
-    "Scam",
     "Urgency",
     "Fear",
     "Greed",
@@ -16,7 +15,7 @@
     "Some scams rush you. Others build trust for weeks before asking for money.",
     "A scam usually runs the same way: contact, story, feeling, request.",
     "You can stop at any step, even after you have replied.",
-    "Do this today: think of one suspicious message you got and name the feeling it used."
+    "Try this today: think of one suspicious message you got and name the feeling it used."
   ],
   "screens": [
     {
@@ -54,7 +53,7 @@
       "title": "The Four Feelings",
       "widgetType": "diagramExplorer",
       "aiTutor": {
-        "explain": "Tap each feeling. Most scam messages push at least one of them, and often two at once, such as fear and urgency together.",
+        "explain": "Most scam messages push at least one of these feelings, and often two at once, such as fear and urgency together.",
         "tryThis": "Think of the last pushy message you got. Which feeling was it working on?"
       },
       "glossary": [],
@@ -120,7 +119,24 @@
         "explain": "A scam needs all four steps to work. Stopping at any one of them breaks it.",
         "example": "A text from \"your bank\" (contact) about a blocked account (story), with a 30-minute deadline (feeling), asking for a code (request)."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Urgency",
+          "definition": "Pressure to act right now, so you have no time to stop and check."
+        },
+        {
+          "term": "Fear",
+          "definition": "Worry about losing money, an account or something you value, used to make you act without thinking."
+        },
+        {
+          "term": "Greed",
+          "definition": "The pull of a big reward, such as a prize or a high profit, that makes you act before it seems to be gone."
+        },
+        {
+          "term": "Trust",
+          "definition": "Feeling safe with a name, logo or person you know. Scammers copy it or build it up so you stop checking."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Most scams run in four steps:\n- **Contact:** a call, text or friend request.\n- **Story:** a problem or an opportunity.\n- **Feeling:** urgency, fear, greed or trust.\n- **Request:** money, a code, a password or an app to install.",
@@ -157,6 +173,12 @@
                 "text": "Ignore it and open the bank app herself",
                 "isBest": true,
                 "feedback": "Ada's own banking app shows whether there really is a strange payment. Because she does not reply, the scammer learns nothing about her."
+              },
+              {
+                "id": "c",
+                "text": "Reply: \"Which bank is this?\"",
+                "isBest": false,
+                "feedback": "Any reply tells the scammer the number is in use, and they can name any bank. Ada's own banking app is where she can check."
               }
             ]
           },
@@ -175,6 +197,12 @@
                 "text": "Tap the link quickly before time runs out",
                 "isBest": false,
                 "feedback": "The 30-minute deadline is there to stop Ada from checking. The link may open a fake copy of her bank's page that collects her details."
+              },
+              {
+                "id": "c",
+                "text": "Reply to ask for more time",
+                "isBest": false,
+                "feedback": "Replying keeps Ada talking to the scammer, who will simply set a new deadline. The number on her card or in her bank's app reaches her real bank."
               }
             ]
           },
@@ -193,6 +221,12 @@
                 "text": "Send nothing, block the sender and tell her bank",
                 "isBest": true,
                 "feedback": "Even after reading and replying to earlier messages, Ada can still refuse to send anything, block the sender and tell her bank. It is never too late to stop."
+              },
+              {
+                "id": "c",
+                "text": "Send only the first three digits",
+                "isBest": false,
+                "feedback": "Part of the code still helps the scammer, and the next message will push for the rest. Send nothing at all, block the sender and tell her bank."
               }
             ]
           }
@@ -222,7 +256,7 @@
       "title": "Pressure Tricks: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Ask yourself whether the message gives you time to check another way.",
+        "explain": "Ask yourself whether the message gives you time to check another way.",
         "tryThis": "For each card, picture a real message you have seen that fits it."
       },
       "glossary": [],

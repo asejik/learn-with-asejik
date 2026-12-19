@@ -15,7 +15,7 @@
     "Read the web address. Logos and colours can be copied.",
     "Free money, grants or data that need your details and forwarding are traps.",
     "Reach important accounts through their own app or an address you typed.",
-    "Do this today: open your bank only from its own app or an address you typed yourself."
+    "Try this today: open your bank only from its own app or an address you typed yourself."
   ],
   "screens": [
     {
@@ -128,7 +128,7 @@
       "title": "Inside a Fake Message",
       "widgetType": "diagramExplorer",
       "aiTutor": {
-        "explain": "Tap each part. These are the four things to check in any message before you act on it.",
+        "explain": "These are the four things to check in any message before you act on it.",
         "tryThis": "Open one message you were unsure about and check it for these four parts."
       },
       "glossary": [],
@@ -194,7 +194,7 @@
       "title": "Links and Pages: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Think about what a logo, a padlock and a forwarding request really prove."
+        "explain": "Think about what a logo, a padlock and a forwarding request really prove."
       },
       "glossary": [],
       "widgetData": {
@@ -245,7 +245,7 @@
       "title": "Match the Sign",
       "widgetType": "matchPairs",
       "aiTutor": {
-        "review": "Match each sign to the safest move. In every case, the safe move avoids the link or request in the message."
+        "review": "In every case, the safe move avoids the link or request in the message."
       },
       "glossary": [],
       "widgetData": {

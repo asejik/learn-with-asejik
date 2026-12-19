@@ -6,7 +6,7 @@
     "PIN",
     "OTP",
     "SIM swap",
-    "Dial code",
+    "USSD code",
     "Screen sharing"
   ],
   "intro": "Some thieves ring you and ask you to open the door. Learn what they ask for, and the one move that stops them.",
@@ -15,7 +15,7 @@
     "Hang up, then call back on a number you found yourself.",
     "Sudden loss of network can be a warning: act from another phone.",
     "Never install an app or dial a code because a caller asked.",
-    "Do this today: save your bank's customer care number, taken from your card or its official app."
+    "Try this today: save your bank's customer care number, taken from your card or its official app."
   ],
   "screens": [
     {
@@ -145,6 +145,12 @@
                 "text": "Hang up and call the number on my card or in my bank's app.",
                 "isBest": true,
                 "feedback": "A number you found yourself, on your card or in your bank's app, always takes you to your real bank."
+              },
+              {
+                "id": "c",
+                "text": "Ask them to read out my account number first.",
+                "isBest": false,
+                "feedback": "A scammer may already have your account number, so getting it right proves nothing. Hang up and call a number you found yourself."
               }
             ]
           }
@@ -238,7 +244,7 @@
       "title": "Warning Signs on a Call",
       "widgetType": "diagramExplorer",
       "aiTutor": {
-        "explain": "Tap each warning sign. Any one of them on its own is enough reason to hang up.",
+        "explain": "Any one of these signs on its own is enough reason to hang up.",
         "tryThis": "Practise one short line to end such a call, such as \"I will call my bank myself.\""
       },
       "glossary": [],
@@ -279,7 +285,7 @@
       "title": "Trust the Caller?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Ask yourself whether your real bank would ever need you to do it."
+        "explain": "Ask yourself whether your real bank would ever need you to do it."
       },
       "glossary": [],
       "widgetData": {

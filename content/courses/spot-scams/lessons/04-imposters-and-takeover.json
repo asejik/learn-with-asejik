@@ -15,7 +15,7 @@
     "Never share a verification code, even one \"sent by mistake\".",
     "Check Linked devices and turn on two-step verification.",
     "If someone threatens to share private images: do not pay, keep evidence, get help. It is not your fault.",
-    "Do this today: turn on two-step verification, check Linked devices and agree a family code word."
+    "Try this today: turn on two-step verification, check Linked devices and agree a family code word."
   ],
   "screens": [
     {
@@ -93,6 +93,12 @@
                 "text": "Call her on the number I already saved",
                 "isBest": true,
                 "feedback": "Calling the number you saved before this message arrived reaches your real sister, so you can find out whether she sent it."
+              },
+              {
+                "id": "c",
+                "text": "Ask which friend the account belongs to",
+                "isBest": false,
+                "feedback": "Whoever sent the message can answer that easily, so it proves nothing. Call your sister on the number you already saved."
               }
             ]
           },
@@ -111,6 +117,12 @@
                 "text": "Ask for our family code word and call someone near her",
                 "isBest": true,
                 "feedback": "A scammer who has only taken over your sister's account will not know your family code word, and someone near her can confirm whether she needs help."
+              },
+              {
+                "id": "c",
+                "text": "Ask her to send a photo of herself",
+                "isBest": false,
+                "feedback": "A photo can be taken from her account or old posts, so it proves little. A family code word or a call to someone near her checks the truth."
               }
             ]
           }
@@ -224,7 +236,7 @@
       "title": "What Protects You?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Ask yourself whether each one checks who is really asking, or only how real it feels."
+        "explain": "Ask yourself whether each one checks who is really asking, or only how real it feels."
       },
       "glossary": [],
       "widgetData": {

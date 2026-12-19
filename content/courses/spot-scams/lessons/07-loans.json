@@ -14,7 +14,7 @@
     "Check the lender with the regulator before you apply.",
     "Be wary of a loan app that wants your contacts or photos.",
     "Read the full amount to repay and the date before accepting.",
-    "Do this today: review which apps can see your contacts and photos."
+    "Try this today: review which apps can see your contacts and photos."
   ],
   "screens": [
     {
@@ -102,7 +102,7 @@
       "title": "Inspect the Permission Requests",
       "widgetType": "diagramExplorer",
       "aiTutor": {
-        "explain": "Tap each request. For each one, ask why a lender would need it to give you a loan.",
+        "explain": "For each request, ask why a lender would need it to give you a loan.",
         "watchOut": "Your messages can include bank alerts and one-time codes, so an app that reads them can see more than you think."
       },
       "glossary": [],
@@ -167,6 +167,12 @@
                 "text": "Refuse and remove the app",
                 "isBest": true,
                 "feedback": "Refusing keeps your contacts private. No loan is worth handing over the phone numbers of everyone you know."
+              },
+              {
+                "id": "c",
+                "text": "Allow it now and switch it off after the loan arrives",
+                "isBest": false,
+                "feedback": "The app can copy your contacts and photos the moment you allow it. Switching access off later does not take the copy back."
               }
             ]
           },
@@ -185,6 +191,12 @@
                 "text": "Accept now and read later",
                 "isBest": false,
                 "feedback": "If you accept before reading the terms, you may find you owe charges that you never saw."
+              },
+              {
+                "id": "c",
+                "text": "Ask the app's chat how much I will repay",
+                "isBest": false,
+                "feedback": "A promise in a chat is not the loan terms. See the full amount to repay, in writing, before you accept."
               }
             ]
           }
@@ -235,7 +247,7 @@
       "title": "Safe Borrowing?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Ask yourself who should be in control: you or the app."
+        "explain": "Ask yourself who should be in control: you or the app."
       },
       "glossary": [],
       "widgetData": {
