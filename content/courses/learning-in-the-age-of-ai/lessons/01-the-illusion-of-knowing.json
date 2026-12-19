@@ -1,0 +1,202 @@
+{
+  "slug": "01-the-illusion-of-knowing",
+  "title": "Why Smooth Answers Fool Your Brain",
+  "chapterId": "ch1",
+  "keyTerms": [
+    "Recall",
+    "Fluency"
+  ],
+  "intro": "Find out why rereading your notes or a clean AI summary feels like learning, why it fades so fast, and the simple habit that shows what you really know.",
+  "recap": [
+    "Rereading and clean AI summaries feel easy because the page is familiar. That ease is called fluency.",
+    "Recall means bringing an idea back from memory without looking. It shows what you know and helps it last.",
+    "Highlighting, rereading and reading AI summaries are study traps: they feel useful but ask little of your memory.",
+    "Matching lessons to a learning style has no good evidence behind it.",
+    "Try this today: after reading one page, close it and write three points from memory before you look back."
+  ],
+  "screens": [
+    {
+      "id": "l1-s1",
+      "title": "The Night Before the Test",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Notice the gap between how the summary felt and what Amaka could do in the hall. That gap is what this lesson is about.",
+        "watchOut": "Feeling sure while you read is not the same as being able to answer with the page closed."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Amaka is in SS3 in Enugu. The night before a biology test, she asks a chatbot to summarise her notes on the heart. The summary is clear and tidy, so she reads it twice. Every line feels familiar.",
+          "In the exam hall, a question asks her to name the four chambers of the heart. She remembers that the summary looked easy, but the words will not come.",
+          "Amaka is not lazy. She studied in a way that feels like learning but does not last. This course shows the difference, and how to use AI on the right side of it.",
+          "The questions after each short reading are part of the method: they are practice, not a test."
+        ]
+      }
+    },
+    {
+      "id": "l1-s2",
+      "title": "Familiar Is Not the Same as Known",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask yourself what an exam needs: recognising a page, or bringing the idea back without it.",
+        "example": "Reading the heart diagram five times makes it look familiar. Covering it and drawing the four chambers from memory shows whether you know them."
+      },
+      "glossary": [
+        {
+          "term": "Fluency",
+          "definition": "The feeling that something is easy to read because you have seen it before. It does not show that you could explain it without the page."
+        },
+        {
+          "term": "Recall",
+          "definition": "Bringing an idea back from memory without looking at your notes.",
+          "example": "Covering your notes and writing the four chambers of the heart from memory."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "When you read something again, it feels easier each time. That ease is called **fluency**. It tells you the page is familiar, not that you could explain it without the page.",
+          "**Recall** means bringing an idea back from memory without looking, as an exam asks you to. It is harder than rereading, and that effort is what helps the memory last.",
+          "A popular idea says each person learns best in their own \"learning style\", such as by seeing or by listening. A large review of the research in 2008 found no good evidence for it. People do have preferences, but matching lessons to them did not help people learn more."
+        ],
+        "svgIllustration": "<svg role='img' aria-label='Rereading feels familiar. Recall tests your memory.' viewBox='0 0 380 92' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='12' y='12' width='172' height='68' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='98' y='40' font-size='16' text-anchor='middle' fill='#92400e' font-weight='bold'>Rereading</text><text x='98' y='62' font-size='15' text-anchor='middle' fill='#92400e'>Feels familiar</text><rect x='196' y='12' width='172' height='68' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='282' y='40' font-size='16' text-anchor='middle' fill='#166534' font-weight='bold'>Recall</text><text x='282' y='62' font-size='15' text-anchor='middle' fill='#166534'>Tests your memory</text></svg>"
+      }
+    },
+    {
+      "id": "l1-s3",
+      "title": "Fluency and Memory: True or False?",
+      "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "For each card, ask whether it describes a page feeling familiar or an idea being brought back from memory."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "If a page feels easy on the third read, you have learned it well.",
+            "isTrue": false,
+            "explanation": "Ease on the third read is fluency: the page is familiar. It does not show that you could explain the idea with the page closed.",
+            "bonusFact": "A quick test: cover the page and say the main points aloud. The gaps you find are what to study next."
+          },
+          {
+            "id": "c2",
+            "statement": "Closing your notes and writing what you remember is a strong way to study.",
+            "isTrue": true,
+            "explanation": "Writing from memory is recall. The effort of bringing the idea back is what makes the memory last longer.",
+            "bonusFact": "Flashcards you write yourself, with a question on one side and the answer on the other, are a cheap way to practise recall."
+          },
+          {
+            "id": "c3",
+            "statement": "Reading a clean AI summary of your notes twice is enough to remember them.",
+            "isTrue": false,
+            "explanation": "A clean summary is easy to read, so it feels like learning, but reading it twice is still rereading. Memory grows when you bring the ideas back yourself.",
+            "bonusFact": "A summary can still help as a map of what to study; the learning happens when you test yourself on it."
+          },
+          {
+            "id": "c4",
+            "statement": "Studying in your own learning style, such as only by seeing or only by listening, helps you learn more.",
+            "isTrue": false,
+            "explanation": "A large review of the research found no good evidence that matching lessons to a learning style helps people learn more, even though people do have preferences.",
+            "bonusFact": "Choose the method that fits the subject instead: a map for geography, speaking for a language, worked problems for maths."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l1-s4",
+      "title": "Three Study Traps",
+      "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Each of these habits keeps the page in front of you. Ask what each one asks your memory to do."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "This drawing shows three study traps. Tap each one:",
+        "diagramSvg": "<svg role='img' aria-label='Three study traps: highlighting, rereading and reading AI summaries.' viewBox='0 0 380 160' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><g data-node='trap-highlight'><rect x='12' y='12' width='356' height='40' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='37' font-size='16' text-anchor='middle' fill='#92400e' font-weight='bold'>Highlighting</text></g><g data-node='trap-reread'><rect x='12' y='60' width='356' height='40' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='85' font-size='16' text-anchor='middle' fill='#92400e' font-weight='bold'>Rereading</text></g><g data-node='trap-summary'><rect x='12' y='108' width='356' height='40' rx='10' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='190' y='133' font-size='16' text-anchor='middle' fill='#92400e' font-weight='bold'>AI summaries</text></g></svg>",
+        "nodes": [
+          {
+            "id": "trap-highlight",
+            "label": "Highlighting",
+            "title": "Highlighting: colour, not memory",
+            "definition": "Marking lines in colour feels busy and useful, but it asks almost nothing of your memory. Instead, turn each highlighted line into a question and answer it with the page closed.",
+            "bonusFact": "A 2013 review of ten common study methods rated highlighting and rereading among the least useful."
+          },
+          {
+            "id": "trap-reread",
+            "label": "Rereading",
+            "title": "Rereading: familiar, not known",
+            "definition": "Each read feels easier, which feels like progress. That ease is fluency. Instead, read once, close the page, and write what you remember.",
+            "bonusFact": "In a well-known experiment, students who reread did better on a test five minutes later, but students who practised recall did better two days and a week later."
+          },
+          {
+            "id": "trap-summary",
+            "label": "AI summaries",
+            "title": "AI summaries: someone else's thinking",
+            "definition": "A chatbot's summary is clear because the chatbot did the sorting and linking. Reading it is still rereading. Instead, write your own summary from memory first, then compare it with the AI's.",
+            "bonusFact": "An AI summary can leave out or change details, so check key facts against your textbook."
+          }
+        ],
+        "completionMessage": "All three traps feel productive because the page looks familiar. What builds memory is bringing ideas back without the page."
+      }
+    },
+    {
+      "id": "l1-s5",
+      "title": "Why Amaka Blanked",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Think about what the exam asked Amaka to do, and whether she ever did that before the exam."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Amaka read a clear AI summary of the heart twice and felt ready, but blanked in the exam. What is the most likely reason?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "o1",
+            "text": "She only saw the ideas on a page and never practised bringing them back without it."
+          },
+          {
+            "id": "o2",
+            "text": "The AI summary was too short to hold everything the exam would ask her."
+          },
+          {
+            "id": "o3",
+            "text": "She learns best by listening, so reading was the wrong learning style for her."
+          },
+          {
+            "id": "o4",
+            "text": "She needed to read the summary a third time to make sure it had sunk in."
+          }
+        ],
+        "correctOptionIds": [
+          "o1"
+        ],
+        "explanation": "Reading the summary twice made it feel familiar, but she never practised recall, which is what the exam asked of her. The learning-style idea is tempting, but the research found no good evidence for it, and a third reading would only add more familiarity.",
+        "bonusFact": "Students who only reread often feel more confident than students who test themselves, even when they remember less."
+      }
+    },
+    {
+      "id": "l1-s6",
+      "title": "Close the Page",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "explain": "Which habit in this lesson works with the page closed?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "To find out what you really know, close the page and practise {blank}.",
+        "options": [
+          "recall",
+          "rereading",
+          "highlighting",
+          "summaries"
+        ],
+        "correctAnswer": "recall",
+        "explanation": "Rereading, highlighting and summaries keep the page in front of you, so they show familiarity. Recall shows what you can bring back on your own, and builds memory while you do it.",
+        "bonusFact": "Saying the answer aloud counts as recall too, which helps when you are studying on a bus or in a queue."
+      }
+    }
+  ]
+}

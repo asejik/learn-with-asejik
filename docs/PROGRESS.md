@@ -1002,3 +1002,7 @@ New docs/course-drafts/learning-in-the-age-of-ai-outline.md (v2, approved): the 
 ## 2026-12-19: CI runs on course branch pull requests
 
 A course is built on its own branch (course/<slug>) so a half-finished course never goes live, one pull request per chapter. CI only ran on pull requests to main, so those chapter pull requests had no checks. The workflow now also runs on pull requests to course/** branches. Pushes to main are unchanged.
+
+## 2026-12-19: Learning How to Learn in the Age of AI, Chapter 1 (course branch)
+
+On course/learning-in-the-age-of-ai (not live until the whole course merges to main): course.json and Chapter 1, How Memory Works. Lesson 1 Why Smooth Answers Fool Your Brain (fluency vs recall, the learning-styles myth, three study traps), lesson 2 The AI Crutch (assisted practice, the Bastani and Fan studies with a bar drawing, brain first), lesson 3 Struggle, Spacing and Mixing Topics (spacing, desirable difficulty, worked examples, mixed practice). 19 screens. New Lottie animation cram-vs-spaced (scripts/animations/cram-vs-spaced.py): memory bars for one cram night vs three spaced sessions, labelled as a picture of the idea, not real scores. Lesson 3 became 7 screens so the desirable-difficulty reading comes before the swipe that asks about it without three questions in a row; the outline is updated, and Bjork and Bjork 2011, Cepeda 2006 and Rohrer and Taylor 2007 are marked checked. course.json's finish card and time estimate cover Chapter 1 for now and are revised with Chapter 3.

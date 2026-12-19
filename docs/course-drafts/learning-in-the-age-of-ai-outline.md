@@ -13,7 +13,7 @@ Status: v2 (2026-12-19), the owner's proposal combined with the first draft and 
 
 Nigerian study realities throughout: mobile data limits, power cuts, WAEC, JAMB and university past questions, textbook cross-checks, short phone study sessions. Plain British English: "practice" is the noun, "practise" the verb.
 
-**Shape:** 3 chapters, 8 lessons, 6 or 7 screens each (52 screens, about 50 minutes; measure after writing). Type "course".
+**Shape:** 3 chapters, 8 lessons, 6 or 7 screens each (53 screens, about 50 minutes; measure after writing). Type "course".
 
 ## Course file (`course.json`)
 
@@ -62,7 +62,7 @@ Title note (owner's decision, kept): "Learning How to Learn" is also the name of
 ### 3. Struggle, spacing and mixing topics (`03-desirable-difficulties`)
 - **Story:** Chioma crams pharmacology in one night, then tries the same hours spread over a week.
 - **Teaches:** some difficulty helps (desirable difficulty) and some only confuses; beginners learn best from worked examples first, then move to recall (worked-example research); spacing beats cramming for the same time; mixing related question types teaches you to choose the method.
-- **Screens (6):** reading (story), animation (`spacing-curve`: one cram night vs three spaced recalls, Lottie), swipe "Study Effort: True or False?", reading (worked examples first, then recall and mixed practice), choice (the best 7-day plan for Chioma), fill-in (spacing beats cramming).
+- **Screens (7):** reading (story; spacing), animation (`cram-vs-spaced`: one cram night vs three spaced sessions, Lottie bars, marked as a picture of the idea), reading (desirable difficulty; worked examples first), swipe "Study Effort: True or False?", reading (mixed practice), choice (the best plan for Chioma's week), fill-in (spacing beats cramming).
 - **Key terms (draft):** Desirable difficulty, Spacing, Mixed practice, Worked example.
 - **Try this today:** split one 60-minute study block into three 20-minute sessions on three different days.
 
@@ -112,7 +112,7 @@ Title note (owner's decision, kept): "Learning How to Learn" is also the name of
 | 1 | Familiarity vs recall | Reading drawing |
 | 1 | Three traps | Diagram |
 | 2 | Practice with AI vs exam without it (bars, from the Bastani study) | Reading drawing (still: nothing needs to move) |
-| 3 | One cram night vs three spaced recalls | Lottie animation `spacing-curve`, built with scripts/animations/lottie_kit.py, respects reduced motion |
+| 3 | One cram night vs three spaced recalls | Lottie animation `cram-vs-spaced` (memory bars: the kit draws rectangles, not curves), built with scripts/animations/lottie_kit.py, respects reduced motion |
 | 4 | The three tutor rules | Reading drawing |
 | 5 | Four parts of an error check | Diagram |
 | 6 | Explain, gap found, fixed | Scene (3 moments) |
@@ -141,10 +141,10 @@ All four are plain text, under 600 characters, with straight quotes and [bracket
 | [Fan et al. 2025](https://arxiv.org/abs/2412.09315v1), British Journal of Educational Technology | 117 university students: ChatGPT help raised essay scores but not knowledge or transfer; the authors suggest it may encourage "metacognitive laziness" | Checked (preprint 2024, journal 2025) |
 | [Kestin et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/), Scientific Reports | 316 Harvard introductory physics students: a tutor carefully built by the teachers beat an active-learning class (median 4.5 vs 3.5 after a 2.75 start) | Checked; say "built by the teachers" every time |
 | Kalyuga et al. 2003 and [Kalyuga 2007](https://www.doi.org/10.1007/S10648-007-9054-3) (expertise reversal) | Worked examples help beginners most; less as skill grows | Checked (credit here, not to Bjork) |
-| Bjork 1994; Bjork and Bjork 2011 | Desirable difficulties: harder practice now, better memory later | To check before lesson 3 |
+| [Bjork and Bjork 2011](https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf) | Desirable difficulties: harder practice now, better memory later | Checked (2026-12-19) |
 | Kornell, Hays and Bjork 2009 | A failed recall attempt followed by the answer still helps memory | To check before lesson 5 |
-| Cepeda et al. 2006 | Spacing beats cramming across many studies | To check before lesson 3 |
-| Rohrer and Taylor 2007 | Mixing problem types helps maths practice | To check before lesson 3 |
+| [Cepeda et al. 2006](https://pubmed.ncbi.nlm.nih.gov/16719566/) | Spacing beats cramming across many studies | Checked (2026-12-19) |
+| [Rohrer and Taylor 2007](https://doi.org/10.1007/S11251-007-9015-8) | Mixing problem types helps maths practice | Checked (2026-12-19) |
 | A recent review of sleep and memory | Sleep helps keep what you learned | To check before lesson 8 |
 | [Pashler et al. 2008](https://pubmed.ncbi.nlm.nih.gov/26162104/) | No good evidence that matching teaching to learning styles helps | Checked |
 | [Kosmyna et al. 2025](https://arxiv.org/abs/2506.08872v1), MIT preprint | Not peer reviewed; 54 people, 18 in the last session | Left out of core teaching. At most one sentence calling it "an early, small study"; "cognitive debt" is not a key term |
@@ -155,7 +155,7 @@ No statistic goes into a lesson without its source checked.
 
 1. This outline (docs only, to main).
 2. Course branch `course/learning-in-the-age-of-ai`, so a half-built course never goes live:
-   - Chapter 1 PR: `course.json`, lessons 1 to 3, the `spacing-curve` animation and the bar drawing.
+   - Chapter 1 PR: `course.json`, lessons 1 to 3, the `cram-vs-spaced` animation and the bar drawing.
    - Chapter 2 PR: lessons 4 to 6.
    - Chapter 3 PR: lessons 7 and 8 and the finish card.
    - Each PR: content check, type check, lint, unit and browser tests, and a look at 375px and 1280px.
