@@ -1,0 +1,219 @@
+{
+  "slug": "05-recall-and-debugging",
+  "title": "Recall and Wrong-Answer Debugging",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Retrieval practice",
+    "Error check"
+  ],
+  "intro": "Before you start: without looking back, name the three rules of a strict tutor. Then use a chatbot to quiz you, and turn wrong answers into lessons.",
+  "recap": [
+    "Retrieval practice means testing yourself from memory; a chatbot can quiz you one question at a time.",
+    "A wrong attempt followed straight away by the right answer still helps you remember.",
+    "An error check finds the step that went wrong and the rule you missed, then gives you a fresh question.",
+    "Match the recall move to the goal: quizzes for facts, error checks for methods, explaining for understanding.",
+    "Try this today: take one question you got wrong recently and run the wrong-answer prompt on it."
+  ],
+  "screens": [
+    {
+      "id": "l5-s1",
+      "title": "A Quiz, Not a Summary",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Notice who asks the questions here, and who has to bring the answers back.",
+        "watchOut": "A chatbot's quiz question can be wrong or outside your syllabus. If one looks odd, check it against your textbook."
+      },
+      "glossary": [
+        {
+          "term": "Retrieval practice",
+          "definition": "Testing yourself by bringing answers back from memory, for example with a quiz or flashcards, instead of rereading."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Chioma's syllabus lists every topic her licensing exam covers. Instead of asking a chatbot to summarise each topic, she asks it to quiz her.",
+          "**Retrieval practice** means testing yourself by bringing answers back from memory. A chatbot is good at it: it can ask one question at a time, wait, and tell you what you missed.",
+          "Keep the book closed until you have answered. Looking first turns the quiz back into rereading. The prompt below stops after five questions, so a session fits a short break."
+        ],
+        "prompt": "Quiz me on [topic] at a [secondary school / university / beginner work] level. Ask one short question at a time and wait for my answer. Do not show hints unless I ask. After I answer, tell me what was right, what was missing, and why. Mix practical examples with short \"why\" questions. Stop after five questions."
+      }
+    },
+    {
+      "id": "l5-s2",
+      "title": "Wrong Answers Are Useful",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Reading the right solution tells you what the answer is. What does an error check tell you that it does not?",
+        "watchOut": "The chatbot can be wrong about where you went wrong. Check the rule it gives against your textbook or notes."
+      },
+      "glossary": [
+        {
+          "term": "Error check",
+          "definition": "Looking at a wrong answer to find the exact step where your thinking went wrong, the rule you missed, and a fresh question to try."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A wrong answer in practice still helps you remember. In memory experiments, people who tried to answer, got it wrong, and then saw the right answer straight away remembered it better than people who only studied the answer (Kornell and others, 2009).",
+          "What you do next matters. An **error check** finds the exact step where your thinking went off track, instead of just reading the correct solution.",
+          "The prompt below asks the chatbot for that step and one new question, not the full solution. Leave private names out of the question."
+        ],
+        "prompt": "Here is a practice question on [topic]: [paste question, no private names]. Here is my attempt: [paste your attempt]. Do not write the full correct solution yet. Tell me the exact step where my reasoning went off track, explain the single rule I missed in plain words, and give me one similar question to try myself."
+      }
+    },
+    {
+      "id": "l5-s3",
+      "title": "Four Parts of an Error Check",
+      "widgetType": "diagramExplorer",
+      "aiTutor": {
+        "explain": "Notice the order: the check starts from your own attempt, not from the correct solution."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "This drawing shows the four parts of an error check. Tap each part:",
+        "diagramSvg": "<svg role='img' aria-label='Four parts of an error check: my attempt, the wrong step, the true rule, a fresh question.' viewBox='0 0 380 204' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><g data-node='err-attempt'><rect x='12' y='12' width='356' height='40' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='190' y='37' font-size='16' text-anchor='middle' fill='#0369a1' font-weight='bold'>1. My attempt</text></g><g data-node='err-step'><rect x='12' y='60' width='356' height='40' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='190' y='85' font-size='16' text-anchor='middle' fill='#0369a1' font-weight='bold'>2. The wrong step</text></g><g data-node='err-rule'><rect x='12' y='108' width='356' height='40' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='190' y='133' font-size='16' text-anchor='middle' fill='#0369a1' font-weight='bold'>3. The true rule</text></g><g data-node='err-fresh'><rect x='12' y='156' width='356' height='40' rx='10' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='190' y='181' font-size='16' text-anchor='middle' fill='#0369a1' font-weight='bold'>4. A fresh question</text></g></svg>",
+        "nodes": [
+          {
+            "id": "err-attempt",
+            "label": "1. My attempt",
+            "title": "Your own attempt",
+            "definition": "Start from what you actually wrote, not from the correct solution. Your attempt holds the clue to what went wrong.",
+            "bonusFact": "Write your working down even in practice: a mistake you cannot see cannot be checked."
+          },
+          {
+            "id": "err-step",
+            "label": "2. The wrong step",
+            "title": "The step that went wrong",
+            "definition": "Find the first step where your thinking went off track. Everything before it was fine, which tells you what you already know.",
+            "bonusFact": "The first wrong step is often a misread question, not a gap in knowledge."
+          },
+          {
+            "id": "err-rule",
+            "label": "3. The true rule",
+            "title": "The rule you missed",
+            "definition": "Name the single rule or fact you missed, in plain words, such as: for this medicine, the dose depends on the patient's weight.",
+            "bonusFact": "If you cannot say the rule in one sentence, that rule is the part to study next."
+          },
+          {
+            "id": "err-fresh",
+            "label": "4. A fresh question",
+            "title": "A fresh question",
+            "definition": "Try a similar question on your own straight away. Getting it right shows the rule has stuck; getting it wrong shows what to check next.",
+            "bonusFact": "Come back to the same kind of question a few days later, so the error check gets spacing too."
+          }
+        ],
+        "completionMessage": "An error check turns one wrong answer into four steps: your attempt, the wrong step, the rule you missed, and a fresh question."
+      }
+    },
+    {
+      "id": "l5-s4",
+      "title": "After a Wrong Answer",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "Which choice shows that Chioma can now use the rule herself, not just recognise it?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Chioma gets a practice question on drug doses wrong. What is the most useful next step?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "o1",
+            "text": "Find the step where her working went wrong, name the rule she missed, then try a similar question."
+          },
+          {
+            "id": "o2",
+            "text": "Read the full correct solution twice, so the right method feels familiar next time."
+          },
+          {
+            "id": "o3",
+            "text": "Skip that topic for now and practise questions she already gets right, to stay confident."
+          },
+          {
+            "id": "o4",
+            "text": "Ask the chatbot for the correct answer and copy it into her notes for revision."
+          }
+        ],
+        "correctOptionIds": [
+          "o1"
+        ],
+        "explanation": "Finding the wrong step, naming the rule and trying a similar question is an error check, and the fresh question shows the rule has stuck. Reading the correct solution twice is tempting, but it is rereading: the method feels familiar without showing she can use it.",
+        "bonusFact": "A small notebook of your own mistakes makes a strong revision list before an exam, because it holds exactly what you found hard."
+      }
+    },
+    {
+      "id": "l5-s5",
+      "title": "Pick the Right Recall Move",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask what each goal needs you to do in the exam: name a fact, use a method, or explain why."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Different goals need different recall moves:",
+          "- **Facts,** such as medicine names: short closed-book quizzes and flashcards.\n- **Methods,** such as a dose calculation: try a question, then do an error check on any mistake.\n- **Understanding why** something works: explain it in your own words, as the lesson Teach-Back and Mixed Practice shows.\n- **Exam readiness:** mixed questions under time, with the chat closed.",
+          "Whatever the goal, the rule is the same: bring it back from memory before you look."
+        ]
+      }
+    },
+    {
+      "id": "l5-s6",
+      "title": "Goals and Recall Moves",
+      "widgetType": "matchPairs",
+      "aiTutor": {
+        "explain": "For each goal, ask what the exam will ask you to do with it."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Match each study goal with its recall move:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Remember the names of heart medicines",
+            "right": "Closed-book quiz or flashcards"
+          },
+          {
+            "id": "p2",
+            "left": "Learn how to work out a dose",
+            "right": "Try, then an error check on mistakes"
+          },
+          {
+            "id": "p3",
+            "left": "Understand why a medicine works",
+            "right": "Explain it in your own words"
+          },
+          {
+            "id": "p4",
+            "left": "Get ready for the real exam",
+            "right": "Mixed questions under time, chat closed"
+          }
+        ],
+        "explanation": "Each goal is practised the way the exam will use it: facts are recalled, methods are used, ideas are explained, and the final practice looks like the real exam.",
+        "bonusFact": "Timed practice with the chat closed also shows how long each type of question takes you."
+      }
+    },
+    {
+      "id": "l5-s7",
+      "title": "Mistakes Build Memory",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "explain": "What did the memory experiments find about a wrong attempt followed by the right answer?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "Trying, getting it wrong, then seeing the right answer straight away still helps you {blank} it.",
+        "options": [
+          "remember",
+          "forget",
+          "skip",
+          "copy"
+        ],
+        "correctAnswer": "remember",
+        "explanation": "In memory experiments, a wrong attempt followed straight away by the right answer led to better memory than only studying the answer. That is why a wrong practice answer is worth checking, not hiding.",
+        "bonusFact": "Before you check, say how sure you were: sure, unsure or guessing. It shows which of your right answers were lucky."
+      }
+    }
+  ]
+}

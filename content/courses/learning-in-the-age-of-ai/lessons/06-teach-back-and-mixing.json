@@ -1,0 +1,225 @@
+{
+  "slug": "06-teach-back-and-mixing",
+  "title": "Teach-Back and Mixed Practice",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Self-explanation",
+    "Teach-back"
+  ],
+  "intro": "Before you start: without looking back, name the four parts of an error check. Then explain ideas in your own words and let a chatbot find the gaps.",
+  "recap": [
+    "Self-explanation means explaining why each step or idea works, in your own words.",
+    "A teach-back is explaining from memory, then asking a chatbot to point out what is vague, wrong or missing.",
+    "Why questions test understanding, not just memory of a fact.",
+    "Ask a chatbot for a mixed set of questions from related topics, without saying which topic each is from.",
+    "Try this today: close your notes, explain one idea in five sentences to a chatbot, and ask what you missed."
+  ],
+  "screens": [
+    {
+      "id": "l6-s1",
+      "title": "Explain It to Find the Gaps",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask what explaining can show you that rereading cannot."
+      },
+      "glossary": [
+        {
+          "term": "Self-explanation",
+          "definition": "Explaining to yourself, in your own words, why each step or idea works."
+        },
+        {
+          "term": "Teach-back",
+          "definition": "Explaining an idea from memory, as if teaching someone, so that the gaps in your understanding show.",
+          "example": "Sadiq explains how SUMIF works in five sentences, then asks a chatbot what he missed."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "Reading an explanation can feel complete. Writing your own often shows a missing step you never noticed.",
+          "**Self-explanation** means explaining to yourself why each step or idea works. Studies have found it improves understanding (Chi and others, 1994).",
+          "A **teach-back** turns this into a test: explain the idea from memory, as if to a classmate, then ask a chatbot to point out the gaps: what is vague, wrong or missing.",
+          "Close your notes first. Explaining with your notes open is only reading aloud."
+        ],
+        "prompt": "I am going to explain [topic] from memory in my own words. Listen like a careful teacher. After I send my explanation, tell me: 1) which parts are accurate, 2) any step that is vague, wrong, or missing, and 3) two tricky follow-up questions that test whether I truly understand it. Wait for my explanation first."
+      }
+    },
+    {
+      "id": "l6-s2",
+      "title": "Sadiq's Teach-Back",
+      "widgetType": "scene",
+      "aiTutor": {
+        "explain": "Watch for the moment the gap appears. Who finds it, and who fixes it?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Tap Play to watch. Use the arrows to go through it one moment at a time.",
+        "scenes": [
+          {
+            "id": "explain",
+            "svg": "<svg aria-label='Sadiq explains SUMIF to a chatbot in his own words.' class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='40' y='20' width='280' height='222' rx='16' fill='#4a4037'/><rect x='48' y='30' width='264' height='202' rx='8' fill='#fbf7ef'/><rect x='48' y='30' width='264' height='30' rx='8' fill='#e0f2fe'/><text x='180' y='50' font-size='14' text-anchor='middle' fill='#0c4a6e' font-weight='bold'>Chatbot</text><rect x='65' y='68' width='239' height='52' rx='12' fill='#ede9fe' stroke='#a78bfa' stroke-width='2'/><text x='184.5' y='90' font-size='14' text-anchor='middle' fill='#3b0764'>SUMIF adds up the cells that</text><text x='184.5' y='110' font-size='14' text-anchor='middle' fill='#3b0764'>match a rule, like June sales.</text></svg>",
+            "caption": "Sadiq closes his notes and explains SUMIF to the chatbot in his own words."
+          },
+          {
+            "id": "gap",
+            "svg": "<svg aria-label='The chatbot asks which cells SUMIF checks and which it adds.' class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='40' y='20' width='280' height='222' rx='16' fill='#4a4037'/><rect x='48' y='30' width='264' height='202' rx='8' fill='#fbf7ef'/><rect x='48' y='30' width='264' height='30' rx='8' fill='#e0f2fe'/><text x='180' y='50' font-size='14' text-anchor='middle' fill='#0c4a6e' font-weight='bold'>Chatbot</text><rect x='65' y='68' width='239' height='52' rx='12' fill='#ede9fe' stroke='#a78bfa' stroke-width='2'/><text x='184.5' y='90' font-size='14' text-anchor='middle' fill='#3b0764'>SUMIF adds up the cells that</text><text x='184.5' y='110' font-size='14' text-anchor='middle' fill='#3b0764'>match a rule, like June sales.</text><rect x='56' y='128' width='244' height='52' rx='12' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='178.0' y='150' font-size='14' text-anchor='middle' fill='#1b1612'>Close. Which cells does it</text><text x='178.0' y='170' font-size='14' text-anchor='middle' fill='#1b1612'>check, and which does it add?</text></svg>",
+            "caption": "The chatbot spots one gap: which cells are checked, and which are added up."
+          },
+          {
+            "id": "fix",
+            "svg": "<svg aria-label='Sadiq explains that SUMIF checks one column and adds another, and the chatbot agrees.' class='w-full h-auto block' viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='40' y='20' width='280' height='222' rx='16' fill='#4a4037'/><rect x='48' y='30' width='264' height='202' rx='8' fill='#fbf7ef'/><rect x='48' y='30' width='264' height='30' rx='8' fill='#e0f2fe'/><text x='180' y='50' font-size='14' text-anchor='middle' fill='#0c4a6e' font-weight='bold'>Chatbot</text><rect x='61' y='68' width='243' height='52' rx='12' fill='#ede9fe' stroke='#a78bfa' stroke-width='2'/><text x='182.5' y='90' font-size='14' text-anchor='middle' fill='#3b0764'>It checks the date column,</text><text x='182.5' y='110' font-size='14' text-anchor='middle' fill='#3b0764'>then adds the amount column.</text><rect x='56' y='128' width='200' height='32' rx='12' fill='#f1f5f9' stroke='#94a3b8' stroke-width='2'/><text x='156.0' y='150' font-size='14' text-anchor='middle' fill='#1b1612'>Yes, now it is complete.</text></svg>",
+            "caption": "Sadiq fixes the gap himself. Now he can explain the whole formula."
+          }
+        ],
+        "explanation": "Sadiq's explanation was nearly right, but the gap only showed when he had to put it into his own words. He fixed it himself, so the understanding is his own.",
+        "bonusFact": "Explaining aloud works too: record a voice note of your explanation and listen for the parts where you hesitate."
+      }
+    },
+    {
+      "id": "l6-s3",
+      "title": "Answer the Why",
+      "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "For each reply, ask whether it says how something works, or only repeats a fact."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "These messages are made up. Chioma is doing a teach-back with a chatbot. Tap your reply.",
+        "caller": "AI chatbot",
+        "channel": "chatbot",
+        "turns": [
+          {
+            "id": "t1",
+            "line": "You said insulin lowers blood sugar. Why does it do that?",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "It helps the body's cells take in sugar from the blood, so less sugar stays in the blood.",
+                "isBest": true,
+                "feedback": "This says what insulin does and why that lowers blood sugar, which is the link the question asked for."
+              },
+              {
+                "id": "r2",
+                "text": "Because that is what insulin is for: it is the hormone that lowers blood sugar.",
+                "isBest": false,
+                "feedback": "This repeats the fact in other words without saying how it works, so the gap the chatbot asked about is still there."
+              },
+              {
+                "id": "r3",
+                "text": "I am not sure. Can you just tell me the answer, please?",
+                "isBest": false,
+                "feedback": "Asking for the answer ends the teach-back. A guess followed by a check would still help her remember."
+              }
+            ]
+          },
+          {
+            "id": "t2",
+            "line": "Good. So what happens to blood sugar if the body makes too little insulin?",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "Less sugar gets into the cells, so it builds up in the blood and blood sugar rises.",
+                "isBest": true,
+                "feedback": "Chioma uses the link she just explained to work out a new case, which shows she understands it, not just remembers it."
+              },
+              {
+                "id": "r2",
+                "text": "Blood sugar falls, because there is less insulin working in the body.",
+                "isBest": false,
+                "feedback": "This turns the link around: insulin lowers blood sugar, so too little insulin lets blood sugar rise."
+              },
+              {
+                "id": "r3",
+                "text": "That is the condition called diabetes, which needs medicine.",
+                "isBest": false,
+                "feedback": "Naming a condition is a fact, not an explanation of what happens to blood sugar and why."
+              }
+            ]
+          }
+        ],
+        "explanation": "The best replies explain how insulin works, then use that link to work out a new case. A teach-back is working when you can answer why questions, not just repeat the fact.",
+        "bonusFact": "Teach-back is also used in health care: a nurse asks a patient to explain their instructions back, to check they understood."
+      }
+    },
+    {
+      "id": "l6-s4",
+      "title": "Ask for a Mixed Set",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask what changes when you do not know which topic the next question comes from."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Mixed practice, from the lesson Struggle, Spacing and Mixing Topics, is easy to set up with a chatbot. Name two or three related topics you have already studied, and ask for questions in random order.",
+          "Each question then makes you decide which method or idea it needs, as the exam will.",
+          "Answer every question with your notes closed, then check. If you keep missing one topic, that is where your next spaced session goes."
+        ],
+        "prompt": "Give me [number] practice questions that mix [topic A], [topic B] and [topic C] in random order. Do not say which topic each question is from. Ask one question at a time and wait for my answer. After each answer, tell me if I was right and explain any mistake in plain words."
+      }
+    },
+    {
+      "id": "l6-s5",
+      "title": "Teach-Back and Mixing: True or False?",
+      "widgetType": "swipeDeck",
+      "aiTutor": {
+        "explain": "For each card, ask whether the habit works from memory or keeps the answer in front of you."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "Is each statement true or false?",
+        "cards": [
+          {
+            "id": "c1",
+            "statement": "Explaining an idea with your notes open is a good teach-back.",
+            "isTrue": false,
+            "explanation": "With your notes open you are reading aloud, so the gaps stay hidden. A teach-back works from memory.",
+            "bonusFact": "If you get stuck halfway through a teach-back, mark the spot and check that part of your notes afterwards."
+          },
+          {
+            "id": "c2",
+            "statement": "A teach-back can show gaps that rereading hides.",
+            "isTrue": true,
+            "explanation": "Rereading makes a page feel complete. Explaining it yourself shows the step you cannot put into words.",
+            "bonusFact": "Five sentences is often enough for a teach-back; if you cannot fill them, you have found your gap."
+          },
+          {
+            "id": "c3",
+            "statement": "In a mixed set, it helps to be told each question's topic before you answer.",
+            "isTrue": false,
+            "explanation": "Knowing the topic tells you the method, which is the choice mixed practice is meant to train. Exams do not label their questions.",
+            "bonusFact": "Mixing works best with topics that look alike, such as similar groups of medicines or similar types of maths question."
+          },
+          {
+            "id": "c4",
+            "statement": "Answering a chatbot's why questions is a way to test your understanding.",
+            "isTrue": true,
+            "explanation": "Why questions make you explain how something works, not just repeat a fact, so they show whether you understand it.",
+            "bonusFact": "You can ask a friend the same why questions in a study group, with no data needed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l6-s6",
+      "title": "Say It to See It",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "explain": "What did Sadiq's teach-back show him that rereading never did?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "Explaining an idea in your own words, from memory, shows the {blank} in your understanding.",
+        "options": [
+          "gaps",
+          "strengths",
+          "summary",
+          "notes"
+        ],
+        "correctAnswer": "gaps",
+        "explanation": "When you explain from memory, the steps you cannot put into words show up at once. Rereading, or reading your notes aloud, keeps those gaps hidden.",
+        "bonusFact": "Explaining to a younger brother, sister or classmate works too: their questions find gaps a chatbot might miss."
+      }
+    }
+  ]
+}

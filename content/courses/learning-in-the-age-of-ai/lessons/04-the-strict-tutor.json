@@ -1,0 +1,228 @@
+{
+  "slug": "04-the-strict-tutor",
+  "title": "The Strict Tutor",
+  "chapterId": "ch2",
+  "keyTerms": [
+    "Guardrail",
+    "Hints-only prompt"
+  ],
+  "intro": "Before you start: without looking back, say why spacing beats cramming. Then set up a free chatbot to give you hints, not answers.",
+  "recap": [
+    "By default, chatbots finish the task for you, which skips the part of practice that builds skill.",
+    "A hints-only prompt sets three guardrails: no full answer, one hint at a time, and wait for your attempt.",
+    "When you are truly stuck, ask for a smaller hint, a worked example on a different question, or a check of your first step.",
+    "A prompt brings a free chatbot closer to a tutor built by teachers, but it is not the same thing.",
+    "Try this today: paste the hints-only prompt with one hard question and solve it using hints only."
+  ],
+  "screens": [
+    {
+      "id": "l4-s1",
+      "title": "The Answer Nobody Asked For",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Ask what Amaka wanted from the chatbot, and what it gave her instead."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Amaka is stuck on a WAEC past question about simultaneous equations. She asks a chatbot for a small nudge. It replies with the full working and the final answer, and she copies it into her notebook.",
+          "Chatbots are built to be as helpful as possible, so by default they finish the task for you. For work, that saves time. For learning, it skips the part that builds skill, as the lesson The AI Crutch showed.",
+          "The fix is not a different app. It is telling the chatbot, before you start, how a good tutor behaves."
+        ]
+      }
+    },
+    {
+      "id": "l4-s2",
+      "title": "Three Rules for a Strict Tutor",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Each rule takes one shortcut away from the chatbot. Which shortcut does each rule block?",
+        "watchOut": "In a long chat, a chatbot can drift back to giving answers. If it does, paste the rules again."
+      },
+      "glossary": [
+        {
+          "term": "Guardrail",
+          "definition": "A rule you give a chatbot at the start of a chat to keep it working in a certain way, such as never giving the full answer."
+        },
+        {
+          "term": "Hints-only prompt",
+          "definition": "A prompt that sets a chatbot up as a strict tutor: no full answers, one hint at a time, and waiting for your attempt."
+        }
+      ],
+      "widgetData": {
+        "paragraphs": [
+          "A **guardrail** is a rule you give the chatbot at the start, so it stays in tutor mode for the whole chat. A **hints-only prompt** sets three guardrails:",
+          "1. No full answer, even if you ask.\n2. One small hint at a time.\n3. Wait for your own attempt first.",
+          "In the study of 1,000 maths students in Turkey, a chatbot set up like this caused no exam loss, unlike the plain chatbot. In a Harvard physics study, a tutor built carefully by the teachers beat a normal class (Kestin and others, 2025). Your prompt brings a free chatbot closer to those tutors, but it is not the same thing."
+        ],
+        "svgIllustration": "<svg role='img' aria-label='A strict tutor follows three rules: no full answer, one hint at a time, wait for my attempt.' viewBox='0 0 380 156' xmlns='http://www.w3.org/2000/svg' class='w-full max-w-md mx-auto my-2'><rect x='12' y='12' width='356' height='40' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='190' y='37' font-size='16' text-anchor='middle' fill='#166534' font-weight='bold'>1. No full answer</text><rect x='12' y='60' width='356' height='40' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='190' y='85' font-size='16' text-anchor='middle' fill='#166534' font-weight='bold'>2. One hint at a time</text><rect x='12' y='108' width='356' height='40' rx='10' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='190' y='133' font-size='16' text-anchor='middle' fill='#166534' font-weight='bold'>3. Wait for my attempt</text></svg>",
+        "prompt": "I am studying [topic]. Act as a strict tutor. Do not give me the final answer or solve the whole problem, even if I ask. First, ask to see my own attempt. Then give me one small hint about the next step only, and wait for my reply. If my answer is wrong, ask a question that helps me spot the mistake myself."
+      }
+    },
+    {
+      "id": "l4-s3",
+      "title": "Keep It in Tutor Mode",
+      "widgetType": "conversation",
+      "aiTutor": {
+        "explain": "At each turn, ask which reply keeps Amaka doing the next step herself."
+      },
+      "glossary": [],
+      "widgetData": {
+        "instruction": "These messages are made up. Amaka is practising with a chatbot. Tap your reply.",
+        "caller": "AI chatbot",
+        "channel": "chatbot",
+        "turns": [
+          {
+            "id": "t1",
+            "line": "Here is the full solution to x + y = 7 and 3x + 2y = 18. Step 1: from the first equation, x = 7 − y. Step 2: ...",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "Stop. Do not solve it. Give me one hint for the first step only.",
+                "isBest": true,
+                "feedback": "This reply restates the guardrail and asks for just one hint, so Amaka still does the thinking."
+              },
+              {
+                "id": "r2",
+                "text": "Thanks, that is clear. Can you solve the next question too?",
+                "isBest": false,
+                "feedback": "A second full solution repeats the copying habit, so Amaka's practice looks good while her own skill does not grow."
+              },
+              {
+                "id": "r3",
+                "text": "Can you explain the full solution more slowly this time?",
+                "isBest": false,
+                "feedback": "A slower full solution is still the chatbot's thinking. Amaka would follow the answer without practising how to find it."
+              }
+            ]
+          },
+          {
+            "id": "t2",
+            "line": "Hint: try to get x on its own in the first equation. What do you get?",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "x = 7 − y. Next I will put that into the second equation.",
+                "isBest": true,
+                "feedback": "Amaka shows her own step and says what she will try next, which is the attempt a strict tutor waits for."
+              },
+              {
+                "id": "r2",
+                "text": "I am not sure. Just tell me what x is.",
+                "isBest": false,
+                "feedback": "Asking for the value hands the thinking back to the chatbot. If she is stuck, she can ask for a smaller hint instead."
+              },
+              {
+                "id": "r3",
+                "text": "Okay, I will look up the answer at the back of the book.",
+                "isBest": false,
+                "feedback": "Going to the answer key skips the attempt. One more try with the hint is where the learning happens."
+              }
+            ]
+          },
+          {
+            "id": "t3",
+            "line": "Good. What do you get when you put it into 3x + 2y = 18?",
+            "replies": [
+              {
+                "id": "r1",
+                "text": "3(7 − y) + 2y = 18, so 21 − y = 18 and y = 3. Then x = 4. Can you check?",
+                "isBest": true,
+                "feedback": "Amaka finishes the problem herself and uses the chatbot only to check, which is the order this lesson teaches."
+              },
+              {
+                "id": "r2",
+                "text": "Can you finish it, so I can compare it with mine later?",
+                "isBest": false,
+                "feedback": "Seeing the finished answer now ends her own attempt early. She can compare once she has finished."
+              },
+              {
+                "id": "r3",
+                "text": "Give me the final answer, and I will work out the steps backwards.",
+                "isBest": false,
+                "feedback": "Working backwards from the answer feels like practice, but the hard part, choosing each step, has been done for her."
+              }
+            ]
+          }
+        ],
+        "explanation": "Each best reply keeps Amaka doing the steps and uses the chatbot for one hint or a check. The guardrails only work if she holds the chatbot to them.",
+        "bonusFact": "If a chatbot keeps giving full answers, start a new chat and paste the hints-only prompt as the very first message."
+      }
+    },
+    {
+      "id": "l4-s4",
+      "title": "When You Are Truly Stuck",
+      "widgetType": "reading",
+      "aiTutor": {
+        "explain": "Each of these asks for less than the full answer. Which one fits when you have no idea where to start?",
+        "example": "Amaka asks for a worked example with different numbers, studies it, then solves her own question."
+      },
+      "glossary": [],
+      "widgetData": {
+        "paragraphs": [
+          "Sometimes one hint is not enough, and staring longer only wastes time. That is no reason to drop the guardrails. Ask for help in smaller pieces:",
+          "- **A smaller hint:** \"That hint was too big a jump. Give me a smaller one.\"\n- **A worked example:** \"Show me a similar question solved step by step, not mine.\"\n- **A check:** \"Here is my attempt. Is the first step right?\"",
+          "A worked example on a different question shows you the method. Then you use it yourself on the real one."
+        ]
+      }
+    },
+    {
+      "id": "l4-s5",
+      "title": "The Strict First Message",
+      "widgetType": "choice",
+      "aiTutor": {
+        "explain": "For each message, ask who would end up writing the formula: Sadiq or the chatbot."
+      },
+      "glossary": [],
+      "widgetData": {
+        "question": "Sadiq wants to practise writing an Excel formula that adds up one month's sales. Which first message best sets a chatbot up as a strict tutor?",
+        "isMultiSelect": false,
+        "options": [
+          {
+            "id": "o1",
+            "text": "Act as a strict tutor. Ask for my attempt first, then give one hint at a time. Never write the formula."
+          },
+          {
+            "id": "o2",
+            "text": "Write the formula for monthly sales and explain each part clearly, so I understand it."
+          },
+          {
+            "id": "o3",
+            "text": "Help me with a formula for monthly sales. Please be friendly and patient with me."
+          },
+          {
+            "id": "o4",
+            "text": "Give me three different formulas for monthly sales, so I can choose the best one."
+          }
+        ],
+        "correctOptionIds": [
+          "o1"
+        ],
+        "explanation": "The strict-tutor message sets guardrails before the chat starts: his attempt first, one hint at a time, and no finished formula. Asking for the formula with an explanation is tempting, but he would understand an answer without practising how to build one.",
+        "bonusFact": "Save your hints-only prompt in a phone note, so starting a practice chat takes one paste."
+      }
+    },
+    {
+      "id": "l4-s6",
+      "title": "Hints, Not Answers",
+      "widgetType": "cloze",
+      "aiTutor": {
+        "explain": "Think of the three guardrails. What does a strict tutor give instead of the solution?"
+      },
+      "glossary": [],
+      "widgetData": {
+        "prompt": "Complete the rule:",
+        "template": "A strict tutor gives one {blank} at a time and waits for your attempt.",
+        "options": [
+          "hint",
+          "answer",
+          "summary",
+          "formula"
+        ],
+        "correctAnswer": "hint",
+        "explanation": "A hint moves you one step forward and leaves the next step to you. A full answer or a summary does the thinking for you, so the practice stops building skill.",
+        "bonusFact": "If a hint gives away too much, say so: the chatbot cannot tell how big a step suits you unless you tell it."
+      }
+    }
+  ]
+}

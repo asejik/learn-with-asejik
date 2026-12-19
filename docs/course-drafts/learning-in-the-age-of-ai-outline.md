@@ -72,21 +72,21 @@ Title note (owner's decision, kept): "Learning How to Learn" is also the name of
 - **Story:** Amaka's chatbot solves a whole maths question when she only wanted a nudge.
 - **Teaches:** chatbots are built to be helpful, so by default they hand over full answers; tutors that give hints and wait did better in the Bastani and Kestin studies (both were built by teachers; a prompt is the closest a free chatbot gets); three rules: no full answer, one hint at a time, wait for my attempt; when truly stuck, ask for a smaller hint or one worked example.
 - **Screens (6):** reading (why default chatbots ruin practice), reading with drawing of the three rules and Prompt 1 on the copy card, conversation (Amaka stops a chatbot that dumps a full solution; three replies per turn), reading (smaller hint or a worked example when stuck), choice (the prompt that keeps you thinking), fill-in (hints first, then your attempt).
-- **Key terms (draft):** Hint, Guardrail.
+- **Key terms:** Guardrail, Hints-only prompt.
 - **Try this today:** paste Prompt 1 with one hard question and solve it with hints only.
 
 ### 5. Recall and wrong-answer debugging (`05-recall-and-debugging`)
 - **Story:** Chioma turns her syllabus topics into closed-book quizzes and studies the questions she gets wrong.
 - **Teaches:** closed-book quizzes one question at a time; a wrong answer followed by feedback still builds memory (credited to research on unsuccessful retrieval, not Roediger and Karpicke, whose tests had no feedback); find the exact step where the thinking broke.
 - **Screens (7):** reading (quizzing, Prompt 2), reading (debugging, Prompt 3), diagram (four parts of an error check: my attempt, the wrong step, the true rule, a fresh question), choice (best move after a wrong practice answer), reading (which recall move fits which goal), match (study goals to recall moves), fill-in (wrong answers plus feedback build memory).
-- **Key terms (draft):** Retrieval practice, Feedback.
+- **Key terms:** Retrieval practice, Error check.
 - **Try this today:** take one question you got wrong recently and run Prompt 3 on it.
 
 ### 6. Teach-back and mixed practice (`06-teach-back-and-mixing`)
 - **Story:** Sadiq explains a spreadsheet formula from memory; the chatbot finds the missing link.
 - **Teaches:** explaining in plain words shows the gaps you cannot see by reading; asking a chatbot to find what is missing; asking for a mixed set of related questions.
-- **Screens (6):** reading (teach-back, Prompt 4), scene (3 moments: Sadiq explains, the AI flags one missing link, Sadiq fixes it), conversation (Chioma answers "why" questions from the chatbot), reading (asking for a mixed set of three related topics), swipe "Teach-Back and Mixing: True or False?", fill-in (explaining reveals gaps).
-- **Key terms (draft):** Teach-back, Self-explanation.
+- **Screens (6):** reading (teach-back, Prompt 4), scene (3 moments: Sadiq explains, the AI flags one missing link, Sadiq fixes it), conversation (Chioma answers "why" questions from the chatbot), reading (asking for a mixed set of three related topics, Prompt 5), swipe "Teach-Back and Mixing: True or False?", fill-in (explaining reveals gaps).
+- **Key terms:** Self-explanation, Teach-back.
 - **Try this today:** close your notes, explain one idea in five sentences to a chatbot, and ask what you missed.
 
 ## Chapter 3: Checking your learning without AI
@@ -124,12 +124,13 @@ All drawings follow the checklist: text 12px or more on a phone, nothing touchin
 
 ## Prompts (copy cards)
 
-All four are plain text, under 600 characters, with straight quotes and [brackets].
+All five are plain text, under 600 characters, with straight quotes and [brackets].
 
 1. **Hints-only tutor** (lesson 4): `I am studying [topic]. Act as a strict tutor. Do not give me the final answer or solve the whole problem, even if I ask. First, ask to see my own attempt. Then give me one small hint about the next step only, and wait for my reply. If my answer is wrong, ask a question that helps me spot the mistake myself.`
 2. **Closed-book quizzer** (lesson 5): `Quiz me on [topic] at a [secondary school / university / beginner work] level. Ask one short question at a time and wait for my answer. Do not show hints unless I ask. After I answer, tell me what was right, what was missing, and why. Mix practical examples with short "why" questions. Stop after five questions.`
 3. **Wrong-answer debugger** (lesson 5): `Here is a practice question on [topic]: [paste question, no private names]. Here is my attempt: [paste your attempt]. Do not write the full correct solution yet. Tell me the exact step where my reasoning went off track, explain the single rule I missed in plain words, and give me one similar question to try myself.`
 4. **Teach-back critic** (lesson 6): `I am going to explain [topic] from memory in my own words. Listen like a careful teacher. After I send my explanation, tell me: 1) which parts are accurate, 2) any step that is vague, wrong, or missing, and 3) two tricky follow-up questions that test whether I truly understand it. Wait for my explanation first.`
+5. **Mixed quiz** (lesson 6): `Give me [number] practice questions that mix [topic A], [topic B] and [topic C] in random order. Do not say which topic each question is from. Ask one question at a time and wait for my answer. After each answer, tell me if I was right and explain any mistake in plain words.`
 
 ## Sources
 
@@ -142,7 +143,8 @@ All four are plain text, under 600 characters, with straight quotes and [bracket
 | [Kestin et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/), Scientific Reports | 316 Harvard introductory physics students: a tutor carefully built by the teachers beat an active-learning class (median 4.5 vs 3.5 after a 2.75 start) | Checked; say "built by the teachers" every time |
 | Kalyuga et al. 2003 and [Kalyuga 2007](https://www.doi.org/10.1007/S10648-007-9054-3) (expertise reversal) | Worked examples help beginners most; less as skill grows | Checked (credit here, not to Bjork) |
 | [Bjork and Bjork 2011](https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf) | Desirable difficulties: harder practice now, better memory later | Checked (2026-12-19) |
-| Kornell, Hays and Bjork 2009 | A failed recall attempt followed by the answer still helps memory | To check before lesson 5 |
+| [Kornell, Hays and Bjork 2009](https://doi.org/10.1037/a0015729), JEP: Learning, Memory, and Cognition | A failed recall attempt followed straight away by the answer still helps memory (word pairs and trivia) | Checked (2026-12-19) |
+| [Chi et al. 1994](https://doi.org/10.1207/s15516709cog1803_3), Cognitive Science | Explaining to yourself why each step works improves understanding | Checked (2026-12-19) |
 | [Cepeda et al. 2006](https://pubmed.ncbi.nlm.nih.gov/16719566/) | Spacing beats cramming across many studies | Checked (2026-12-19) |
 | [Rohrer and Taylor 2007](https://doi.org/10.1007/S11251-007-9015-8) | Mixing problem types helps maths practice | Checked (2026-12-19) |
 | A recent review of sleep and memory | Sleep helps keep what you learned | To check before lesson 8 |
