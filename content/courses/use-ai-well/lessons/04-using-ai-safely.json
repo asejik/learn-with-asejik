@@ -51,12 +51,20 @@
           "term": "Judgement",
           "definition": "The ability to weigh a situation and decide well. Judgement stays with you; a chatbot can offer ideas but should not make serious choices for you.",
           "example": "A chatbot can list the pros and cons of a loan. Deciding whether to take it is yours to do."
+        },
+        {
+          "term": "Private data",
+          "definition": "Details that identify you or open your accounts: ID numbers, home address, passwords, OTPs, PINs, and card or account numbers."
+        },
+        {
+          "term": "Privacy settings",
+          "definition": "The options in an app that control what it keeps and who can see it, such as whether your chats are used to train the AI."
         }
       ],
       "widgetData": {
         "paragraphs": [
-          "When you type into an AI chatbot, your words go to a company's computers. Photos and screenshots go there too, with everything in them. Depending on the tool and its settings, they may be stored, read by staff, or used to improve the system. You usually cannot take them back.",
-          "So the safe rule is to type only what you would be comfortable sharing with a stranger. That keeps you safe even if you are not sure how a tool handles your data.",
+          "When you type into an AI chatbot, your words go to a company's computers. Photos and screenshots go there too, with everything in them. Depending on the tool and its privacy settings, they may be stored, read by staff, or used to improve the system. You usually cannot take them back.",
+          "So the safe rule is to type only what you would be comfortable sharing with a stranger. That keeps you safe even if you are not sure how a tool handles your private data.",
           "Safe use is also about honesty and judgement: telling people when AI helped, and not letting it make serious decisions for you."
         ]
       }
@@ -66,7 +74,7 @@
       "title": "What to Type: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Imagine reading it aloud to a stranger. If you would not say it to them, do not type it to a chatbot.",
+        "explain": "Imagine reading each one aloud to a stranger. If you would not say it to them, do not type it to a chatbot.",
         "tryThis": "For each card, ask: what is the worst thing that could happen if this text ended up in the wrong hands?"
       },
       "glossary": [],
@@ -229,7 +237,7 @@
             "label": "Protect",
             "title": "Protect private data",
             "definition": "Never type passwords, OTPs, PINs, card or ID numbers. Leave out other people's private details. Use placeholders for names.",
-            "bonusFact": "If you ever type a password or code into a chatbot by mistake, change that password or code straight away."
+            "bonusFact": "Use placeholders such as [name] and [phone] in your prompt, then put the real details back yourself after you copy the answer."
           },
           {
             "id": "node-check",
@@ -255,7 +263,7 @@
       "title": "Match the Risk to the Habit",
       "widgetType": "matchPairs",
       "aiTutor": {
-        "review": "Match each risk to the habit that protects you. Each habit closes one of the main ways AI use can go wrong.",
+        "review": "For each risk, ask what could go wrong: a secret leaking, someone else's privacy, a wrong fact, or a dishonest claim.",
         "watchOut": "Do not let one habit stand in for the others. A prompt with no private data can still contain a wrong fact, and a checked fact can still be dishonestly passed off as your own work."
       },
       "glossary": [],

@@ -196,7 +196,7 @@
       "title": "Setting Up Safely: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. For each one, ask who could see your chats or details as a result.",
+        "explain": "For each one, ask who could see your chats or details as a result.",
         "watchOut": "A shared login feels like a way to save money, but everyone who uses it can read every chat in it."
       },
       "glossary": [],
@@ -246,7 +246,7 @@
       "title": "Before You Type",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the sentence about the first thing to do in a new chatbot.",
+        "review": "Think back to the three set-up steps. Which setting decides whether your chats are used to improve the AI?",
         "tryThis": "Open the chatbot you use and find this setting now."
       },
       "glossary": [],

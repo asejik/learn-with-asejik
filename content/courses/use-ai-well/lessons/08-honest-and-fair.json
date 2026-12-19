@@ -60,7 +60,7 @@
       "title": "Honest Use: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Ask yourself who did the thinking, and whether the people reading would feel misled."
+        "explain": "Ask yourself who did the thinking, and whether the people reading would feel misled."
       },
       "glossary": [],
       "widgetData": {
@@ -115,9 +115,10 @@
       "widgetData": {
         "paragraphs": [
           "A chatbot learned from huge amounts of text, much from other countries, so its answers can fit life elsewhere better than yours. They can also lean one way without good reason, or repeat unfair ideas about groups of people. This is called bias.",
-          "Made-up story: Mama Ngozi asks for a cheap family meal plan. The plan is full of foods that are costly or hard to find locally. She asks again: \"I live in Onitsha. My budget is [amount] a week. Use Nigerian market foods, such as beans, garri and vegetables.\" Now it fits.",
+          "Made-up story: Mama Ngozi asks for a cheap family meal plan. The plan is full of foods that are costly or hard to find locally. She asks again and adds her town, her weekly budget and the market foods she can buy. Now it fits.",
           "If an answer does not fit your life, add your place, budget and what is available. If it is unfair about people, do not repeat it."
-        ]
+        ],
+        "prompt": "I live in [your town]. My budget is [amount] a week. Make a cheap family meal plan using local market foods, such as beans, garri and vegetables."
       }
     },
     {

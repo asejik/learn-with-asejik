@@ -3,7 +3,7 @@
   "title": "What an AI Chatbot Is, and Is Not",
   "chapterId": "ch1",
   "keyTerms": [
-    "AI chatbot",
+    "Chatbot",
     "Prediction",
     "Hallucination"
   ],
@@ -51,13 +51,17 @@
           "term": "Brainstorming",
           "definition": "Coming up with many ideas quickly, without judging them yet. Chatbots are good at it because ideas do not have to be exactly right.",
           "example": "Asking for ten possible names for a small tailoring shop and picking the ones you like."
+        },
+        {
+          "term": "Prediction",
+          "definition": "A guess about what comes next, based on patterns seen before. A chatbot builds its answer one predicted word at a time."
         }
       ],
       "widgetData": {
         "paragraphs": [
-          "Think of how your phone suggests the next word as you type. An AI chatbot does something similar, on a much larger scale: it looks at your question and predicts, or guesses, the words most likely to come next.",
+          "Think of how your phone suggests the next word as you type. An AI chatbot does the same on a much larger scale: it reads your question and makes a prediction: a guess at the words most likely to come next.",
           "That makes it good at drafting, explaining, summarising and brainstorming. But it does not \"know\" things the way a person does, and it does not check facts as it writes.",
-          "Many chatbots learned from older information, so they can miss recent news or prices unless the tool can search. It also does not know you or your situation unless you tell it.",
+          "Many chatbots learned from older information, so they can miss recent news or prices unless the tool can search. It also does not know your situation unless you tell it.",
           "So it can sound sure while being wrong, even inventing names, numbers or sources. People call this a hallucination."
         ]
       }
@@ -81,7 +85,7 @@
       "title": "Chatbot Strengths: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Ask yourself whether the task is about language, where a rough draft helps, or about exact facts, where being wrong can hurt.",
+        "explain": "Ask yourself whether each task is about language, where a rough draft helps, or about exact facts, where being wrong can hurt.",
         "tryThis": "For each card, think of one real job in your own life that fits it."
       },
       "glossary": [],
@@ -124,7 +128,7 @@
       "title": "Match the Task to the Right Level of Trust",
       "widgetType": "matchPairs",
       "aiTutor": {
-        "review": "Match each task to how much checking it needs. The rule is simple: the more a wrong answer could cost you, the more you check it somewhere else.",
+        "review": "The more a wrong answer could cost you, the more you check it somewhere else. Which of these would hurt most if the chatbot got it wrong?",
         "example": "A name for a shop is your own taste. A date on a legal document must be exactly right, so you confirm it from the official source.",
         "watchOut": "A task can look harmless but still carry risk. A quote, a number or a medicine dose is a fact, even if it sits inside a casual chat."
       },
@@ -218,7 +222,7 @@
       "title": "Your Role",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the sentence about your role when you use a chatbot. The tool drafts quickly, but you answer for the result.",
+        "review": "The tool drafts quickly. But when you use what it wrote, who answers for the result?",
         "tryThis": "Before the next lesson, think of one thing you could ask a chatbot to draft this week, and what you would look at closely before using it."
       },
       "glossary": [],

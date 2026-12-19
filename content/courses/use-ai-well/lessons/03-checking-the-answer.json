@@ -36,13 +36,25 @@
           "term": "Quote",
           "definition": "Words someone is said to have written or spoken. Chatbots sometimes give a quote that the person never said.",
           "example": "A famous line attributed to a well-known leader may actually come from someone else, or from nobody."
+        },
+        {
+          "term": "Verify",
+          "definition": "To check that something is true, using a reliable place other than the one that told you."
+        },
+        {
+          "term": "Source",
+          "definition": "Where a piece of information comes from, such as an official website, a report or a person who knows."
+        },
+        {
+          "term": "Cross-check",
+          "definition": "To compare an answer with a second, separate source. If both agree, you can rely on it more."
         }
       ],
       "widgetData": {
         "paragraphs": [
           "Made-up story: Kemi asks a chatbot for a statistic for her school presentation. It gives a precise number and the name of a report. She puts both on her slide. Later she finds that the report does not exist.",
-          "The chatbot did not lie on purpose. It wrote text that looked like a real fact. Names, numbers, dates, quotes and web links are the things it gets wrong most easily, because they must be exactly right.",
-          "The habit is simple: use the answer as a starting point, and check (verify) the parts that matter before you rely on them or share them."
+          "The chatbot did not lie on purpose. It wrote text that looked like a real fact. Names, numbers, dates, quotes and web links are what it gets wrong most easily, because they must be exactly right.",
+          "The habit is simple: use the answer as a starting point, and check (verify) the parts that matter before you rely on them or share them. Check against a source separate from the chatbot, such as an official website. That is a cross-check."
         ]
       }
     },
@@ -142,7 +154,7 @@
       "title": "Checking Answers: True or False?",
       "widgetType": "swipeDeck",
       "aiTutor": {
-        "explain": "Decide whether each statement is true or false. Think about who or what is a separate, reliable source, and which sources only repeat the chatbot's answer.",
+        "explain": "Think about who or what is a separate, reliable source, and which sources only repeat the chatbot's answer.",
         "tryThis": "For each card, name one place you could check the claim yourself."
       },
       "glossary": [],
@@ -227,7 +239,7 @@
       "title": "The Habit",
       "widgetType": "cloze",
       "aiTutor": {
-        "review": "Finish the habit sentence. It is the shortest form of everything in this lesson.",
+        "review": "This sentence is the whole lesson in short. What do you do with the parts that matter before you rely on them?",
         "tryThis": "Say the sentence to yourself the next time you are about to share something a chatbot told you."
       },
       "glossary": [],
