@@ -3,10 +3,9 @@
   "title": "CV, Cover Letter and Interview Practice",
   "chapterId": "ch2",
   "keyTerms": [
-    "Matching the Advert",
-    "Inflated Claims",
-    "Cover Letter",
-    "Interview Practice"
+    "Advert",
+    "Cover letter",
+    "References"
   ],
   "intro": "Use AI to match your CV to a job advert and practise for the interview, while catching the lines where it makes your experience sound bigger than it was.",
   "recap": [
@@ -14,7 +13,7 @@
     "AI tends to inflate: \"assisted\" becomes \"managed\", and tools or results appear that you never had.",
     "Every line in your CV and cover letter must be true of you, because employers check.",
     "Practise the interview with AI, then answer the real one yourself.",
-    "Use it today: ask AI for three interview questions for a job you want, and answer one aloud."
+    "Try this today: ask AI for three interview questions for a job you want, and answer one aloud."
   ],
   "screens": [
     {
@@ -25,7 +24,12 @@
         "explain": "Rewording real duties in the advert's words is honest and helps your CV get noticed.",
         "watchOut": "Remove your phone number, address, ID numbers and your referees' details before you paste your CV. The chatbot does not need them."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Advert",
+          "definition": "A notice that a job is open, listing the duties and skills the employer wants."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Femi spent his NYSC year assisting the admin officer at a local government office. He filed records, typed letters in Microsoft Word and kept the visitors' book. Now he is applying to be an admin assistant at a microfinance bank.",
@@ -43,7 +47,12 @@
         "explain": "An honest CV that matches the advert's words beats an inflated one that falls apart in the interview.",
         "example": "If the advert asks for Excel and you have not used it, say you are learning it, or take a free short course first."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "References",
+          "definition": "People who knew your work, such as a past supervisor, whom an employer can contact to check what you say."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Chatbots tend to make your experience sound bigger. \"Assisted\" becomes \"managed\", a tool from the advert appears in your skills, and results such as \"cut costs by 40%\" appear from nowhere.",
@@ -102,7 +111,12 @@
         "explain": "Giving only real facts keeps the letter honest from the start, so there is less to remove later.",
         "tryThis": "Ask for two versions and combine the best sentences from each."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Cover letter",
+          "definition": "A short letter sent with your CV that says why you fit the job."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "For a cover letter, give the chatbot only your real facts: the job, your duties, and one thing you did well. Ask for plain words and a short length.",

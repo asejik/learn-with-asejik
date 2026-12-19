@@ -3,10 +3,10 @@
   "title": "AI at Work: The Ground Rules",
   "chapterId": "ch1",
   "keyTerms": [
-    "Workplace AI Rules",
-    "Work Version of a Tool",
-    "Confidential Data",
-    "Placeholders"
+    "Work version",
+    "Personal data",
+    "Confidential",
+    "Placeholder"
   ],
   "intro": "Before you use AI on a work task: check your workplace's rules, keep private work data out, and learn the safe swap that lets you get help without leaking anything.",
   "recap": [
@@ -14,7 +14,7 @@
     "Customer and staff details, salaries, passwords, unpublished figures and confidential papers never go into a free chatbot.",
     "Work versions of AI tools keep your chats out of training, but your employer can still see them.",
     "Replace names and numbers with placeholders such as [Customer A] before you paste anything.",
-    "Use it today: find out whether your workplace has a rule on AI tools, or ask your manager."
+    "Try this today: find out whether your workplace has a rule on AI tools, or ask your manager."
   ],
   "screens": [
     {
@@ -65,7 +65,16 @@
         "explain": "Anything typed into a free chatbot leaves your workplace and goes to the tool's company, where it may be kept.",
         "watchOut": "A screenshot counts too. A photo of a customer list is still a customer list."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Personal data",
+          "definition": "Any detail that identifies a person, such as a name, phone number, address or account number."
+        },
+        {
+          "term": "Confidential",
+          "definition": "Meant only for certain people inside an organisation, and not to be shared outside it."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Never paste these into a free chatbot:\n- **People's details:** customers' and staff names, phone numbers, addresses and account numbers.\n- **Pay:** salaries and staff records.\n- **Secrets:** passwords and keys.\n- **Unpublished figures:** sales, budgets or results not yet made public.\n- **Confidential papers:** contracts and anything marked confidential.",
@@ -107,39 +116,39 @@
       },
       "glossary": [],
       "widgetData": {
-        "instruction": "Is each one OK to paste into a free chatbot? True means OK.",
+        "instruction": "Is each statement true or false?",
         "cards": [
           {
             "id": "c1",
-            "statement": "A job advert that was published in a newspaper.",
+            "statement": "A job advert published in a newspaper is safe to paste into a free chatbot.",
             "isTrue": true,
             "explanation": "A published advert is already public, so pasting it shares nothing private.",
             "bonusFact": "Public text such as adverts, notices and published reports is the safest material to start with."
           },
           {
             "id": "c2",
-            "statement": "A customer's complaint with her full name and phone number in it.",
+            "statement": "A customer's complaint with her full name and phone number in it is safe to paste into a free chatbot.",
             "isTrue": false,
             "explanation": "Her name and phone number are personal data. Replace them with placeholders, such as [Customer A] and [phone], before you paste.",
             "bonusFact": "The chatbot can write just as good a reply without knowing who the customer is."
           },
           {
             "id": "c3",
-            "statement": "The same complaint, with the name and number replaced by [Customer A] and [phone].",
+            "statement": "The same complaint is safe to paste once her name and number are replaced by [Customer A] and [phone].",
             "isTrue": true,
             "explanation": "With the details swapped out, the complaint no longer identifies anyone, so the chatbot can help with the wording safely.",
             "bonusFact": "Put the real details back yourself, outside the chatbot, before you send the reply."
           },
           {
             "id": "c4",
-            "statement": "Next quarter's sales figures, before the company has published them.",
+            "statement": "Next quarter's sales figures are safe to paste into a free chatbot before the company publishes them.",
             "isTrue": false,
             "explanation": "Unpublished figures are confidential company information. Keep them out of a free chatbot, even with names removed.",
             "bonusFact": "If you need help with a report on them, describe what you need without the real figures, or use a work version your employer approved."
           },
           {
             "id": "c5",
-            "statement": "A meeting agenda with topics only, no names or figures.",
+            "statement": "A meeting agenda with topics only, no names or figures, is safe to paste into a free chatbot.",
             "isTrue": true,
             "explanation": "Topics on their own, such as \"delivery routes\" or \"staff training\", identify no one and reveal no secret figures.",
             "bonusFact": "If an agenda item would reveal a secret plan, such as a closure, leave that item out."

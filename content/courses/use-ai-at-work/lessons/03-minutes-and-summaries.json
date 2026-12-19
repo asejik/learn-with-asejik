@@ -4,9 +4,8 @@
   "chapterId": "ch2",
   "keyTerms": [
     "Minutes",
-    "Action Points",
-    "Invented Details",
-    "Summaries With Sources"
+    "Action points",
+    "Circular"
   ],
   "intro": "Turn rough meeting notes into minutes with action points, cut a long document down to the points that matter, and catch the details AI makes up.",
   "recap": [
@@ -14,7 +13,7 @@
     "Tell the chatbot to use only your notes, and to write [not agreed] instead of guessing.",
     "AI fills gaps with things nobody said: check every name, date and figure against your notes.",
     "For a long document, ask for a set number of points, each with the page or section it came from.",
-    "Use it today: turn the notes from your last meeting, or one long notice, into three action points."
+    "Try this today: turn the notes from your last meeting, or one long notice, into three action points."
   ],
   "screens": [
     {
@@ -115,7 +114,12 @@
         "explain": "Asking for the page or section turns every point into something you can check in a minute.",
         "watchOut": "If the summary gives a page that does not say what the point claims, the point may be invented."
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Circular",
+          "definition": "An official letter or notice sent to many people or offices at once, often by a government department."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Summaries work the same way. A civil servant who receives a 12-page government circular can ask for the five points that matter to their department, each with the page or section it came from, so every point can be checked in the original.",

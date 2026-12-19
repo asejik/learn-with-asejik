@@ -3,10 +3,9 @@
   "title": "Plans and Customer Messages",
   "chapterId": "ch3",
   "keyTerms": [
-    "Checklists",
-    "Price List Messages",
-    "Quick Replies",
-    "Claims You Can Stand By"
+    "WhatsApp Business",
+    "Quick reply",
+    "Claim"
   ],
   "intro": "Plan a busy season with a checklist, write a price list message and replies to common questions, and check prices and claims before anything reaches a customer.",
   "recap": [
@@ -14,7 +13,7 @@
     "For a price list message, give your real prices, your deadline and your tone.",
     "Save good answers to common questions as quick replies in WhatsApp Business, or the app you use.",
     "Prices, dates and claims come from you: check every one before you post.",
-    "Use it today: ask AI to draft one customer message you send often, with your own prices filled in."
+    "Try this today: ask AI to draft one customer message you send often, with your own prices filled in."
   ],
   "screens": [
     {
@@ -47,6 +46,10 @@
           "term": "quick reply",
           "definition": "A saved message in WhatsApp Business that you can send by typing / in a chat and picking it.",
           "example": "Aisha saves her price list as a quick reply and sends it in seconds."
+        },
+        {
+          "term": "WhatsApp Business",
+          "definition": "A free version of WhatsApp for small businesses, with tools such as saved quick replies."
         }
       ],
       "widgetData": {
@@ -116,7 +119,12 @@
         "explain": "The chatbot cannot know your current prices or limits. You are the only check.",
         "tryThis": "Compare the last message you sent customers with your price list. Do they match?"
       },
-      "glossary": [],
+      "glossary": [
+        {
+          "term": "Claim",
+          "definition": "Something you say about your product or service, such as \"the best in Kano\". Only make claims you can stand by."
+        }
+      ],
       "widgetData": {
         "paragraphs": [
           "Before any message reaches a customer, check it against your own list:\n- **Prices:** every price matches your list.\n- **Dates:** deadlines and delivery days are right.\n- **Claims:** remove words you cannot stand by, such as \"the best in Kano\" or \"free delivery anywhere\".\n- **Voice:** it sounds like you.",
