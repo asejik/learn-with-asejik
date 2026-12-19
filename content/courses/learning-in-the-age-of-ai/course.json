@@ -4,7 +4,7 @@
   "summary": "Use free AI tools to build real memory and skill: test yourself, space your study, and prove what you know without AI.",
   "mode": "course",
   "estimatedMinutes": 50,
-  "approxKbSize": 54,
+  "approxKbSize": 92,
   "canonicalTags": [
     "artificial intelligence",
     "learning skills",
@@ -49,6 +49,24 @@
         {
           "slug": "03-desirable-difficulties",
           "title": "Struggle, Spacing and Mixing Topics"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "Turning a Chatbot into a Strict Tutor",
+      "lessons": [
+        {
+          "slug": "04-the-strict-tutor",
+          "title": "The Strict Tutor"
+        },
+        {
+          "slug": "05-recall-and-debugging",
+          "title": "Recall and Wrong-Answer Debugging"
+        },
+        {
+          "slug": "06-teach-back-and-mixing",
+          "title": "Teach-Back and Mixed Practice"
         }
       ]
     }
