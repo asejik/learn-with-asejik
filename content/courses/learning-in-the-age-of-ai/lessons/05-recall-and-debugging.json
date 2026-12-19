@@ -54,7 +54,7 @@
       ],
       "widgetData": {
         "paragraphs": [
-          "A wrong answer in practice still helps you remember. In memory experiments, people who tried to answer, got it wrong, and then saw the right answer straight away remembered it better than people who only studied the answer (Kornell and others, 2009).",
+          "A wrong answer in practice still helps you remember. In memory experiments with word pairs and trivia questions, people who tried to answer, got it wrong, and then saw the right answer straight away remembered it better than people who only studied the answer (Kornell and others, 2009).",
           "What you do next matters. An **error check** finds the exact step where your thinking went off track, instead of just reading the correct solution.",
           "The prompt below asks the chatbot for that step and one new question, not the full solution. Leave private names out of the question."
         ],
