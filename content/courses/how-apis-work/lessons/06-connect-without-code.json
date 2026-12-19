@@ -174,7 +174,7 @@
           "opt-2"
         ],
         "explanation": "The payment is the trigger, so it comes first. The webhook tells the no-code tool at once, and the tool then runs the two actions: the new row and the email.",
-        "bonusFact": "Kemi now spends her evenings on her customers instead of copying payments into a sheet."
+        "bonusFact": "If a webhook message does not get through, most payment services send it again, so a short outage does not lose the payment."
       }
     }
   ]
